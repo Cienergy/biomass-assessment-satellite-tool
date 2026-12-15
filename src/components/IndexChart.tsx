@@ -40,16 +40,16 @@ export function IndexChart({ points }: Props) {
 
   return (
     <div className="chart-card">
-      <h3>Vegetation indices</h3>
+      <h3>How greenness changed over time</h3>
       <p>
-        NDVI / EVI / NDWI over the AOI · {first} → {last}
+        Plant cover, plant vigor, and moisture from {first} to {last}
       </p>
       <svg
         className="chart"
         viewBox={`0 0 ${width} ${height}`}
         preserveAspectRatio="none"
         role="img"
-        aria-label="Index time series"
+        aria-label="Plant health over time"
       >
         {[0.25, 0.5, 0.75].map((t) => (
           <line
@@ -69,15 +69,15 @@ export function IndexChart({ points }: Props) {
       <div className="legend">
         <span>
           <i style={{ background: "#1f6a4f" }} />
-          NDVI
+          Plant cover
         </span>
         <span>
           <i style={{ background: "#a56b3a" }} />
-          EVI
+          Plant vigor
         </span>
         <span>
           <i style={{ background: "#2f6fed" }} />
-          NDWI
+          Moisture
         </span>
       </div>
     </div>

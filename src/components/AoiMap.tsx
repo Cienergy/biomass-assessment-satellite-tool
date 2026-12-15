@@ -143,7 +143,7 @@ export function AoiMap({
       const ndviGroup = L.layerGroup();
 
       const aoi = L.circle([lat, lon], {
-        radius: Math.max(radiusKm, 0.05) * 1000,
+        radius: Math.max(radiusKm, 0.05) * 1000, // 0 km still draws a tiny circle
         color: "#c6f54c",
         weight: 2.5,
         fillColor: "#c6f54c",
@@ -157,9 +157,9 @@ export function AoiMap({
         fillColor: "#c6f54c",
         fillOpacity: 1,
       }).bindPopup(
-        `<strong>${escapeHtml(label)}</strong><br/>r = ${radiusKm} km${
+        `<strong>${escapeHtml(label)}</strong><br/>${radiusKm} km around${
           vigor && vigor !== "—"
-            ? `<br/>${escapeHtml(vigor)} canopy · stress ${escapeHtml(moistureStress || "—")}`
+            ? `<br/>${escapeHtml(vigor)} · ${escapeHtml(moistureStress || "—")}`
             : ""
         }`,
       );
@@ -288,7 +288,7 @@ export function AoiMap({
           fillColor: ndviColor(point.ndvi),
           fillOpacity: 0.85,
         })
-          .bindPopup(`NDVI ${point.ndvi.toFixed(3)} · ${point.date}`)
+          .bindPopup(`Plant cover ${point.ndvi.toFixed(2)} · ${point.date}`)
           .addTo(ndviGroup);
       });
     }
@@ -317,13 +317,13 @@ export function AoiMap({
   return (
     <div className="map-shell map-shell-section" id="satellite-map">
       <div className="layer-panel" role="group" aria-label="Map layers">
-        <LayerToggle label="Satellite" active={layers.satellite && !layers.streets} onClick={() => toggle("satellite")} />
-        <LayerToggle label="Streets" active={layers.streets} onClick={() => toggle("streets")} />
-        <LayerToggle label="Place labels" active={layers.labels} onClick={() => toggle("labels")} />
-        <LayerToggle label="AOI circle" active={layers.aoi} onClick={() => toggle("aoi")} />
-        <LayerToggle label="Center mark" active={layers.center} onClick={() => toggle("center")} />
+        <LayerToggle label="Satellite photo" active={layers.satellite && !layers.streets} onClick={() => toggle("satellite")} />
+        <LayerToggle label="Road map" active={layers.streets} onClick={() => toggle("streets")} />
+        <LayerToggle label="Place names" active={layers.labels} onClick={() => toggle("labels")} />
+        <LayerToggle label="Search circle" active={layers.aoi} onClick={() => toggle("aoi")} />
+        <LayerToggle label="Center pin" active={layers.center} onClick={() => toggle("center")} />
         <LayerToggle
-          label="NDVI samples"
+          label="Greenness dots"
           active={layers.ndviPoints}
           onClick={() => toggle("ndviPoints")}
           disabled={indices.length === 0}
@@ -365,10 +365,10 @@ export function AoiMap({
           </span>
           {vigor && vigor !== "—" ? (
             <span>
-              {vigor} · stress {moistureStress}
+              {vigor} · {moistureStress}
             </span>
           ) : (
-            <span>AOI preview</span>
+            <span>Area preview</span>
           )}
         </div>
       </div>
@@ -404,8 +404,13 @@ function LayerToggle({
 function zoomForRadius(radiusKm: number): number {
   if (radiusKm <= 0.3) return 15;
   if (radiusKm <= 0.8) return 14;
-  if (radiusKm <= 1.2) return 13;
-  return 12;
+  if (radiusKm <= 1.5) return 13;
+  if (radiusKm <= 4) return 12;
+  if (radiusKm <= 12) return 11;
+  if (radiusKm <= 30) return 10;
+  if (radiusKm <= 80) return 9;
+  if (radiusKm <= 160) return 8;
+  return 7;
 }
 
 function escapeHtml(value: string): string {

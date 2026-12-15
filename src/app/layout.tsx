@@ -15,9 +15,9 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Canopy — Satellite biomass & cultivation",
+  title: "Canopy — Farm plant cover from satellite",
   description:
-    "Farm- and polygon-level NDVI, EVI, NDWI, weather, and biomass estimates for cultivation planning across India.",
+    "Check plant cover, vigor, moisture, weather, and crop-mass estimates for a place in India — postal code, town, or map point with a 0–300 km search radius.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

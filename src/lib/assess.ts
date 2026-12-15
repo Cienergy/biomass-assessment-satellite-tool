@@ -6,14 +6,37 @@ import {
 } from "./agromonitoring";
 import { estimateBiomass } from "./biomass";
 import { circleAreaHa, circlePolygon, round } from "./geo";
+
+function bboxSpanKm(ring: number[][]): number {
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  for (const [x, y] of ring) {
+    minX = Math.min(minX, x);
+    minY = Math.min(minY, y);
+    maxX = Math.max(maxX, x);
+    maxY = Math.max(maxY, y);
+  }
+  const midLat = (minY + maxY) / 2;
+  const dLat = (maxY - minY) * 111.32;
+  const dLon = (maxX - minX) * 111.32 * Math.cos((midLat * Math.PI) / 180);
+  return Math.max(dLat, dLon);
+}
 import { geocodePin, geocodePlace } from "./geocode";
 import { fetchWeather } from "./openmeteo";
 import { fetchPlanetaryIndices } from "./planetary";
 import { buildSampleIndices } from "./sample";
 import type { AssessRequestBody, AssessmentResult, ResolvedLocation, WeatherDay } from "./types";
 
-const MAX_RADIUS_KM = 1.8;
-const MIN_RADIUS_KM = 0.1;
+const MAX_RADIUS_KM = 300;
+const MIN_RADIUS_KM = 0;
+/** Tiny buffer so a 0 km radius still has a drawable / sampleable footprint. */
+const GEOMETRY_FLOOR_KM = 0.05;
+
+export function geometryRadiusKm(radiusKm: number): number {
+  return Math.max(radiusKm, GEOMETRY_FLOOR_KM);
+}
 
 function parseNumber(value: number | string | undefined, label: string): number {
   if (value === undefined || value === "") {
@@ -70,7 +93,7 @@ export async function resolveLocation(body: AssessRequestBody): Promise<Resolved
 
 function clampRadius(radiusKm: number): number {
   if (radiusKm < MIN_RADIUS_KM || radiusKm > MAX_RADIUS_KM) {
-    throw new Error(`radiusKm must be between ${MIN_RADIUS_KM} and ${MAX_RADIUS_KM}`);
+    throw new Error(`How far around must be between ${MIN_RADIUS_KM} and ${MAX_RADIUS_KM} km`);
   }
   return round(radiusKm, 3);
 }
@@ -90,8 +113,9 @@ async function loadVegetation(
   } catch (pcError) {
     const pcMsg = pcError instanceof Error ? pcError.message : "Planetary Computer unavailable";
 
-    // Optional: Agromonitoring if a key is bound (site/API may be flaky).
-    if (hasAgromonitoringKey()) {
+    // Optional: Agromonitoring for smaller fields only (free-tier area limits).
+    const areaHaApprox = Math.PI * ((bboxSpanKm(ring) / 2) ** 2) * 100;
+    if (hasAgromonitoringKey() && areaHaApprox <= 1000) {
       let polyId: string | null = null;
       try {
         polyId = await createCirclePolygon(`canopy-${Date.now()}`, ring);
@@ -99,14 +123,14 @@ async function loadVegetation(
         return {
           indices,
           vegetationSource: "agromonitoring",
-          sampleNotice: `Planetary Computer failed (${pcMsg}); using Agromonitoring instead.`,
+          sampleNotice: `Primary satellite feed failed (${pcMsg}); switched to a backup satellite source.`,
         };
       } catch (agroError) {
-        const agroMsg = agroError instanceof Error ? agroError.message : "Agromonitoring failed";
+        const agroMsg = agroError instanceof Error ? agroError.message : "backup failed";
         return {
           indices: buildSampleIndices(lat),
           vegetationSource: "sample",
-          sampleNotice: `Live satellite pulls failed (PC: ${pcMsg}; Agromonitoring: ${agroMsg}). Showing seasonal sample indices; weather remains live when available.`,
+          sampleNotice: `Live satellite photos could not be loaded (${pcMsg}; backup: ${agroMsg}). Showing a seasonal sample for now — weather stays live when available.`,
         };
       } finally {
         if (polyId) await deletePolygon(polyId);
@@ -116,14 +140,14 @@ async function loadVegetation(
     return {
       indices: buildSampleIndices(lat),
       vegetationSource: "sample",
-      sampleNotice: `Live Sentinel-2 via Planetary Computer failed (${pcMsg}). Showing seasonal sample indices; weather remains live when available.`,
+      sampleNotice: `Live satellite photos could not be loaded (${pcMsg}). Showing a seasonal sample for now — weather stays live when available.`,
     };
   }
 }
 
 export async function runAssessment(body: AssessRequestBody): Promise<AssessmentResult> {
   const location = await resolveLocation(body);
-  const ring = circlePolygon(location.lat, location.lon, location.radiusKm);
+  const ring = circlePolygon(location.lat, location.lon, geometryRadiusKm(location.radiusKm));
 
   let weather: WeatherDay[] = [];
   let weatherSource: AssessmentResult["dataSource"]["weather"] = "open-meteo";

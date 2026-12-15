@@ -22,7 +22,7 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const lat = clamp(Number(url.searchParams.get("lat")), -85, 85);
   const lon = clamp(Number(url.searchParams.get("lon")), -180, 180);
-  const radiusKm = clamp(Number(url.searchParams.get("radiusKm") ?? "1"), 0.1, 1.8);
+  const radiusKm = Math.max(0.05, clamp(Number(url.searchParams.get("radiusKm") ?? "1"), 0, 300));
   const w = clamp(Number(url.searchParams.get("w") ?? "1280"), 320, 1600);
   const h = clamp(Number(url.searchParams.get("h") ?? "720"), 240, 1200);
 

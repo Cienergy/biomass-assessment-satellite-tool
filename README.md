@@ -2,10 +2,11 @@
 
 Single-page platform for farm- / polygon-level cultivation signals:
 
-- **Location**: Indian PIN, place name, or lat/lon + radius (km)
-- **Vegetation**: NDVI, EVI, NDWI from **Microsoft Planetary Computer** Sentinel-2 L2A (no API key). Optional Agromonitoring fallback if `AGROMONITORING_API_KEY` is set.
-- **Weather**: temperature, rainfall, ET₀, soil moisture (Open-Meteo)
-- **Biomass**: fractional cover, LAI, above-ground biomass proxy (t/ha and AOI total), cultivation score
+- **Location**: Indian postal code (PIN), place name, or map point + radius **0–300 km**
+- **Vegetation**: plant cover / vigor / moisture from **Microsoft Planetary Computer** Sentinel-2 (no API key). Optional Agromonitoring fallback if `AGROMONITORING_API_KEY` is set.
+- **Weather**: temperature, rainfall, soil wetness (Open-Meteo)
+- **Crop mass**: plant cover %, leaf layer, tonnes per hectare and circle total, growing-readiness score
+- **Map section** (after check): satellite / roads / names / search circle / greenness dots toggles
 
 ## Develop
 

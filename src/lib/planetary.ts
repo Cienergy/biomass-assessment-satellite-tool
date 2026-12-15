@@ -79,9 +79,18 @@ function pickScenes(items: StacItem[], target = 12): StacItem[] {
   return picked.reverse();
 }
 
+function approxSpanKm(bbox: [number, number, number, number]): number {
+  const [minX, minY, maxX, maxY] = bbox;
+  const midLat = (minY + maxY) / 2;
+  const dLat = (maxY - minY) * 111.32;
+  const dLon = (maxX - minX) * 111.32 * Math.cos((midLat * Math.PI) / 180);
+  return Math.max(dLat, dLon);
+}
+
 async function statsForItem(
   itemId: string,
   ring: number[][],
+  maxSize: number,
 ): Promise<{ ndvi: number; evi: number; ndwi: number } | null> {
   const feature = {
     type: "Feature",
@@ -103,7 +112,7 @@ async function statsForItem(
     "expression",
     "(B08-B04)/(B08+B04);(B03-B11)/(B03+B11)",
   );
-  url.searchParams.set("max_size", "512");
+  url.searchParams.set("max_size", String(maxSize));
 
   const res = await fetch(url.toString(), {
     method: "POST",
@@ -142,19 +151,22 @@ export async function fetchPlanetaryIndices(ring: number[][]): Promise<IndexPoin
     end.toISOString().slice(0, 10),
   );
   if (!items.length) {
-    throw new Error("No recent low-cloud Sentinel-2 scenes over this AOI");
+    throw new Error("No recent clear satellite scenes for this area");
   }
 
-  const scenes = pickScenes(items, 12);
+  const spanKm = approxSpanKm(bbox);
+  const sceneTarget = spanKm > 80 ? 6 : spanKm > 20 ? 8 : 12;
+  const maxSize = spanKm > 80 ? 256 : spanKm > 20 ? 384 : 512;
+  const scenes = pickScenes(items, sceneTarget);
   const points: IndexPoint[] = [];
 
   // Limit concurrency to avoid hammering the public PC data API.
-  const concurrency = 3;
+  const concurrency = spanKm > 80 ? 2 : 3;
   for (let i = 0; i < scenes.length; i += concurrency) {
     const batch = scenes.slice(i, i + concurrency);
     const results = await Promise.all(
       batch.map(async (item) => {
-        const stats = await statsForItem(item.id, ring);
+        const stats = await statsForItem(item.id, ring, maxSize);
         if (!stats) return null;
         const date = (item.properties.datetime ?? "").slice(0, 10);
         if (!date) return null;

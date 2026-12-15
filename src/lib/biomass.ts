@@ -19,6 +19,30 @@ function moistureFromNdwi(ndwi: number): BiomassEstimate["moistureStress"] {
   return "low";
 }
 
+export function plainVigor(vigor: BiomassEstimate["vigor"]): string {
+  switch (vigor) {
+    case "sparse":
+      return "thin cover";
+    case "moderate":
+      return "medium cover";
+    case "vigorous":
+      return "healthy plants";
+    case "dense":
+      return "thick cover";
+  }
+}
+
+export function plainMoisture(stress: BiomassEstimate["moistureStress"]): string {
+  switch (stress) {
+    case "high":
+      return "dry";
+    case "moderate":
+      return "ok moisture";
+    case "low":
+      return "well watered";
+  }
+}
+
 /**
  * Crop-oriented proxies from optical indices.
  * FVC / LAI / AGB use commonly cited empirical ranges for field crops;
@@ -61,18 +85,18 @@ export function estimateBiomass(
 
   const notes: string[] = [];
   notes.push(
-    `Fractional cover ≈ ${(fvc * 100).toFixed(0)}% with LAI ≈ ${lai} from recent optical scenes.`,
+    `About ${(fvc * 100).toFixed(0)}% of the ground looks plant-covered (leaf layer score ${lai}).`,
   );
   notes.push(
-    `Above-ground biomass proxy ≈ ${agbTonnesPerHa} t/ha → ~${totalAgbTonnes} t across ${round(areaHa, 1)} ha.`,
+    `Estimated crop mass ≈ ${agbTonnesPerHa} tonnes per hectare — roughly ${totalAgbTonnes} tonnes in this ${round(areaHa, 1)} ha circle.`,
   );
   if (meanNdwi < -0.05) {
-    notes.push("NDWI suggests elevated moisture stress; irrigation or rainfall timing matters.");
+    notes.push("Plants look dry — rain or irrigation timing may matter.");
   } else if (meanNdwi > 0.2) {
-    notes.push("Canopy moisture looks favorable for active green biomass.");
+    notes.push("Plant moisture looks healthy for green growth.");
   }
   if (precip7 >= 40) {
-    notes.push(`Last week accumulated ~${precip7.toFixed(0)} mm rain — cloud-gap risk on optical passes.`);
+    notes.push(`About ${precip7.toFixed(0)} mm of rain fell in the last week — clouds may hide some satellite views.`);
   }
 
   return {
