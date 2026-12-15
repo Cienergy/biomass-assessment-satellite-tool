@@ -649,7 +649,7 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 1.25rem;
-  align-items: end;
+  align-items: start;
   margin-bottom: 1.35rem;
 }
 
