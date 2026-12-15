@@ -256,9 +256,14 @@ export function Platform() {
                 </div>
               </div>
               <div className="metric">
-                <div className="k">Rainfall (mm)</div>
+                <div className="k">Avg rainfall (mm)</div>
                 <div className="v">{rainfall7dMm.toFixed(1)}</div>
-                <div className="s">Last 7 days at circle center · mm</div>
+                <div className="s">
+                  AOI average · last 7 days
+                  {weatherSlice.length
+                    ? ` · ${(rainfall7dMm / weatherSlice.length).toFixed(1)} mm/day`
+                    : ""}
+                </div>
               </div>
               <div className="metric">
                 <div className="k">Moisture (index)</div>

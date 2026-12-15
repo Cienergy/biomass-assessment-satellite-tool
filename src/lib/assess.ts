@@ -153,7 +153,7 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
   let weather: WeatherDay[] = [];
   let weatherSource: AssessmentResult["dataSource"]["weather"] = "open-meteo";
   try {
-    weather = await fetchWeather(location.lat, location.lon);
+    weather = await fetchWeather(location.lat, location.lon, location.radiusKm);
   } catch {
     weatherSource = "sample";
     weather = [];
