@@ -1,8 +1,14 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useMemo, useState, useTransition } from "react";
 import type { AssessmentResult } from "@/lib/types";
 import { IndexChart } from "./IndexChart";
+
+const AoiMap = dynamic(() => import("./AoiMap").then((m) => m.AoiMap), {
+  ssr: false,
+  loading: () => <div className="map-shell map-loading">Loading satellite map…</div>,
+});
 
 type Mode = "coords" | "pin" | "place";
 
@@ -207,40 +213,35 @@ export function Platform() {
               </div>
             </div>
 
-            <div className="layout">
-              <div className="aoi" aria-label="Area of interest">
-                <div className="aoi-inner">
-                  <div className="aoi-ring" />
-                </div>
-                <div className="aoi-label">
-                  <span>AOI circle</span>
-                  <span>
-                    {result.biomass.vigor} canopy · stress {result.biomass.moistureStress}
-                  </span>
-                </div>
-              </div>
+            <AoiMap
+              lat={result.location.lat}
+              lon={result.location.lon}
+              radiusKm={result.location.radiusKm}
+              label={result.location.label}
+              vigor={result.biomass.vigor}
+              moistureStress={result.biomass.moistureStress}
+            />
 
-              <div className="metrics">
-                <div className="metric">
-                  <div className="k">Latest NDVI</div>
-                  <div className="v">{result.latest?.ndvi.toFixed(3) ?? "—"}</div>
-                  <div className="s">Green vigor · mean {result.biomass.meanNdvi}</div>
-                </div>
-                <div className="metric">
-                  <div className="k">Latest EVI</div>
-                  <div className="v">{result.latest?.evi.toFixed(3) ?? "—"}</div>
-                  <div className="s">Enhanced vegetation · mean {result.biomass.meanEvi}</div>
-                </div>
-                <div className="metric">
-                  <div className="k">Latest NDWI</div>
-                  <div className="v">{result.latest?.ndwi.toFixed(3) ?? "—"}</div>
-                  <div className="s">Canopy moisture · mean {result.biomass.meanNdwi}</div>
-                </div>
-                <div className="metric">
-                  <div className="k">AGB proxy</div>
-                  <div className="v">{result.biomass.agbTonnesPerHa}</div>
-                  <div className="s">t/ha · ~{result.biomass.totalAgbTonnes} t in AOI</div>
-                </div>
+            <div className="metrics metrics-row">
+              <div className="metric">
+                <div className="k">Latest NDVI</div>
+                <div className="v">{result.latest?.ndvi.toFixed(3) ?? "—"}</div>
+                <div className="s">Green vigor · mean {result.biomass.meanNdvi}</div>
+              </div>
+              <div className="metric">
+                <div className="k">Latest EVI</div>
+                <div className="v">{result.latest?.evi.toFixed(3) ?? "—"}</div>
+                <div className="s">Enhanced vegetation · mean {result.biomass.meanEvi}</div>
+              </div>
+              <div className="metric">
+                <div className="k">Latest NDWI</div>
+                <div className="v">{result.latest?.ndwi.toFixed(3) ?? "—"}</div>
+                <div className="s">Canopy moisture · mean {result.biomass.meanNdwi}</div>
+              </div>
+              <div className="metric">
+                <div className="k">AGB proxy</div>
+                <div className="v">{result.biomass.agbTonnesPerHa}</div>
+                <div className="s">t/ha · ~{result.biomass.totalAgbTonnes} t in AOI</div>
               </div>
             </div>
 
