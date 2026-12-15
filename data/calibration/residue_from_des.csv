@@ -1,0 +1,1009 @@
+state,crop,des_base,base_kind,rcr,sf,residue_t,bhuvan_surplus_t,pct_vs_bhuvan,decision
+Maharashtra,Arhar/Tur,859114.0,production_t,2.5,0.3,644335.5,,,kept_existing
+Gujarat,Arhar/Tur,283497.0,production_t,2.68,0.5,379885.98,,,kept_existing
+Madhya Pradesh,Arhar/Tur,146159.0,production_t,2.8,0.71,290564.09,,,kept_existing
+Andaman & Nicobar,Arhar/Tur,0.3,production_t,3.12,0.091,0.09,,,kept_existing
+Andhra Pradesh,Arhar/Tur,73342.0,production_t,3.12,0.275,62927.44,,,kept_existing
+Arunachal Pradesh,Arhar/Tur,786.0,production_t,3.12,0.275,674.39,,,filled_median
+Assam,Arhar/Tur,5244.0,production_t,3.12,0.465,7608.0,,,kept_existing
+Bihar,Arhar/Tur,24321.0,production_t,3.12,0.255,19349.79,,,kept_existing
+Chandigarh,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Chhattisgarh,Arhar/Tur,25649.0,production_t,3.12,0.594,47534.78,,,kept_existing
+Dadar & Nagar Haveli,Arhar/Tur,0.0,production_t,3.12,0.098,0.0,,,kept_existing
+Daman & Diu,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Delhi,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Goa,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Haryana,Arhar/Tur,0.0,production_t,3.12,0.148,0.0,,,kept_existing
+Himachal Pradesh,Arhar/Tur,11.0,production_t,3.12,0.275,9.44,,,filled_median
+Jammu & Kashmir,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Jharkhand,Arhar/Tur,210524.0,production_t,3.12,0.099,65026.65,,,kept_existing
+Karnataka,Arhar/Tur,936603.0,production_t,3.12,0.099,289297.93,,,kept_existing
+Kerala,Arhar/Tur,215.0,production_t,3.12,0.275,184.47,,,filled_median
+Lakshadweep,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Manipur,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Meghalaya,Arhar/Tur,1583.0,production_t,3.12,0.495,2444.79,,,kept_existing
+Mizoram,Arhar/Tur,98.0,production_t,3.12,0.275,84.08,,,filled_median
+Nagaland,Arhar/Tur,630.0,production_t,3.12,0.347,682.06,,,kept_existing
+Odisha,Arhar/Tur,0.0,production_t,3.12,0.297,0.0,,,kept_existing
+Puducherry,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Punjab,Arhar/Tur,1300.0,production_t,3.12,0.296,1200.58,,,kept_existing
+Rajasthan,Arhar/Tur,5680.0,production_t,3.12,0.228,4040.52,,,kept_existing
+Sikkim,Arhar/Tur,0.0,production_t,3.12,0.275,0.0,,,filled_median
+Tamil Nadu,Arhar/Tur,22777.0,production_t,3.12,0.297,21106.08,,,kept_existing
+Telangana,Arhar/Tur,196135.0,production_t,3.12,0.275,168283.83,,,kept_existing
+Tripura,Arhar/Tur,3420.0,production_t,3.12,0.248,2646.26,,,kept_existing
+Uttar Pradesh,Arhar/Tur,427858.0,production_t,3.12,0.147,196232.79,,,kept_existing
+Uttarakhand,Arhar/Tur,2990.0,production_t,3.12,0.166,1548.58,,,kept_existing
+West Bengal,Arhar/Tur,4201.0,production_t,3.12,0.099,1297.6,,,kept_existing
+Maharashtra,Bajra,526860.937,production_t,2.0,0.1,105372.19,,,kept_existing
+Gujarat,Bajra,1249181.0,production_t,2.0,0.1,249836.2,,,filled_median
+Madhya Pradesh,Bajra,1000041.0,production_t,2.0,0.1,200008.2,,,filled_median
+Andaman & Nicobar,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Andhra Pradesh,Bajra,41038.0,production_t,2.0,0.1,8207.6,,,filled_median
+Arunachal Pradesh,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Assam,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Bihar,Bajra,2681.0,production_t,2.0,0.1,536.2,,,filled_median
+Chandigarh,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Chhattisgarh,Bajra,62.0,production_t,2.0,0.1,12.4,,,filled_median
+Dadar & Nagar Haveli,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Daman & Diu,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Delhi,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Goa,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Haryana,Bajra,1323360.0,production_t,2.0,0.1,264672.0,,,filled_median
+Himachal Pradesh,Bajra,274.0,production_t,2.0,0.1,54.8,,,filled_median
+Jammu & Kashmir,Bajra,44.667,production_t,2.0,0.1,8.93,,,filled_median
+Jharkhand,Bajra,135.0,production_t,2.0,0.1,27.0,,,filled_median
+Karnataka,Bajra,160178.0,production_t,2.0,0.1,32035.6,,,filled_median
+Kerala,Bajra,12.0,production_t,2.0,0.1,2.4,,,filled_median
+Lakshadweep,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Manipur,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Meghalaya,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Mizoram,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Nagaland,Bajra,880.0,production_t,2.0,0.1,176.0,,,filled_median
+Odisha,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Puducherry,Bajra,78.0,production_t,2.0,0.1,15.6,,,filled_median
+Punjab,Bajra,400.0,production_t,2.0,0.1,80.0,,,filled_median
+Rajasthan,Bajra,5918718.0,production_t,2.0,0.1,1183743.6,,,filled_median
+Sikkim,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Tamil Nadu,Bajra,105057.0,production_t,2.0,0.1,21011.4,,,filled_median
+Telangana,Bajra,8282.0,production_t,2.0,0.1,1656.4,,,filled_median
+Tripura,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Uttar Pradesh,Bajra,2045552.0,production_t,2.0,0.1,409110.4,,,filled_median
+Uttarakhand,Bajra,0.0,production_t,2.0,0.1,0.0,,,filled_median
+West Bengal,Bajra,30.0,production_t,2.0,0.1,6.0,,,filled_median
+Maharashtra,Cotton(Lint),4240007.3,area_ha,1.6158,0.687,4706639.61,4706660.0,-0.0,bhuvan_derived
+Gujarat,Cotton(Lint),2549241.0,area_ha,2.5464,0.6,3894832.37,3894870.0,-0.0,bhuvan_derived
+Madhya Pradesh,Cotton(Lint),595034.0,area_ha,0.4332,0.85,219103.42,219100.0,0.0,bhuvan_derived
+Andaman & Nicobar,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Andhra Pradesh,Cotton(Lint),385920.0,area_ha,21.1174,0.643,5240210.17,5240200.0,0.0,bhuvan_derived
+Arunachal Pradesh,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Assam,Cotton(Lint),616.0,area_ha,0.8,0.047,23.16,0.0,,bhuvan_zero_used_existing
+Bihar,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Chandigarh,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Chhattisgarh,Cotton(Lint),10073.0,area_ha,0.2645,0.3415,909.86,910.0,-0.02,bhuvan_derived
+Dadar & Nagar Haveli,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Daman & Diu,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,5170.0,,filled_median
+Delhi,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Goa,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Haryana,Cotton(Lint),574610.0,area_ha,8.4557,0.891,4329128.23,4329150.0,-0.0,bhuvan_derived
+Himachal Pradesh,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_existing
+Jammu & Kashmir,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Jharkhand,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Karnataka,Cotton(Lint),945324.0,area_ha,2.5354,0.396,949122.69,949130.0,-0.0,bhuvan_derived
+Kerala,Cotton(Lint),5.2,area_ha,0.8,0.3415,1.42,0.0,,bhuvan_zero_used_median
+Lakshadweep,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Manipur,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Meghalaya,Cotton(Lint),2142.0,area_ha,0.8,0.049,83.97,0.0,,bhuvan_zero_used_existing
+Mizoram,Cotton(Lint),9.0,area_ha,0.8,0.3415,2.46,0.0,,bhuvan_zero_used_median
+Nagaland,Cotton(Lint),5.0,area_ha,0.8,0.038,0.15,0.0,,bhuvan_zero_used_existing
+Odisha,Cotton(Lint),0.0,area_ha,0.8,0.099,0.0,200.0,,kept_existing
+Puducherry,Cotton(Lint),398.0,area_ha,0.8,0.103,32.8,0.0,,bhuvan_zero_used_existing
+Punjab,Cotton(Lint),248900.0,area_ha,14.9299,0.842,3128915.88,3128910.0,0.0,bhuvan_derived
+Rajasthan,Cotton(Lint),814614.0,area_ha,0.3232,0.415,109262.55,109260.0,0.0,bhuvan_derived
+Sikkim,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+Tamil Nadu,Cotton(Lint),166376.0,area_ha,0.8,0.287,38199.93,0.0,,bhuvan_zero_used_existing
+Telangana,Cotton(Lint),2024711.0,area_ha,0.8,0.643,1041511.34,0.0,,bhuvan_zero_used_existing
+Tripura,Cotton(Lint),390.0,area_ha,0.8,0.049,15.29,0.0,,bhuvan_zero_used_existing
+Uttar Pradesh,Cotton(Lint),3218.0,area_ha,0.8,0.247,635.88,0.0,,bhuvan_zero_used_existing
+Uttarakhand,Cotton(Lint),0.0,area_ha,0.8,0.3415,0.0,0.0,,bhuvan_zero_used_median
+West Bengal,Cotton(Lint),80.0,area_ha,0.8,0.049,3.14,0.0,,bhuvan_zero_used_existing
+Maharashtra,Gram,2974148.517,production_t,1.12,0.9,2997941.71,,,kept_existing
+Gujarat,Gram,1298167.0,production_t,3.48,0.32,1445638.77,,,filled_median
+Madhya Pradesh,Gram,3562770.0,production_t,1.1,0.2,783809.4,,,kept_existing
+Andaman & Nicobar,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Andhra Pradesh,Gram,71038.0,production_t,3.48,0.275,67983.37,,,kept_existing
+Arunachal Pradesh,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Assam,Gram,1964.0,production_t,3.48,0.465,3178.14,,,kept_existing
+Bihar,Gram,57228.0,production_t,3.48,0.228,45406.98,,,kept_existing
+Chandigarh,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Chhattisgarh,Gram,272655.0,production_t,3.48,0.297,281805.3,,,kept_existing
+Dadar & Nagar Haveli,Gram,0.0,production_t,3.48,0.32,0.0,,,kept_existing
+Daman & Diu,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Delhi,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Goa,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Haryana,Gram,26320.0,production_t,3.48,0.347,31782.98,,,kept_existing
+Himachal Pradesh,Gram,195.0,production_t,3.48,0.343,232.76,,,kept_existing
+Jammu & Kashmir,Gram,1.2,production_t,3.48,0.32,1.34,,,kept_existing
+Jharkhand,Gram,291636.0,production_t,3.48,0.782,793646.54,,,kept_existing
+Karnataka,Gram,559169.0,production_t,3.48,0.79,1537267.41,,,kept_existing
+Kerala,Gram,439.702,production_t,3.48,0.32,489.65,,,filled_median
+Lakshadweep,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Manipur,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Meghalaya,Gram,2038.0,production_t,3.48,0.891,6319.19,,,kept_existing
+Mizoram,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Nagaland,Gram,488.0,production_t,3.48,0.893,1516.53,,,kept_existing
+Odisha,Gram,0.0,production_t,3.48,0.099,0.0,,,kept_existing
+Puducherry,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Punjab,Gram,1800.0,production_t,3.48,0.886,5549.9,,,kept_existing
+Rajasthan,Gram,1808708.0,production_t,3.48,0.247,1554693.05,,,kept_existing
+Sikkim,Gram,0.0,production_t,3.48,0.32,0.0,,,filled_median
+Tamil Nadu,Gram,3552.0,production_t,3.48,0.297,3671.21,,,kept_existing
+Telangana,Gram,131196.0,production_t,3.48,0.275,125554.57,,,kept_existing
+Tripura,Gram,62.0,production_t,3.48,0.32,69.04,,,kept_existing
+Uttar Pradesh,Gram,917071.0,production_t,3.48,0.279,890402.58,,,kept_existing
+Uttarakhand,Gram,666.0,production_t,3.48,0.167,387.05,,,kept_existing
+West Bengal,Gram,50640.0,production_t,3.48,0.347,61150.84,,,kept_existing
+Maharashtra,Groundnut,310564.461,production_t,2.0,0.2,124225.78,,,kept_existing
+Gujarat,Groundnut,4530824.0,production_t,2.3,0.2,2084179.04,,,kept_existing
+Madhya Pradesh,Groundnut,397383.0,production_t,2.3,0.05,45699.04,,,kept_existing
+Andaman & Nicobar,Groundnut,2.7,production_t,1.806,0.199,0.97,,,kept_existing
+Andhra Pradesh,Groundnut,600143.0,production_t,1.806,0.307,332744.49,,,kept_existing
+Arunachal Pradesh,Groundnut,1143.0,production_t,1.806,0.199,410.79,,,filled_median
+Assam,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Bihar,Groundnut,678.0,production_t,1.806,0.199,243.67,,,kept_existing
+Chandigarh,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Chhattisgarh,Groundnut,38000.0,production_t,1.806,0.099,6794.17,,,kept_existing
+Dadar & Nagar Haveli,Groundnut,0.0,production_t,1.806,0.199,0.0,,,kept_existing
+Daman & Diu,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Delhi,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Goa,Groundnut,105.0,production_t,1.806,0.099,18.77,,,kept_existing
+Haryana,Groundnut,0.0,production_t,1.806,0.197,0.0,,,kept_existing
+Himachal Pradesh,Groundnut,35.0,production_t,1.806,0.199,12.58,,,kept_existing
+Jammu & Kashmir,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Jharkhand,Groundnut,26066.0,production_t,1.806,0.199,9367.96,,,filled_median
+Karnataka,Groundnut,579993.0,production_t,1.806,0.297,311097.81,,,kept_existing
+Kerala,Groundnut,193.92,production_t,1.806,0.199,69.69,,,filled_median
+Lakshadweep,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Manipur,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Meghalaya,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Mizoram,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Nagaland,Groundnut,2059.0,production_t,1.806,0.151,561.5,,,kept_existing
+Odisha,Groundnut,59411.0,production_t,1.806,0.099,10622.33,,,kept_existing
+Puducherry,Groundnut,893.0,production_t,1.806,0.09,145.15,,,kept_existing
+Punjab,Groundnut,2900.0,production_t,1.806,0.198,1037.01,,,kept_existing
+Rajasthan,Groundnut,1934188.0,production_t,1.806,0.272,950135.04,,,kept_existing
+Sikkim,Groundnut,0.0,production_t,1.806,0.199,0.0,,,filled_median
+Tamil Nadu,Groundnut,906944.0,production_t,1.806,0.693,1135093.02,,,kept_existing
+Telangana,Groundnut,250163.0,production_t,1.806,0.307,138700.87,,,kept_existing
+Tripura,Groundnut,1806.0,production_t,1.806,0.199,649.07,,,kept_existing
+Uttar Pradesh,Groundnut,114903.0,production_t,1.806,0.24,49803.56,,,kept_existing
+Uttarakhand,Groundnut,694.0,production_t,1.806,0.227,284.51,,,kept_existing
+West Bengal,Groundnut,158004.0,production_t,1.806,0.198,56500.33,,,kept_existing
+Maharashtra,Jowar,1550404.257,production_t,2.0,0.2,620161.7,,,kept_existing
+Gujarat,Jowar,29925.0,production_t,2.2,0.21,13825.35,,,filled_median
+Madhya Pradesh,Jowar,197365.0,production_t,2.4,0.22,104208.72,,,kept_existing
+Andaman & Nicobar,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Andhra Pradesh,Jowar,277823.0,production_t,2.2,0.21,128354.23,,,filled_median
+Arunachal Pradesh,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Assam,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Bihar,Jowar,979.0,production_t,2.2,0.21,452.3,,,filled_median
+Chandigarh,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Chhattisgarh,Jowar,1156.0,production_t,2.2,0.21,534.07,,,filled_median
+Dadar & Nagar Haveli,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Daman & Diu,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Delhi,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Goa,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Haryana,Jowar,14130.0,production_t,2.2,0.21,6528.06,,,filled_median
+Himachal Pradesh,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Jammu & Kashmir,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Jharkhand,Jowar,759.0,production_t,2.2,0.21,350.66,,,filled_median
+Karnataka,Jowar,694128.0,production_t,2.2,0.21,320687.14,,,filled_median
+Kerala,Jowar,1.0,production_t,2.2,0.21,0.46,,,filled_median
+Lakshadweep,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Manipur,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Meghalaya,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Mizoram,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Nagaland,Jowar,299.0,production_t,2.2,0.21,138.14,,,filled_median
+Odisha,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Puducherry,Jowar,10.0,production_t,2.2,0.21,4.62,,,filled_median
+Punjab,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Rajasthan,Jowar,567444.0,production_t,2.2,0.21,262159.13,,,filled_median
+Sikkim,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Tamil Nadu,Jowar,278313.0,production_t,2.2,0.21,128580.61,,,filled_median
+Telangana,Jowar,118298.0,production_t,2.2,0.21,54653.68,,,filled_median
+Tripura,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+Uttar Pradesh,Jowar,315351.0,production_t,2.2,0.21,145692.16,,,filled_median
+Uttarakhand,Jowar,0.0,production_t,2.2,0.21,0.0,,,filled_median
+West Bengal,Jowar,93.0,production_t,2.2,0.21,42.97,,,filled_median
+Maharashtra,Linseed,1890.112,production_t,0.0,0.2,0.0,,,no_factor_zero
+Gujarat,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Madhya Pradesh,Linseed,57361.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andaman & Nicobar,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andhra Pradesh,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Arunachal Pradesh,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Assam,Linseed,2695.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Bihar,Linseed,4447.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chandigarh,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chhattisgarh,Linseed,2647.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Daman & Diu,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Delhi,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Goa,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Haryana,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Himachal Pradesh,Linseed,37.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jammu & Kashmir,Linseed,99.127,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jharkhand,Linseed,27855.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Karnataka,Linseed,393.31,production_t,0.0,0.2,0.0,,,no_factor_zero
+Kerala,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Lakshadweep,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Manipur,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Meghalaya,Linseed,57.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Mizoram,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Nagaland,Linseed,3030.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Odisha,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Puducherry,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Punjab,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Rajasthan,Linseed,24172.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Sikkim,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tamil Nadu,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Telangana,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tripura,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttar Pradesh,Linseed,35311.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttarakhand,Linseed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+West Bengal,Linseed,1328.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Maharashtra,Maize,3888033.429,production_t,2.0,0.75,5832050.14,,,kept_existing
+Gujarat,Maize,856618.0,production_t,1.2,0.1445,148537.56,,,filled_median
+Madhya Pradesh,Maize,4621042.0,production_t,2.3,0.07,743987.76,,,kept_existing
+Andaman & Nicobar,Maize,34.22,production_t,1.2,0.045,1.85,,,kept_existing
+Andhra Pradesh,Maize,2748470.0,production_t,1.2,0.061,201188.0,,,kept_existing
+Arunachal Pradesh,Maize,86281.0,production_t,1.2,0.099,10250.18,,,kept_existing
+Assam,Maize,416682.0,production_t,1.2,0.247,123504.54,,,kept_existing
+Bihar,Maize,3842035.0,production_t,1.2,0.19,875983.98,,,kept_existing
+Chandigarh,Maize,30.0,production_t,1.2,0.1445,5.2,,,kept_existing
+Chhattisgarh,Maize,473959.0,production_t,1.2,0.099,56306.33,,,kept_existing
+Dadar & Nagar Haveli,Maize,0.0,production_t,1.2,0.1445,0.0,,,kept_existing
+Daman & Diu,Maize,0.0,production_t,1.2,0.1445,0.0,,,filled_median
+Delhi,Maize,0.0,production_t,1.2,0.1445,0.0,,,filled_median
+Goa,Maize,0.0,production_t,1.2,0.1445,0.0,,,filled_median
+Haryana,Maize,16010.0,production_t,1.2,0.099,1901.99,,,kept_existing
+Himachal Pradesh,Maize,708415.0,production_t,1.2,0.346,294133.91,,,kept_existing
+Jammu & Kashmir,Maize,0.0,production_t,1.2,0.099,0.0,,,kept_existing
+Jharkhand,Maize,429897.0,production_t,1.2,0.099,51071.76,,,kept_existing
+Karnataka,Maize,5904209.0,production_t,1.2,0.396,2805680.12,,,kept_existing
+Kerala,Maize,258.67,production_t,1.2,0.1445,44.85,,,filled_median
+Lakshadweep,Maize,0.0,production_t,1.2,0.1445,0.0,,,filled_median
+Manipur,Maize,56560.0,production_t,1.2,0.693,47035.3,,,kept_existing
+Meghalaya,Maize,44131.0,production_t,1.2,0.693,36699.34,,,kept_existing
+Mizoram,Maize,9997.0,production_t,1.2,0.693,8313.51,,,kept_existing
+Nagaland,Maize,50920.0,production_t,1.2,0.099,6049.3,,,kept_existing
+Odisha,Maize,239814.7,production_t,1.2,0.198,56979.97,,,kept_existing
+Puducherry,Maize,0.0,production_t,1.2,0.1445,0.0,,,filled_median
+Punjab,Maize,409900.0,production_t,1.2,0.498,244956.24,,,kept_existing
+Rajasthan,Maize,2122619.0,production_t,1.2,0.1445,368062.13,,,kept_existing
+Sikkim,Maize,67046.0,production_t,1.2,0.099,7965.06,,,kept_existing
+Tamil Nadu,Maize,2989791.0,production_t,1.2,0.248,889761.8,,,kept_existing
+Telangana,Maize,2864595.0,production_t,1.2,0.084,288751.18,,,kept_existing
+Tripura,Maize,34409.0,production_t,1.2,0.05,2064.54,,,kept_existing
+Uttar Pradesh,Maize,1907897.0,production_t,1.2,0.369,844816.79,,,kept_existing
+Uttarakhand,Maize,9386.0,production_t,1.2,0.396,4460.23,,,kept_existing
+West Bengal,Maize,2278362.0,production_t,1.2,0.099,270669.41,,,kept_existing
+Maharashtra,Moong(Green Gram),165395.331,production_t,1.1,0.1,18193.49,,,kept_existing
+Gujarat,Moong(Green Gram),95655.0,production_t,1.1,0.1,10522.05,,,filled_median
+Madhya Pradesh,Moong(Green Gram),1693911.0,production_t,1.1,0.1,186330.21,,,filled_median
+Andaman & Nicobar,Moong(Green Gram),76.49,production_t,1.1,0.1,8.41,,,filled_median
+Andhra Pradesh,Moong(Green Gram),66505.0,production_t,1.1,0.1,7315.55,,,filled_median
+Arunachal Pradesh,Moong(Green Gram),1451.0,production_t,1.1,0.1,159.61,,,filled_median
+Assam,Moong(Green Gram),10344.0,production_t,1.1,0.1,1137.84,,,filled_median
+Bihar,Moong(Green Gram),92625.0,production_t,1.1,0.1,10188.75,,,filled_median
+Chandigarh,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Chhattisgarh,Moong(Green Gram),1607.0,production_t,1.1,0.1,176.77,,,filled_median
+Dadar & Nagar Haveli,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Daman & Diu,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Delhi,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Goa,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Haryana,Moong(Green Gram),15090.0,production_t,1.1,0.1,1659.9,,,filled_median
+Himachal Pradesh,Moong(Green Gram),77.0,production_t,1.1,0.1,8.47,,,filled_median
+Jammu & Kashmir,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Jharkhand,Moong(Green Gram),17431.0,production_t,1.1,0.1,1917.41,,,filled_median
+Karnataka,Moong(Green Gram),177840.0,production_t,1.1,0.1,19562.4,,,filled_median
+Kerala,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Lakshadweep,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Manipur,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Meghalaya,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Mizoram,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Nagaland,Moong(Green Gram),740.0,production_t,1.1,0.1,81.4,,,filled_median
+Odisha,Moong(Green Gram),54518.0,production_t,1.1,0.1,5996.98,,,filled_median
+Puducherry,Moong(Green Gram),339.0,production_t,1.1,0.1,37.29,,,filled_median
+Punjab,Moong(Green Gram),3000.0,production_t,1.1,0.1,330.0,,,filled_median
+Rajasthan,Moong(Green Gram),1175128.0,production_t,1.1,0.1,129264.08,,,filled_median
+Sikkim,Moong(Green Gram),0.0,production_t,1.1,0.1,0.0,,,filled_median
+Tamil Nadu,Moong(Green Gram),40317.0,production_t,1.1,0.1,4434.87,,,filled_median
+Telangana,Moong(Green Gram),22956.0,production_t,1.1,0.1,2525.16,,,filled_median
+Tripura,Moong(Green Gram),1148.0,production_t,1.1,0.1,126.28,,,filled_median
+Uttar Pradesh,Moong(Green Gram),72892.0,production_t,1.1,0.1,8018.12,,,filled_median
+Uttarakhand,Moong(Green Gram),2.0,production_t,1.1,0.1,0.22,,,filled_median
+West Bengal,Moong(Green Gram),16551.0,production_t,1.1,0.1,1820.61,,,filled_median
+Maharashtra,Niger Seed,2131.444,production_t,0.0,0.2,0.0,,,no_factor_zero
+Gujarat,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Madhya Pradesh,Niger Seed,3058.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andaman & Nicobar,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andhra Pradesh,Niger Seed,965.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Arunachal Pradesh,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Assam,Niger Seed,3080.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Bihar,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chandigarh,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chhattisgarh,Niger Seed,4184.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Daman & Diu,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Delhi,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Goa,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Haryana,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Himachal Pradesh,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jammu & Kashmir,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jharkhand,Niger Seed,670.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Karnataka,Niger Seed,37.25,production_t,0.0,0.2,0.0,,,no_factor_zero
+Kerala,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Lakshadweep,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Manipur,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Meghalaya,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Mizoram,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Nagaland,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Odisha,Niger Seed,3572.4,production_t,0.0,0.2,0.0,,,no_factor_zero
+Puducherry,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Punjab,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Rajasthan,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Sikkim,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tamil Nadu,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Telangana,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tripura,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttar Pradesh,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttarakhand,Niger Seed,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+West Bengal,Niger Seed,603.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Maharashtra,Other Cereals,26523.741,production_t,0.0,0.2,0.0,,,no_factor_zero
+Gujarat,Other Cereals,1310.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Madhya Pradesh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andaman & Nicobar,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andhra Pradesh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Arunachal Pradesh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Assam,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Bihar,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chandigarh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chhattisgarh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Daman & Diu,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Delhi,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Goa,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Haryana,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Himachal Pradesh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jammu & Kashmir,Other Cereals,12.44,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jharkhand,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Karnataka,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Kerala,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Lakshadweep,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Manipur,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Meghalaya,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Mizoram,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Nagaland,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Odisha,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Puducherry,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Punjab,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Rajasthan,Other Cereals,5680.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Sikkim,Other Cereals,2607.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tamil Nadu,Other Cereals,6213.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Telangana,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tripura,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttar Pradesh,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttarakhand,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+West Bengal,Other Cereals,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Maharashtra,Other Kharif Pulses,75145.332,production_t,1.1,0.1,8265.99,,,kept_existing
+Gujarat,Other Kharif Pulses,958.0,production_t,1.1,0.1,105.38,,,filled_median
+Madhya Pradesh,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Andaman & Nicobar,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Andhra Pradesh,Other Kharif Pulses,13666.0,production_t,1.1,0.1,1503.26,,,filled_median
+Arunachal Pradesh,Other Kharif Pulses,2156.0,production_t,1.1,0.1,237.16,,,filled_median
+Assam,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Bihar,Other Kharif Pulses,1906.0,production_t,1.1,0.1,209.66,,,filled_median
+Chandigarh,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Chhattisgarh,Other Kharif Pulses,793.0,production_t,1.1,0.1,87.23,,,filled_median
+Dadar & Nagar Haveli,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Daman & Diu,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Delhi,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Goa,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Haryana,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Himachal Pradesh,Other Kharif Pulses,5260.0,production_t,1.1,0.1,578.6,,,filled_median
+Jammu & Kashmir,Other Kharif Pulses,1.2,production_t,1.1,0.1,0.13,,,filled_median
+Jharkhand,Other Kharif Pulses,11885.0,production_t,1.1,0.1,1307.35,,,filled_median
+Karnataka,Other Kharif Pulses,8943.0,production_t,1.1,0.1,983.73,,,filled_median
+Kerala,Other Kharif Pulses,5.14,production_t,1.1,0.1,0.57,,,filled_median
+Lakshadweep,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Manipur,Other Kharif Pulses,4540.0,production_t,1.1,0.1,499.4,,,filled_median
+Meghalaya,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Mizoram,Other Kharif Pulses,2054.0,production_t,1.1,0.1,225.94,,,filled_median
+Nagaland,Other Kharif Pulses,19250.0,production_t,1.1,0.1,2117.5,,,filled_median
+Odisha,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Puducherry,Other Kharif Pulses,56.0,production_t,1.1,0.1,6.16,,,filled_median
+Punjab,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Rajasthan,Other Kharif Pulses,27101.0,production_t,1.1,0.1,2981.11,,,filled_median
+Sikkim,Other Kharif Pulses,2420.0,production_t,1.1,0.1,266.2,,,filled_median
+Tamil Nadu,Other Kharif Pulses,16933.0,production_t,1.1,0.1,1862.63,,,filled_median
+Telangana,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Tripura,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Uttar Pradesh,Other Kharif Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Uttarakhand,Other Kharif Pulses,16220.0,production_t,1.1,0.1,1784.2,,,filled_median
+West Bengal,Other Kharif Pulses,474.0,production_t,1.1,0.1,52.14,,,filled_median
+Maharashtra,Other Oilseeds,10176.525,production_t,0.0,0.2,0.0,,,no_factor_zero
+Gujarat,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Madhya Pradesh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andaman & Nicobar,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andhra Pradesh,Other Oilseeds,2230781.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Arunachal Pradesh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Assam,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Bihar,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chandigarh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chhattisgarh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Daman & Diu,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Delhi,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Goa,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Haryana,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Himachal Pradesh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jammu & Kashmir,Other Oilseeds,15.4,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jharkhand,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Karnataka,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Kerala,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Lakshadweep,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Manipur,Other Oilseeds,29850.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Meghalaya,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Mizoram,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Nagaland,Other Oilseeds,1926.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Odisha,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Puducherry,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Punjab,Other Oilseeds,2300.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Rajasthan,Other Oilseeds,66403.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Sikkim,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tamil Nadu,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Telangana,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tripura,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttar Pradesh,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttarakhand,Other Oilseeds,23.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+West Bengal,Other Oilseeds,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Maharashtra,Other Rabi Pulses,73727.208,production_t,1.1,0.1,8109.99,,,kept_existing
+Gujarat,Other Rabi Pulses,33915.0,production_t,1.1,0.1,3730.65,,,filled_median
+Madhya Pradesh,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Andaman & Nicobar,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Andhra Pradesh,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Arunachal Pradesh,Other Rabi Pulses,858.0,production_t,1.1,0.1,94.38,,,filled_median
+Assam,Other Rabi Pulses,14126.0,production_t,1.1,0.1,1553.86,,,filled_median
+Bihar,Other Rabi Pulses,1072.0,production_t,1.1,0.1,117.92,,,filled_median
+Chandigarh,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Chhattisgarh,Other Rabi Pulses,241.0,production_t,1.1,0.1,26.51,,,filled_median
+Dadar & Nagar Haveli,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Daman & Diu,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Delhi,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Goa,Other Rabi Pulses,3186.0,production_t,1.1,0.1,350.46,,,filled_median
+Haryana,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Himachal Pradesh,Other Rabi Pulses,155.0,production_t,1.1,0.1,17.05,,,filled_median
+Jammu & Kashmir,Other Rabi Pulses,33.13,production_t,1.1,0.1,3.64,,,filled_median
+Jharkhand,Other Rabi Pulses,11063.0,production_t,1.1,0.1,1216.93,,,filled_median
+Karnataka,Other Rabi Pulses,9079.0,production_t,1.1,0.1,998.69,,,filled_median
+Kerala,Other Rabi Pulses,947.28,production_t,1.1,0.1,104.2,,,filled_median
+Lakshadweep,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Manipur,Other Rabi Pulses,27140.0,production_t,1.1,0.1,2985.4,,,filled_median
+Meghalaya,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Mizoram,Other Rabi Pulses,2459.0,production_t,1.1,0.1,270.49,,,filled_median
+Nagaland,Other Rabi Pulses,9383.0,production_t,1.1,0.1,1032.13,,,filled_median
+Odisha,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Puducherry,Other Rabi Pulses,240.0,production_t,1.1,0.1,26.4,,,filled_median
+Punjab,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Rajasthan,Other Rabi Pulses,3277.0,production_t,1.1,0.1,360.47,,,filled_median
+Sikkim,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Tamil Nadu,Other Rabi Pulses,13574.001,production_t,1.1,0.1,1493.14,,,filled_median
+Telangana,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Tripura,Other Rabi Pulses,1001.0,production_t,1.1,0.1,110.11,,,filled_median
+Uttar Pradesh,Other Rabi Pulses,0.0,production_t,1.1,0.1,0.0,,,filled_median
+Uttarakhand,Other Rabi Pulses,21.0,production_t,1.1,0.1,2.31,,,filled_median
+West Bengal,Other Rabi Pulses,818.0,production_t,1.1,0.1,89.98,,,filled_median
+Maharashtra,Other Summer Pulses,895.507,production_t,0.0,0.15,0.0,,,no_factor_zero
+Gujarat,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Madhya Pradesh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Andaman & Nicobar,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Andhra Pradesh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Arunachal Pradesh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Assam,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Bihar,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Chandigarh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Chhattisgarh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Daman & Diu,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Delhi,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Goa,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Haryana,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Himachal Pradesh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Jammu & Kashmir,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Jharkhand,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Karnataka,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Kerala,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Lakshadweep,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Manipur,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Meghalaya,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Mizoram,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Nagaland,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Odisha,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Puducherry,Other Summer Pulses,2.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Punjab,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Rajasthan,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Sikkim,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Tamil Nadu,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Telangana,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Tripura,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Uttar Pradesh,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Uttarakhand,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+West Bengal,Other Summer Pulses,0.0,production_t,0.0,0.15,0.0,,,no_factor_zero
+Maharashtra,Ragi,109505.0,production_t,2.0,0.1,21901.0,,,kept_existing
+Gujarat,Ragi,8299.0,production_t,2.0,0.1,1659.8,,,filled_median
+Madhya Pradesh,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Andaman & Nicobar,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Andhra Pradesh,Ragi,16930.0,production_t,2.0,0.1,3386.0,,,filled_median
+Arunachal Pradesh,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Assam,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Bihar,Ragi,2358.0,production_t,2.0,0.1,471.6,,,filled_median
+Chandigarh,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Chhattisgarh,Ragi,1040.0,production_t,2.0,0.1,208.0,,,filled_median
+Dadar & Nagar Haveli,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Daman & Diu,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Delhi,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Goa,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Haryana,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Himachal Pradesh,Ragi,1072.0,production_t,2.0,0.1,214.4,,,filled_median
+Jammu & Kashmir,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Jharkhand,Ragi,12720.0,production_t,2.0,0.1,2544.0,,,filled_median
+Karnataka,Ragi,1147984.0,production_t,2.0,0.1,229596.8,,,filled_median
+Kerala,Ragi,211.78,production_t,2.0,0.1,42.36,,,filled_median
+Lakshadweep,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Manipur,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Meghalaya,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Mizoram,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Nagaland,Ragi,374.0,production_t,2.0,0.1,74.8,,,filled_median
+Odisha,Ragi,36211.9,production_t,2.0,0.1,7242.38,,,filled_median
+Puducherry,Ragi,173.0,production_t,2.0,0.1,34.6,,,filled_median
+Punjab,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Rajasthan,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Sikkim,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Tamil Nadu,Ragi,205716.0,production_t,2.0,0.1,41143.2,,,filled_median
+Telangana,Ragi,377.0,production_t,2.0,0.1,75.4,,,filled_median
+Tripura,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Uttar Pradesh,Ragi,0.0,production_t,2.0,0.1,0.0,,,filled_median
+Uttarakhand,Ragi,113549.0,production_t,2.0,0.1,22709.8,,,filled_median
+West Bengal,Ragi,5783.0,production_t,2.0,0.1,1156.6,,,filled_median
+Maharashtra,Rice,3584451.853,production_t,0.0206,0.85,62763.75,62800.0,-0.06,bhuvan_derived
+Gujarat,Rice,2301508.0,production_t,1.376,0.099,313520.63,0.0,,bhuvan_zero_used_median
+Madhya Pradesh,Rice,13126081.0,production_t,0.772,0.04,405333.38,405330.0,0.0,bhuvan_derived
+Andaman & Nicobar,Rice,10523.36,production_t,1.376,0.05,724.01,0.0,,bhuvan_zero_used_existing
+Andhra Pradesh,Rice,8419934.0,production_t,2.1824,0.079,1451677.45,1451670.0,0.0,bhuvan_derived
+Arunachal Pradesh,Rice,254396.4,production_t,0.4657,0.099,11728.77,11730.0,-0.01,bhuvan_derived
+Assam,Rice,6044899.0,production_t,0.792,0.108,517056.48,517040.0,0.0,bhuvan_derived
+Bihar,Rice,4716455.0,production_t,0.5022,0.202,478457.95,478480.0,-0.0,bhuvan_derived
+Chandigarh,Rice,462.0,production_t,7.4336,0.099,340.0,340.0,0.0,bhuvan_derived
+Chhattisgarh,Rice,11224482.0,production_t,1.1598,0.099,1288797.27,1288770.0,0.0,bhuvan_derived
+Dadar & Nagar Haveli,Rice,0.0,production_t,1.376,0.049,0.0,0.0,,bhuvan_zero_used_existing
+Daman & Diu,Rice,0.0,production_t,1.376,0.049,0.0,0.0,,bhuvan_zero_used_existing
+Delhi,Rice,0.0,production_t,1.376,0.099,0.0,190.0,,filled_median
+Goa,Rice,119874.0,production_t,1.4506,0.257,44689.53,44690.0,-0.0,bhuvan_derived
+Haryana,Rice,5921470.0,production_t,1.2774,0.236,1785124.24,1785170.0,-0.0,bhuvan_derived
+Himachal Pradesh,Rice,130054.0,production_t,0.5237,0.594,40456.91,40460.0,-0.01,bhuvan_derived
+Jammu & Kashmir,Rice,0.0,production_t,1.376,0.099,0.0,1400.0,,kept_existing
+Jharkhand,Rice,4484675.0,production_t,1.4648,0.198,1300692.08,1300730.0,-0.0,bhuvan_derived
+Karnataka,Rice,4353837.0,production_t,1.2106,0.05,263537.75,263540.0,-0.0,bhuvan_derived
+Kerala,Rice,592684.492,production_t,0.085,0.085,4282.15,4280.0,0.05,bhuvan_derived
+Lakshadweep,Rice,0.0,production_t,1.376,0.099,0.0,0.0,,bhuvan_zero_used_median
+Manipur,Rice,232820.0,production_t,0.0042,0.64,625.82,630.0,-0.66,bhuvan_derived
+Meghalaya,Rice,169303.0,production_t,0.2027,0.297,10192.36,10190.0,0.02,bhuvan_derived
+Mizoram,Rice,58836.0,production_t,0.0181,0.489,520.75,520.0,0.14,bhuvan_derived
+Nagaland,Rice,554669.0,production_t,0.1481,0.099,8132.5,8130.0,0.03,bhuvan_derived
+Odisha,Rice,11932550.0,production_t,0.4474,0.127,678005.1,678010.0,-0.0,bhuvan_derived
+Puducherry,Rice,60515.0,production_t,0.3339,0.049,990.09,990.0,0.01,bhuvan_derived
+Punjab,Rice,13751000.0,production_t,1.5295,0.728,15311408.48,15311430.0,-0.0,bhuvan_derived
+Rajasthan,Rice,577457.0,production_t,0.0862,0.099,4927.9,4930.0,-0.04,bhuvan_derived
+Sikkim,Rice,15290.0,production_t,0.5615,0.099,849.95,850.0,-0.01,bhuvan_derived
+Tamil Nadu,Rice,7438496.0,production_t,1.1845,0.099,872278.95,872290.0,-0.0,bhuvan_derived
+Telangana,Rice,17211646.0,production_t,1.376,0.079,1870974.77,0.0,,bhuvan_zero_used_existing
+Tripura,Rice,788822.0,production_t,0.0305,0.079,1900.67,1900.0,0.04,bhuvan_derived
+Uttar Pradesh,Rice,9736542.0,production_t,2.5288,0.269,6623255.43,6623210.0,0.0,bhuvan_derived
+Uttarakhand,Rice,493987.0,production_t,0.4761,0.148,34807.71,34810.0,-0.01,bhuvan_derived
+West Bengal,Rice,15833365.0,production_t,1.3165,0.035,729561.88,729580.0,-0.0,bhuvan_derived
+Maharashtra,Safflower,23977.258,production_t,0.0,0.3,0.0,,,no_factor_zero
+Gujarat,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Madhya Pradesh,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Andaman & Nicobar,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Andhra Pradesh,Safflower,2558.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Arunachal Pradesh,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Assam,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Bihar,Safflower,69.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Chandigarh,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Chhattisgarh,Safflower,35.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Daman & Diu,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Delhi,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Goa,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Haryana,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Himachal Pradesh,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Jammu & Kashmir,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Jharkhand,Safflower,36.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Karnataka,Safflower,55864.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Kerala,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Lakshadweep,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Manipur,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Meghalaya,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Mizoram,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Nagaland,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Odisha,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Puducherry,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Punjab,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Rajasthan,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Sikkim,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Tamil Nadu,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Telangana,Safflower,4342.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Tripura,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Uttar Pradesh,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Uttarakhand,Safflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+West Bengal,Safflower,6.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Maharashtra,Sesamum,4044.442,production_t,1.2,0.8,3882.66,,,kept_existing
+Gujarat,Sesamum,138851.0,production_t,1.2,0.8,133296.96,,,filled_median
+Madhya Pradesh,Sesamum,145818.0,production_t,1.2,0.8,139985.28,,,filled_median
+Andaman & Nicobar,Sesamum,0.45,production_t,1.2,0.8,0.43,,,filled_median
+Andhra Pradesh,Sesamum,7926.566,production_t,1.2,0.8,7609.5,,,filled_median
+Arunachal Pradesh,Sesamum,2196.0,production_t,1.2,0.8,2108.16,,,filled_median
+Assam,Sesamum,8606.0,production_t,1.2,0.8,8261.76,,,filled_median
+Bihar,Sesamum,1157.0,production_t,1.2,0.8,1110.72,,,filled_median
+Chandigarh,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Chhattisgarh,Sesamum,6886.0,production_t,1.2,0.8,6610.56,,,filled_median
+Dadar & Nagar Haveli,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Daman & Diu,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Delhi,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Goa,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Haryana,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Himachal Pradesh,Sesamum,470.0,production_t,1.2,0.8,451.2,,,filled_median
+Jammu & Kashmir,Sesamum,9.513,production_t,1.2,0.8,9.13,,,filled_median
+Jharkhand,Sesamum,1648.0,production_t,1.2,0.8,1582.08,,,filled_median
+Karnataka,Sesamum,12889.0,production_t,1.2,0.8,12373.44,,,filled_median
+Kerala,Sesamum,163.09,production_t,1.2,0.8,156.57,,,filled_median
+Lakshadweep,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Manipur,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Meghalaya,Sesamum,2260.0,production_t,1.2,0.8,2169.6,,,filled_median
+Mizoram,Sesamum,536.0,production_t,1.2,0.8,514.56,,,filled_median
+Nagaland,Sesamum,886.0,production_t,1.2,0.8,850.56,,,filled_median
+Odisha,Sesamum,2853.2,production_t,1.2,0.8,2739.07,,,filled_median
+Puducherry,Sesamum,640.0,production_t,1.2,0.8,614.4,,,filled_median
+Punjab,Sesamum,700.0,production_t,1.2,0.8,672.0,,,filled_median
+Rajasthan,Sesamum,78567.0,production_t,1.2,0.8,75424.32,,,filled_median
+Sikkim,Sesamum,0.0,production_t,1.2,0.8,0.0,,,filled_median
+Tamil Nadu,Sesamum,22115.0,production_t,1.2,0.8,21230.4,,,filled_median
+Telangana,Sesamum,473.0,production_t,1.2,0.8,454.08,,,filled_median
+Tripura,Sesamum,3462.0,production_t,1.2,0.8,3323.52,,,filled_median
+Uttar Pradesh,Sesamum,84107.0,production_t,1.2,0.8,80742.72,,,filled_median
+Uttarakhand,Sesamum,507.0,production_t,1.2,0.8,486.72,,,filled_median
+West Bengal,Sesamum,55244.0,production_t,1.2,0.8,53034.24,,,filled_median
+Maharashtra,Soyabean,6698717.279,production_t,1.7,0.2,2277563.87,,,kept_existing
+Gujarat,Soyabean,372535.0,production_t,1.7,0.17,107662.62,,,kept_existing
+Madhya Pradesh,Soyabean,6332061.0,production_t,1.7,0.17,1829965.63,,,kept_existing
+Andaman & Nicobar,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Andhra Pradesh,Soyabean,26779.0,production_t,2.297,0.307,18883.99,,,kept_existing
+Arunachal Pradesh,Soyabean,5231.0,production_t,2.297,0.2915,3502.55,,,filled_median
+Assam,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Bihar,Soyabean,17355.0,production_t,2.297,0.2915,11620.48,,,filled_median
+Chandigarh,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Chhattisgarh,Soyabean,27107.0,production_t,2.297,0.297,18492.64,,,kept_existing
+Dadar & Nagar Haveli,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Daman & Diu,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Delhi,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Goa,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Haryana,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Himachal Pradesh,Soyabean,341.0,production_t,2.297,0.167,130.81,,,kept_existing
+Jammu & Kashmir,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Jharkhand,Soyabean,922.0,production_t,2.297,0.327,692.53,,,kept_existing
+Karnataka,Soyabean,544687.0,production_t,2.297,0.286,357827.77,,,kept_existing
+Kerala,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Lakshadweep,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Manipur,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Meghalaya,Soyabean,3665.94,production_t,2.297,0.593,4993.45,,,kept_existing
+Mizoram,Soyabean,3753.0,production_t,2.297,0.595,5129.28,,,kept_existing
+Nagaland,Soyabean,17010.0,production_t,2.297,0.158,6173.37,,,kept_existing
+Odisha,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Puducherry,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Punjab,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Rajasthan,Soyabean,1207078.0,production_t,2.297,0.331,917749.85,,,kept_existing
+Sikkim,Soyabean,2794.0,production_t,2.297,0.218,1399.08,,,kept_existing
+Tamil Nadu,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Telangana,Soyabean,324780.0,production_t,2.297,0.307,229028.04,,,kept_existing
+Tripura,Soyabean,0.0,production_t,2.297,0.2915,0.0,,,filled_median
+Uttar Pradesh,Soyabean,11443.0,production_t,2.297,0.228,5992.88,,,kept_existing
+Uttarakhand,Soyabean,9581.0,production_t,2.297,0.525,11553.97,,,kept_existing
+West Bengal,Soyabean,192.0,production_t,2.297,0.2915,128.56,,,kept_existing
+Maharashtra,Sugarcane,135754255.603,production_t,0.1422,0.4,7721702.06,7719220.0,0.03,bhuvan_derived
+Gujarat,Sugarcane,13461256.0,production_t,0.0496,0.28,186949.92,186930.0,0.01,bhuvan_derived
+Madhya Pradesh,Sugarcane,784509.0,production_t,0.0021,0.28,461.29,460.0,0.28,bhuvan_derived
+Andaman & Nicobar,Sugarcane,2986.78,production_t,0.357,0.376,400.92,0.0,,bhuvan_zero_used_existing
+Andhra Pradesh,Sugarcane,3078865.0,production_t,0.0245,0.792,59742.3,59660.0,0.14,bhuvan_derived
+Arunachal Pradesh,Sugarcane,46569.0,production_t,0.357,0.327,5436.42,0.0,,bhuvan_zero_used_existing
+Assam,Sugarcane,1299006.0,production_t,0.357,0.396,183643.08,0.0,,bhuvan_zero_used_existing
+Bihar,Sugarcane,14452034.0,production_t,0.0036,0.248,12902.78,12770.0,1.04,bhuvan_derived
+Chandigarh,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Chhattisgarh,Sugarcane,161903.0,production_t,0.357,0.396,22888.55,0.0,,bhuvan_zero_used_existing
+Dadar & Nagar Haveli,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Daman & Diu,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Delhi,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Goa,Sugarcane,30501.0,production_t,0.0078,0.376,89.45,90.0,-0.61,bhuvan_derived
+Haryana,Sugarcane,0.0,production_t,0.357,0.337,0.0,242590.0,,kept_existing
+Himachal Pradesh,Sugarcane,21943.0,production_t,0.303,0.376,2499.92,2500.0,-0.0,bhuvan_derived
+Jammu & Kashmir,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_existing
+Jharkhand,Sugarcane,0.0,production_t,0.357,0.396,0.0,0.0,,bhuvan_zero_used_existing
+Karnataka,Sugarcane,62141822.0,production_t,0.1431,0.202,1796283.94,1795870.0,0.02,bhuvan_derived
+Kerala,Sugarcane,10123.87,production_t,0.357,0.673,2432.37,0.0,,bhuvan_zero_used_existing
+Lakshadweep,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Manipur,Sugarcane,289510.0,production_t,0.357,0.396,40928.61,0.0,,bhuvan_zero_used_existing
+Meghalaya,Sugarcane,365.0,production_t,0.357,0.286,37.27,0.0,,bhuvan_zero_used_existing
+Mizoram,Sugarcane,41371.0,production_t,0.357,0.396,5848.7,0.0,,bhuvan_zero_used_existing
+Nagaland,Sugarcane,108489.0,production_t,0.357,0.297,11502.98,0.0,,bhuvan_zero_used_existing
+Odisha,Sugarcane,394375.5,production_t,0.357,0.198,27876.83,0.0,,bhuvan_zero_used_existing
+Puducherry,Sugarcane,153360.0,production_t,0.357,0.198,10840.4,0.0,,bhuvan_zero_used_existing
+Punjab,Sugarcane,7506000.0,production_t,0.0035,0.389,10219.42,10310.0,-0.88,bhuvan_derived
+Rajasthan,Sugarcane,314986.0,production_t,0.357,0.396,44530.2,0.0,,bhuvan_zero_used_existing
+Sikkim,Sugarcane,0.0,production_t,0.357,0.376,0.0,0.0,,bhuvan_zero_used_median
+Tamil Nadu,Sugarcane,17658090.0,production_t,0.357,0.396,2496359.5,0.0,,bhuvan_zero_used_existing
+Telangana,Sugarcane,2928516.0,production_t,0.357,0.792,828020.33,0.0,,bhuvan_zero_used_existing
+Tripura,Sugarcane,37888.0,production_t,0.357,0.396,5356.3,0.0,,bhuvan_zero_used_existing
+Uttar Pradesh,Sugarcane,239436000.0,production_t,0.1643,0.362,14240839.2,14236750.0,0.03,bhuvan_derived
+Uttarakhand,Sugarcane,9001961.0,production_t,0.2412,0.148,321348.4,321330.0,0.01,bhuvan_derived
+West Bengal,Sugarcane,1442882.0,production_t,0.357,0.376,193680.94,0.0,,bhuvan_zero_used_median
+Maharashtra,Sunflower,14037.276,production_t,0.0,0.3,0.0,,,no_factor_zero
+Gujarat,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Madhya Pradesh,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Andaman & Nicobar,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Andhra Pradesh,Sunflower,16574.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Arunachal Pradesh,Sunflower,571.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Assam,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Bihar,Sunflower,8997.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Chandigarh,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Chhattisgarh,Sunflower,530.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Daman & Diu,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Delhi,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Goa,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Haryana,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Himachal Pradesh,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Jammu & Kashmir,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Jharkhand,Sunflower,164.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Karnataka,Sunflower,231362.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Kerala,Sunflower,9.48,production_t,0.0,0.3,0.0,,,no_factor_zero
+Lakshadweep,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Manipur,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Meghalaya,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Mizoram,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Nagaland,Sunflower,190.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Odisha,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Puducherry,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Punjab,Sunflower,2900.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Rajasthan,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Sikkim,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Tamil Nadu,Sunflower,7927.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Telangana,Sunflower,7434.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Tripura,Sunflower,0.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Uttar Pradesh,Sunflower,1847.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Uttarakhand,Sunflower,4.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+West Bengal,Sunflower,5827.0,production_t,0.0,0.3,0.0,,,no_factor_zero
+Maharashtra,Tobacco,2236.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Gujarat,Tobacco,337083.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Madhya Pradesh,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andaman & Nicobar,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Andhra Pradesh,Tobacco,67727.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Arunachal Pradesh,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Assam,Tobacco,45.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Bihar,Tobacco,18136.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chandigarh,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Chhattisgarh,Tobacco,26.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Dadar & Nagar Haveli,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Daman & Diu,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Delhi,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Goa,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Haryana,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Himachal Pradesh,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jammu & Kashmir,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Jharkhand,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Karnataka,Tobacco,56715.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Kerala,Tobacco,10.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Lakshadweep,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Manipur,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Meghalaya,Tobacco,755.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Mizoram,Tobacco,271.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Nagaland,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Odisha,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Puducherry,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Punjab,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Rajasthan,Tobacco,314.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Sikkim,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tamil Nadu,Tobacco,3194.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Telangana,Tobacco,7683.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Tripura,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttar Pradesh,Tobacco,52017.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Uttarakhand,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+West Bengal,Tobacco,0.0,production_t,0.0,0.2,0.0,,,no_factor_zero
+Maharashtra,Urad,167945.116,production_t,1.0,0.1,16794.51,,,kept_existing
+Gujarat,Urad,58249.0,production_t,1.15,0.3,20095.9,,,filled_median
+Madhya Pradesh,Urad,825359.0,production_t,1.3,0.5,536483.35,,,kept_existing
+Andaman & Nicobar,Urad,118.67,production_t,1.15,0.3,40.94,,,filled_median
+Andhra Pradesh,Urad,431142.0,production_t,1.15,0.3,148743.99,,,filled_median
+Arunachal Pradesh,Urad,2591.0,production_t,1.15,0.3,893.89,,,filled_median
+Assam,Urad,39545.0,production_t,1.15,0.3,13643.02,,,filled_median
+Bihar,Urad,5569.0,production_t,1.15,0.3,1921.3,,,filled_median
+Chandigarh,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Chhattisgarh,Urad,18927.0,production_t,1.15,0.3,6529.81,,,filled_median
+Dadar & Nagar Haveli,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Daman & Diu,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Delhi,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Goa,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Haryana,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Himachal Pradesh,Urad,4222.0,production_t,1.15,0.3,1456.59,,,filled_median
+Jammu & Kashmir,Urad,45.74,production_t,1.15,0.3,15.78,,,filled_median
+Jharkhand,Urad,99877.0,production_t,1.15,0.3,34457.56,,,filled_median
+Karnataka,Urad,30883.0,production_t,1.15,0.3,10654.63,,,filled_median
+Kerala,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Lakshadweep,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Manipur,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Meghalaya,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Mizoram,Urad,0.0,production_t,1.15,0.3,0.0,,,filled_median
+Nagaland,Urad,255.0,production_t,1.15,0.3,87.97,,,filled_median
+Odisha,Urad,25911.6,production_t,1.15,0.3,8939.5,,,filled_median
+Puducherry,Urad,292.0,production_t,1.15,0.3,100.74,,,filled_median
+Punjab,Urad,600.0,production_t,1.15,0.3,207.0,,,filled_median
+Rajasthan,Urad,135199.0,production_t,1.15,0.3,46643.65,,,filled_median
+Sikkim,Urad,2590.0,production_t,1.15,0.3,893.55,,,filled_median
+Tamil Nadu,Urad,267205.0,production_t,1.15,0.3,92185.72,,,filled_median
+Telangana,Urad,36732.0,production_t,1.15,0.3,12672.54,,,filled_median
+Tripura,Urad,4670.0,production_t,1.15,0.3,1611.15,,,filled_median
+Uttar Pradesh,Urad,221821.0,production_t,1.15,0.3,76528.24,,,filled_median
+Uttarakhand,Urad,523.0,production_t,1.15,0.3,180.44,,,filled_median
+West Bengal,Urad,24956.0,production_t,1.15,0.3,8609.82,,,filled_median
+Maharashtra,Wheat,2301022.597,production_t,0.0,0.2,0.0,10.0,,bhuvan_derived
+Gujarat,Wheat,4103948.0,production_t,0.1688,0.099,68581.9,68600.0,-0.03,bhuvan_derived
+Madhya Pradesh,Wheat,34977038.0,production_t,0.5674,0.2,3969194.27,3969010.0,0.0,bhuvan_derived
+Andaman & Nicobar,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Andhra Pradesh,Wheat,72.0,production_t,1.496,0.099,10.66,0.0,,bhuvan_zero_used_existing
+Arunachal Pradesh,Wheat,7945.0,production_t,1.496,0.099,1176.69,0.0,,bhuvan_zero_used_existing
+Assam,Wheat,12614.0,production_t,1.496,0.05,943.53,0.0,,bhuvan_zero_used_existing
+Bihar,Wheat,6600113.0,production_t,1.0772,0.103,732293.1,732300.0,-0.0,bhuvan_derived
+Chandigarh,Wheat,2735.0,production_t,1.8097,0.099,490.0,490.0,0.0,bhuvan_derived
+Chhattisgarh,Wheat,206899.0,production_t,0.051,0.198,2089.27,2090.0,-0.03,bhuvan_derived
+Dadar & Nagar Haveli,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Daman & Diu,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Delhi,Wheat,0.0,production_t,1.496,0.099,0.0,740.0,,filled_median
+Goa,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Haryana,Wheat,11064250.0,production_t,1.5163,0.083,1392467.95,1392440.0,0.0,bhuvan_derived
+Himachal Pradesh,Wheat,609314.0,production_t,0.2436,0.198,29388.92,29390.0,-0.0,bhuvan_derived
+Jammu & Kashmir,Wheat,586712.155,production_t,0.0115,0.099,667.97,670.0,-0.3,bhuvan_derived
+Jharkhand,Wheat,438543.0,production_t,0.4798,0.049,10310.23,10310.0,0.0,bhuvan_derived
+Karnataka,Wheat,199919.0,production_t,1.496,0.079,23627.23,0.0,,bhuvan_zero_used_existing
+Kerala,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Lakshadweep,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Manipur,Wheat,5880.0,production_t,1.496,0.049,431.03,0.0,,bhuvan_zero_used_existing
+Meghalaya,Wheat,469.0,production_t,1.496,0.048,33.68,0.0,,bhuvan_zero_used_existing
+Mizoram,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Nagaland,Wheat,2570.0,production_t,1.496,0.099,380.63,0.0,,bhuvan_zero_used_existing
+Odisha,Wheat,345.2,production_t,1.496,0.099,51.13,0.0,,bhuvan_zero_used_median
+Puducherry,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Punjab,Wheat,16567400.0,production_t,1.409,0.368,8590395.71,8590470.0,-0.0,bhuvan_derived
+Rajasthan,Wheat,11321021.0,production_t,0.0305,0.099,34183.82,34190.0,-0.02,bhuvan_derived
+Sikkim,Wheat,486.0,production_t,1.496,0.098,71.25,0.0,,bhuvan_zero_used_existing
+Tamil Nadu,Wheat,0.0,production_t,1.496,0.099,0.0,0.0,,bhuvan_zero_used_median
+Telangana,Wheat,3022.0,production_t,1.496,0.099,447.57,0.0,,bhuvan_zero_used_existing
+Tripura,Wheat,43.0,production_t,1.496,0.033,2.12,0.0,,bhuvan_zero_used_existing
+Uttar Pradesh,Wheat,38070490.0,production_t,1.0287,0.139,5443672.72,5443720.0,-0.0,bhuvan_derived
+Uttarakhand,Wheat,830504.0,production_t,0.5101,0.099,41940.37,41940.0,0.0,bhuvan_derived
+West Bengal,Wheat,556901.0,production_t,1.496,0.05,41656.19,0.0,,bhuvan_zero_used_existing
+Maharashtra,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Gujarat,Castor seed,1603177.0,production_t,2.0,0.68,2180320.72,,,kept_existing
+Madhya Pradesh,Castor seed,469.0,production_t,2.36,0.347,384.07,,,filled_median
+Andaman & Nicobar,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Andhra Pradesh,Castor seed,14165.0,production_t,2.36,0.347,11600.0,,,kept_existing
+Arunachal Pradesh,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Assam,Castor seed,371.0,production_t,2.36,0.479,419.39,,,kept_existing
+Bihar,Castor seed,117.0,production_t,2.36,0.053,14.63,,,kept_existing
+Chandigarh,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Chhattisgarh,Castor seed,0.0,production_t,2.36,0.214,0.0,,,kept_existing
+Dadar & Nagar Haveli,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Daman & Diu,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Delhi,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Goa,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Haryana,Castor seed,0.0,production_t,2.36,0.742,0.0,,,kept_existing
+Himachal Pradesh,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Jammu & Kashmir,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Jharkhand,Castor seed,140.0,production_t,2.36,0.347,114.65,,,filled_median
+Karnataka,Castor seed,2193.0,production_t,2.36,0.248,1283.52,,,kept_existing
+Kerala,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Lakshadweep,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Manipur,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Meghalaya,Castor seed,65.0,production_t,2.36,0.25,38.35,,,kept_existing
+Mizoram,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Nagaland,Castor seed,1.0,production_t,2.36,0.604,1.43,,,kept_existing
+Odisha,Castor seed,0.0,production_t,2.36,0.247,0.0,,,kept_existing
+Puducherry,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Punjab,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Rajasthan,Castor seed,346853.0,production_t,2.36,0.367,300416.32,,,kept_existing
+Sikkim,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Tamil Nadu,Castor seed,1813.0,production_t,2.36,0.445,1904.01,,,kept_existing
+Telangana,Castor seed,4406.0,production_t,2.36,0.346,3597.76,,,kept_existing
+Tripura,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Uttar Pradesh,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+Uttarakhand,Castor seed,0.0,production_t,2.36,0.347,0.0,,,filled_median
+West Bengal,Castor seed,0.0,production_t,2.36,0.347,0.0,,,kept_existing
+Maharashtra,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Gujarat,Potato,4176113.0,production_t,0.81,0.66,2232550.01,,,kept_existing
+Madhya Pradesh,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Andaman & Nicobar,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Andhra Pradesh,Potato,20358.0,production_t,0.81,0.66,10883.39,,,filled_median
+Arunachal Pradesh,Potato,48146.0,production_t,0.81,0.66,25738.85,,,filled_median
+Assam,Potato,965654.0,production_t,0.81,0.66,516238.63,,,filled_median
+Bihar,Potato,1980171.0,production_t,0.81,0.66,1058599.42,,,filled_median
+Chandigarh,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Chhattisgarh,Potato,42207.0,production_t,0.81,0.66,22563.86,,,filled_median
+Dadar & Nagar Haveli,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Daman & Diu,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Delhi,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Goa,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Haryana,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Himachal Pradesh,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Jammu & Kashmir,Potato,13125.219,production_t,0.81,0.66,7016.74,,,filled_median
+Jharkhand,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Karnataka,Potato,223898.0,production_t,0.81,0.66,119695.87,,,filled_median
+Kerala,Potato,5949.0,production_t,0.81,0.66,3180.34,,,filled_median
+Lakshadweep,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Manipur,Potato,122810.0,production_t,0.81,0.66,65654.23,,,filled_median
+Meghalaya,Potato,154474.0,production_t,0.81,0.66,82581.8,,,filled_median
+Mizoram,Potato,850.0,production_t,0.81,0.66,454.41,,,filled_median
+Nagaland,Potato,58912.0,production_t,0.81,0.66,31494.36,,,filled_median
+Odisha,Potato,114661.4,production_t,0.81,0.66,61297.98,,,filled_median
+Puducherry,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Punjab,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Rajasthan,Potato,197380.0,production_t,0.81,0.66,105519.35,,,filled_median
+Sikkim,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Tamil Nadu,Potato,102819.0,production_t,0.81,0.66,54967.04,,,filled_median
+Telangana,Potato,25576.0,production_t,0.81,0.66,13672.93,,,filled_median
+Tripura,Potato,0.0,production_t,0.81,0.66,0.0,,,filled_median
+Uttar Pradesh,Potato,24293501.0,production_t,0.81,0.66,12987305.63,,,filled_median
+Uttarakhand,Potato,144485.0,production_t,0.81,0.66,77241.68,,,filled_median
+West Bengal,Potato,80287.0,production_t,0.81,0.66,42921.43,,,filled_median
+Maharashtra,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Gujarat,Rapeseed & Mustard,603773.0,production_t,2.4,0.287,415878.84,,,filled_median
+Madhya Pradesh,Rapeseed & Mustard,1960934.0,production_t,1.8,0.53,1870731.04,,,kept_existing
+Andaman & Nicobar,Rapeseed & Mustard,0.46,production_t,2.4,0.287,0.32,,,kept_existing
+Andhra Pradesh,Rapeseed & Mustard,1341.0,production_t,2.4,0.307,988.05,,,kept_existing
+Arunachal Pradesh,Rapeseed & Mustard,29778.0,production_t,2.4,0.287,20511.09,,,filled_median
+Assam,Rapeseed & Mustard,250815.0,production_t,2.4,0.396,238374.58,,,kept_existing
+Bihar,Rapeseed & Mustard,106777.0,production_t,2.4,0.346,88667.62,,,kept_existing
+Chandigarh,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Chhattisgarh,Rapeseed & Mustard,17267.0,production_t,2.4,0.941,38995.79,,,kept_existing
+Dadar & Nagar Haveli,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Daman & Diu,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Delhi,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Goa,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Haryana,Rapeseed & Mustard,1414710.0,production_t,2.4,0.738,2505734.35,,,kept_existing
+Himachal Pradesh,Rapeseed & Mustard,7247.0,production_t,2.4,0.168,2921.99,,,kept_existing
+Jammu & Kashmir,Rapeseed & Mustard,36270.32,production_t,2.4,0.148,12883.22,,,kept_existing
+Jharkhand,Rapeseed & Mustard,320138.0,production_t,2.4,0.247,189777.81,,,kept_existing
+Karnataka,Rapeseed & Mustard,60.07,production_t,2.4,0.287,41.38,,,kept_existing
+Kerala,Rapeseed & Mustard,2.1,production_t,2.4,0.287,1.45,,,filled_median
+Lakshadweep,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Manipur,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Meghalaya,Rapeseed & Mustard,9291.0,production_t,2.4,0.287,6399.64,,,kept_existing
+Mizoram,Rapeseed & Mustard,151.0,production_t,2.4,0.099,35.88,,,kept_existing
+Nagaland,Rapeseed & Mustard,15978.0,production_t,2.4,0.287,11005.65,,,kept_existing
+Odisha,Rapeseed & Mustard,5124.0,production_t,2.4,0.198,2434.92,,,kept_existing
+Puducherry,Rapeseed & Mustard,0.0,production_t,2.4,0.287,0.0,,,filled_median
+Punjab,Rapeseed & Mustard,70500.0,production_t,2.4,0.842,142466.4,,,kept_existing
+Rajasthan,Rapeseed & Mustard,6684158.0,production_t,2.4,0.299,4796551.78,,,kept_existing
+Sikkim,Rapeseed & Mustard,2399.0,production_t,2.4,0.287,1652.43,,,kept_existing
+Tamil Nadu,Rapeseed & Mustard,86.0,production_t,2.4,0.037,7.64,,,kept_existing
+Telangana,Rapeseed & Mustard,0.0,production_t,2.4,0.306,0.0,,,kept_existing
+Tripura,Rapeseed & Mustard,5736.0,production_t,2.4,0.287,3950.96,,,kept_existing
+Uttar Pradesh,Rapeseed & Mustard,1908905.0,production_t,2.4,0.146,668880.31,,,kept_existing
+Uttarakhand,Rapeseed & Mustard,19089.0,production_t,2.4,0.148,6780.41,,,kept_existing
+West Bengal,Rapeseed & Mustard,816597.0,production_t,2.4,0.05,97991.64,,,kept_existing
