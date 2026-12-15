@@ -61,6 +61,7 @@ export function AoiMap({
   const [imgLoaded, setImgLoaded] = useState(false);
   const [basemapLocal, setBasemapLocal] = useState<Basemap>("satellite");
   const basemap = basemapProp ?? basemapLocal;
+  const zoomBeforeVegRef = useRef<number | null>(null);
 
   function setBasemap(next: Basemap) {
     if (onBasemapChange) onBasemapChange(next);
@@ -211,6 +212,14 @@ export function AoiMap({
     const layers = [satellite, road, vegetation] as const;
     for (const layer of layers) {
       if (map.hasLayer(layer)) map.removeLayer(layer);
+    }
+
+    if (basemap === "vegetation") {
+      if (zoomBeforeVegRef.current == null) zoomBeforeVegRef.current = map.getZoom();
+      if (map.getZoom() > 9) map.setZoom(9, { animate: false });
+    } else if (zoomBeforeVegRef.current != null) {
+      map.setZoom(zoomBeforeVegRef.current, { animate: false });
+      zoomBeforeVegRef.current = null;
     }
 
     const active =
