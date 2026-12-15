@@ -1,0 +1,716 @@
+state,district,crop,rcr_district,decision,bhuvan_t,err_sheet_bhuvan,err_des_bhuvan,status,pass
+Gujarat,Ahmadabad,Cotton(Lint),5.507006,fixed_sheet_exact,294290.0,-0.0,,PASS,True
+Gujarat,Ahmadabad,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Ahmedabad,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Ahmedabad,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Ahmedabad,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Amreli,Cotton(Lint),2.705117,fixed_both_sheet_exact,532880.0,-0.0,7.14,PASS,True
+Gujarat,Amreli,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Amreli,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Anand,Cotton(Lint),6.639929,fixed_des_only_bases_diverge,4470.0,40.4,0.0,PASS,True
+Gujarat,Anand,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Anand,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Aravalli,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Arvalli,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Arvalli,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Arvalli,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Banas Kantha,Cotton(Lint),2.756226,bhuvan_implausible_kept,5760.0,1009.81,888.51,SKIP_bhuvan_implausible_kept,
+Gujarat,Banas Kantha,Wheat,1.463723,fixed_des_exact,28860.0,,-0.0,PASS,True
+Gujarat,Bharuch,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Bharuch,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Bharuch,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Bharuch,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Bhavnagar,Cotton(Lint),3.092902,fixed_both_sheet_exact,424280.0,-0.0,4.5,PASS,True
+Gujarat,Bhavnagar,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Bhavnagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Botad,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Botad,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Chhota Udepur,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Chhotaudepur,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Chhotaudepur,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Chhotaudepur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dahod,Cotton(Lint),2.756226,bhuvan_noise_kept,510.0,,13.17,SKIP_bhuvan_noise_kept,
+Gujarat,Dahod,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dahod,Wheat,1.5,bhuvan_implausible_kept,2800.0,,736.18,SKIP_bhuvan_implausible_kept,
+Gujarat,Dang,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dangs,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dangs,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dangs,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Devbhumi Dwarka,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Devbhumi Dwarka,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Dohad,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gandhinagar,Cotton(Lint),4.670006,fixed_both_sheet_exact,54640.0,-0.0,5.48,PASS,True
+Gujarat,Gandhinagar,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gandhinagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gir Somnath,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gir Somnath,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gir Somnath,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Gir Somnath,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Jamnagar,Cotton(Lint),3.667056,fixed_both_midpoint,316810.0,-11.44,10.55,PASS,True
+Gujarat,Jamnagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Junagadh,Cotton(Lint),3.289981,fixed_both_midpoint,89960.0,-12.29,11.56,PASS,True
+Gujarat,Junagadh,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Junagadh,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Kachchh,Cotton(Lint),2.756226,bhuvan_implausible_kept,9030.0,1038.21,1137.04,SKIP_bhuvan_implausible_kept,
+Gujarat,Kachchh,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Kheda,Cotton(Lint),0.928932,fixed_both_sheet_exact,8470.0,0.0,2.77,PASS,True
+Gujarat,Kheda,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Kheda,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Mahesana,Cotton(Lint),2.144292,fixed_both_sheet_exact,45450.0,-0.0,7.94,PASS,True
+Gujarat,Mahesana,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Mahesana,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Mahisagar,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Mahisagar,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Mahisagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Morbi,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Morbi,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Morbi,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Narmada,Cotton(Lint),0.673025,fixed_both_sheet_exact,20830.0,-0.0,1.73,PASS,True
+Gujarat,Narmada,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Narmada,Sugarcane,0.272864,fixed_both_midpoint,30640.0,10.98,-11.81,PASS,True
+Gujarat,Narmada,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Navsari,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Navsari,Sugarcane,0.392092,fixed_both_sheet_exact,119210.0,-0.0,2.79,PASS,True
+Gujarat,Navsari,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Panch Mahals,Cotton(Lint),0.996909,fixed_both_sheet_exact,7740.0,0.0,-5.61,PASS,True
+Gujarat,Panch Mahals,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Panch Mahals,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Panch Mahals,Wheat,0.861669,fixed_des_exact,2300.0,,-0.0,PASS,True
+Gujarat,Patan,Cotton(Lint),1.186994,fixed_both_sheet_exact,33270.0,0.0,0.57,PASS,True
+Gujarat,Patan,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Porbandar,Cotton(Lint),2.631757,fixed_des_only_bases_diverge,15530.0,-38.08,-0.0,PASS,True
+Gujarat,Porbandar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Rajkot,Cotton(Lint),5.371418,fixed_both_sheet_exact,678900.0,-0.0,10.9,PASS,True
+Gujarat,Rajkot,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Rajkot,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Sabar Kantha,Cotton(Lint),11.911349,fixed_both_sheet_exact,318500.0,-0.0,9.64,PASS,True
+Gujarat,Sabar Kantha,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Sabar Kantha,Wheat,1.256275,fixed_des_exact,34640.0,,-0.0,PASS,True
+Gujarat,Surat,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surat,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surat,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surat,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surendranagar,Cotton(Lint),3.089487,fixed_both_sheet_exact,661440.0,0.0,13.67,PASS,True
+Gujarat,Surendranagar,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surendranagar,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Surendranagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Tapi,Cotton(Lint),2.756226,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Tapi,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Tapi,Sugarcane,0.044175,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Tapi,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,The Dangs,Cotton(Lint),2.756226,bhuvan_noise_kept,20.0,,,SKIP_bhuvan_noise_kept,
+Gujarat,The Dangs,Sugarcane,0.044175,bhuvan_noise_kept,210.0,,,SKIP_bhuvan_noise_kept,
+Gujarat,Vadodara,Cotton(Lint),7.886371,fixed_both_sheet_exact,372090.0,-0.0,3.88,PASS,True
+Gujarat,Vadodara,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Vadodara,Sugarcane,0.044175,bhuvan_implausible_kept,11010.0,-94.26,-98.58,SKIP_bhuvan_implausible_kept,
+Gujarat,Vadodara,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Valsad,Rice,1.376,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Gujarat,Valsad,Sugarcane,0.23629,fixed_both_sheet_exact,25860.0,-0.0,2.55,PASS,True
+Madhya Pradesh,Agar-Malwa,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Agar-Malwa,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Alirajpur,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Alirajpur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Alirajpur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Alirajpur,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Anuppur,Rice,1.205013,fixed_both_midpoint,17480.0,10.93,-11.76,PASS,True
+Madhya Pradesh,Anuppur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Anuppur,Wheat,0.464934,fixed_both_sheet_exact,3800.0,-0.0,-3.46,PASS,True
+Madhya Pradesh,Ashoknagar,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ashoknagar,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ashoknagar,Wheat,0.86064,fixed_both_midpoint,80770.0,8.47,-9.55,PASS,True
+Madhya Pradesh,Balaghat,Rice,1.900523,fixed_both_midpoint,78260.0,12.18,-12.81,PASS,True
+Madhya Pradesh,Balaghat,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Balaghat,Wheat,0.491264,bhuvan_implausible_kept,7690.0,32.39,38.79,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Barwani,Cotton(Lint),0.486023,fixed_des_exact,37220.0,,0.0,PASS,True
+Madhya Pradesh,Barwani,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Barwani,Sugarcane,0.3,bhuvan_noise_kept,100.0,7148.53,2902.41,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Barwani,Wheat,0.444796,fixed_both_sheet_exact,44530.0,-0.0,-14.86,PASS,True
+Madhya Pradesh,Betul,Cotton(Lint),1.441643,fixed_des_exact,1930.0,,-0.0,PASS,True
+Madhya Pradesh,Betul,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Betul,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Betul,Wheat,0.491264,bhuvan_implausible_kept,69220.0,37.34,14.6,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Bhind,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Bhind,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Bhind,Wheat,1.064648,fixed_des_only_bases_diverge,93550.0,50.36,-0.0,PASS,True
+Madhya Pradesh,Bhopal,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Bhopal,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Bhopal,Wheat,0.936595,fixed_both_sheet_exact,106140.0,0.0,-11.51,PASS,True
+Madhya Pradesh,Burhanpur,Cotton(Lint),0.781128,fixed_des_exact,17490.0,,0.0,PASS,True
+Madhya Pradesh,Burhanpur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Burhanpur,Sugarcane,0.3,bhuvan_noise_kept,360.0,3332.92,720.59,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Burhanpur,Wheat,0.601261,fixed_des_only_bases_diverge,8700.0,-26.37,0.0,PASS,True
+Madhya Pradesh,Chhatarpur,Rice,0.668749,bhuvan_noise_kept,890.0,-86.89,-89.25,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Chhatarpur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Chhatarpur,Wheat,0.459995,fixed_both_midpoint,90180.0,12.4,-12.99,PASS,True
+Madhya Pradesh,Chhindwara,Cotton(Lint),0.433193,bhuvan_implausible_kept,12960.0,,68.72,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Chhindwara,Rice,0.914072,fixed_both_sheet_exact,3810.0,-0.0,0.62,PASS,True
+Madhya Pradesh,Chhindwara,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Chhindwara,Wheat,0.491264,bhuvan_implausible_kept,96590.0,6.36,40.89,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Damoh,Rice,0.761358,fixed_both_sheet_exact,10980.0,0.0,-4.29,PASS,True
+Madhya Pradesh,Damoh,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Damoh,Wheat,0.491264,bhuvan_implausible_kept,45290.0,23.94,12.21,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Datia,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Datia,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Datia,Wheat,1.045811,fixed_both_midpoint,126070.0,10.47,-11.37,PASS,True
+Madhya Pradesh,Dewas,Cotton(Lint),2.285834,fixed_des_exact,1090.0,,-0.0,PASS,True
+Madhya Pradesh,Dewas,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Dewas,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Dewas,Wheat,0.442107,fixed_both_sheet_exact,111130.0,-0.0,-7.34,PASS,True
+Madhya Pradesh,Dhar,Cotton(Lint),0.427886,fixed_des_exact,42850.0,,0.0,PASS,True
+Madhya Pradesh,Dhar,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Dhar,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Dhar,Wheat,0.437707,fixed_both_sheet_exact,140540.0,-0.0,10.45,PASS,True
+Madhya Pradesh,Dindori,Rice,1.213349,fixed_both_sheet_exact,18900.0,-0.0,-9.44,PASS,True
+Madhya Pradesh,Dindori,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Dindori,Wheat,0.435553,fixed_des_only_bases_diverge,13560.0,-34.49,-0.0,PASS,True
+Madhya Pradesh,East Nimar,Cotton(Lint),0.433193,no_base_kept,20280.0,,,SKIP_no_base_kept,
+Madhya Pradesh,East Nimar,Wheat,0.491264,no_base_kept,51920.0,,,SKIP_no_base_kept,
+Madhya Pradesh,Guna,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Guna,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Guna,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Guna,Wheat,0.521566,fixed_both_midpoint,94230.0,9.22,-10.25,PASS,True
+Madhya Pradesh,Gwalior,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Gwalior,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Gwalior,Wheat,0.612173,fixed_des_only_bases_diverge,61520.0,41.82,-0.0,PASS,True
+Madhya Pradesh,Harda,Cotton(Lint),0.433193,bhuvan_noise_kept,120.0,,,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Harda,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Harda,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Harda,Wheat,1.397676,fixed_both_midpoint,162630.0,11.01,-11.84,PASS,True
+Madhya Pradesh,Hoshangabad,Wheat,0.491264,no_base_kept,253490.0,,,SKIP_no_base_kept,
+Madhya Pradesh,Indore,Cotton(Lint),0.433193,bhuvan_noise_kept,550.0,,-95.51,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Indore,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Indore,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Indore,Wheat,0.484914,fixed_both_sheet_exact,97260.0,-0.0,0.68,PASS,True
+Madhya Pradesh,Jabalpur,Rice,0.686372,fixed_both_sheet_exact,16880.0,0.0,9.56,PASS,True
+Madhya Pradesh,Jabalpur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Jabalpur,Wheat,0.491264,bhuvan_implausible_kept,60680.0,35.97,24.26,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Jhabua,Cotton(Lint),0.327982,fixed_des_exact,6690.0,,-0.0,PASS,True
+Madhya Pradesh,Jhabua,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Jhabua,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Jhabua,Wheat,0.704384,fixed_both_sheet_exact,40730.0,0.0,-2.04,PASS,True
+Madhya Pradesh,Katni,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Katni,Rice,1.561574,fixed_des_only_bases_diverge,30260.0,86.73,-0.0,PASS,True
+Madhya Pradesh,Katni,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Katni,Wheat,0.452515,fixed_both_sheet_exact,69760.0,-0.0,-3.2,PASS,True
+Madhya Pradesh,Khandwa (East Nimar),Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khandwa (East Nimar),Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khandwa (East Nimar),Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khandwa (East Nimar),Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khargone (West Nimar),Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khargone (West Nimar),Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khargone (West Nimar),Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Khargone (West Nimar),Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Maihar,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Maihar,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Mandla,Rice,0.774738,fixed_both_sheet_exact,20670.0,0.0,-9.47,PASS,True
+Madhya Pradesh,Mandla,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Mandla,Wheat,0.491264,bhuvan_implausible_kept,16710.0,25.39,7.24,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Mandsaur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Mandsaur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Mandsaur,Wheat,0.560962,fixed_des_only_bases_diverge,86850.0,40.65,-0.0,PASS,True
+Madhya Pradesh,Mauganj,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Mauganj,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Morena,Rice,0.668749,bhuvan_noise_kept,220.0,586.34,112.84,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Morena,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Morena,Wheat,1.07965,fixed_des_only_bases_diverge,93160.0,40.0,-0.0,PASS,True
+Madhya Pradesh,Narmadapuram,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narmadapuram,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narmadapuram,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narsimhapur,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narsimhapur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narsimhapur,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narsimhapur,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Narsinghpur,Rice,0.668749,no_base_kept,1460.0,,,SKIP_no_base_kept,
+Madhya Pradesh,Narsinghpur,Wheat,0.491264,no_base_kept,59380.0,,,SKIP_no_base_kept,
+Madhya Pradesh,Neemuch,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Neemuch,Wheat,0.524334,fixed_both_sheet_exact,40240.0,0.0,-4.18,PASS,True
+Madhya Pradesh,Niwari,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Niwari,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Pandhurna,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Pandhurna,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Pandhurna,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Panna,Rice,0.747338,fixed_both_midpoint,13450.0,14.4,-14.55,PASS,True
+Madhya Pradesh,Panna,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Panna,Wheat,0.447267,fixed_des_only_bases_diverge,34680.0,43.54,0.0,PASS,True
+Madhya Pradesh,Raisen,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Raisen,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Raisen,Wheat,0.751516,fixed_both_midpoint,165530.0,11.38,-12.14,PASS,True
+Madhya Pradesh,Rajgarh,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Rajgarh,Wheat,0.491264,bhuvan_implausible_kept,94260.0,83.1,26.9,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Ratlam,Cotton(Lint),0.433193,bhuvan_noise_kept,190.0,,2871.68,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Ratlam,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ratlam,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ratlam,Wheat,0.491264,bhuvan_implausible_kept,68920.0,58.07,64.39,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Rewa,Rice,0.82638,fixed_both_sheet_exact,33560.0,0.0,10.1,PASS,True
+Madhya Pradesh,Rewa,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Rewa,Wheat,0.491264,fixed_both_kept,95400.0,-12.66,2.11,PASS,True
+Madhya Pradesh,Sagar,Rice,0.668749,bhuvan_noise_kept,470.0,240.12,712.0,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Sagar,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Sagar,Wheat,0.451118,fixed_both_sheet_exact,97630.0,0.0,-9.48,PASS,True
+Madhya Pradesh,Satna,Rice,0.717681,fixed_both_midpoint,28260.0,-12.7,12.04,PASS,True
+Madhya Pradesh,Satna,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Satna,Wheat,0.570113,fixed_both_sheet_exact,103550.0,0.0,-2.79,PASS,True
+Madhya Pradesh,Sehore,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Sehore,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Sehore,Wheat,0.547819,fixed_both_midpoint,151130.0,14.48,-14.61,PASS,True
+Madhya Pradesh,Seoni,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Seoni,Rice,1.686922,fixed_both_midpoint,47510.0,-14.54,14.38,PASS,True
+Madhya Pradesh,Seoni,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Seoni,Wheat,0.491264,bhuvan_implausible_kept,70240.0,47.87,55.94,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Shahdol,Rice,2.130863,fixed_both_sheet_exact,44220.0,0.0,-9.81,PASS,True
+Madhya Pradesh,Shahdol,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Shahdol,Wheat,0.663903,fixed_both_sheet_exact,22680.0,-0.0,-8.9,PASS,True
+Madhya Pradesh,Shajapur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Shajapur,Wheat,0.551439,fixed_both_midpoint,94360.0,9.65,-10.64,PASS,True
+Madhya Pradesh,Sheopur,Cotton(Lint),0.433193,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Sheopur,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Sheopur,Wheat,0.983836,fixed_des_only_bases_diverge,82910.0,47.45,0.0,PASS,True
+Madhya Pradesh,Shivpuri,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Shivpuri,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Shivpuri,Wheat,0.777352,fixed_des_only_bases_diverge,129540.0,42.29,-0.0,PASS,True
+Madhya Pradesh,Sidhi,Rice,1.500383,fixed_both_sheet_exact,26710.0,-0.0,-11.95,PASS,True
+Madhya Pradesh,Sidhi,Wheat,0.787787,fixed_both_sheet_exact,48880.0,-0.0,2.13,PASS,True
+Madhya Pradesh,Singrauli,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Singrauli,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Singrauli,Wheat,0.491264,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Tikamgarh,Rice,0.668749,bhuvan_implausible_kept,3580.0,-97.4,-98.83,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Tikamgarh,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Tikamgarh,Wheat,0.771753,fixed_both_sheet_exact,111300.0,0.0,-12.82,PASS,True
+Madhya Pradesh,Ujjain,Cotton(Lint),0.433193,bhuvan_noise_kept,10.0,,,SKIP_bhuvan_noise_kept,
+Madhya Pradesh,Ujjain,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ujjain,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Ujjain,Wheat,0.491264,bhuvan_implausible_kept,141660.0,34.35,12.7,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Umaria,Rice,1.028359,fixed_des_only_bases_diverge,7760.0,84.17,-0.0,PASS,True
+Madhya Pradesh,Umaria,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Umaria,Wheat,0.491264,bhuvan_implausible_kept,12480.0,84.32,32.69,SKIP_bhuvan_implausible_kept,
+Madhya Pradesh,Vidisha,Rice,0.668749,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Vidisha,Sugarcane,0.3,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Madhya Pradesh,Vidisha,Wheat,0.557956,fixed_both_midpoint,136260.0,7.68,-8.8,PASS,True
+Madhya Pradesh,West Nimar,Cotton(Lint),0.433193,no_base_kept,77720.0,,,SKIP_no_base_kept,
+Madhya Pradesh,West Nimar,Wheat,0.491264,no_base_kept,81280.0,,,SKIP_no_base_kept,
+Maharashtra,Ahilyanagar,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ahilyanagar,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ahilyanagar,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ahilyanagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ahmednagar,Cotton(Lint),0.841889,fixed_des_exact,75900.0,,0.0,PASS,True
+Maharashtra,Ahmednagar,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ahmednagar,Sugarcane,0.127872,fixed_des_exact,900220.0,,-0.0,PASS,True
+Maharashtra,Ahmednagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Akola,Cotton(Lint),2.277991,fixed_both_sheet_exact,214180.0,0.0,9.51,PASS,True
+Maharashtra,Akola,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Akola,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Amravati,Cotton(Lint),1.991557,fixed_both_sheet_exact,333470.0,-0.0,11.96,PASS,True
+Maharashtra,Amravati,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Amravati,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Amravati,Wheat,1.5,bhuvan_noise_kept,10.0,373814.0,213635.95,SKIP_bhuvan_noise_kept,
+Maharashtra,Aurangabad,Cotton(Lint),2.210099,fixed_des_exact,607950.0,,0.0,PASS,True
+Maharashtra,Aurangabad,Sugarcane,0.09347,fixed_des_exact,120000.0,,0.0,PASS,True
+Maharashtra,Aurangabad,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Beed,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Beed,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Beed,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Bhandara,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Bhandara,Rice,1.5,bhuvan_implausible_kept,7640.0,10082.04,17936.55,SKIP_bhuvan_implausible_kept,
+Maharashtra,Bhandara,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Bhandara,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Bid,Cotton(Lint),2.08232,fixed_des_exact,390710.0,,0.0,PASS,True
+Maharashtra,Bid,Sugarcane,0.117451,fixed_des_exact,316490.0,,0.0,PASS,True
+Maharashtra,Bid,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Buldana,Cotton(Lint),2.289854,fixed_des_exact,333850.0,,0.0,PASS,True
+Maharashtra,Buldana,Sugarcane,0.061277,fixed_des_exact,1550.0,,0.0,PASS,True
+Maharashtra,Buldana,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Buldhana,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Buldhana,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Buldhana,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chandrapur,Cotton(Lint),0.788378,fixed_both_midpoint,93520.0,10.87,-11.71,PASS,True
+Maharashtra,Chandrapur,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chandrapur,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chandrapur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chhatrapati Sambhajinagar,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chhatrapati Sambhajinagar,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Chhatrapati Sambhajinagar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dharashiv,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dharashiv,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dharashiv,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dharashiv,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dhule,Cotton(Lint),1.605867,fixed_des_only_bases_diverge,285200.0,-29.78,0.0,PASS,True
+Maharashtra,Dhule,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Dhule,Sugarcane,0.115714,fixed_des_only_bases_diverge,18250.0,-34.2,-0.0,PASS,True
+Maharashtra,Dhule,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gadchiroli,Cotton(Lint),1.370234,fixed_des_only_bases_diverge,6690.0,127.96,0.0,PASS,True
+Maharashtra,Gadchiroli,Rice,1.5,bhuvan_implausible_kept,13290.0,2966.52,6537.37,SKIP_bhuvan_implausible_kept,
+Maharashtra,Gadchiroli,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondia,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondia,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondia,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondia,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondiya,Rice,1.5,bhuvan_noise_kept,250.0,,742143.7,SKIP_bhuvan_noise_kept,
+Maharashtra,Gondiya,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Gondiya,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Hingoli,Cotton(Lint),4.909182,fixed_both_sheet_exact,125660.0,0.0,-12.84,PASS,True
+Maharashtra,Hingoli,Sugarcane,0.069565,fixed_both_sheet_exact,37580.0,-0.0,-10.89,PASS,True
+Maharashtra,Hingoli,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Jalgaon,Cotton(Lint),0.416294,fixed_both_midpoint,138970.0,-10.32,9.29,PASS,True
+Maharashtra,Jalgaon,Sugarcane,0.208281,fixed_des_only_bases_diverge,93310.0,-84.86,-0.0,PASS,True
+Maharashtra,Jalgaon,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Jalna,Cotton(Lint),1.94076,fixed_both_sheet_exact,371890.0,-0.0,8.68,PASS,True
+Maharashtra,Jalna,Sugarcane,0.055308,fixed_both_midpoint,97100.0,13.57,-13.92,PASS,True
+Maharashtra,Jalna,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Kolhapur,Cotton(Lint),1.777309,bhuvan_implausible_kept,1650.0,-99.63,,SKIP_bhuvan_implausible_kept,
+Maharashtra,Kolhapur,Rice,1.5,bhuvan_implausible_kept,26320.0,1432.85,2726.31,SKIP_bhuvan_implausible_kept,
+Maharashtra,Kolhapur,Sugarcane,0.165373,fixed_both_sheet_exact,1209770.0,-0.0,-13.51,PASS,True
+Maharashtra,Kolhapur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Latur,Cotton(Lint),3.529159,fixed_des_only_bases_diverge,17660.0,94.18,0.0,PASS,True
+Maharashtra,Latur,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Latur,Sugarcane,0.131944,fixed_both_sheet_exact,257380.0,0.0,14.54,PASS,True
+Maharashtra,Latur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nagpur,Cotton(Lint),0.31954,fixed_both_sheet_exact,48640.0,-0.0,-3.38,PASS,True
+Maharashtra,Nagpur,Rice,1.5,bhuvan_noise_kept,350.0,70376.9,146018.11,SKIP_bhuvan_noise_kept,
+Maharashtra,Nagpur,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nagpur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nanded,Cotton(Lint),2.561691,fixed_both_sheet_exact,347830.0,0.0,-0.18,PASS,True
+Maharashtra,Nanded,Rice,0.448181,fixed_des_only_bases_diverge,2510.0,-64.44,0.0,PASS,True
+Maharashtra,Nanded,Sugarcane,0.231825,fixed_des_only_bases_diverge,166650.0,60.25,-0.0,PASS,True
+Maharashtra,Nanded,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nandurbar,Cotton(Lint),0.460103,fixed_both_midpoint,37540.0,-9.74,8.67,PASS,True
+Maharashtra,Nandurbar,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nandurbar,Sugarcane,0.077153,fixed_both_sheet_exact,65270.0,0.0,-2.78,PASS,True
+Maharashtra,Nandurbar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nashik,Cotton(Lint),0.72734,fixed_both_midpoint,17590.0,-14.14,13.86,PASS,True
+Maharashtra,Nashik,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Nashik,Sugarcane,0.154897,fixed_des_only_bases_diverge,175720.0,-49.33,0.0,PASS,True
+Maharashtra,Nashik,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Osmanabad,Cotton(Lint),10.869843,fixed_des_exact,15140.0,,0.0,PASS,True
+Maharashtra,Osmanabad,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Osmanabad,Sugarcane,0.157428,fixed_des_exact,254860.0,,-0.0,PASS,True
+Maharashtra,Osmanabad,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Palghar,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Palghar,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Parbhani,Cotton(Lint),2.508631,fixed_both_sheet_exact,335700.0,-0.0,-6.41,PASS,True
+Maharashtra,Parbhani,Sugarcane,0.102592,fixed_both_midpoint,154990.0,-12.77,12.14,PASS,True
+Maharashtra,Parbhani,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Pune,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Pune,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Pune,Sugarcane,0.211829,fixed_both_sheet_exact,1249240.0,0.0,14.36,PASS,True
+Maharashtra,Pune,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Raigad,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ratnagiri,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Ratnagiri,Sugarcane,0.146587,bhuvan_implausible_kept,12310.0,,-99.27,SKIP_bhuvan_implausible_kept,
+Maharashtra,Sangli,Cotton(Lint),1.777309,bhuvan_implausible_kept,4440.0,-98.71,-96.56,SKIP_bhuvan_implausible_kept,
+Maharashtra,Sangli,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Sangli,Sugarcane,0.109471,fixed_both_sheet_exact,678250.0,-0.0,-8.15,PASS,True
+Maharashtra,Sangli,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Satara,Cotton(Lint),1.777309,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Satara,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Satara,Sugarcane,0.126815,fixed_both_sheet_exact,597730.0,-0.0,8.18,PASS,True
+Maharashtra,Satara,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Sindhudurg,Rice,1.5,bhuvan_implausible_kept,12440.0,1276.22,3433.39,SKIP_bhuvan_implausible_kept,
+Maharashtra,Sindhudurg,Sugarcane,0.266577,fixed_des_exact,10570.0,,0.0,PASS,True
+Maharashtra,Solapur,Cotton(Lint),1.777309,bhuvan_noise_kept,390.0,158.92,29.6,SKIP_bhuvan_noise_kept,
+Maharashtra,Solapur,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Solapur,Sugarcane,0.137654,fixed_both_midpoint,1279720.0,13.29,-13.7,PASS,True
+Maharashtra,Solapur,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Thane,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Thane,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Thane,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Wardha,Cotton(Lint),1.555602,fixed_both_midpoint,253210.0,-8.49,7.36,PASS,True
+Maharashtra,Wardha,Rice,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Wardha,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Wardha,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Washim,Cotton(Lint),4.986133,fixed_des_only_bases_diverge,66860.0,64.95,-0.0,PASS,True
+Maharashtra,Washim,Sugarcane,0.146587,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Washim,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Maharashtra,Yavatmal,Cotton(Lint),1.704897,fixed_both_sheet_exact,582020.0,-0.0,-5.9,PASS,True
+Maharashtra,Yavatmal,Sugarcane,0.072882,fixed_des_only_bases_diverge,22260.0,60.85,-0.0,PASS,True
+Maharashtra,Yavatmal,Wheat,1.5,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Agra,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Agra,Rice,1.382606,fixed_des_only_bases_diverge,6840.0,157.93,-0.0,PASS,True
+Uttar Pradesh,Agra,Wheat,0.734975,fixed_both_sheet_exact,53290.0,0.0,5.97,PASS,True
+Uttar Pradesh,Aligarh,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Aligarh,Rice,0.682803,fixed_both_sheet_exact,90200.0,0.0,-9.35,PASS,True
+Uttar Pradesh,Aligarh,Sugarcane,0.281274,fixed_both_midpoint,41380.0,7.84,-8.96,PASS,True
+Uttar Pradesh,Aligarh,Wheat,1.075333,fixed_both_sheet_exact,103750.0,0.0,10.1,PASS,True
+Uttar Pradesh,Allahabad,Rice,1.072076,no_base_kept,161160.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Allahabad,Wheat,1.098466,no_base_kept,64110.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Ambedkar Nagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ambedkar Nagar,Rice,1.60039,fixed_des_only_bases_diverge,136520.0,49.98,-0.0,PASS,True
+Uttar Pradesh,Ambedkar Nagar,Sugarcane,0.178115,bhuvan_implausible_kept,5140.0,1733.8,2269.62,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Ambedkar Nagar,Wheat,0.871316,fixed_both_sheet_exact,51590.0,-0.0,-5.54,PASS,True
+Uttar Pradesh,Amethi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amethi,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amethi,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amroha,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amroha,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amroha,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Amroha,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Auraiya,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Auraiya,Rice,0.617413,fixed_des_only_bases_diverge,71450.0,-39.2,0.0,PASS,True
+Uttar Pradesh,Auraiya,Wheat,0.801923,fixed_des_only_bases_diverge,47880.0,-26.2,-0.0,PASS,True
+Uttar Pradesh,Ayodhya,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ayodhya,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ayodhya,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ayodhya,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Azamgarh,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Azamgarh,Rice,0.666479,fixed_des_only_bases_diverge,186450.0,-61.31,-0.0,PASS,True
+Uttar Pradesh,Azamgarh,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Azamgarh,Wheat,1.636326,fixed_both_sheet_exact,186470.0,0.0,2.55,PASS,True
+Uttar Pradesh,Badaun,Rice,1.072076,no_base_kept,103540.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Badaun,Sugarcane,0.178115,no_base_kept,135360.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Badaun,Wheat,1.098466,no_base_kept,64250.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Baghpat,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Baghpat,Rice,1.88977,fixed_des_only_bases_diverge,6820.0,159.53,-0.0,PASS,True
+Uttar Pradesh,Baghpat,Sugarcane,0.246189,fixed_both_sheet_exact,630500.0,0.0,8.03,PASS,True
+Uttar Pradesh,Baghpat,Wheat,0.934209,fixed_both_midpoint,29900.0,-9.12,8.01,PASS,True
+Uttar Pradesh,Bahraich,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bahraich,Rice,0.976388,fixed_both_midpoint,119460.0,11.8,-12.5,PASS,True
+Uttar Pradesh,Bahraich,Sugarcane,0.077885,fixed_both_sheet_exact,181770.0,-0.0,-9.8,PASS,True
+Uttar Pradesh,Bahraich,Wheat,0.581828,fixed_both_sheet_exact,54080.0,0.0,-9.02,PASS,True
+Uttar Pradesh,Ballia,Rice,1.072076,bhuvan_implausible_kept,36250.0,39.57,352.91,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Ballia,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ballia,Wheat,1.496656,fixed_both_sheet_exact,107070.0,0.0,-0.01,PASS,True
+Uttar Pradesh,Balrampur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Balrampur,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Balrampur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Balrampur,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Banda,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Banda,Rice,1.029714,fixed_des_only_bases_diverge,35400.0,131.36,-0.0,PASS,True
+Uttar Pradesh,Banda,Wheat,1.098466,bhuvan_implausible_kept,31030.0,149.22,212.5,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Bara Banki,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bara Banki,Rice,0.912771,fixed_des_only_bases_diverge,226360.0,-35.29,0.0,PASS,True
+Uttar Pradesh,Bara Banki,Sugarcane,0.179851,fixed_both_sheet_exact,53660.0,-0.0,-5.0,PASS,True
+Uttar Pradesh,Bara Banki,Wheat,0.825737,fixed_both_sheet_exact,72470.0,-0.0,-0.27,PASS,True
+Uttar Pradesh,Bareilly,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bareilly,Rice,0.615849,fixed_des_only_bases_diverge,162300.0,-54.51,0.0,PASS,True
+Uttar Pradesh,Bareilly,Sugarcane,0.184019,fixed_des_only_bases_diverge,634840.0,-26.11,-0.0,PASS,True
+Uttar Pradesh,Bareilly,Wheat,2.144616,fixed_both_midpoint,227260.0,-11.63,10.78,PASS,True
+Uttar Pradesh,Basti,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Basti,Rice,0.452706,fixed_des_only_bases_diverge,87090.0,-48.18,-0.0,PASS,True
+Uttar Pradesh,Basti,Sugarcane,0.150366,fixed_both_sheet_exact,231760.0,0.0,-11.01,PASS,True
+Uttar Pradesh,Basti,Wheat,0.563382,fixed_both_sheet_exact,34930.0,0.0,8.18,PASS,True
+Uttar Pradesh,Bhadohi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bhadohi,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bhadohi,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bijnor,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bijnor,Rice,1.629367,fixed_des_only_bases_diverge,62850.0,-47.14,-0.0,PASS,True
+Uttar Pradesh,Bijnor,Sugarcane,0.200617,fixed_both_sheet_exact,1494480.0,0.0,11.87,PASS,True
+Uttar Pradesh,Bijnor,Wheat,0.679367,fixed_both_midpoint,49270.0,-11.62,10.76,PASS,True
+Uttar Pradesh,Budaun,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Budaun,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Budaun,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Budaun,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bulandshahr,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Bulandshahr,Rice,0.930665,fixed_both_midpoint,108730.0,-11.06,10.12,PASS,True
+Uttar Pradesh,Bulandshahr,Sugarcane,0.164694,fixed_both_sheet_exact,379050.0,0.0,6.44,PASS,True
+Uttar Pradesh,Bulandshahr,Wheat,0.945413,fixed_both_midpoint,101850.0,-9.19,8.09,PASS,True
+Uttar Pradesh,Chandauli,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Chandauli,Rice,2.512773,fixed_both_sheet_exact,281580.0,0.0,-8.58,PASS,True
+Uttar Pradesh,Chandauli,Wheat,2.830977,fixed_both_sheet_exact,150940.0,-0.0,-4.75,PASS,True
+Uttar Pradesh,Chitrakoot,Rice,0.909122,fixed_des_only_bases_diverge,5770.0,250.77,0.0,PASS,True
+Uttar Pradesh,Chitrakoot,Wheat,1.098466,bhuvan_implausible_kept,12730.0,109.33,201.27,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Deoria,Rice,0.617011,fixed_des_only_bases_diverge,119200.0,-48.86,-0.0,PASS,True
+Uttar Pradesh,Deoria,Sugarcane,0.143277,fixed_both_midpoint,40200.0,14.11,-14.33,PASS,True
+Uttar Pradesh,Deoria,Wheat,0.70502,fixed_both_midpoint,56700.0,-10.89,9.93,PASS,True
+Uttar Pradesh,Etah,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Etah,Rice,1.603664,fixed_des_only_bases_diverge,42570.0,131.58,-0.0,PASS,True
+Uttar Pradesh,Etah,Sugarcane,0.178115,no_base_kept,5900.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Etah,Wheat,1.259648,fixed_des_only_bases_diverge,98450.0,-26.11,0.0,PASS,True
+Uttar Pradesh,Etawah,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Etawah,Rice,1.557392,fixed_des_only_bases_diverge,64160.0,51.78,0.0,PASS,True
+Uttar Pradesh,Etawah,Wheat,0.82917,fixed_both_sheet_exact,42990.0,0.0,8.75,PASS,True
+Uttar Pradesh,Faizabad,Rice,1.072076,no_base_kept,105510.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Faizabad,Sugarcane,0.178115,no_base_kept,7820.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Faizabad,Wheat,1.098466,no_base_kept,38060.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Farrukhabad,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Farrukhabad,Rice,0.676288,fixed_des_only_bases_diverge,15690.0,279.49,-0.0,PASS,True
+Uttar Pradesh,Farrukhabad,Sugarcane,0.131068,fixed_both_midpoint,29450.0,-9.36,8.27,PASS,True
+Uttar Pradesh,Farrukhabad,Wheat,0.753562,fixed_both_sheet_exact,33020.0,0.0,-1.33,PASS,True
+Uttar Pradesh,Fatehpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Fatehpur,Rice,1.136756,fixed_des_only_bases_diverge,80090.0,83.01,-0.0,PASS,True
+Uttar Pradesh,Fatehpur,Wheat,0.855703,fixed_both_sheet_exact,68380.0,-0.0,12.36,PASS,True
+Uttar Pradesh,Firozabad,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Firozabad,Rice,0.696863,fixed_both_midpoint,28320.0,9.05,-10.1,PASS,True
+Uttar Pradesh,Firozabad,Wheat,0.954377,fixed_both_midpoint,51870.0,-10.36,9.34,PASS,True
+Uttar Pradesh,Gautam Buddha Nagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Gautam Buddha Nagar,Rice,1.877369,fixed_des_only_bases_diverge,22620.0,73.41,0.0,PASS,True
+Uttar Pradesh,Gautam Buddha Nagar,Sugarcane,0.178115,no_base_kept,2280.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Gautam Buddha Nagar,Wheat,0.741509,fixed_both_sheet_exact,20750.0,-0.0,-10.2,PASS,True
+Uttar Pradesh,Ghaziabad,Rice,1.072076,bhuvan_implausible_kept,46280.0,-91.28,-84.88,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Ghaziabad,Sugarcane,0.178115,bhuvan_implausible_kept,482720.0,-74.06,-71.32,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Ghaziabad,Wheat,1.098466,bhuvan_implausible_kept,46780.0,-66.57,-63.19,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Ghazipur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ghazipur,Rice,0.550704,fixed_des_only_bases_diverge,149220.0,-46.85,-0.0,PASS,True
+Uttar Pradesh,Ghazipur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Ghazipur,Wheat,0.696681,fixed_both_sheet_exact,62910.0,-0.0,4.0,PASS,True
+Uttar Pradesh,Gonda,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Gonda,Rice,1.434049,fixed_both_sheet_exact,136470.0,0.0,-11.99,PASS,True
+Uttar Pradesh,Gonda,Sugarcane,0.176728,fixed_both_sheet_exact,491090.0,-0.0,-2.06,PASS,True
+Uttar Pradesh,Gonda,Wheat,0.874831,fixed_both_sheet_exact,63880.0,0.0,-6.89,PASS,True
+Uttar Pradesh,Gorakhpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Gorakhpur,Rice,0.676164,fixed_des_only_bases_diverge,132830.0,-39.44,-0.0,PASS,True
+Uttar Pradesh,Gorakhpur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Gorakhpur,Wheat,0.664097,fixed_both_sheet_exact,64010.0,-0.0,6.99,PASS,True
+Uttar Pradesh,Hamirpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hamirpur,Rice,1.072076,bhuvan_noise_kept,360.0,3207.34,0.05,SKIP_bhuvan_noise_kept,
+Uttar Pradesh,Hamirpur,Wheat,0.524377,fixed_both_sheet_exact,32860.0,-0.0,2.44,PASS,True
+Uttar Pradesh,Hapur,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hapur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hapur,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hardoi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hardoi,Rice,0.711025,fixed_des_only_bases_diverge,151280.0,-36.71,0.0,PASS,True
+Uttar Pradesh,Hardoi,Sugarcane,0.110521,fixed_both_midpoint,248470.0,-10.34,9.32,PASS,True
+Uttar Pradesh,Hardoi,Wheat,0.918182,fixed_both_sheet_exact,145110.0,0.0,5.28,PASS,True
+Uttar Pradesh,Hathras,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Hathras,Rice,0.701879,fixed_des_only_bases_diverge,20590.0,47.49,-0.0,PASS,True
+Uttar Pradesh,Hathras,Wheat,0.805617,fixed_both_midpoint,32950.0,-8.71,7.59,PASS,True
+Uttar Pradesh,Jalaun,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Jalaun,Rice,1.072076,bhuvan_implausible_kept,1610.0,1987.21,-92.39,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Jalaun,Wheat,0.618849,fixed_both_sheet_exact,51920.0,0.0,-3.26,PASS,True
+Uttar Pradesh,Jaunpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Jaunpur,Rice,1.693014,fixed_des_only_bases_diverge,375040.0,-43.05,-0.0,PASS,True
+Uttar Pradesh,Jaunpur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Jaunpur,Wheat,1.098466,bhuvan_implausible_kept,486700.0,-75.14,-73.11,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Jhansi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Jhansi,Rice,0.796318,fixed_des_only_bases_diverge,3820.0,673.5,-0.0,PASS,True
+Uttar Pradesh,Jhansi,Wheat,0.782349,fixed_both_midpoint,57560.0,8.49,-9.57,PASS,True
+Uttar Pradesh,Jyotiba Phule Nagar,Rice,1.072076,no_base_kept,34960.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Jyotiba Phule Nagar,Sugarcane,0.178115,no_base_kept,679190.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Jyotiba Phule Nagar,Wheat,1.098466,no_base_kept,39690.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Kannauj,Rice,1.56236,fixed_des_only_bases_diverge,25770.0,133.86,-0.0,PASS,True
+Uttar Pradesh,Kannauj,Sugarcane,0.178115,bhuvan_noise_kept,370.0,,,SKIP_bhuvan_noise_kept,
+Uttar Pradesh,Kannauj,Wheat,0.847614,fixed_both_sheet_exact,32390.0,-0.0,-5.21,PASS,True
+Uttar Pradesh,Kanpur,Rice,1.072076,no_base_kept,34300.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Kanpur,Wheat,1.098466,no_base_kept,40230.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Kanpur Dehat,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kanpur Dehat,Rice,0.951098,fixed_both_midpoint,52770.0,7.78,-8.89,PASS,True
+Uttar Pradesh,Kanpur Dehat,Wheat,0.713723,fixed_both_midpoint,55590.0,9.04,-10.08,PASS,True
+Uttar Pradesh,Kanpur Nagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kanpur Nagar,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kanpur Nagar,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kanpur Nagar,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kasganj,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kasganj,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kasganj,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kasganj,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kaushambi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kaushambi,Rice,0.75004,fixed_both_midpoint,46800.0,14.7,-14.78,PASS,True
+Uttar Pradesh,Kaushambi,Wheat,0.54041,fixed_both_midpoint,24220.0,8.78,-9.85,PASS,True
+Uttar Pradesh,Kheri,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kheri,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kheri,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kushinagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Kushinagar,Rice,1.742617,fixed_both_midpoint,130160.0,-13.54,13.09,PASS,True
+Uttar Pradesh,Kushinagar,Sugarcane,0.197619,fixed_both_sheet_exact,540810.0,-0.0,-12.05,PASS,True
+Uttar Pradesh,Kushinagar,Wheat,0.689408,fixed_both_sheet_exact,41210.0,-0.0,4.71,PASS,True
+Uttar Pradesh,Lakhimpur Kheri,Rice,1.072076,no_base_kept,167730.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Lakhimpur Kheri,Sugarcane,0.178115,no_base_kept,973720.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Lakhimpur Kheri,Wheat,1.098466,no_base_kept,642040.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Lalitpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Lalitpur,Rice,1.072076,bhuvan_noise_kept,340.0,8.59,349.8,SKIP_bhuvan_noise_kept,
+Uttar Pradesh,Lalitpur,Wheat,0.591201,fixed_both_sheet_exact,47950.0,0.0,6.88,PASS,True
+Uttar Pradesh,Lucknow,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Lucknow,Rice,1.326307,fixed_des_only_bases_diverge,48700.0,-26.5,0.0,PASS,True
+Uttar Pradesh,Lucknow,Sugarcane,0.178115,no_base_kept,6940.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Lucknow,Wheat,0.762293,fixed_both_midpoint,27860.0,-8.83,7.71,PASS,True
+Uttar Pradesh,Maharajganj,Rice,1.072076,no_base_kept,190830.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Maharajganj,Sugarcane,0.178115,no_base_kept,24770.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Maharajganj,Wheat,1.098466,no_base_kept,66580.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Mahoba,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mahoba,Rice,1.072076,bhuvan_noise_kept,100.0,1248.71,-27.61,SKIP_bhuvan_noise_kept,
+Uttar Pradesh,Mahoba,Wheat,1.098466,bhuvan_implausible_kept,11250.0,230.05,319.2,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Mahrajganj,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mahrajganj,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mahrajganj,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mahrajganj,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mainpuri,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mainpuri,Rice,0.75562,fixed_des_only_bases_diverge,75480.0,-46.21,0.0,PASS,True
+Uttar Pradesh,Mainpuri,Wheat,0.926642,fixed_both_midpoint,71010.0,-10.08,9.03,PASS,True
+Uttar Pradesh,Mathura,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mathura,Rice,1.579335,fixed_des_only_bases_diverge,53770.0,98.52,0.0,PASS,True
+Uttar Pradesh,Mathura,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mathura,Wheat,0.991077,fixed_both_sheet_exact,86440.0,-0.0,10.92,PASS,True
+Uttar Pradesh,Mau,Rice,1.228123,fixed_both_sheet_exact,79780.0,-0.0,-3.39,PASS,True
+Uttar Pradesh,Mau,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mau,Wheat,0.84072,fixed_both_sheet_exact,37830.0,-0.0,-0.09,PASS,True
+Uttar Pradesh,Meerut,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Meerut,Rice,0.981263,fixed_des_only_bases_diverge,20100.0,-56.27,0.0,PASS,True
+Uttar Pradesh,Meerut,Sugarcane,0.219424,fixed_both_sheet_exact,1061830.0,-0.0,6.46,PASS,True
+Uttar Pradesh,Meerut,Wheat,1.036011,fixed_both_sheet_exact,42250.0,-0.0,13.62,PASS,True
+Uttar Pradesh,Mirzapur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Mirzapur,Rice,1.017001,fixed_both_midpoint,86480.0,11.24,-12.02,PASS,True
+Uttar Pradesh,Mirzapur,Wheat,1.098466,fixed_both_kept,68830.0,-7.77,6.17,PASS,True
+Uttar Pradesh,Moradabad,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Moradabad,Rice,0.755185,fixed_des_only_bases_diverge,110180.0,-52.0,0.0,PASS,True
+Uttar Pradesh,Moradabad,Sugarcane,0.178115,fixed_both_kept,381420.0,-9.69,10.07,PASS,True
+Uttar Pradesh,Moradabad,Wheat,1.352154,fixed_both_sheet_exact,85280.0,0.0,11.8,PASS,True
+Uttar Pradesh,Muzaffarnagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Muzaffarnagar,Rice,1.072076,bhuvan_implausible_kept,49280.0,-91.31,-79.67,SKIP_bhuvan_implausible_kept,
+Uttar Pradesh,Muzaffarnagar,Sugarcane,0.36976,fixed_both_sheet_exact,2023000.0,0.0,7.51,PASS,True
+Uttar Pradesh,Muzaffarnagar,Wheat,1.634353,fixed_both_midpoint,71280.0,-10.4,9.38,PASS,True
+Uttar Pradesh,Pilibhit,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Pilibhit,Rice,1.583228,fixed_des_only_bases_diverge,412920.0,-64.06,0.0,PASS,True
+Uttar Pradesh,Pilibhit,Sugarcane,0.339825,fixed_both_midpoint,999870.0,-12.1,11.33,PASS,True
+Uttar Pradesh,Pilibhit,Wheat,2.413297,fixed_both_sheet_exact,212450.0,0.0,-5.39,PASS,True
+Uttar Pradesh,Pratapgarh,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Pratapgarh,Rice,0.758759,fixed_des_only_bases_diverge,105360.0,-30.79,0.0,PASS,True
+Uttar Pradesh,Pratapgarh,Wheat,0.729695,fixed_both_sheet_exact,49380.0,0.0,10.98,PASS,True
+Uttar Pradesh,Prayagraj,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Prayagraj,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Prayagraj,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Rae Bareli,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Rae Bareli,Rice,2.292803,fixed_des_only_bases_diverge,152580.0,110.93,0.0,PASS,True
+Uttar Pradesh,Rae Bareli,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Rae Bareli,Wheat,0.887023,fixed_both_sheet_exact,68030.0,0.0,6.22,PASS,True
+Uttar Pradesh,Rampur,Rice,0.624826,fixed_des_only_bases_diverge,138520.0,-57.3,-0.0,PASS,True
+Uttar Pradesh,Rampur,Sugarcane,0.184506,fixed_both_sheet_exact,173930.0,0.0,6.56,PASS,True
+Uttar Pradesh,Rampur,Wheat,0.798135,fixed_both_sheet_exact,65670.0,-0.0,4.74,PASS,True
+Uttar Pradesh,Saharanpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Saharanpur,Rice,0.8586,fixed_des_only_bases_diverge,65880.0,-53.16,0.0,PASS,True
+Uttar Pradesh,Saharanpur,Sugarcane,0.27779,fixed_both_sheet_exact,920510.0,-0.0,12.15,PASS,True
+Uttar Pradesh,Saharanpur,Wheat,0.713381,fixed_both_sheet_exact,48870.0,0.0,-5.46,PASS,True
+Uttar Pradesh,Sambhal,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sambhal,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sambhal,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sant Kabir Nagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sant Kabir Nagar,Rice,0.45972,fixed_des_only_bases_diverge,65080.0,-55.0,0.0,PASS,True
+Uttar Pradesh,Sant Kabir Nagar,Sugarcane,0.178115,no_base_kept,15010.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Sant Kabir Nagar,Wheat,0.545538,fixed_both_sheet_exact,28720.0,0.0,11.68,PASS,True
+Uttar Pradesh,Sant Ravi Das Nagar,Rice,1.072076,no_base_kept,1810.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Sant Ravi Das Nagar,Wheat,1.098466,no_base_kept,17750.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Shahjahanpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Shahjahanpur,Rice,0.663471,fixed_des_only_bases_diverge,251690.0,-63.28,0.0,PASS,True
+Uttar Pradesh,Shahjahanpur,Sugarcane,0.10842,fixed_both_sheet_exact,304730.0,-0.0,3.6,PASS,True
+Uttar Pradesh,Shahjahanpur,Wheat,0.977006,fixed_both_sheet_exact,136670.0,-0.0,0.05,PASS,True
+Uttar Pradesh,Shamli,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Shamli,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Shamli,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Shravasti,Rice,1.072076,no_base_kept,118100.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Shravasti,Sugarcane,0.178115,no_base_kept,48900.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Shravasti,Wheat,1.098466,no_base_kept,37280.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Shrawasti,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Shrawasti,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Siddharth Nagar,Rice,1.072076,no_base_kept,236990.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Siddharth Nagar,Sugarcane,0.178115,no_base_kept,47360.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Siddharth Nagar,Wheat,1.098466,no_base_kept,84150.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Siddharthnagar,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Siddharthnagar,Rice,1.072076,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Siddharthnagar,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Siddharthnagar,Wheat,1.098466,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sitapur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sitapur,Rice,1.025909,fixed_both_sheet_exact,167730.0,0.0,14.78,PASS,True
+Uttar Pradesh,Sitapur,Sugarcane,0.152872,fixed_both_sheet_exact,930620.0,-0.0,3.8,PASS,True
+Uttar Pradesh,Sitapur,Wheat,0.85494,fixed_both_sheet_exact,88180.0,0.0,6.91,PASS,True
+Uttar Pradesh,Sonbhadra,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sonbhadra,Rice,2.258087,fixed_des_only_bases_diverge,52600.0,238.05,0.0,PASS,True
+Uttar Pradesh,Sonbhadra,Wheat,1.277484,fixed_both_midpoint,38560.0,-7.53,6.4,PASS,True
+Uttar Pradesh,Sultanpur,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sultanpur,Rice,2.178945,fixed_des_only_bases_diverge,154080.0,74.81,-0.0,PASS,True
+Uttar Pradesh,Sultanpur,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Sultanpur,Wheat,0.934341,fixed_both_sheet_exact,61290.0,-0.0,-4.74,PASS,True
+Uttar Pradesh,Unnao,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Unnao,Rice,1.11781,fixed_both_midpoint,79070.0,12.95,-13.43,PASS,True
+Uttar Pradesh,Unnao,Sugarcane,0.178115,no_base_kept,7900.0,,,SKIP_no_base_kept,
+Uttar Pradesh,Unnao,Wheat,0.809616,fixed_both_midpoint,86860.0,-10.7,9.71,PASS,True
+Uttar Pradesh,Varanasi,Cotton(Lint),0.8,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Varanasi,Rice,0.790893,fixed_des_only_bases_diverge,28840.0,73.51,-0.0,PASS,True
+Uttar Pradesh,Varanasi,Sugarcane,0.178115,no_bhuvan_kept,0.0,,,SKIP_no_bhuvan_kept,
+Uttar Pradesh,Varanasi,Wheat,1.098466,fixed_both_kept,30160.0,12.9,-12.05,PASS,True

@@ -1,0 +1,18 @@
+severity,kind,detail
+ERROR,state_triangulation_fail,Maharashtra Rice: s-b=6897.01 d-b=15224.15 RCR=1.5
+ERROR,state_triangulation_fail,Assam Rice: s-b=None d-b=278.8 RCR=1.5
+ERROR,state_triangulation_fail,Bihar Rice: s-b=None d-b=697.22 RCR=1.5
+ERROR,state_triangulation_fail,Kerala Rice: s-b=None d-b=3431.18 RCR=1.5
+ERROR,state_triangulation_fail,Meghalaya Rice: s-b=None d-b=1612.08 RCR=1.5
+ERROR,state_triangulation_fail,Nagaland Rice: s-b=None d-b=913.14 RCR=1.5
+ERROR,state_triangulation_fail,Odisha Rice: s-b=None d-b=570.54 RCR=1.5
+ERROR,state_triangulation_fail,Rajasthan Rice: s-b=None d-b=1639.4 RCR=1.5
+ERROR,state_triangulation_fail,Tripura Rice: s-b=None d-b=9739.52 RCR=1.5
+ERROR,state_triangulation_fail,Uttarakhand Rice: s-b=None d-b=619.36 RCR=1.5
+ERROR,state_triangulation_fail,Andhra Pradesh Sugarcane: s-b=None d-b=1126.18 RCR=0.3
+ERROR,state_triangulation_fail,Bihar Sugarcane: s-b=None d-b=8319.98 RCR=0.3
+ERROR,state_triangulation_fail,Punjab Sugarcane: s-b=None d-b=8396.12 RCR=0.3
+ERROR,state_triangulation_fail,Gujarat Wheat: s-b=None d-b=788.39 RCR=1.5
+ERROR,state_triangulation_fail,Chhattisgarh Wheat: s-b=None d-b=2840.14 RCR=1.5
+ERROR,state_triangulation_fail,Himachal Pradesh Wheat: s-b=None d-b=515.74 RCR=1.5
+ERROR,state_triangulation_fail,Rajasthan Wheat: s-b=None d-b=4817.14 RCR=1.5
