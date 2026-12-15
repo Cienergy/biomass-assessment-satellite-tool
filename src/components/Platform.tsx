@@ -107,11 +107,11 @@ export function Platform() {
               ))}
             </div>
 
-            <div className="form-grid">
+            <div className={`form-grid form-grid--${mode}`}>
               {mode === "coords" && (
                 <>
                   <div className="field">
-                    <label htmlFor="lat">North–south (°)</label>
+                    <label htmlFor="lat">Latitude (°)</label>
                     <input
                       id="lat"
                       inputMode="decimal"
@@ -121,7 +121,7 @@ export function Platform() {
                     />
                   </div>
                   <div className="field">
-                    <label htmlFor="lon">East–west (°)</label>
+                    <label htmlFor="lon">Longitude (°)</label>
                     <input
                       id="lon"
                       inputMode="decimal"
@@ -133,8 +133,8 @@ export function Platform() {
                 </>
               )}
               {mode === "pin" && (
-                <div className="field span-2">
-                  <label htmlFor="pin">6-digit postal code (PIN)</label>
+                <div className="field field-grow">
+                  <label htmlFor="pin">Postal code (PIN)</label>
                   <input
                     id="pin"
                     inputMode="numeric"
@@ -148,8 +148,8 @@ export function Platform() {
                 </div>
               )}
               {mode === "place" && (
-                <div className="field span-2">
-                  <label htmlFor="place">Town, village, or area name</label>
+                <div className="field field-grow">
+                  <label htmlFor="place">Town or village</label>
                   <input
                     id="place"
                     value={place}
@@ -159,8 +159,8 @@ export function Platform() {
                   />
                 </div>
               )}
-              <div className="field">
-                <label htmlFor="radius">How far around? (km, 0–300)</label>
+              <div className="field field-radius">
+                <label htmlFor="radius">Radius (km)</label>
                 <input
                   id="radius"
                   inputMode="decimal"
@@ -173,8 +173,11 @@ export function Platform() {
                 />
               </div>
               <div className="actions">
+                <span className="field-label-slot" aria-hidden="true">
+                  Go
+                </span>
                 <button type="submit" disabled={pending}>
-                  {pending ? "Checking the field…" : "Get field data"}
+                  {pending ? "Checking…" : "Get field data"}
                 </button>
               </div>
             </div>
