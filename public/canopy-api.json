@@ -1,4 +1,3 @@
 {
-  "apiBase": "",
-  "comment": "Set apiBase to the public hosted Canopy origin (with /api/assess). Required for Bhuvan on GitHub Pages."
+  "apiBase": "https://canopy-biomass.apps.grok.bot"
 }
