@@ -116,69 +116,27 @@ button {
 .hero {
   position: relative;
   min-height: 100vh;
+  min-height: 100dvh;
   display: grid;
   align-items: flex-end;
   overflow: hidden;
   color: var(--mist);
 }
 
-.hero-map {
-  margin-top: 1.1rem;
-  color: var(--ink);
-}
-
-.hero-map .map-shell {
-  margin: 0;
-  background: rgba(244, 250, 245, 0.96);
-}
-
-.hero-map .map-toolbar h3,
-.hero-map .map-toolbar p {
-  color: var(--ink);
-}
-
-.hero-map .map-toolbar p {
-  color: #51685c;
-}
-
-.hero-sky {
+.hero-map-bleed {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(6, 38, 28, 0.25) 0%, rgba(6, 38, 28, 0.72) 48%, rgba(6, 38, 28, 0.92) 100%),
-    radial-gradient(circle at 70% 30%, rgba(198, 245, 76, 0.22), transparent 35%),
-    linear-gradient(120deg, #0b3d2e 0%, #134a38 40%, #1a2f28 100%);
   z-index: 0;
 }
 
-.field-mosaic {
+.hero-scrim {
   position: absolute;
-  inset: -8% -6% 18% -6%;
+  inset: 0;
   z-index: 1;
-  opacity: 0.9;
-  animation: drift 18s ease-in-out infinite alternate;
-  background-image:
-    linear-gradient(90deg, rgba(198, 245, 76, 0.08) 1px, transparent 1px),
-    linear-gradient(0deg, rgba(232, 247, 176, 0.06) 1px, transparent 1px),
-    repeating-linear-gradient(
-      18deg,
-      rgba(31, 106, 79, 0.55) 0 42px,
-      rgba(11, 61, 46, 0.7) 42px 86px,
-      rgba(165, 107, 58, 0.35) 86px 118px,
-      rgba(19, 74, 56, 0.75) 118px 160px
-    );
-  background-size: 56px 56px, 56px 56px, 100% 100%;
-  mask-image: radial-gradient(ellipse at 50% 40%, black 35%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 35%, transparent 78%);
-}
-
-.field-mosaic::after {
-  content: "";
-  position: absolute;
-  inset: 18% 22% 28% 28%;
-  border: 1.5px solid rgba(198, 245, 76, 0.55);
-  border-radius: 999px;
-  box-shadow: 0 0 0 12px rgba(198, 245, 76, 0.08);
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(6, 38, 28, 0.35) 0%, rgba(6, 38, 28, 0.2) 40%, rgba(6, 38, 28, 0.78) 100%),
+    radial-gradient(ellipse at 50% 70%, transparent 20%, rgba(6, 38, 28, 0.45) 75%);
 }
 
 .hero-content {
@@ -186,8 +144,15 @@ button {
   z-index: 2;
   width: min(1120px, calc(100% - 2.5rem));
   margin: 0 auto;
-  padding: 4.5rem 0 3.5rem;
+  padding: 4.5rem 0 2.5rem;
   animation: rise 0.8s ease both;
+  pointer-events: none;
+}
+
+.hero-content .brand,
+.hero-content .lede,
+.hero-content .panel {
+  pointer-events: auto;
 }
 
 .brand {
@@ -379,6 +344,16 @@ button {
   animation: rise 0.55s ease both;
 }
 
+.map-shell-full {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #0b2a21;
+  height: 100%;
+  animation: none;
+}
+
 .map-loading {
   min-height: 360px;
   display: grid;
@@ -435,6 +410,26 @@ button {
   min-height: 420px;
   background: #0b2a21;
   overflow: hidden;
+}
+
+.map-frame-full {
+  height: 100%;
+  min-height: 100%;
+}
+
+.map-fallback-msg {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  color: #eef5ef;
+  font-weight: 600;
+  background: #0b2a21;
+}
+
+.map-snapshot-ready {
+  opacity: 1;
 }
 
 .map-snapshot {
@@ -504,6 +499,7 @@ button {
   z-index: 500;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 0.75rem;
   pointer-events: none;
   color: #f4faf5;
@@ -516,8 +512,36 @@ button {
   text-shadow: none;
 }
 
+.map-shell-full .map-caption {
+  left: 0.75rem;
+  top: 0.75rem;
+  bottom: auto;
+  right: 0.75rem;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  pointer-events: auto;
+  background: rgba(6, 38, 28, 0.72);
+}
+
+.map-shell-full .map-caption .map-toggle {
+  pointer-events: auto;
+}
+
+.map-shell-full .leaflet-top.leaflet-left {
+  top: 3.6rem;
+  bottom: auto;
+  left: 0.75rem;
+}
+
 .leaflet-top.leaflet-left {
   z-index: 600;
+}
+
+.map-frame-full .map-canvas,
+.map-frame-full .leaflet-container {
+  min-height: 100% !important;
+  height: 100% !important;
 }
 
 .metrics {

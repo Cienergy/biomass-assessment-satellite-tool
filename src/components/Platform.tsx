@@ -92,8 +92,18 @@ export function Platform() {
   return (
     <>
       <header className="hero">
-        <div className="hero-sky" aria-hidden />
-        <div className="field-mosaic" aria-hidden />
+        <div className="hero-map-bleed" aria-label="Satellite map">
+          <AoiMap
+            variant="full"
+            lat={mapView.lat}
+            lon={mapView.lon}
+            radiusKm={mapView.radiusKm}
+            label={mapView.label}
+            vigor={mapView.vigor}
+            moistureStress={mapView.moistureStress}
+          />
+        </div>
+        <div className="hero-scrim" aria-hidden />
         <div className="hero-content">
           <h1 className="brand">
             <span>Cienergy · satellite cultivation</span>
@@ -198,20 +208,9 @@ export function Platform() {
             </div>
             <p className="hint">
               Live Sentinel-2 vegetation via Microsoft Planetary Computer (no key). Weather / soil moisture via
-              Open-Meteo. Agromonitoring is optional if you already have a key.
+              Open-Meteo. Map imagery is proxied Esri World Imagery.
             </p>
           </form>
-
-          <div className="hero-map">
-            <AoiMap
-              lat={mapView.lat}
-              lon={mapView.lon}
-              radiusKm={mapView.radiusKm}
-              label={mapView.label}
-              vigor={mapView.vigor}
-              moistureStress={mapView.moistureStress}
-            />
-          </div>
         </div>
       </header>
 

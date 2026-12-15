@@ -10,6 +10,8 @@ type Props = {
   label?: string;
   vigor?: string;
   moistureStress?: string;
+  /** full = edge-to-edge hero backdrop; card = bordered panel */
+  variant?: "full" | "card";
 };
 
 type Basemap = "satellite" | "streets";
@@ -18,34 +20,18 @@ type MapBundle = {
   map: LeafletMap;
   overlays: LayerGroup;
   satellite: TileLayer;
-  labels: TileLayer;
   streets: TileLayer;
 };
 
-/** Approx degrees for a radius at this latitude (good enough for static snapshot framing). */
-function bboxForRadius(lat: number, lon: number, radiusKm: number) {
-  const pad = 1.6;
-  const dLat = (radiusKm * pad) / 111.32;
-  const dLon = (radiusKm * pad) / (111.32 * Math.cos((lat * Math.PI) / 180) || 0.01);
-  return {
-    minLon: lon - dLon,
-    minLat: lat - dLat,
-    maxLon: lon + dLon,
-    maxLat: lat + dLat,
-  };
-}
-
-function staticSatelliteUrl(lat: number, lon: number, radiusKm: number): string {
-  const b = bboxForRadius(lat, lon, radiusKm);
-  const params = new URLSearchParams({
-    bbox: `${b.minLon},${b.minLat},${b.maxLon},${b.maxLat}`,
-    bboxSR: "4326",
-    imageSR: "3857",
-    size: "1280,720",
-    format: "jpg",
-    f: "image",
+function snapshotUrl(lat: number, lon: number, radiusKm: number): string {
+  const q = new URLSearchParams({
+    lat: String(lat),
+    lon: String(lon),
+    radiusKm: String(radiusKm),
+    w: "1600",
+    h: "900",
   });
-  return `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?${params}`;
+  return `/api/map/snapshot?${q}`;
 }
 
 export function AoiMap({
@@ -53,19 +39,25 @@ export function AoiMap({
   lon,
   radiusKm,
   label = "Area of interest",
-          vigor,
+  vigor,
   moistureStress,
+  variant = "card",
 }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const bundleRef = useRef<MapBundle | null>(null);
   const [basemap, setBasemap] = useState<Basemap>("satellite");
   const [interactive, setInteractive] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
+  const [imgLoaded, setImgLoaded] = useState(false);
 
-  const snapshot = useMemo(() => staticSatelliteUrl(lat, lon, radiusKm), [lat, lon, radiusKm]);
-  const mapKey = `${lat.toFixed(5)}:${lon.toFixed(5)}:${radiusKm}`;
+  const snapshot = useMemo(() => snapshotUrl(lat, lon, radiusKm), [lat, lon, radiusKm]);
+  const mapKey = `${lat.toFixed(5)}:${lon.toFixed(5)}:${radiusKm}:${variant}`;
 
-  // Interactive Leaflet layer (progressive enhancement over the static snapshot).
+  useEffect(() => {
+    setImgFailed(false);
+    setImgLoaded(false);
+  }, [snapshot]);
+
   useEffect(() => {
     let cancelled = false;
     let resizeObserver: ResizeObserver | null = null;
@@ -80,7 +72,6 @@ export function AoiMap({
       const L = ((leafletMod as any).default ?? leafletMod) as typeof import("leaflet");
       if (cancelled || !containerRef.current) return;
 
-      // Ensure CSS is present even if the CSS module import was tree-shaken.
       if (!document.getElementById("leaflet-css")) {
         const link = document.createElement("link");
         link.id = "leaflet-css";
@@ -93,8 +84,6 @@ export function AoiMap({
         bundleRef.current.map.remove();
         bundleRef.current = null;
       }
-
-      // Clear any leftover Leaflet id on the node after remounts.
       el.innerHTML = "";
 
       map = L.map(el, {
@@ -105,37 +94,29 @@ export function AoiMap({
         scrollWheelZoom: true,
       });
 
-      const satellite = L.tileLayer(
-        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-        {
-          maxZoom: 19,
-          attribution:
-            "Tiles © Esri — Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community",
-        },
-      );
-      const labels = L.tileLayer(
-        "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
-        { maxZoom: 19, opacity: 0.9 },
-      );
-      const streets = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      // Same-origin tile proxy — works behind Cursor CSP / restricted client networks.
+      const satellite = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=satellite", {
+        maxZoom: 18,
+        attribution: "Imagery © Esri / Maxar (proxied)",
+      });
+      const streets = L.tileLayer("/api/map/tile/{z}/{x}/{y}.png?layer=streets", {
         maxZoom: 19,
-        attribution: "&copy; OpenStreetMap contributors",
+        attribution: "&copy; OpenStreetMap (proxied)",
       });
 
       satellite.addTo(map);
-      labels.addTo(map);
       const overlays = L.layerGroup().addTo(map);
 
       const circle = L.circle([lat, lon], {
         radius: Math.max(radiusKm, 0.05) * 1000,
         color: "#c6f54c",
-        weight: 2.5,
+        weight: 3,
         fillColor: "#c6f54c",
-        fillOpacity: 0.18,
+        fillOpacity: 0.2,
       }).addTo(overlays);
 
       L.circleMarker([lat, lon], {
-        radius: 6,
+        radius: 7,
         color: "#0b3d2e",
         weight: 2,
         fillColor: "#c6f54c",
@@ -151,7 +132,7 @@ export function AoiMap({
         .addTo(overlays);
 
       try {
-        map.fitBounds(circle.getBounds().pad(0.35), { animate: false, maxZoom: 16 });
+        map.fitBounds(circle.getBounds().pad(0.4), { animate: false, maxZoom: 16 });
       } catch {
         map.setView([lat, lon], zoomForRadius(radiusKm));
       }
@@ -161,13 +142,11 @@ export function AoiMap({
         return;
       }
 
-      bundleRef.current = { map, overlays, satellite, labels, streets };
+      bundleRef.current = { map, overlays, satellite, streets };
       setInteractive(true);
 
       const refresh = () => map?.invalidateSize({ animate: false });
-      window.setTimeout(refresh, 0);
-      window.setTimeout(refresh, 100);
-      window.setTimeout(refresh, 400);
+      [0, 80, 250, 600].forEach((ms) => window.setTimeout(refresh, ms));
       resizeObserver = new ResizeObserver(refresh);
       resizeObserver.observe(el);
     }
@@ -192,66 +171,53 @@ export function AoiMap({
   useEffect(() => {
     const bundle = bundleRef.current;
     if (!bundle || !interactive) return;
-    const { map, satellite, labels, streets } = bundle;
-
+    const { map, satellite, streets } = bundle;
     if (basemap === "satellite") {
       if (map.hasLayer(streets)) map.removeLayer(streets);
       if (!map.hasLayer(satellite)) satellite.addTo(map);
-      if (!map.hasLayer(labels)) labels.addTo(map);
     } else {
       if (map.hasLayer(satellite)) map.removeLayer(satellite);
-      if (map.hasLayer(labels)) map.removeLayer(labels);
       if (!map.hasLayer(streets)) streets.addTo(map);
     }
     map.invalidateSize({ animate: false });
   }, [basemap, interactive, mapKey]);
 
-  return (
-    <div className="map-shell" id="satellite-map">
-      <div className="map-toolbar">
-        <div>
-          <h3>Satellite map</h3>
-          <p>
-            {interactive
-              ? "Live tiles · pan / zoom · AOI circle on the field"
-              : "Satellite snapshot of your AOI (interactive tiles loading…)"}
-          </p>
-        </div>
-        <div className="map-toggle" role="group" aria-label="Basemap">
-          <button
-            type="button"
-            aria-pressed={basemap === "satellite"}
-            onClick={() => setBasemap("satellite")}
-          >
-            Satellite
-          </button>
-          <button
-            type="button"
-            aria-pressed={basemap === "streets"}
-            onClick={() => setBasemap("streets")}
-          >
-            Streets
-          </button>
-        </div>
-      </div>
+  const shellClass = variant === "full" ? "map-shell map-shell-full" : "map-shell";
 
-      <div className="map-frame">
-        {/* Always-visible satellite snapshot so the map never renders as an empty pane. */}
+  return (
+    <div className={shellClass} id="satellite-map">
+      {variant === "card" && (
+        <div className="map-toolbar">
+          <div>
+            <h3>Satellite map</h3>
+            <p>{interactive ? "Live tiles · pan / zoom" : "Loading field imagery…"}</p>
+          </div>
+          <BasemapToggle basemap={basemap} setBasemap={setBasemap} />
+        </div>
+      )}
+
+      <div className={`map-frame${variant === "full" ? " map-frame-full" : ""}`}>
         {!imgFailed && (
-          // External Esri export URL — next/image not used for this dynamic AOI snapshot.
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            className={`map-snapshot${interactive && basemap === "satellite" ? " map-snapshot-dim" : ""}${basemap === "streets" && interactive ? " map-snapshot-hide" : ""}`}
+            className={`map-snapshot${imgLoaded ? " map-snapshot-ready" : ""}${
+              interactive && basemap === "satellite" ? " map-snapshot-dim" : ""
+            }${basemap === "streets" && interactive ? " map-snapshot-hide" : ""}`}
             src={snapshot}
             alt={`Satellite view near ${label}`}
+            onLoad={() => setImgLoaded(true)}
             onError={() => setImgFailed(true)}
           />
         )}
 
-        {!interactive && !imgFailed && (
+        {imgFailed && !interactive && (
+          <div className="map-fallback-msg">Satellite imagery unavailable for this AOI.</div>
+        )}
+
+        {!interactive && imgLoaded && (
           <svg className="map-aoi-overlay" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
-            <circle cx="50" cy="50" r="28" fill="rgba(198,245,76,0.18)" stroke="#c6f54c" strokeWidth="1.2" />
-            <circle cx="50" cy="50" r="1.4" fill="#c6f54c" stroke="#0b3d2e" strokeWidth="0.6" />
+            <circle cx="50" cy="50" r="28" fill="rgba(198,245,76,0.2)" stroke="#c6f54c" strokeWidth="1.4" />
+            <circle cx="50" cy="50" r="1.6" fill="#c6f54c" stroke="#0b3d2e" strokeWidth="0.7" />
           </svg>
         )}
 
@@ -259,14 +225,15 @@ export function AoiMap({
           key={mapKey}
           ref={containerRef}
           className={`map-canvas${interactive ? " map-canvas-live" : " map-canvas-pending"}`}
-          role="presentation"
         />
 
         <div className="map-caption">
           <span>
             {lat.toFixed(4)}, {lon.toFixed(4)} · {radiusKm} km
           </span>
-          {vigor && vigor !== "—" ? (
+          {variant === "full" ? (
+            <BasemapToggle basemap={basemap} setBasemap={setBasemap} />
+          ) : vigor && vigor !== "—" ? (
             <span>
               {vigor} canopy · stress {moistureStress}
             </span>
@@ -275,6 +242,25 @@ export function AoiMap({
           )}
         </div>
       </div>
+    </div>
+  );
+}
+
+function BasemapToggle({
+  basemap,
+  setBasemap,
+}: {
+  basemap: Basemap;
+  setBasemap: (b: Basemap) => void;
+}) {
+  return (
+    <div className="map-toggle" role="group" aria-label="Basemap">
+      <button type="button" aria-pressed={basemap === "satellite"} onClick={() => setBasemap("satellite")}>
+        Satellite
+      </button>
+      <button type="button" aria-pressed={basemap === "streets"} onClick={() => setBasemap("streets")}>
+        Streets
+      </button>
     </div>
   );
 }
