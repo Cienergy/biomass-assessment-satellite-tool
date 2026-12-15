@@ -316,13 +316,6 @@ export function AoiMap({
 
   return (
     <div className="map-shell map-shell-section" id="satellite-map">
-      <div className="map-toolbar">
-        <div>
-          <h3>Satellite map</h3>
-          <p>Toggle basemap and overlays for the assessed AOI</p>
-        </div>
-      </div>
-
       <div className="layer-panel" role="group" aria-label="Map layers">
         <LayerToggle label="Satellite" active={layers.satellite && !layers.streets} onClick={() => toggle("satellite")} />
         <LayerToggle label="Streets" active={layers.streets} onClick={() => toggle("streets")} />

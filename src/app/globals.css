@@ -373,7 +373,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  padding: 0 1.15rem 0.85rem;
+  padding: 1rem 1.15rem 0.85rem;
 }
 
 .layer-toggle {
