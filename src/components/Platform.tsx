@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useMemo, useState, useTransition } from "react";
 import { plainMoisture, plainVigor } from "@/lib/biomass";
 import type { AssessmentResult } from "@/lib/types";
+import { CropPanel } from "./CropPanel";
 import { IndexChart } from "./IndexChart";
 
 const AoiMap = dynamic(() => import("./AoiMap").then((m) => m.AoiMap), {
@@ -222,68 +223,7 @@ export function Platform() {
               />
             </section>
 
-            <div className="section-head">
-              <div>
-                <h2>Wheat, rice & sugarcane</h2>
-                <p>
-                  State crop area, production and yield for {result.crops.state} — open MoA UPAg APY when
-                  reachable (Bhuvan has no open crop-production API for these three).
-                </p>
-              </div>
-              <div className="meta">
-                <div>
-                  Source: {result.crops.source === "upag" ? "live UPAg" : "MoA-style reference"} · year{" "}
-                  {result.crops.crops[0]?.year ?? "—"}
-                </div>
-              </div>
-            </div>
-
-            <div className="crop-grid">
-              {result.crops.crops.map((crop) => (
-                <div className="crop-card" key={crop.crop}>
-                  <h3>{crop.label}</h3>
-                  <div className="crop-metrics">
-                    <div>
-                      <span className="k">Area (lakh ha)</span>
-                      <strong>{crop.areaLakhHa.toLocaleString()}</strong>
-                    </div>
-                    <div>
-                      <span className="k">Production (lakh t)</span>
-                      <strong>{crop.productionLakhT.toLocaleString()}</strong>
-                    </div>
-                    <div>
-                      <span className="k">Yield (kg/ha)</span>
-                      <strong>{crop.yieldKgHa.toLocaleString()}</strong>
-                    </div>
-                    <div>
-                      <span className="k">Yield (t/ha)</span>
-                      <strong>{crop.yieldTonnesPerHa.toLocaleString()}</strong>
-                    </div>
-                  </div>
-                  <table className="crop-series">
-                    <caption>Production over years (lakh t)</caption>
-                    <thead>
-                      <tr>
-                        <th scope="col">Year</th>
-                        <th scope="col">Area (lakh ha)</th>
-                        <th scope="col">Production (lakh t)</th>
-                        <th scope="col">Yield (kg/ha)</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {crop.series.map((row) => (
-                        <tr key={row.year}>
-                          <td>{row.year}</td>
-                          <td>{row.areaLakhHa.toLocaleString()}</td>
-                          <td>{row.productionLakhT.toLocaleString()}</td>
-                          <td>{row.yieldKgHa.toLocaleString()}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ))}
-            </div>
+            <CropPanel crops={result.crops} />
 
             <div className="section-head">
               <div>
