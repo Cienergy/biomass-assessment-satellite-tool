@@ -4,24 +4,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { Circle, CircleMarker, LayerGroup, Map as LeafletMap, TileLayer } from "leaflet";
 import type { IndexPoint } from "@/lib/types";
 
-export type MapLayers = {
-  satellite: boolean;
-  streets: boolean;
-  labels: boolean;
-  aoi: boolean;
-  center: boolean;
-  ndviPoints: boolean;
-};
-
-export const DEFAULT_LAYERS: MapLayers = {
-  satellite: true,
-  streets: false,
-  labels: true,
-  aoi: true,
-  center: true,
-  ndviPoints: false,
-};
-
 type Props = {
   lat: number;
   lon: number;
@@ -29,8 +11,6 @@ type Props = {
   label?: string;
   vigor?: string;
   moistureStress?: string;
-  layers: MapLayers;
-  onLayersChange: (next: MapLayers) => void;
   indices?: IndexPoint[];
 };
 
@@ -38,7 +18,6 @@ type MapBundle = {
   map: LeafletMap;
   overlays: LayerGroup;
   satellite: TileLayer;
-  streets: TileLayer;
   labels: TileLayer;
   aoi: Circle | null;
   center: CircleMarker | null;
@@ -71,8 +50,6 @@ export function AoiMap({
   label = "Area of interest",
   vigor,
   moistureStress,
-  layers,
-  onLayersChange,
   indices = [],
 }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -128,27 +105,24 @@ export function AoiMap({
       const satellite = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=satellite", {
         maxZoom: 18,
         attribution: "Imagery © Esri / Maxar (proxied)",
-      });
-      const streets = L.tileLayer("/api/map/tile/{z}/{x}/{y}.png?layer=streets", {
-        maxZoom: 19,
-        attribution: "&copy; OpenStreetMap (proxied)",
-      });
+      }).addTo(map);
+
       const labels = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=labels", {
         maxZoom: 18,
         opacity: 0.95,
         attribution: "Labels © Esri (proxied)",
-      });
+      }).addTo(map);
 
       const overlays = L.layerGroup().addTo(map);
-      const ndviGroup = L.layerGroup();
+      const ndviGroup = L.layerGroup().addTo(map);
 
       const aoi = L.circle([lat, lon], {
-        radius: Math.max(radiusKm, 0.05) * 1000, // 0 km still draws a tiny circle
+        radius: Math.max(radiusKm, 0.05) * 1000, // metres
         color: "#c6f54c",
         weight: 2.5,
         fillColor: "#c6f54c",
         fillOpacity: 0.16,
-      });
+      }).addTo(overlays);
 
       const center = L.circleMarker([lat, lon], {
         radius: 7,
@@ -156,13 +130,15 @@ export function AoiMap({
         weight: 2,
         fillColor: "#c6f54c",
         fillOpacity: 1,
-      }).bindPopup(
-        `<strong>${escapeHtml(label)}</strong><br/>${radiusKm} km around${
-          vigor && vigor !== "—"
-            ? `<br/>${escapeHtml(vigor)} · ${escapeHtml(moistureStress || "—")}`
-            : ""
-        }`,
-      );
+      })
+        .bindPopup(
+          `<strong>${escapeHtml(label)}</strong><br/>${radiusKm} km around${
+            vigor && vigor !== "—"
+              ? `<br/>${escapeHtml(vigor)} · ${escapeHtml(moistureStress || "—")}`
+              : ""
+          }`,
+        )
+        .addTo(overlays);
 
       if (cancelled) {
         map.remove();
@@ -173,7 +149,6 @@ export function AoiMap({
         map,
         overlays,
         satellite,
-        streets,
         labels,
         aoi,
         center,
@@ -210,58 +185,6 @@ export function AoiMap({
     };
   }, [mapKey, lat, lon, radiusKm, label, vigor, moistureStress]);
 
-  // Apply layer visibility whenever toggles or readiness change.
-  useEffect(() => {
-    const bundle = bundleRef.current;
-    if (!bundle || !ready) return;
-    const { map, satellite, streets, labels, aoi, center, ndviGroup, overlays } = bundle;
-
-    // Basemap: streets wins when on; else satellite; else none.
-    if (layers.streets) {
-      if (map.hasLayer(satellite)) map.removeLayer(satellite);
-      if (!map.hasLayer(streets)) streets.addTo(map);
-    } else if (layers.satellite) {
-      if (map.hasLayer(streets)) map.removeLayer(streets);
-      if (!map.hasLayer(satellite)) satellite.addTo(map);
-    } else {
-      if (map.hasLayer(satellite)) map.removeLayer(satellite);
-      if (map.hasLayer(streets)) map.removeLayer(streets);
-    }
-
-    // Re-add labels after the basemap so place names stay above imagery.
-    if (layers.labels) {
-      if (map.hasLayer(labels)) map.removeLayer(labels);
-      labels.addTo(map);
-    } else if (map.hasLayer(labels)) {
-      map.removeLayer(labels);
-    }
-
-    if (aoi) {
-      if (layers.aoi) {
-        if (!overlays.hasLayer(aoi)) aoi.addTo(overlays);
-      } else if (overlays.hasLayer(aoi)) {
-        overlays.removeLayer(aoi);
-      }
-    }
-
-    if (center) {
-      if (layers.center) {
-        if (!overlays.hasLayer(center)) center.addTo(overlays);
-      } else if (overlays.hasLayer(center)) {
-        overlays.removeLayer(center);
-      }
-    }
-
-    if (layers.ndviPoints) {
-      if (!map.hasLayer(ndviGroup)) ndviGroup.addTo(map);
-    } else if (map.hasLayer(ndviGroup)) {
-      map.removeLayer(ndviGroup);
-    }
-
-    map.invalidateSize({ animate: false });
-  }, [layers, ready, mapKey]);
-
-  // Rebuild NDVI sample markers when indices change.
   useEffect(() => {
     let cancelled = false;
 
@@ -276,7 +199,6 @@ export function AoiMap({
       const { ndviGroup } = bundleRef.current;
       ndviGroup.clearLayers();
 
-      // Spread recent NDVI samples around the AOI as a simple vigor cloud.
       const recent = indices.slice(-8);
       recent.forEach((point, i) => {
         const angle = (i / Math.max(recent.length, 1)) * Math.PI * 2;
@@ -290,7 +212,7 @@ export function AoiMap({
           fillColor: ndviColor(point.ndvi),
           fillOpacity: 0.85,
         })
-          .bindPopup(`Plant cover ${point.ndvi.toFixed(2)} · ${point.date}`)
+          .bindPopup(`Plant cover ${point.ndvi.toFixed(2)} (index) · ${point.date}`)
           .addTo(ndviGroup);
       });
     }
@@ -301,44 +223,15 @@ export function AoiMap({
     };
   }, [indices, ready, lat, lon, radiusKm, mapKey]);
 
-  function toggle(key: keyof MapLayers) {
-    if (key === "satellite") {
-      onLayersChange({ ...layers, satellite: !layers.satellite, streets: false });
-      return;
-    }
-    if (key === "streets") {
-      onLayersChange({ ...layers, streets: !layers.streets, satellite: layers.streets ? true : false });
-      return;
-    }
-    onLayersChange({ ...layers, [key]: !layers[key] });
-  }
-
-  const showSnapshot =
-    !imgFailed && (!ready || (!layers.satellite && !layers.streets) || (layers.satellite && !layers.streets));
-
   return (
     <div className="map-shell map-shell-section" id="satellite-map">
-      <div className="layer-panel" role="group" aria-label="Map layers">
-        <LayerToggle label="Satellite photo" active={layers.satellite && !layers.streets} onClick={() => toggle("satellite")} />
-        <LayerToggle label="Road map" active={layers.streets} onClick={() => toggle("streets")} />
-        <LayerToggle label="Place names" active={layers.labels} onClick={() => toggle("labels")} />
-        <LayerToggle label="Search circle" active={layers.aoi} onClick={() => toggle("aoi")} />
-        <LayerToggle label="Center pin" active={layers.center} onClick={() => toggle("center")} />
-        <LayerToggle
-          label="Greenness dots"
-          active={layers.ndviPoints}
-          onClick={() => toggle("ndviPoints")}
-          disabled={indices.length === 0}
-        />
-      </div>
-
       <div className="map-frame map-frame-section">
-        {showSnapshot && (
+        {!imgFailed && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             className={`map-snapshot${imgLoaded ? " map-snapshot-ready" : ""}${
-              ready && layers.satellite && !layers.streets ? " map-snapshot-dim" : ""
-            }${ready && layers.streets ? " map-snapshot-hide" : ""}`}
+              ready ? " map-snapshot-dim" : ""
+            }`}
             src={snapshot}
             alt={`Satellite view near ${label}`}
             onLoad={() => setImgLoaded(true)}
@@ -363,7 +256,7 @@ export function AoiMap({
 
         <div className="map-caption">
           <span>
-            {lat.toFixed(4)}, {lon.toFixed(4)} · {radiusKm} km
+            {lat.toFixed(4)}°, {lon.toFixed(4)}° · {radiusKm} km
           </span>
           {vigor && vigor !== "—" ? (
             <span>
@@ -375,31 +268,6 @@ export function AoiMap({
         </div>
       </div>
     </div>
-  );
-}
-
-function LayerToggle({
-  label,
-  active,
-  onClick,
-  disabled,
-}: {
-  label: string;
-  active: boolean;
-  onClick: () => void;
-  disabled?: boolean;
-}) {
-  return (
-    <button
-      type="button"
-      className={`layer-toggle${active ? " is-on" : ""}`}
-      aria-pressed={active}
-      disabled={disabled}
-      onClick={onClick}
-    >
-      <span className="layer-dot" aria-hidden />
-      {label}
-    </button>
   );
 }
 

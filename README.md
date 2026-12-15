@@ -5,8 +5,9 @@ Single-page platform for farm- / polygon-level cultivation signals:
 - **Location**: Indian postal code (PIN), place name, or map point + radius **0–300 km**
 - **Vegetation**: plant cover / vigor / moisture from **Microsoft Planetary Computer** Sentinel-2 (no API key). Optional Agromonitoring fallback if `AGROMONITORING_API_KEY` is set.
 - **Weather**: temperature, rainfall, soil wetness (Open-Meteo)
-- **Crop mass**: plant cover %, leaf layer, tonnes per hectare and circle total, growing-readiness score
-- **Map section** (after check): satellite / roads / names / search circle / greenness dots toggles
+- **Crop mass**: plant cover %, leaf layer (m²/m²), tonnes per hectare and circle total, growing-readiness score (/100)
+- **Map section** (after check): satellite view with search circle (no layer toggles)
+- **Units** shown on metrics, chart Y-axis (index), weather (°C, mm, m³/m³)
 
 ## Develop
 

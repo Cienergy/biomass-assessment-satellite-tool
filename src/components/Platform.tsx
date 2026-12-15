@@ -4,7 +4,6 @@ import dynamic from "next/dynamic";
 import { useMemo, useState, useTransition } from "react";
 import { plainMoisture, plainVigor } from "@/lib/biomass";
 import type { AssessmentResult } from "@/lib/types";
-import { DEFAULT_LAYERS, type MapLayers } from "./AoiMap";
 import { IndexChart } from "./IndexChart";
 
 const AoiMap = dynamic(() => import("./AoiMap").then((m) => m.AoiMap), {
@@ -32,7 +31,6 @@ export function Platform() {
   const [result, setResult] = useState<AssessmentResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
-  const [layers, setLayers] = useState<MapLayers>(DEFAULT_LAYERS);
 
   const weatherSlice = useMemo(() => result?.weather.slice(-7) ?? [], [result]);
 
@@ -58,7 +56,6 @@ export function Platform() {
           throw new Error(data.error || "Could not load field data");
         }
         setResult(data as AssessmentResult);
-        setLayers({ ...DEFAULT_LAYERS, ndviPoints: true });
         requestAnimationFrame(() => {
           document.getElementById("map-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
         });
@@ -109,7 +106,7 @@ export function Platform() {
               {mode === "coords" && (
                 <>
                   <div className="field">
-                    <label htmlFor="lat">North–south (latitude)</label>
+                    <label htmlFor="lat">North–south (°)</label>
                     <input
                       id="lat"
                       inputMode="decimal"
@@ -119,7 +116,7 @@ export function Platform() {
                     />
                   </div>
                   <div className="field">
-                    <label htmlFor="lon">East–west (longitude)</label>
+                    <label htmlFor="lon">East–west (°)</label>
                     <input
                       id="lon"
                       inputMode="decimal"
@@ -178,7 +175,7 @@ export function Platform() {
             </div>
             <p className="hint">
               We pull plant and moisture signals from free satellite photos, plus recent weather. After you run a
-              check, a satellite map section appears where you can turn layers on or off.
+              check, a satellite map of your circle appears below.
             </p>
           </form>
         </div>
@@ -203,16 +200,14 @@ export function Platform() {
               <div className="section-head">
                 <div>
                   <h2>Satellite map</h2>
-                  <p>
-                    {result.location.label} — turn layers on or off to explore the area.
-                  </p>
+                  <p>{result.location.label} — search circle on live satellite imagery.</p>
                 </div>
                 <div className="meta">
                   <div>
-                    {result.location.lat.toFixed(4)}, {result.location.lon.toFixed(4)}
+                    {result.location.lat.toFixed(4)}°, {result.location.lon.toFixed(4)}°
                   </div>
                   <div>
-                    {result.location.radiusKm} km around · {result.location.areaHa.toLocaleString()} hectares
+                    {result.location.radiusKm} km around · {result.location.areaHa.toLocaleString()} ha
                   </div>
                 </div>
               </div>
@@ -224,8 +219,6 @@ export function Platform() {
                 label={result.location.label}
                 vigor={plainVigor(result.biomass.vigor)}
                 moistureStress={plainMoisture(result.biomass.moistureStress)}
-                layers={layers}
-                onLayersChange={setLayers}
                 indices={result.indices}
               />
             </section>
@@ -237,7 +230,8 @@ export function Platform() {
               </div>
               <div className="meta">
                 <div>
-                  Plants from {result.dataSource.vegetation === "planetary-computer"
+                  Plants from{" "}
+                  {result.dataSource.vegetation === "planetary-computer"
                     ? "live satellite"
                     : result.dataSource.vegetation === "agromonitoring"
                       ? "live satellite"
@@ -249,25 +243,31 @@ export function Platform() {
 
             <div className="metrics metrics-row">
               <div className="metric">
-                <div className="k">Plant cover</div>
+                <div className="k">Plant cover (index)</div>
                 <div className="v">{result.latest?.ndvi.toFixed(2) ?? "—"}</div>
-                <div className="s">How green the land looks · avg {result.biomass.meanNdvi.toFixed(2)}</div>
+                <div className="s">
+                  How green the land looks · avg {result.biomass.meanNdvi.toFixed(2)} (0–1)
+                </div>
               </div>
               <div className="metric">
-                <div className="k">Plant vigor</div>
+                <div className="k">Plant vigor (index)</div>
                 <div className="v">{result.latest?.evi.toFixed(2) ?? "—"}</div>
-                <div className="s">Growth strength · avg {result.biomass.meanEvi.toFixed(2)}</div>
+                <div className="s">
+                  Growth strength · avg {result.biomass.meanEvi.toFixed(2)} (0–1)
+                </div>
               </div>
               <div className="metric">
-                <div className="k">Moisture</div>
+                <div className="k">Moisture (index)</div>
                 <div className="v">{result.latest?.ndwi.toFixed(2) ?? "—"}</div>
-                <div className="s">Water in plants · avg {result.biomass.meanNdwi.toFixed(2)}</div>
+                <div className="s">
+                  Water in plants · avg {result.biomass.meanNdwi.toFixed(2)} (index)
+                </div>
               </div>
               <div className="metric">
-                <div className="k">Crop mass</div>
+                <div className="k">Crop mass (t/ha)</div>
                 <div className="v">{result.biomass.agbTonnesPerHa}</div>
                 <div className="s">
-                  tonnes / hectare · ~{result.biomass.totalAgbTonnes.toLocaleString()} t total
+                  tonnes per hectare · ~{result.biomass.totalAgbTonnes.toLocaleString()} t total
                 </div>
               </div>
             </div>
@@ -284,13 +284,13 @@ export function Platform() {
                 <div className="score" style={{ ["--score" as string]: result.biomass.cultivationScore }}>
                   <div>
                     {result.biomass.cultivationScore}
-                    <small>Ready?</small>
+                    <small>Ready? (/100)</small>
                   </div>
                 </div>
                 <div className="bars">
                   <div className="bar">
                     <label>
-                      <span>Ground covered by plants</span>
+                      <span>Ground covered by plants (%)</span>
                       <span>{(result.biomass.fvc * 100).toFixed(0)}%</span>
                     </label>
                     <div className="track">
@@ -299,8 +299,8 @@ export function Platform() {
                   </div>
                   <div className="bar">
                     <label>
-                      <span>Leaf layer thickness</span>
-                      <span>{result.biomass.lai}</span>
+                      <span>Leaf layer thickness (m²/m²)</span>
+                      <span>{result.biomass.lai} m²/m²</span>
                     </label>
                     <div className="track">
                       <div className="fill" style={{ width: `${Math.min(100, (result.biomass.lai / 6) * 100)}%` }} />
@@ -308,7 +308,7 @@ export function Platform() {
                   </div>
                   <div className="bar">
                     <label>
-                      <span>Peak plant cover</span>
+                      <span>Peak plant cover (index)</span>
                       <span>{result.biomass.peakNdvi.toFixed(2)}</span>
                     </label>
                     <div className="track">
@@ -332,11 +332,12 @@ export function Platform() {
                   <div className="day" key={day.date}>
                     <div>{day.date.slice(5)}</div>
                     <strong>
-                      {day.tempMaxC.toFixed(0)}°/{day.tempMinC.toFixed(0)}°
+                      {day.tempMaxC.toFixed(0)}°C / {day.tempMinC.toFixed(0)}°C
                     </strong>
                     <div>{day.precipMm.toFixed(1)} mm rain</div>
                     <div>
-                      soil {day.soilMoisture != null ? day.soilMoisture.toFixed(2) : "—"}
+                      soil{" "}
+                      {day.soilMoisture != null ? `${day.soilMoisture.toFixed(2)} m³/m³` : "—"}
                     </div>
                   </div>
                 ))}

@@ -85,10 +85,10 @@ export function estimateBiomass(
 
   const notes: string[] = [];
   notes.push(
-    `About ${(fvc * 100).toFixed(0)}% of the ground looks plant-covered (leaf layer score ${lai}).`,
+    `About ${(fvc * 100).toFixed(0)}% of the ground looks plant-covered (leaf layer ${lai} m²/m²).`,
   );
   notes.push(
-    `Estimated crop mass ≈ ${agbTonnesPerHa} tonnes per hectare — roughly ${totalAgbTonnes} tonnes in this ${round(areaHa, 1)} ha circle.`,
+    `Estimated crop mass ≈ ${agbTonnesPerHa} t/ha — roughly ${totalAgbTonnes} t in this ${round(areaHa, 1)} ha circle.`,
   );
   if (meanNdwi < -0.05) {
     notes.push("Plants look dry — rain or irrigation timing may matter.");
