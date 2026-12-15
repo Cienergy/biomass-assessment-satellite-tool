@@ -124,11 +124,21 @@ button {
 
 .hero-map {
   margin-top: 1.1rem;
+  color: var(--ink);
 }
 
 .hero-map .map-shell {
   margin: 0;
   background: rgba(244, 250, 245, 0.96);
+}
+
+.hero-map .map-toolbar h3,
+.hero-map .map-toolbar p {
+  color: var(--ink);
+}
+
+.hero-map .map-toolbar p {
+  color: #51685c;
 }
 
 .hero-sky {
