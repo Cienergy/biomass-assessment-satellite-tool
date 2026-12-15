@@ -150,11 +150,11 @@ def pick_rcr(ps: float, pd: float, sf: float, T: float, r_old):
         return rs, lo_s, hi_s, "sheet_bhuvan10_exact", True, False
 
     if rd is not None:
-        # Only DES: put DES residue at Bhuvan exact (well inside ±15%)
-        lo_d, hi_d = rd * (1 - BAND_DES), rd * (1 + BAND_DES)
-        if isinstance(r_old, (int, float)) and lo_d <= float(r_old) <= hi_d:
-            return float(r_old), lo_d, hi_d, "des_only_kept", False, True
-        return rd, lo_d, hi_d, "des_only_exact", False, True
+        # Only DES: Bhuvan ±10% is still hard — band around Rd with ±10%
+        lo_b, hi_b = rd * (1 - BAND_BHUVAN), rd * (1 + BAND_BHUVAN)
+        if isinstance(r_old, (int, float)) and lo_b <= float(r_old) <= hi_b:
+            return float(r_old), lo_b, hi_b, "des_only_kept", False, True
+        return rd, lo_b, hi_b, "des_only_exact", False, True
 
     return None, None, None, "no_base", False, False
 

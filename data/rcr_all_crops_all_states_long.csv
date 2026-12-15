@@ -602,7 +602,7 @@ Mizoram,Rice,1.376,0.00903694,des_only_exact,,0.0,True,True
 Nagaland,Rice,1.376,0.148054,des_only_exact,,-0.0003,True,True
 Odisha,Rice,1.376,0.223702,des_only_exact,,0.0002,True,True
 Puducherry,Rice,1.376,0.166934,des_only_exact,,-0.0003,True,True
-Punjab,Rice,1.376,1.376,des_only_kept,,-10.0361,False,True
+Punjab,Rice,1.376,1.529502,des_only_exact,,-0.0,True,True
 Rajasthan,Rice,1.376,0.086237,des_only_exact,,0.0004,True,True
 Sikkim,Rice,1.376,0.561534,des_only_exact,,-0.0,True,True
 Tamil Nadu,Rice,1.376,0.587594,des_only_exact,,-0.0,True,True

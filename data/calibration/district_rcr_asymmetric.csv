@@ -9,7 +9,7 @@ Gujarat,Anand,Rice,0.0,687666.0,0.0,0.0,,0.099,,1.376,,,no_target_kept,,,,,False
 Gujarat,Anand,Wheat,0.0,168691.0,0.0,0.0,,0.099,,1.496,,,no_target_kept,,,,,False
 Gujarat,Aravalli,Cotton(Lint),19537.66,0.0,0.0,65705.05,,0.6,8.885,8.885,,,no_target_kept,,,,,False
 Gujarat,Banas Kantha,Cotton(Lint),38655.02,34430.0,5760.0,117467.15,1939.36,0.6,8.885,0.248351,0.237003,0.273186,both_bands_sheet_exact,0.0001,-10.9299,True,True,True
-Gujarat,Banas Kantha,Wheat,0.0,199160.0,28860.0,0.0,,0.099,,1.463723,1.244165,1.683282,des_only_exact,,-0.0,True,True,True
+Gujarat,Banas Kantha,Wheat,0.0,199160.0,28860.0,0.0,,0.099,,1.463723,1.317351,1.610096,des_only_exact,,-0.0,True,True,True
 Gujarat,Bharuch,Cotton(Lint),88203.99,91694.0,0.0,248295.38,,0.6,8.885,8.885,,,no_target_kept,,,,,False
 Gujarat,Bharuch,Rice,0.0,52810.0,0.0,0.0,,0.099,,1.376,,,no_target_kept,,,,,False
 Gujarat,Bharuch,Sugarcane,4818109.34,2664191.0,0.0,445193.3,,0.28,0.33,0.33,,,no_target_kept,,,,,False
@@ -60,7 +60,7 @@ Gujarat,Navsari,Wheat,0.0,106.0,0.0,0.0,,0.099,,1.496,,,no_target_kept,,,,,False
 Gujarat,Panch Mahals,Cotton(Lint),12940.0,12214.0,7740.0,44254.02,471.76,0.6,8.885,0.996909,0.89774,1.0966,both_bands_sheet_exact,0.0,-5.6105,True,True,True
 Gujarat,Panch Mahals,Rice,0.0,155510.0,0.0,0.0,,0.099,,1.376,,,no_target_kept,,,,,False
 Gujarat,Panch Mahals,Sugarcane,3222.67,4420.0,0.0,297.77,,0.28,0.33,0.33,,,no_target_kept,,,,,False
-Gujarat,Panch Mahals,Wheat,0.0,26962.0,2300.0,0.0,,0.099,,0.861669,0.732419,0.99092,des_only_exact,,-0.0,True,True,True
+Gujarat,Panch Mahals,Wheat,0.0,26962.0,2300.0,0.0,,0.099,,0.861669,0.775502,0.947836,des_only_exact,,-0.0,True,True,True
 Gujarat,Patan,Cotton(Lint),46714.66,46981.0,33270.0,123568.1,271.41,0.6,8.885,1.186994,1.068294,1.305693,both_bands_sheet_exact,0.0,0.5702,True,True,True
 Gujarat,Patan,Wheat,0.0,125776.0,0.0,0.0,,0.099,,1.496,,,no_target_kept,,,,,False
 Gujarat,Porbandar,Cotton(Lint),6090.0,9835.0,15530.0,15340.91,-1.22,0.6,8.885,4.250137,3.825123,4.675151,bhuvan10_hard_des15_miss,0.0,61.4943,True,False,False
@@ -70,7 +70,7 @@ Gujarat,Rajkot,Sugarcane,4443.99,630.0,0.0,410.62,,0.28,0.33,0.33,,,no_target_ke
 Gujarat,Rajkot,Wheat,0.0,347187.0,0.0,0.0,,0.099,,1.496,,,no_target_kept,,,,,False
 Gujarat,Sabar Kantha,Cotton(Lint),44565.34,48862.0,318500.0,153295.94,-51.87,0.6,8.885,11.911349,10.720214,12.493519,both_bands_sheet_exact,-0.0,9.6413,True,True,True
 Gujarat,Sabar Kantha,Rice,0.0,24403.0,0.0,0.0,,0.099,,1.376,,,no_target_kept,,,,,False
-Gujarat,Sabar Kantha,Wheat,0.0,278521.0,34640.0,0.0,,0.099,,1.256275,1.067834,1.444716,des_only_exact,,-0.0,True,True,True
+Gujarat,Sabar Kantha,Wheat,0.0,278521.0,34640.0,0.0,,0.099,,1.256275,1.130648,1.381903,des_only_exact,,-0.0,True,True,True
 Gujarat,Surat,Cotton(Lint),4450.33,4301.0,0.0,11736.73,,0.6,8.885,8.885,,,no_target_kept,,,,,False
 Gujarat,Surat,Rice,0.0,259556.0,0.0,0.0,,0.099,,1.376,,,no_target_kept,,,,,False
 Gujarat,Surat,Sugarcane,6590971.0,6271510.0,0.0,609005.72,,0.28,0.33,0.33,,,no_target_kept,,,,,False
@@ -104,11 +104,11 @@ Madhya Pradesh,Ashoknagar,Wheat,508969.0,424426.0,80770.0,183228.84,126.85,0.2,1
 Madhya Pradesh,Balaghat,Rice,1154819.0,897617.0,78260.0,69289.14,-11.46,0.04,1.5,1.858168,1.852711,1.863625,both_bands_midpoint,9.6779,-14.7496,True,True,True
 Madhya Pradesh,Balaghat,Sugarcane,52122.0,15557.0,0.0,729.71,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Balaghat,Wheat,103622.0,108624.0,7690.0,37303.92,385.1,0.2,1.8,0.37106,0.333954,0.407069,both_bands_sheet_exact,-0.0001,4.8271,True,True,True
-Madhya Pradesh,Barwani,Cotton(Lint),0.0,90095.0,37220.0,426798.57,1046.69,0.85,8.885,0.486023,0.413119,0.558926,des_only_exact,,0.0,True,True,True
+Madhya Pradesh,Barwani,Cotton(Lint),0.0,90095.0,37220.0,426798.57,1046.69,0.85,8.885,0.486023,0.437421,0.534625,des_only_exact,,0.0,True,True,True
 Madhya Pradesh,Barwani,Rice,288.0,507.0,0.0,17.28,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Barwani,Sugarcane,86292.0,35743.0,100.0,1208.09,1108.09,0.28,0.05,0.00413877,0.00372489,0.00455265,bhuvan10_hard_des15_miss,-0.0,-58.579,True,False,False
 Madhya Pradesh,Barwani,Wheat,500566.0,426174.0,44530.0,180203.76,304.68,0.2,1.8,0.444796,0.444073,0.489276,both_bands_sheet_exact,-0.0001,-14.8617,True,True,True
-Madhya Pradesh,Betul,Cotton(Lint),0.0,1575.0,1930.0,1014.27,-47.45,0.85,8.885,1.441643,1.225397,1.65789,des_only_exact,,-0.0,True,True,True
+Madhya Pradesh,Betul,Cotton(Lint),0.0,1575.0,1930.0,1014.27,-47.45,0.85,8.885,1.441643,1.297479,1.585808,des_only_exact,,-0.0,True,True,True
 Madhya Pradesh,Betul,Rice,166426.0,96349.0,0.0,9985.56,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Betul,Sugarcane,1388406.87,167912.0,0.0,19437.7,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Betul,Wheat,967602.0,807394.0,69220.0,348336.72,403.23,0.2,1.8,0.37891,0.364364,0.393457,both_bands_midpoint,5.933,-11.6066,True,True,True
@@ -118,14 +118,14 @@ Madhya Pradesh,Bhind,Wheat,660592.0,439347.0,93550.0,237813.12,154.21,0.2,1.8,0.
 Madhya Pradesh,Bhopal,Rice,128258.0,84872.0,0.0,7695.48,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Bhopal,Sugarcane,0.0,72.0,0.0,0.0,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Bhopal,Wheat,566627.0,501398.0,106140.0,203985.72,92.19,0.2,1.8,0.936595,0.899675,1.030254,both_bands_sheet_exact,0.0,-11.5118,True,True,True
-Madhya Pradesh,Burhanpur,Cotton(Lint),0.0,26342.0,17490.0,65287.99,273.29,0.85,8.885,0.781128,0.663959,0.898297,des_only_exact,,0.0,True,True,True
+Madhya Pradesh,Burhanpur,Cotton(Lint),0.0,26342.0,17490.0,65287.99,273.29,0.85,8.885,0.781128,0.703015,0.859241,des_only_exact,,0.0,True,True,True
 Madhya Pradesh,Burhanpur,Rice,709.0,1054.0,0.0,42.54,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Burhanpur,Sugarcane,147125.27,35168.0,360.0,2059.75,472.15,0.28,0.05,0.00873891,0.00786502,0.0096128,bhuvan10_hard_des15_miss,0.0,-76.0966,True,False,False
 Madhya Pradesh,Burhanpur,Wheat,53269.0,72348.0,8700.0,19176.84,120.42,0.2,1.8,0.81661,0.734949,0.898271,bhuvan10_hard_des15_miss,-0.0,35.8163,True,False,False
 Madhya Pradesh,Chhatarpur,Rice,4362.0,3576.0,890.0,261.72,-70.59,0.04,1.5,5.449844,5.28873,5.610958,both_bands_midpoint,6.8414,-12.4106,True,True,True
 Madhya Pradesh,Chhatarpur,Sugarcane,436.26,61.0,0.0,6.11,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Chhatarpur,Wheat,1101775.0,852926.0,90180.0,396639.0,339.83,0.2,1.8,0.449763,0.449353,0.450174,both_bands_midpoint,9.8997,-14.9225,True,True,True
-Madhya Pradesh,Chhindwara,Cotton(Lint),0.0,59386.0,12960.0,11821.91,-8.78,0.85,8.885,0.256745,0.218233,0.295257,des_only_exact,,-0.0,True,True,True
+Madhya Pradesh,Chhindwara,Cotton(Lint),0.0,59386.0,12960.0,11821.91,-8.78,0.85,8.885,0.256745,0.231071,0.28242,des_only_exact,,-0.0,True,True,True
 Madhya Pradesh,Chhindwara,Rice,104204.0,104852.0,3810.0,6252.24,64.1,0.04,1.5,0.914072,0.822665,1.00548,both_bands_sheet_exact,-0.0,0.6218,True,True,True
 Madhya Pradesh,Chhindwara,Sugarcane,369166.48,36153.0,0.0,5168.33,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Chhindwara,Wheat,1045602.0,1385078.0,96590.0,376416.72,289.71,0.2,1.8,0.461887,0.415698,0.508076,bhuvan10_hard_des15_miss,-0.0,32.467,True,False,False
@@ -135,11 +135,11 @@ Madhya Pradesh,Damoh,Wheat,571297.0,517255.0,45290.0,205666.92,354.11,0.2,1.8,0.
 Madhya Pradesh,Datia,Rice,366258.0,213549.0,0.0,21975.48,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Datia,Sugarcane,220393.25,41444.0,0.0,3085.51,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Datia,Wheat,665848.0,534232.0,126070.0,239705.28,90.14,0.2,1.8,1.022143,1.00293,1.041356,both_bands_midpoint,7.9705,-13.3717,True,True,True
-Madhya Pradesh,Dewas,Cotton(Lint),0.0,561.0,1090.0,1070.68,-1.77,0.85,8.885,2.285834,1.942959,2.628709,des_only_exact,,-0.0,True,True,True
+Madhya Pradesh,Dewas,Cotton(Lint),0.0,561.0,1090.0,1070.68,-1.77,0.85,8.885,2.285834,2.057251,2.514418,des_only_exact,,-0.0,True,True,True
 Madhya Pradesh,Dewas,Rice,2042.0,171.0,0.0,122.52,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Dewas,Sugarcane,763.4,237.0,0.0,10.69,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Dewas,Wheat,1256822.0,1164551.0,111130.0,452455.92,307.14,0.2,1.8,0.442107,0.405566,0.486318,both_bands_sheet_exact,-0.0,-7.3416,True,True,True
-Madhya Pradesh,Dhar,Cotton(Lint),0.0,117816.0,42850.0,504352.7,1077.02,0.85,8.885,0.427886,0.363703,0.492068,des_only_exact,,0.0001,True,True,True
+Madhya Pradesh,Dhar,Cotton(Lint),0.0,117816.0,42850.0,504352.7,1077.02,0.85,8.885,0.427886,0.385097,0.470674,des_only_exact,,0.0001,True,True,True
 Madhya Pradesh,Dhar,Rice,34.0,29.0,0.0,2.04,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Dhar,Sugarcane,22437.66,20362.0,0.0,314.13,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Dhar,Wheat,1605411.0,1773206.0,140540.0,577947.96,311.23,0.2,1.8,0.437707,0.393937,0.455731,both_bands_sheet_exact,-0.0001,10.4518,True,True,True
@@ -157,14 +157,14 @@ Madhya Pradesh,Harda,Cotton(Lint),0.0,0.0,120.0,0.0,,0.85,8.885,8.885,,,no_targe
 Madhya Pradesh,Harda,Rice,8240.0,23155.0,0.0,494.4,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Harda,Sugarcane,0.0,30.0,0.0,0.0,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Harda,Wheat,645871.0,512931.0,162630.0,232513.56,42.97,0.2,1.8,1.366202,1.347506,1.384897,both_bands_midpoint,8.5151,-13.8207,True,True,True
-Madhya Pradesh,Indore,Cotton(Lint),0.0,67.0,550.0,123.25,-77.59,0.85,8.885,8.885,8.208955,11.106234,des_only_kept,,-7.9999,True,True,True
+Madhya Pradesh,Indore,Cotton(Lint),0.0,67.0,550.0,123.25,-77.59,0.85,8.885,8.885,8.691835,10.623354,des_only_kept,,-7.9999,True,True,True
 Madhya Pradesh,Indore,Rice,3.0,38.0,0.0,0.18,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Indore,Sugarcane,62.91,13.0,0.0,0.88,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Indore,Wheat,1002858.0,1009701.0,97260.0,361028.88,271.2,0.2,1.8,0.484914,0.436423,0.533406,both_bands_sheet_exact,-0.0,0.6823,True,True,True
 Madhya Pradesh,Jabalpur,Rice,614827.0,673606.0,16880.0,36889.62,118.54,0.04,1.5,0.686372,0.617735,0.720451,both_bands_sheet_exact,0.0,9.5603,True,True,True
 Madhya Pradesh,Jabalpur,Sugarcane,58713.6,10679.0,0.0,821.99,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Jabalpur,Wheat,839752.0,767426.0,60680.0,302310.72,398.2,0.2,1.8,0.361297,0.336045,0.397427,both_bands_sheet_exact,-0.0,-8.6128,True,True,True
-Madhya Pradesh,Jhabua,Cotton(Lint),0.0,23997.0,6690.0,84821.06,1167.88,0.85,8.885,0.327982,0.278785,0.37718,des_only_exact,,-0.0001,True,True,True
+Madhya Pradesh,Jhabua,Cotton(Lint),0.0,23997.0,6690.0,84821.06,1167.88,0.85,8.885,0.327982,0.295184,0.36078,des_only_exact,,-0.0001,True,True,True
 Madhya Pradesh,Jhabua,Rice,7868.0,7927.0,0.0,472.08,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Jhabua,Sugarcane,113.91,12.0,0.0,1.59,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Jhabua,Wheat,289118.0,283207.0,40730.0,104082.48,155.54,0.2,1.8,0.704384,0.633945,0.774822,both_bands_sheet_exact,0.0,-2.0444,True,True,True
@@ -215,7 +215,7 @@ Madhya Pradesh,Raisen,Sugarcane,66672.58,7506.0,0.0,933.42,,0.28,0.05,0.05,,,no_
 Madhya Pradesh,Raisen,Wheat,1226603.0,967586.0,165530.0,441577.08,166.77,0.2,1.8,0.734647,0.72707,0.742225,both_bands_midpoint,8.877,-14.1142,True,True,True
 Madhya Pradesh,Rajgarh,Rice,67.0,598.0,0.0,4.02,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Rajgarh,Wheat,1756588.0,1217446.0,94260.0,632371.68,570.88,0.2,1.8,0.268304,0.241474,0.295135,bhuvan10_hard_des15_miss,-0.0001,-30.6926,True,False,False
-Madhya Pradesh,Ratlam,Cotton(Lint),0.0,15334.0,190.0,30674.67,16044.56,0.85,8.885,0.014577,0.012391,0.016764,des_only_exact,,-0.0025,True,True,True
+Madhya Pradesh,Ratlam,Cotton(Lint),0.0,15334.0,190.0,30674.67,16044.56,0.85,8.885,0.014577,0.01312,0.016035,des_only_exact,,-0.0025,True,True,True
 Madhya Pradesh,Ratlam,Rice,159.0,77.0,0.0,9.54,,0.04,1.5,1.5,,,no_target_kept,,,,,False
 Madhya Pradesh,Ratlam,Sugarcane,128.61,13.0,0.0,1.8,,0.28,0.05,0.05,,,no_target_kept,,,,,False
 Madhya Pradesh,Ratlam,Wheat,1108815.0,1153133.0,68920.0,399173.4,479.18,0.2,1.8,0.310782,0.279704,0.34186,both_bands_sheet_exact,-0.0001,3.9968,True,True,True
@@ -351,7 +351,7 @@ Maharashtra,Pune,Sugarcane,14743512.0,16859990.0,1249240.0,1592299.3,27.46,0.4,0
 Maharashtra,Pune,Wheat,135193.0,116262.32,0.0,40557.9,,0.2,1.5,1.5,,,no_target_kept,,,,,False
 Maharashtra,Raigad,Rice,151930.0,515575.09,0.0,193710.75,,0.85,1.5,1.5,,,no_target_kept,,,,,False
 Maharashtra,Ratnagiri,Rice,105458.0,412955.01,0.0,134458.95,,0.85,1.5,1.5,,,no_target_kept,,,,,False
-Maharashtra,Ratnagiri,Sugarcane,0.0,1523.8,12310.0,0.0,,0.4,0.27,20.19622,17.166787,23.225653,des_only_exact,,0.0,True,True,True
+Maharashtra,Ratnagiri,Sugarcane,0.0,1523.8,12310.0,0.0,,0.4,0.27,20.19622,18.176598,22.215842,des_only_exact,,0.0,True,True,True
 Maharashtra,Sangli,Cotton(Lint),47.0,125.0,4440.0,122.7,-97.24,0.687,3.8,137.50813,123.757317,151.258943,bhuvan10_hard_des15_miss,0.0,165.9574,True,False,False
 Maharashtra,Sangli,Rice,30670.0,38937.54,0.0,39104.25,,0.85,1.5,1.5,,,no_target_kept,,,,,False
 Maharashtra,Sangli,Sugarcane,15489208.0,14226289.0,678250.0,1672834.46,146.64,0.4,0.27,0.109471,0.101311,0.120419,both_bands_sheet_exact,-0.0003,-8.1539,True,True,True
@@ -361,7 +361,7 @@ Maharashtra,Satara,Rice,83059.0,93200.74,0.0,105900.22,,0.85,1.5,1.5,,,no_target
 Maharashtra,Satara,Sugarcane,11783489.0,12747112.5,597730.0,1272616.81,112.91,0.4,0.27,0.126815,0.114134,0.134813,both_bands_sheet_exact,-0.0001,8.1776,True,True,True
 Maharashtra,Satara,Wheat,101491.0,104153.63,0.0,30447.3,,0.2,1.5,1.5,,,no_target_kept,,,,,False
 Maharashtra,Sindhudurg,Rice,134276.0,344748.44,12440.0,171201.9,1276.22,0.85,1.5,0.108994,0.098095,0.119894,bhuvan10_hard_des15_miss,-0.0001,156.7459,True,False,False
-Maharashtra,Sindhudurg,Sugarcane,0.0,99127.2,10570.0,0.0,,0.4,0.27,0.27,0.22659,0.306563,des_only_kept,,1.2842,True,True,True
+Maharashtra,Sindhudurg,Sugarcane,0.0,99127.2,10570.0,0.0,,0.4,0.27,0.27,0.239919,0.293234,des_only_kept,,1.2842,True,True,True
 Maharashtra,Solapur,Cotton(Lint),827.0,413.96,390.0,2158.97,453.58,0.687,3.8,0.68644,0.617796,0.755084,bhuvan10_hard_des15_miss,0.0001,-49.9444,True,False,False
 Maharashtra,Solapur,Rice,0.0,34.61,0.0,0.0,,0.85,1.5,1.5,,,no_target_kept,,,,,False
 Maharashtra,Solapur,Sugarcane,26330550.0,20058059.5,1279720.0,2843699.4,122.21,0.4,0.27,0.121505,0.109355,0.133656,bhuvan10_hard_des15_miss,-0.0002,-23.8223,True,False,False
