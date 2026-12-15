@@ -33,6 +33,30 @@ export function Platform() {
 
   const weatherSlice = useMemo(() => result?.weather.slice(-7) ?? [], [result]);
 
+  const mapView = useMemo(() => {
+    if (result) {
+      return {
+        lat: result.location.lat,
+        lon: result.location.lon,
+        radiusKm: result.location.radiusKm,
+        label: result.location.label,
+        vigor: result.biomass.vigor,
+        moistureStress: result.biomass.moistureStress,
+      };
+    }
+    const parsedLat = Number(lat);
+    const parsedLon = Number(lon);
+    const parsedRadius = Number(radiusKm);
+    return {
+      lat: Number.isFinite(parsedLat) ? parsedLat : 19.076,
+      lon: Number.isFinite(parsedLon) ? parsedLon : 72.8777,
+      radiusKm: Number.isFinite(parsedRadius) && parsedRadius > 0 ? parsedRadius : 1,
+      label: mode === "pin" ? `PIN ${pin || "—"}` : mode === "place" ? place || "Place" : "Coordinates",
+      vigor: "—",
+      moistureStress: "—",
+    };
+  }, [result, lat, lon, radiusKm, mode, pin, place]);
+
   function onSubmit(event: React.FormEvent) {
     event.preventDefault();
     setError(null);
@@ -187,6 +211,39 @@ export function Platform() {
           </div>
         )}
 
+        <div className="section-head">
+          <div>
+            <h2>Field view</h2>
+            <p>
+              {result
+                ? result.location.label
+                : "Satellite preview of your AOI — assess a PIN, place, or coordinate to refresh it."}
+            </p>
+          </div>
+          {result && (
+            <div className="meta">
+              <div>
+                {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
+              </div>
+              <div>
+                r = {result.location.radiusKm} km · {result.location.areaHa} ha
+              </div>
+              <div>
+                veg · {result.dataSource.vegetation} · weather · {result.dataSource.weather}
+              </div>
+            </div>
+          )}
+        </div>
+
+        <AoiMap
+          lat={mapView.lat}
+          lon={mapView.lon}
+          radiusKm={mapView.radiusKm}
+          label={mapView.label}
+          vigor={mapView.vigor}
+          moistureStress={mapView.moistureStress}
+        />
+
         {result && (
           <>
             {result.dataSource.sampleNotice && (
@@ -198,29 +255,9 @@ export function Platform() {
             <div className="section-head">
               <div>
                 <h2>Field pulse</h2>
-                <p>{result.location.label}</p>
-              </div>
-              <div className="meta">
-                <div>
-                  {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
-                </div>
-                <div>
-                  r = {result.location.radiusKm} km · {result.location.areaHa} ha
-                </div>
-                <div>
-                  veg · {result.dataSource.vegetation} · weather · {result.dataSource.weather}
-                </div>
+                <p>Vegetation indices and biomass for the AOI above.</p>
               </div>
             </div>
-
-            <AoiMap
-              lat={result.location.lat}
-              lon={result.location.lon}
-              radiusKm={result.location.radiusKm}
-              label={result.location.label}
-              vigor={result.biomass.vigor}
-              moistureStress={result.biomass.moistureStress}
-            />
 
             <div className="metrics metrics-row">
               <div className="metric">
