@@ -3,9 +3,20 @@ export const dynamic = "force-dynamic";
 
 type Ctx = { params: Promise<{ z: string; x: string; y: string }> };
 
+function vegetationDate(): string {
+  // NASA GIBS 8-day NDVI products are keyed by period start dates.
+  // Use a date ~16 days back so the composite is usually available.
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() - 16);
+  return d.toISOString().slice(0, 10);
+}
+
 /**
- * Same-origin proxy for Esri World Imagery XYZ tiles.
- * Query `?layer=streets` switches to OSM.
+ * Same-origin tile proxy:
+ * - satellite: Esri World Imagery
+ * - streets / road: OpenStreetMap
+ * - vegetation: NASA GIBS MODIS NDVI (plant greenness)
+ * - labels: Esri place labels
  */
 export async function GET(request: Request, context: Ctx) {
   const { z, x, y } = await context.params;
@@ -17,12 +28,18 @@ export async function GET(request: Request, context: Ctx) {
   }
 
   const layer = new URL(request.url).searchParams.get("layer") || "satellite";
-  const upstream =
-    layer === "streets"
-      ? `https://tile.openstreetmap.org/${zi}/${xi}/${yi}.png`
-      : layer === "labels"
-        ? `https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/${zi}/${yi}/${xi}`
-        : `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${zi}/${yi}/${xi}`;
+  let upstream: string;
+  if (layer === "streets" || layer === "road") {
+    upstream = `https://tile.openstreetmap.org/${zi}/${xi}/${yi}.png`;
+  } else if (layer === "vegetation") {
+    const day = vegetationDate();
+    const level = Math.min(zi, 9);
+    upstream = `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_NDVI_8Day/default/${day}/GoogleMapsCompatible_Level9/${level}/${yi}/${xi}.jpg`;
+  } else if (layer === "labels") {
+    upstream = `https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/${zi}/${yi}/${xi}`;
+  } else {
+    upstream = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${zi}/${yi}/${xi}`;
+  }
 
   const res = await fetch(upstream, {
     headers: {

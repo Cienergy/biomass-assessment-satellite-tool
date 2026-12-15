@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Circle, CircleMarker, LayerGroup, Map as LeafletMap, TileLayer } from "leaflet";
 
+export type Basemap = "satellite" | "road" | "vegetation";
+
 type Props = {
   lat: number;
   lon: number;
@@ -10,16 +12,26 @@ type Props = {
   label?: string;
   vigor?: string;
   moistureStress?: string;
+  basemap?: Basemap;
+  onBasemapChange?: (next: Basemap) => void;
 };
 
 type MapBundle = {
   map: LeafletMap;
   overlays: LayerGroup;
   satellite: TileLayer;
+  road: TileLayer;
+  vegetation: TileLayer;
   labels: TileLayer;
   aoi: Circle | null;
   center: CircleMarker | null;
 };
+
+const BASEMAPS: Array<{ id: Basemap; label: string; hint: string }> = [
+  { id: "satellite", label: "Satellite", hint: "Photo view" },
+  { id: "road", label: "Road", hint: "Streets & towns" },
+  { id: "vegetation", label: "Vegetation", hint: "Plant greenness" },
+];
 
 function snapshotUrl(lat: number, lon: number, radiusKm: number): string {
   const q = new URLSearchParams({
@@ -39,12 +51,21 @@ export function AoiMap({
   label = "Area of interest",
   vigor,
   moistureStress,
+  basemap: basemapProp,
+  onBasemapChange,
 }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const bundleRef = useRef<MapBundle | null>(null);
   const [ready, setReady] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
+  const [basemapLocal, setBasemapLocal] = useState<Basemap>("satellite");
+  const basemap = basemapProp ?? basemapLocal;
+
+  function setBasemap(next: Basemap) {
+    if (onBasemapChange) onBasemapChange(next);
+    else setBasemapLocal(next);
+  }
 
   const snapshot = useMemo(() => snapshotUrl(lat, lon, radiusKm), [lat, lon, radiusKm]);
   const mapKey = `${lat.toFixed(5)}:${lon.toFixed(5)}:${radiusKm}`;
@@ -93,13 +114,21 @@ export function AoiMap({
       const satellite = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=satellite", {
         maxZoom: 18,
         attribution: "Imagery © Esri / Maxar (proxied)",
-      }).addTo(map);
-
+      });
+      const road = L.tileLayer("/api/map/tile/{z}/{x}/{y}.png?layer=road", {
+        maxZoom: 19,
+        attribution: "&copy; OpenStreetMap (proxied)",
+      });
+      const vegetation = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=vegetation", {
+        maxZoom: 9,
+        opacity: 0.92,
+        attribution: "MODIS NDVI © NASA GIBS (proxied)",
+      });
       const labels = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=labels", {
         maxZoom: 18,
         opacity: 0.95,
         attribution: "Labels © Esri (proxied)",
-      }).addTo(map);
+      });
 
       const overlays = L.layerGroup().addTo(map);
 
@@ -136,6 +165,8 @@ export function AoiMap({
         map,
         overlays,
         satellite,
+        road,
+        vegetation,
         labels,
         aoi,
         center,
@@ -171,15 +202,59 @@ export function AoiMap({
     };
   }, [mapKey, lat, lon, radiusKm, label, vigor, moistureStress]);
 
+  // Apply selected basemap whenever it changes.
+  useEffect(() => {
+    const bundle = bundleRef.current;
+    if (!bundle || !ready) return;
+    const { map, satellite, road, vegetation, labels } = bundle;
+
+    const layers = [satellite, road, vegetation] as const;
+    for (const layer of layers) {
+      if (map.hasLayer(layer)) map.removeLayer(layer);
+    }
+
+    const active =
+      basemap === "road" ? road : basemap === "vegetation" ? vegetation : satellite;
+    active.addTo(map);
+
+    // Keep place names above satellite / vegetation; road map already has names.
+    if (basemap === "road") {
+      if (map.hasLayer(labels)) map.removeLayer(labels);
+    } else {
+      if (map.hasLayer(labels)) map.removeLayer(labels);
+      labels.addTo(map);
+    }
+
+    map.invalidateSize({ animate: false });
+  }, [basemap, ready, mapKey]);
+
+  const showSnapshot = !imgFailed && (!ready || basemap === "satellite");
+
   return (
     <div className="map-shell map-shell-section" id="satellite-map">
+      <div className="basemap-panel" role="radiogroup" aria-label="Map view">
+        {BASEMAPS.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            role="radio"
+            aria-checked={basemap === item.id}
+            className={`basemap-btn${basemap === item.id ? " is-on" : ""}`}
+            onClick={() => setBasemap(item.id)}
+          >
+            <strong>{item.label}</strong>
+            <span>{item.hint}</span>
+          </button>
+        ))}
+      </div>
+
       <div className="map-frame map-frame-section">
-        {!imgFailed && (
+        {showSnapshot && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             className={`map-snapshot${imgLoaded ? " map-snapshot-ready" : ""}${
-              ready ? " map-snapshot-dim" : ""
-            }`}
+              ready && basemap === "satellite" ? " map-snapshot-dim" : ""
+            }${ready && basemap !== "satellite" ? " map-snapshot-hide" : ""}`}
             src={snapshot}
             alt={`Satellite view near ${label}`}
             onLoad={() => setImgLoaded(true)}
@@ -189,7 +264,7 @@ export function AoiMap({
 
         {imgFailed && !ready && <div className="map-fallback-msg">Satellite imagery unavailable.</div>}
 
-        {!ready && imgLoaded && (
+        {!ready && imgLoaded && basemap === "satellite" && (
           <svg className="map-aoi-overlay" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
             <circle cx="50" cy="50" r="28" fill="rgba(198,245,76,0.18)" stroke="#c6f54c" strokeWidth="1.3" />
             <circle cx="50" cy="50" r="1.5" fill="#c6f54c" stroke="#0b3d2e" strokeWidth="0.6" />
@@ -204,7 +279,8 @@ export function AoiMap({
 
         <div className="map-caption">
           <span>
-            {lat.toFixed(4)}°, {lon.toFixed(4)}° · {radiusKm} km
+            {lat.toFixed(4)}°, {lon.toFixed(4)}° · {radiusKm} km ·{" "}
+            {basemap === "road" ? "Road" : basemap === "vegetation" ? "Vegetation" : "Satellite"}
           </span>
           {vigor && vigor !== "—" ? (
             <span>

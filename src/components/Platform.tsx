@@ -201,7 +201,7 @@ export function Platform() {
               <div className="section-head">
                 <div>
                   <h2>Satellite map</h2>
-                  <p>{result.location.label} — search circle on live satellite imagery.</p>
+                  <p>{result.location.label} — switch Satellite, Road, or Vegetation view.</p>
                 </div>
                 <div className="meta">
                   <div>

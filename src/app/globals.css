@@ -369,6 +369,51 @@ button {
   margin-bottom: 1.75rem;
 }
 
+.basemap-panel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  padding: 0.9rem 1rem 0.75rem;
+}
+
+.basemap-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  border: 1px solid var(--fog);
+  background: white;
+  color: var(--leaf);
+  border-radius: 14px;
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.basemap-btn strong {
+  font-size: 0.95rem;
+}
+
+.basemap-btn span {
+  font-size: 0.78rem;
+  color: #6a7f73;
+  font-weight: 600;
+}
+
+.basemap-btn:hover {
+  border-color: var(--leaf);
+}
+
+.basemap-btn.is-on {
+  background: var(--canopy);
+  border-color: var(--canopy);
+  color: var(--signal);
+}
+
+.basemap-btn.is-on span {
+  color: rgba(231, 247, 176, 0.85);
+}
+
 .map-frame-section {
   height: min(58vh, 520px);
   min-height: 380px;
@@ -1009,6 +1054,9 @@ button {
   }
   .field.span-2 {
     grid-column: span 1;
+  }
+  .basemap-panel {
+    grid-template-columns: 1fr;
   }
   .crop-tab {
     padding: 0.85rem 0.55rem;
