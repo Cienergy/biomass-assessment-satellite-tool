@@ -1,0 +1,153 @@
+state,crop,base_kind,base,bhuvan_surplus_t,bhuvan_gross_t,n_districts,n_districts_nonzero_surplus,typical_surplus_ratio,expected_typical_surplus_t,coverage_bhuvan_over_typical,usable_for_rcr_calib,gate_reason
+Andaman & Nicobar,Rice,production_t,10523.36,0.0,0.0,2,0,0.75,7892.52,0.0,False,bhuvan_zero
+Andaman & Nicobar,Wheat,production_t,0.0,0.0,0.0,2,0,0.44999999999999996,0.0,,False,no_des_base
+Andaman & Nicobar,Cotton(Lint),area_ha,0.0,0.0,0.0,2,0,3.0,0.0,,False,no_des_base
+Andaman & Nicobar,Sugarcane,production_t,2986.78,0.0,0.0,2,0,0.105,313.612,0.0,False,bhuvan_zero
+Andhra Pradesh,Rice,production_t,8419934.0,1257970.0,15706480.0,23,18,0.75,6314950.5,0.1992,False,bhuvan_undercount_coverage=0.20
+Andhra Pradesh,Wheat,production_t,72.0,0.0,0.0,23,0,0.44999999999999996,32.4,0.0,False,bhuvan_zero
+Andhra Pradesh,Cotton(Lint),area_ha,385920.0,4966390.0,7597950.0,23,14,3.0,1157760.0,4.2897,False,bhuvan_overcount_coverage=4.29
+Andhra Pradesh,Sugarcane,production_t,3078865.0,48630.0,86330.0,23,5,0.105,323280.825,0.1504,False,bhuvan_undercount_coverage=0.15
+Arunachal Pradesh,Rice,production_t,254396.4,10140.0,78970.0,15,8,0.75,190797.3,0.0531,False,bhuvan_undercount_coverage=0.05
+Arunachal Pradesh,Wheat,production_t,7945.0,0.0,0.0,15,0,0.44999999999999996,3575.25,0.0,False,bhuvan_zero
+Arunachal Pradesh,Cotton(Lint),area_ha,0.0,0.0,0.0,15,0,3.0,0.0,,False,no_des_base
+Arunachal Pradesh,Sugarcane,production_t,46569.0,0.0,0.0,15,0,0.105,4889.745,0.0,False,bhuvan_zero
+Assam,Rice,production_t,6044899.0,501570.0,3736270.0,23,23,0.75,4533674.25,0.1106,False,bhuvan_undercount_coverage=0.11
+Assam,Wheat,production_t,12614.0,0.0,0.0,23,0,0.44999999999999996,5676.3,0.0,False,bhuvan_zero
+Assam,Cotton(Lint),area_ha,616.0,0.0,0.0,23,0,3.0,1848.0,0.0,False,bhuvan_zero
+Assam,Sugarcane,production_t,1299006.0,0.0,0.0,23,0,0.105,136395.63,0.0,False,bhuvan_zero
+Bihar,Rice,production_t,4716455.0,474160.0,2025680.0,37,37,0.75,3537341.25,0.134,False,bhuvan_undercount_coverage=0.13
+Bihar,Wheat,production_t,6600113.0,730980.0,7026390.0,37,37,0.44999999999999996,2970050.85,0.2461,False,bhuvan_undercount_coverage=0.25
+Bihar,Cotton(Lint),area_ha,0.0,0.0,0.0,37,0,3.0,0.0,,False,no_des_base
+Bihar,Sugarcane,production_t,14452034.0,24690.0,55120.0,37,2,0.105,1517463.57,0.0163,False,bhuvan_undercount_coverage=0.02
+Chandigarh,Rice,production_t,462.0,340.0,820.0,1,1,0.75,346.5,0.9812,True,ok_coverage=0.98
+Chandigarh,Wheat,production_t,2735.0,490.0,4490.0,1,1,0.44999999999999996,1230.75,0.3981,False,bhuvan_undercount_coverage=0.40
+Chandigarh,Cotton(Lint),area_ha,0.0,0.0,0.0,1,0,3.0,0.0,,False,no_des_base
+Chandigarh,Sugarcane,production_t,0.0,0.0,0.0,1,0,0.105,0.0,,False,no_des_base
+Chhattisgarh,Rice,production_t,11224482.0,1292960.0,12922740.0,16,16,0.75,8418361.5,0.1536,False,bhuvan_undercount_coverage=0.15
+Chhattisgarh,Wheat,production_t,206899.0,2080.0,10500.0,16,2,0.44999999999999996,93104.55,0.0223,False,bhuvan_undercount_coverage=0.02
+Chhattisgarh,Cotton(Lint),area_ha,10073.0,1170.0,1990.0,16,1,3.0,30219.0,0.0387,False,bhuvan_undercount_coverage=0.04
+Chhattisgarh,Sugarcane,production_t,161903.0,0.0,0.0,16,0,0.105,16999.815,0.0,False,bhuvan_zero
+Dadar & Nagar Haveli,Rice,production_t,0.0,0.0,0.0,1,0,0.75,0.0,,False,no_des_base
+Dadar & Nagar Haveli,Wheat,production_t,0.0,0.0,0.0,1,0,0.44999999999999996,0.0,,False,no_des_base
+Dadar & Nagar Haveli,Cotton(Lint),area_ha,0.0,0.0,0.0,1,0,3.0,0.0,,False,no_des_base
+Dadar & Nagar Haveli,Sugarcane,production_t,0.0,0.0,0.0,1,0,0.105,0.0,,False,no_des_base
+Daman & Diu,Rice,production_t,0.0,0.0,0.0,2,0,0.75,0.0,,False,no_des_base
+Daman & Diu,Wheat,production_t,0.0,0.0,0.0,2,0,0.44999999999999996,0.0,,False,no_des_base
+Daman & Diu,Cotton(Lint),area_ha,0.0,4590.0,18540.0,2,1,3.0,0.0,,False,no_des_base
+Daman & Diu,Sugarcane,production_t,0.0,0.0,0.0,2,0,0.105,0.0,,False,no_des_base
+Delhi,Rice,production_t,0.0,160.0,1720.0,1,1,0.75,0.0,,False,no_des_base
+Delhi,Wheat,production_t,0.0,660.0,9260.0,1,1,0.44999999999999996,0.0,,False,no_des_base
+Delhi,Cotton(Lint),area_ha,0.0,0.0,0.0,1,0,3.0,0.0,,False,no_des_base
+Delhi,Sugarcane,production_t,0.0,0.0,0.0,1,0,0.105,0.0,,False,no_des_base
+Goa,Rice,production_t,119874.0,43280.0,168330.0,2,2,0.75,89905.5,0.4814,False,bhuvan_undercount_coverage=0.48
+Goa,Wheat,production_t,0.0,0.0,0.0,2,0,0.44999999999999996,0.0,,False,no_des_base
+Goa,Cotton(Lint),area_ha,0.0,0.0,0.0,2,0,3.0,0.0,,False,no_des_base
+Goa,Sugarcane,production_t,30501.0,0.0,0.0,2,0,0.105,3202.605,0.0,False,bhuvan_zero
+Gujarat,Rice,production_t,2301508.0,0.0,0.0,25,0,0.75,1726131.0,0.0,False,bhuvan_zero
+Gujarat,Wheat,production_t,4103948.0,71930.0,258260.0,25,4,0.44999999999999996,1846776.6,0.0389,False,bhuvan_undercount_coverage=0.04
+Gujarat,Cotton(Lint),area_ha,2549241.0,3501520.0,13196880.0,25,21,3.0,7647723.0,0.4579,False,bhuvan_undercount_coverage=0.46
+Gujarat,Sugarcane,production_t,13461256.0,878760.0,2162910.0,25,7,0.105,1413431.88,0.6217,True,ok_coverage=0.62
+Haryana,Rice,production_t,5921470.0,1769560.0,7246810.0,19,19,0.75,4441102.5,0.3985,False,bhuvan_undercount_coverage=0.40
+Haryana,Wheat,production_t,11064250.0,1388360.0,16166960.0,19,19,0.44999999999999996,4978912.5,0.2788,False,bhuvan_undercount_coverage=0.28
+Haryana,Cotton(Lint),area_ha,574610.0,4305510.0,4827580.0,19,12,3.0,1723830.0,2.4976,False,bhuvan_overcount_coverage=2.50
+Haryana,Sugarcane,production_t,0.0,234180.0,642810.0,19,9,0.105,0.0,,False,no_des_base
+Himachal Pradesh,Rice,production_t,130054.0,39160.0,93300.0,12,6,0.75,97540.5,0.4015,False,bhuvan_undercount_coverage=0.40
+Himachal Pradesh,Wheat,production_t,609314.0,24180.0,95570.0,12,5,0.44999999999999996,274191.3,0.0882,False,bhuvan_undercount_coverage=0.09
+Himachal Pradesh,Cotton(Lint),area_ha,0.0,0.0,0.0,12,0,3.0,0.0,,False,no_des_base
+Himachal Pradesh,Sugarcane,production_t,21943.0,2560.0,6890.0,12,1,0.105,2304.015,1.1111,True,ok_coverage=1.11
+Jammu & Kashmir,Rice,production_t,0.0,1400.0,2820.0,14,1,0.75,0.0,,False,no_des_base
+Jammu & Kashmir,Wheat,production_t,586712.155,670.0,1980.0,14,1,0.44999999999999996,264020.47,0.0025,False,bhuvan_undercount_coverage=0.00
+Jammu & Kashmir,Cotton(Lint),area_ha,0.0,0.0,0.0,14,0,3.0,0.0,,False,no_des_base
+Jammu & Kashmir,Sugarcane,production_t,0.0,0.0,0.0,14,0,0.105,0.0,,False,no_des_base
+Jharkhand,Rice,production_t,4484675.0,1298440.0,6563410.0,22,22,0.75,3363506.25,0.386,False,bhuvan_undercount_coverage=0.39
+Jharkhand,Wheat,production_t,438543.0,10300.0,204990.0,22,13,0.44999999999999996,197344.35,0.0522,False,bhuvan_undercount_coverage=0.05
+Jharkhand,Cotton(Lint),area_ha,0.0,0.0,0.0,22,0,3.0,0.0,,False,no_des_base
+Jharkhand,Sugarcane,production_t,0.0,0.0,0.0,22,0,0.105,0.0,,False,no_des_base
+Karnataka,Rice,production_t,4353837.0,251140.0,4753500.0,27,25,0.75,3265377.75,0.0769,False,bhuvan_undercount_coverage=0.08
+Karnataka,Wheat,production_t,199919.0,0.0,0.0,27,0,0.44999999999999996,89963.55,0.0,False,bhuvan_zero
+Karnataka,Cotton(Lint),area_ha,945324.0,933810.0,2261250.0,27,14,3.0,2835972.0,0.3293,False,bhuvan_undercount_coverage=0.33
+Karnataka,Sugarcane,production_t,62141822.0,1800400.0,8669720.0,27,10,0.105,6524891.31,0.2759,False,bhuvan_undercount_coverage=0.28
+Kerala,Rice,production_t,592684.492,2230.0,22530.0,14,4,0.75,444513.369,0.005,False,bhuvan_undercount_coverage=0.01
+Kerala,Wheat,production_t,0.0,0.0,0.0,14,0,0.44999999999999996,0.0,,False,no_des_base
+Kerala,Cotton(Lint),area_ha,5.2,0.0,0.0,14,0,3.0,15.6,0.0,False,bhuvan_zero
+Kerala,Sugarcane,production_t,10123.87,0.0,0.0,14,0,0.105,1063.006,0.0,False,bhuvan_zero
+Ladakh,Rice,production_t,0.0,0.0,0.0,0,0,0.75,0.0,,False,no_des_base
+Ladakh,Wheat,production_t,7581.42,0.0,0.0,0,0,0.44999999999999996,3411.639,0.0,False,bhuvan_zero
+Ladakh,Cotton(Lint),area_ha,0.0,0.0,0.0,0,0,3.0,0.0,,False,no_des_base
+Ladakh,Sugarcane,production_t,0.0,0.0,0.0,0,0,0.105,0.0,,False,no_des_base
+Lakshadweep,Rice,production_t,0.0,0.0,0.0,1,0,0.75,0.0,,False,no_des_base
+Lakshadweep,Wheat,production_t,0.0,0.0,0.0,1,0,0.44999999999999996,0.0,,False,no_des_base
+Lakshadweep,Cotton(Lint),area_ha,0.0,0.0,0.0,1,0,3.0,0.0,,False,no_des_base
+Lakshadweep,Sugarcane,production_t,0.0,0.0,0.0,1,0,0.105,0.0,,False,no_des_base
+Madhya Pradesh,Rice,production_t,13126081.0,403120.0,4004600.0,48,20,0.75,9844560.75,0.0409,False,bhuvan_undercount_coverage=0.04
+Madhya Pradesh,Wheat,production_t,34977038.0,3961790.0,19758480.0,48,48,0.44999999999999996,15739667.1,0.2517,False,bhuvan_undercount_coverage=0.25
+Madhya Pradesh,Cotton(Lint),area_ha,595034.0,219560.0,1836370.0,48,13,3.0,1785102.0,0.123,False,bhuvan_undercount_coverage=0.12
+Madhya Pradesh,Sugarcane,production_t,784509.0,5440.0,1890.0,48,2,0.105,82373.445,0.066,False,bhuvan_undercount_coverage=0.07
+Maharashtra,Rice,production_t,3584451.853,52770.0,220060.0,34,6,0.75,2688338.89,0.0196,False,bhuvan_undercount_coverage=0.02
+Maharashtra,Wheat,production_t,2301022.597,20.0,70.0,34,2,0.44999999999999996,1035460.169,0.0,False,bhuvan_undercount_coverage=0.00
+Maharashtra,Cotton(Lint),area_ha,4240007.3,4682960.0,11004560.0,34,25,3.0,12720021.9,0.3682,False,bhuvan_undercount_coverage=0.37
+Maharashtra,Sugarcane,production_t,135754255.603,7651340.0,23353150.0,34,24,0.105,14254196.838,0.5368,True,ok_coverage=0.54
+Manipur,Rice,production_t,232820.0,10.0,6550.0,9,1,0.75,174615.0,0.0001,False,bhuvan_undercount_coverage=0.00
+Manipur,Wheat,production_t,5880.0,0.0,0.0,9,0,0.44999999999999996,2646.0,0.0,False,bhuvan_zero
+Manipur,Cotton(Lint),area_ha,0.0,0.0,0.0,9,0,3.0,0.0,,False,no_des_base
+Manipur,Sugarcane,production_t,289510.0,0.0,0.0,9,0,0.105,30398.55,0.0,False,bhuvan_zero
+Meghalaya,Rice,production_t,169303.0,8950.0,32520.0,7,3,0.75,126977.25,0.0705,False,bhuvan_undercount_coverage=0.07
+Meghalaya,Wheat,production_t,469.0,0.0,0.0,7,0,0.44999999999999996,211.05,0.0,False,bhuvan_zero
+Meghalaya,Cotton(Lint),area_ha,2142.0,0.0,0.0,7,0,3.0,6426.0,0.0,False,bhuvan_zero
+Meghalaya,Sugarcane,production_t,365.0,0.0,0.0,7,0,0.105,38.325,0.0,False,bhuvan_zero
+Mizoram,Rice,production_t,58836.0,520.0,6310.0,8,1,0.75,44127.0,0.0118,False,bhuvan_undercount_coverage=0.01
+Mizoram,Wheat,production_t,0.0,0.0,0.0,8,0,0.44999999999999996,0.0,,False,no_des_base
+Mizoram,Cotton(Lint),area_ha,9.0,0.0,0.0,8,0,3.0,27.0,0.0,False,bhuvan_zero
+Mizoram,Sugarcane,production_t,41371.0,0.0,0.0,8,0,0.105,4343.955,0.0,False,bhuvan_zero
+Nagaland,Rice,production_t,554669.0,7240.0,55160.0,8,3,0.75,416001.75,0.0174,False,bhuvan_undercount_coverage=0.02
+Nagaland,Wheat,production_t,2570.0,0.0,0.0,8,0,0.44999999999999996,1156.5,0.0,False,bhuvan_zero
+Nagaland,Cotton(Lint),area_ha,5.0,0.0,0.0,8,0,3.0,15.0,0.0,False,bhuvan_zero
+Nagaland,Sugarcane,production_t,108489.0,0.0,0.0,8,0,0.105,11391.345,0.0,False,bhuvan_zero
+Odisha,Rice,production_t,11932550.0,659130.0,4854810.0,30,27,0.75,8949412.5,0.0737,False,bhuvan_undercount_coverage=0.07
+Odisha,Wheat,production_t,345.2,0.0,0.0,30,0,0.44999999999999996,155.34,0.0,False,bhuvan_zero
+Odisha,Cotton(Lint),area_ha,0.0,200.0,300.0,30,1,3.0,0.0,,False,no_des_base
+Odisha,Sugarcane,production_t,394375.5,0.0,0.0,30,0,0.105,41409.427,0.0,False,bhuvan_zero
+Puducherry,Rice,production_t,60515.0,3030.0,33980.0,4,3,0.75,45386.25,0.0668,False,bhuvan_undercount_coverage=0.07
+Puducherry,Wheat,production_t,0.0,0.0,0.0,4,0,0.44999999999999996,0.0,,False,no_des_base
+Puducherry,Cotton(Lint),area_ha,398.0,0.0,0.0,4,0,3.0,1194.0,0.0,False,bhuvan_zero
+Puducherry,Sugarcane,production_t,153360.0,0.0,0.0,4,0,0.105,16102.8,0.0,False,bhuvan_zero
+Punjab,Rice,production_t,13751000.0,15151300.0,20896670.0,17,17,0.75,10313250.0,1.4691,True,ok_coverage=1.47
+Punjab,Wheat,production_t,16567400.0,8502360.0,23215640.0,17,17,0.44999999999999996,7455330.0,1.1404,True,ok_coverage=1.14
+Punjab,Cotton(Lint),area_ha,248900.0,3131750.0,3719070.0,17,11,3.0,746700.0,4.1941,False,bhuvan_overcount_coverage=4.19
+Punjab,Sugarcane,production_t,7506000.0,6680.0,16900.0,17,1,0.105,788130.0,0.0085,False,bhuvan_undercount_coverage=0.01
+Rajasthan,Rice,production_t,577457.0,5040.0,61380.0,32,6,0.75,433092.75,0.0116,False,bhuvan_undercount_coverage=0.01
+Rajasthan,Wheat,production_t,11321021.0,41690.0,13916760.0,32,15,0.44999999999999996,5094459.45,0.0082,False,bhuvan_undercount_coverage=0.01
+Rajasthan,Cotton(Lint),area_ha,814614.0,110180.0,337020.0,32,7,3.0,2443842.0,0.0451,False,bhuvan_undercount_coverage=0.05
+Rajasthan,Sugarcane,production_t,314986.0,0.0,0.0,32,0,0.105,33073.53,0.0,False,bhuvan_zero
+Sikkim,Rice,production_t,15290.0,1090.0,10970.0,4,1,0.75,11467.5,0.0951,False,bhuvan_undercount_coverage=0.10
+Sikkim,Wheat,production_t,486.0,0.0,0.0,4,0,0.44999999999999996,218.7,0.0,False,bhuvan_zero
+Sikkim,Cotton(Lint),area_ha,0.0,0.0,0.0,4,0,3.0,0.0,,False,no_des_base
+Sikkim,Sugarcane,production_t,0.0,0.0,0.0,4,0,0.105,0.0,,False,no_des_base
+Tamil Nadu,Rice,production_t,7438496.0,855330.0,8645970.0,30,26,0.75,5578872.0,0.1533,False,bhuvan_undercount_coverage=0.15
+Tamil Nadu,Wheat,production_t,0.0,0.0,0.0,30,0,0.44999999999999996,0.0,,False,no_des_base
+Tamil Nadu,Cotton(Lint),area_ha,166376.0,0.0,0.0,30,0,3.0,499128.0,0.0,False,bhuvan_zero
+Tamil Nadu,Sugarcane,production_t,17658090.0,0.0,0.0,30,0,0.105,1854099.45,0.0,False,bhuvan_zero
+Telangana,Rice,production_t,17211646.0,0.0,0.0,0,0,0.75,12908734.5,0.0,False,bhuvan_zero
+Telangana,Wheat,production_t,3022.0,0.0,0.0,0,0,0.44999999999999996,1359.9,0.0,False,bhuvan_zero
+Telangana,Cotton(Lint),area_ha,2024711.0,0.0,0.0,0,0,3.0,6074133.0,0.0,False,bhuvan_zero
+Telangana,Sugarcane,production_t,2928516.0,0.0,0.0,0,0,0.105,307494.18,0.0,False,bhuvan_zero
+The Dadra And Nagar Haveli And Daman And Diu,Rice,production_t,35829.0,0.0,0.0,0,0,0.75,26871.75,0.0,False,bhuvan_zero
+The Dadra And Nagar Haveli And Daman And Diu,Wheat,production_t,0.0,0.0,0.0,0,0,0.44999999999999996,0.0,,False,no_des_base
+The Dadra And Nagar Haveli And Daman And Diu,Cotton(Lint),area_ha,0.0,0.0,0.0,0,0,3.0,0.0,,False,no_des_base
+The Dadra And Nagar Haveli And Daman And Diu,Sugarcane,production_t,0.0,0.0,0.0,0,0,0.105,0.0,,False,no_des_base
+Tripura,Rice,production_t,788822.0,1900.0,2930.0,4,1,0.75,591616.5,0.0032,False,bhuvan_undercount_coverage=0.00
+Tripura,Wheat,production_t,43.0,0.0,0.0,4,0,0.44999999999999996,19.35,0.0,False,bhuvan_zero
+Tripura,Cotton(Lint),area_ha,390.0,0.0,0.0,4,0,3.0,1170.0,0.0,False,bhuvan_zero
+Tripura,Sugarcane,production_t,37888.0,0.0,0.0,4,0,0.105,3978.24,0.0,False,bhuvan_zero
+Uttar Pradesh,Rice,production_t,9736542.0,6581810.0,24569980.0,70,69,0.75,7302406.5,0.9013,True,ok_coverage=0.90
+Uttar Pradesh,Wheat,production_t,38070490.0,5433670.0,38826660.0,70,69,0.44999999999999996,17131720.5,0.3172,False,bhuvan_undercount_coverage=0.32
+Uttar Pradesh,Cotton(Lint),area_ha,3218.0,0.0,0.0,70,0,3.0,9654.0,0.0,False,bhuvan_zero
+Uttar Pradesh,Sugarcane,production_t,239436000.0,14207770.0,38487690.0,70,37,0.105,25140780.0,0.5651,True,ok_coverage=0.57
+Uttarakhand,Rice,production_t,493987.0,40640.0,158270.0,13,3,0.75,370490.25,0.1097,False,bhuvan_undercount_coverage=0.11
+Uttarakhand,Wheat,production_t,830504.0,41930.0,268510.0,13,3,0.44999999999999996,373726.8,0.1122,False,bhuvan_undercount_coverage=0.11
+Uttarakhand,Cotton(Lint),area_ha,0.0,0.0,0.0,13,0,3.0,0.0,,False,no_des_base
+Uttarakhand,Sugarcane,production_t,9001961.0,294500.0,1801760.0,13,5,0.105,945205.905,0.3116,False,bhuvan_undercount_coverage=0.31
+West Bengal,Rice,production_t,15833365.0,764950.0,14389950.0,19,14,0.75,11875023.75,0.0644,False,bhuvan_undercount_coverage=0.06
+West Bengal,Wheat,production_t,556901.0,0.0,0.0,19,0,0.44999999999999996,250605.45,0.0,False,bhuvan_zero
+West Bengal,Cotton(Lint),area_ha,80.0,0.0,0.0,19,0,3.0,240.0,0.0,False,bhuvan_zero
+West Bengal,Sugarcane,production_t,1442882.0,0.0,0.0,19,0,0.105,151502.61,0.0,False,bhuvan_zero

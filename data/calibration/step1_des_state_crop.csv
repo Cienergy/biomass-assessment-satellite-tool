@@ -1,0 +1,535 @@
+state,crop,area_ha,production_t,has_total_season,year
+Andaman & Nicobar,Arhar/Tur,1.0,0.3,False,2022-2023
+Andaman & Nicobar,Groundnut,4.5,2.7,False,2022-2023
+Andaman & Nicobar,Maize,15.14,34.22,False,2022-2023
+Andaman & Nicobar,Moong(Green Gram),206.95,76.49,False,2022-2023
+Andaman & Nicobar,Rapeseed & Mustard,0.5,0.46,False,2022-2023
+Andaman & Nicobar,Rice,4989.65,10523.36,False,2022-2023
+Andaman & Nicobar,Sesamum,1.0,0.45,False,2022-2023
+Andaman & Nicobar,Sugarcane,125.75,2986.78,False,2022-2023
+Andaman & Nicobar,Urad,331.4,118.67,False,2022-2023
+Andhra Pradesh,Arhar/Tur,197820.0,73342.0,True,2022-2023
+Andhra Pradesh,Bajra,21415.0,41038.0,True,2022-2023
+Andhra Pradesh,Castor seed,45831.0,14165.0,True,2022-2023
+Andhra Pradesh,Cotton(Lint),385920.0,787769.0,True,2022-2023
+Andhra Pradesh,Gram,62494.0,71038.0,True,2022-2023
+Andhra Pradesh,Groundnut,593913.0,600143.0,True,2022-2023
+Andhra Pradesh,Jowar,68649.0,277823.0,True,2022-2023
+Andhra Pradesh,Maize,385098.0,2748470.0,True,2022-2023
+Andhra Pradesh,Moong(Green Gram),67720.0,66505.0,True,2022-2023
+Andhra Pradesh,Niger Seed,2498.0,965.0,False,2022-2023
+Andhra Pradesh,Other Kharif Pulses,11065.0,13666.0,True,2022-2023
+Andhra Pradesh,Other Oilseeds,93367.0,2230781.0,False,2022-2023
+Andhra Pradesh,Potato,991.0,20358.0,True,2022-2023
+Andhra Pradesh,Ragi,11862.0,16930.0,True,2022-2023
+Andhra Pradesh,Rapeseed & Mustard,1806.0,1341.0,False,2022-2023
+Andhra Pradesh,Rice,2129089.0,8419934.0,True,2022-2023
+Andhra Pradesh,Safflower,4475.0,2558.0,True,2022-2023
+Andhra Pradesh,Sesamum,31753.0,7926.566,True,2022-2023
+Andhra Pradesh,Soyabean,14569.0,26779.0,True,2022-2023
+Andhra Pradesh,Sugarcane,40401.0,3078865.0,False,2022-2023
+Andhra Pradesh,Sunflower,20036.0,16574.0,True,2022-2023
+Andhra Pradesh,Tobacco,35910.0,67727.0,True,2022-2023
+Andhra Pradesh,Urad,345236.0,431142.0,True,2022-2023
+Andhra Pradesh,Wheat,59.0,72.0,False,2022-2023
+Arunachal Pradesh,Arhar/Tur,884.0,786.0,False,2022-2023
+Arunachal Pradesh,Groundnut,1217.0,1143.0,False,2022-2023
+Arunachal Pradesh,Maize,54643.0,86281.0,False,2022-2023
+Arunachal Pradesh,Moong(Green Gram),1393.0,1451.0,False,2022-2023
+Arunachal Pradesh,Other Kharif Pulses,2112.0,2156.0,False,2022-2023
+Arunachal Pradesh,Other Rabi Pulses,1286.0,858.0,False,2022-2023
+Arunachal Pradesh,Potato,6502.0,48146.0,False,2022-2023
+Arunachal Pradesh,Rapeseed & Mustard,28685.0,29778.0,False,2022-2023
+Arunachal Pradesh,Rice,137166.0,254396.4,False,2022-2023
+Arunachal Pradesh,Sesamum,2452.0,2196.0,False,2022-2023
+Arunachal Pradesh,Soyabean,3687.0,5231.0,False,2022-2023
+Arunachal Pradesh,Sugarcane,2160.0,46569.0,False,2022-2023
+Arunachal Pradesh,Sunflower,683.0,571.0,False,2022-2023
+Arunachal Pradesh,Urad,2699.0,2591.0,True,2022-2023
+Arunachal Pradesh,Wheat,4018.0,7945.0,False,2022-2023
+Assam,Arhar/Tur,6052.0,5244.0,False,2022-2023
+Assam,Castor seed,736.0,371.0,False,2022-2023
+Assam,Cotton(Lint),616.0,316.0,False,2022-2023
+Assam,Gram,2568.0,1964.0,False,2022-2023
+Assam,Linseed,4378.0,2695.0,False,2022-2023
+Assam,Maize,102103.0,416682.0,True,2022-2023
+Assam,Moong(Green Gram),13553.0,10344.0,False,2022-2023
+Assam,Niger Seed,5179.0,3080.0,False,2022-2023
+Assam,Other Rabi Pulses,16426.0,14126.0,False,2022-2023
+Assam,Potato,99029.0,965654.0,False,2022-2023
+Assam,Rapeseed & Mustard,319451.0,250815.0,False,2022-2023
+Assam,Rice,2307992.0,6044899.0,True,2022-2023
+Assam,Sesamum,12336.0,8606.0,False,2022-2023
+Assam,Sugarcane,29148.0,1299006.0,False,2022-2023
+Assam,Tobacco,65.0,45.0,False,2022-2023
+Assam,Urad,58956.0,39545.0,False,2022-2023
+Assam,Wheat,9680.0,12614.0,False,2022-2023
+Bihar,Arhar/Tur,13012.0,24321.0,False,2022-2023
+Bihar,Bajra,2352.0,2681.0,False,2022-2023
+Bihar,Castor seed,120.0,117.0,False,2022-2023
+Bihar,Gram,53168.0,57228.0,False,2022-2023
+Bihar,Groundnut,664.0,678.0,False,2022-2023
+Bihar,Jowar,917.0,979.0,False,2022-2023
+Bihar,Linseed,5206.0,4447.0,False,2022-2023
+Bihar,Maize,648057.0,3842035.0,True,2022-2023
+Bihar,Moong(Green Gram),115233.0,92625.0,True,2022-2023
+Bihar,Other Kharif Pulses,2412.0,1906.0,False,2022-2023
+Bihar,Other Rabi Pulses,1066.0,1072.0,False,2022-2023
+Bihar,Potato,108144.0,1980171.0,True,2022-2023
+Bihar,Ragi,2352.0,2358.0,False,2022-2023
+Bihar,Rapeseed & Mustard,81208.0,106777.0,False,2022-2023
+Bihar,Rice,1925600.0,4716455.0,True,2022-2023
+Bihar,Safflower,84.0,69.0,False,2022-2023
+Bihar,Sesamum,1318.0,1157.0,False,2022-2023
+Bihar,Soyabean,18132.0,17355.0,False,2022-2023
+Bihar,Sugarcane,210179.0,14452034.0,False,2022-2023
+Bihar,Sunflower,6340.0,8997.0,False,2022-2023
+Bihar,Tobacco,10324.0,18136.0,False,2022-2023
+Bihar,Urad,5835.0,5569.0,False,2022-2023
+Bihar,Wheat,2237483.0,6600113.0,False,2022-2023
+Chandigarh,Maize,10.0,30.0,False,2022-2023
+Chandigarh,Rice,84.0,462.0,False,2022-2023
+Chandigarh,Wheat,547.0,2735.0,False,2022-2023
+Chhattisgarh,Arhar/Tur,37118.0,25649.0,False,2022-2023
+Chhattisgarh,Bajra,106.0,62.0,False,2022-2023
+Chhattisgarh,Cotton(Lint),10073.0,5481.0,False,2022-2023
+Chhattisgarh,Gram,303625.0,272655.0,False,2022-2023
+Chhattisgarh,Groundnut,23515.0,38000.0,False,2022-2023
+Chhattisgarh,Jowar,913.0,1156.0,False,2022-2023
+Chhattisgarh,Linseed,8510.0,2647.0,False,2022-2023
+Chhattisgarh,Maize,134228.0,473959.0,False,2022-2023
+Chhattisgarh,Moong(Green Gram),4399.0,1607.0,True,2022-2023
+Chhattisgarh,Niger Seed,19878.0,4184.0,False,2022-2023
+Chhattisgarh,Other Kharif Pulses,2327.0,793.0,True,2022-2023
+Chhattisgarh,Other Rabi Pulses,587.0,241.0,False,2022-2023
+Chhattisgarh,Potato,5895.0,42207.0,True,2022-2023
+Chhattisgarh,Ragi,3532.0,1040.0,False,2022-2023
+Chhattisgarh,Rapeseed & Mustard,30670.0,17267.0,False,2022-2023
+Chhattisgarh,Rice,4335202.0,11224482.0,False,2022-2023
+Chhattisgarh,Safflower,105.0,35.0,False,2022-2023
+Chhattisgarh,Sesamum,14280.0,6886.0,False,2022-2023
+Chhattisgarh,Soyabean,27917.0,27107.0,False,2022-2023
+Chhattisgarh,Sugarcane,42107.0,161903.0,False,2022-2023
+Chhattisgarh,Sunflower,690.0,530.0,False,2022-2023
+Chhattisgarh,Tobacco,32.0,26.0,False,2022-2023
+Chhattisgarh,Urad,48994.0,18927.0,True,2022-2023
+Chhattisgarh,Wheat,125183.0,206899.0,False,2022-2023
+Goa,Groundnut,67.0,105.0,True,2022-2023
+Goa,Other Rabi Pulses,3599.0,3186.0,False,2022-2023
+Goa,Rice,11207.0,119874.0,True,2022-2023
+Goa,Sugarcane,491.0,30501.0,False,2022-2023
+Gujarat,Arhar/Tur,243771.0,283497.0,False,2022-2023
+Gujarat,Bajra,493500.0,1249181.0,True,2022-2023
+Gujarat,Castor seed,715552.0,1603177.0,False,2022-2023
+Gujarat,Cotton(Lint),2549241.0,10000770.0,False,2022-2023
+Gujarat,Gram,764049.0,1298167.0,False,2022-2023
+Gujarat,Groundnut,1762765.0,4530824.0,True,2022-2023
+Gujarat,Jowar,21653.0,29925.0,True,2022-2023
+Gujarat,Maize,400409.0,856618.0,True,2022-2023
+Gujarat,Moong(Green Gram),116892.0,95655.0,True,2022-2023
+Gujarat,Other Cereals,1945.0,1310.0,False,2022-2023
+Gujarat,Other Kharif Pulses,1447.0,958.0,False,2022-2023
+Gujarat,Other Rabi Pulses,42602.0,33915.0,False,2022-2023
+Gujarat,Potato,131429.0,4176113.0,False,2022-2023
+Gujarat,Ragi,10216.0,8299.0,False,2022-2023
+Gujarat,Rapeseed & Mustard,307032.0,603773.0,False,2022-2023
+Gujarat,Rice,884001.0,2301508.0,True,2022-2023
+Gujarat,Sesamum,189615.0,138851.0,True,2022-2023
+Gujarat,Soyabean,221498.0,372535.0,False,2022-2023
+Gujarat,Sugarcane,181068.0,13461256.0,False,2022-2023
+Gujarat,Tobacco,151956.0,337083.0,True,2022-2023
+Gujarat,Urad,68399.0,58249.0,True,2022-2023
+Gujarat,Wheat,1292842.0,4103948.0,False,2022-2023
+Haryana,Bajra,526260.0,1323360.0,False,2022-2023
+Haryana,Cotton(Lint),574610.0,999820.0,False,2022-2023
+Haryana,Gram,28890.0,26320.0,False,2022-2023
+Haryana,Jowar,26840.0,14130.0,False,2022-2023
+Haryana,Maize,4810.0,16010.0,False,2022-2023
+Haryana,Moong(Green Gram),30510.0,15090.0,False,2022-2023
+Haryana,Rapeseed & Mustard,831880.0,1414710.0,False,2022-2023
+Haryana,Rice,1661280.0,5921470.0,False,2022-2023
+Haryana,Wheat,2376610.0,11064250.0,False,2022-2023
+Himachal Pradesh,Arhar/Tur,13.0,11.0,False,2022-2023
+Himachal Pradesh,Bajra,539.0,274.0,False,2022-2023
+Himachal Pradesh,Gram,210.0,195.0,False,2022-2023
+Himachal Pradesh,Groundnut,36.0,35.0,False,2022-2023
+Himachal Pradesh,Linseed,136.0,37.0,False,2022-2023
+Himachal Pradesh,Maize,255539.0,708415.0,False,2022-2023
+Himachal Pradesh,Moong(Green Gram),154.0,77.0,False,2022-2023
+Himachal Pradesh,Other Kharif Pulses,6099.0,5260.0,False,2022-2023
+Himachal Pradesh,Other Rabi Pulses,130.0,155.0,False,2022-2023
+Himachal Pradesh,Ragi,1149.0,1072.0,False,2022-2023
+Himachal Pradesh,Rapeseed & Mustard,8564.0,7247.0,False,2022-2023
+Himachal Pradesh,Rice,67299.0,130054.0,False,2022-2023
+Himachal Pradesh,Sesamum,1588.0,470.0,False,2022-2023
+Himachal Pradesh,Soyabean,429.0,341.0,False,2022-2023
+Himachal Pradesh,Sugarcane,1440.0,21943.0,False,2022-2023
+Himachal Pradesh,Urad,5841.0,4222.0,False,2022-2023
+Himachal Pradesh,Wheat,319476.0,609314.0,False,2022-2023
+Jammu & Kashmir,Bajra,263.0,44.667,False,2022-2023
+Jammu & Kashmir,Gram,6.0,1.2,False,2022-2023
+Jammu & Kashmir,Linseed,40.0,99.127,False,2022-2023
+Jammu & Kashmir,Other Cereals,66.0,12.44,False,2022-2023
+Jammu & Kashmir,Other Kharif Pulses,5.0,1.2,False,2022-2023
+Jammu & Kashmir,Other Oilseeds,76.0,15.4,False,2022-2023
+Jammu & Kashmir,Other Rabi Pulses,61.0,33.13,False,2022-2023
+Jammu & Kashmir,Potato,963.0,13125.219,False,2022-2023
+Jammu & Kashmir,Rapeseed & Mustard,41276.0,36270.32,False,2022-2023
+Jammu & Kashmir,Sesamum,21.0,9.513,False,2022-2023
+Jammu & Kashmir,Urad,165.0,45.74,False,2022-2023
+Jammu & Kashmir,Wheat,284468.0,586712.155,False,2022-2023
+Jharkhand,Arhar/Tur,184029.0,210524.0,False,2022-2023
+Jharkhand,Bajra,235.0,135.0,False,2022-2023
+Jharkhand,Castor seed,282.0,140.0,False,2022-2023
+Jharkhand,Gram,248898.0,291636.0,False,2022-2023
+Jharkhand,Groundnut,22342.0,26066.0,False,2022-2023
+Jharkhand,Jowar,785.0,759.0,False,2022-2023
+Jharkhand,Linseed,47145.0,27855.0,False,2022-2023
+Jharkhand,Maize,232357.0,429897.0,True,2022-2023
+Jharkhand,Moong(Green Gram),21965.0,17431.0,False,2022-2023
+Jharkhand,Niger Seed,1888.0,670.0,False,2022-2023
+Jharkhand,Other Kharif Pulses,17713.0,11885.0,False,2022-2023
+Jharkhand,Other Rabi Pulses,14919.0,11063.0,False,2022-2023
+Jharkhand,Ragi,16417.0,12720.0,False,2022-2023
+Jharkhand,Rapeseed & Mustard,383725.0,320138.0,False,2022-2023
+Jharkhand,Rice,1878688.0,4484675.0,True,2022-2023
+Jharkhand,Safflower,73.0,36.0,False,2022-2023
+Jharkhand,Sesamum,3768.0,1648.0,False,2022-2023
+Jharkhand,Soyabean,1150.0,922.0,False,2022-2023
+Jharkhand,Sunflower,268.0,164.0,False,2022-2023
+Jharkhand,Urad,112750.0,99877.0,False,2022-2023
+Jharkhand,Wheat,204399.0,438543.0,False,2022-2023
+Karnataka,Arhar/Tur,1220039.0,936603.0,False,2022-2023
+Karnataka,Bajra,113683.0,160178.0,True,2022-2023
+Karnataka,Castor seed,3474.0,2193.0,False,2022-2023
+Karnataka,Cotton(Lint),945324.0,3029082.0,True,2022-2023
+Karnataka,Gram,822423.0,559169.0,False,2022-2023
+Karnataka,Groundnut,464360.0,579993.0,True,2022-2023
+Karnataka,Jowar,555337.0,694128.0,True,2022-2023
+Karnataka,Linseed,1159.0,393.31,False,2022-2023
+Karnataka,Maize,1910554.0,5904209.0,True,2022-2023
+Karnataka,Moong(Green Gram),439091.0,177840.0,True,2022-2023
+Karnataka,Niger Seed,161.0,37.25,False,2022-2023
+Karnataka,Other Kharif Pulses,15158.0,8943.0,False,2022-2023
+Karnataka,Other Rabi Pulses,13082.0,9079.0,False,2022-2023
+Karnataka,Potato,22138.0,223898.0,True,2022-2023
+Karnataka,Ragi,812117.0,1147984.0,True,2022-2023
+Karnataka,Rapeseed & Mustard,272.0,60.07,False,2022-2023
+Karnataka,Rice,1327129.0,4353837.0,True,2022-2023
+Karnataka,Safflower,62246.0,55864.0,False,2022-2023
+Karnataka,Sesamum,19619.0,12889.0,False,2022-2023
+Karnataka,Soyabean,460027.0,544687.0,False,2022-2023
+Karnataka,Sugarcane,694065.0,62141822.0,False,2022-2023
+Karnataka,Sunflower,241144.0,231362.0,True,2022-2023
+Karnataka,Tobacco,76220.0,56715.0,False,2022-2023
+Karnataka,Urad,64904.0,30883.0,True,2022-2023
+Karnataka,Wheat,145567.0,199919.0,False,2022-2023
+Kerala,Arhar/Tur,128.0,215.0,False,2022-2023
+Kerala,Bajra,8.0,12.0,False,2022-2023
+Kerala,Cotton(Lint),5.2,51.76,False,2022-2023
+Kerala,Gram,582.78,439.702,False,2022-2023
+Kerala,Groundnut,125.96,193.92,False,2022-2023
+Kerala,Jowar,1.0,1.0,False,2022-2023
+Kerala,Maize,88.2,258.67,False,2022-2023
+Kerala,Other Kharif Pulses,2.37,5.14,False,2022-2023
+Kerala,Other Rabi Pulses,833.74,947.28,False,2022-2023
+Kerala,Potato,448.01,5949.0,False,2022-2023
+Kerala,Ragi,124.98,211.78,False,2022-2023
+Kerala,Rapeseed & Mustard,2.1,2.1,False,2022-2023
+Kerala,Rice,190170.938,592684.492,True,2022-2023
+Kerala,Sesamum,326.51,163.09,False,2022-2023
+Kerala,Sugarcane,931.04,10123.87,False,2022-2023
+Kerala,Sunflower,8.43,9.48,False,2022-2023
+Kerala,Tobacco,7.0,10.0,False,2022-2023
+Ladakh,Other Rabi Pulses,12.0,72.0,False,2022-2023
+Ladakh,Potato,418.14,7356.8,False,2022-2023
+Ladakh,Rapeseed & Mustard,159.0,237.0,False,2022-2023
+Ladakh,Wheat,4543.0,7581.42,False,2022-2023
+Madhya Pradesh,Arhar/Tur,166006.0,146159.0,False,2022-2023
+Madhya Pradesh,Bajra,363043.0,1000041.0,False,2022-2023
+Madhya Pradesh,Castor seed,1002.0,469.0,False,2022-2023
+Madhya Pradesh,Cotton(Lint),595034.0,890059.0,False,2022-2023
+Madhya Pradesh,Gram,2108010.0,3562770.0,False,2022-2023
+Madhya Pradesh,Groundnut,177227.0,397383.0,True,2022-2023
+Madhya Pradesh,Jowar,97006.0,197365.0,False,2022-2023
+Madhya Pradesh,Linseed,77044.0,57361.0,False,2022-2023
+Madhya Pradesh,Maize,1448023.0,4621042.0,False,2022-2023
+Madhya Pradesh,Moong(Green Gram),1241148.0,1693911.0,True,2022-2023
+Madhya Pradesh,Niger Seed,10080.0,3058.0,False,2022-2023
+Madhya Pradesh,Rapeseed & Mustard,1273040.0,1960934.0,False,2022-2023
+Madhya Pradesh,Rice,3848061.0,13126081.0,False,2022-2023
+Madhya Pradesh,Sesamum,289041.0,145818.0,False,2022-2023
+Madhya Pradesh,Soyabean,5974024.0,6332061.0,False,2022-2023
+Madhya Pradesh,Sugarcane,112009.0,784509.0,False,2022-2023
+Madhya Pradesh,Urad,1266770.0,825359.0,True,2022-2023
+Madhya Pradesh,Wheat,9781013.0,34977038.0,False,2022-2023
+Maharashtra,Arhar/Tur,1191371.0,859114.0,False,2022-2023
+Maharashtra,Bajra,488747.82,526860.937,True,2022-2023
+Maharashtra,Cotton(Lint),4240007.3,8590946.95,False,2022-2023
+Maharashtra,Gram,2934822.05,2974148.517,False,2022-2023
+Maharashtra,Groundnut,236508.93,310564.461,True,2022-2023
+Maharashtra,Jowar,1506052.81,1550404.257,True,2022-2023
+Maharashtra,Linseed,5420.36,1890.112,False,2022-2023
+Maharashtra,Maize,1313789.49,3888033.429,True,2022-2023
+Maharashtra,Moong(Green Gram),281438.89,165395.331,True,2022-2023
+Maharashtra,Niger Seed,5512.31,2131.444,False,2022-2023
+Maharashtra,Other Cereals,52278.37,26523.741,True,2022-2023
+Maharashtra,Other Kharif Pulses,80695.74,75145.332,False,2022-2023
+Maharashtra,Other Oilseeds,31930.01,10176.525,True,2022-2023
+Maharashtra,Other Rabi Pulses,147247.17,73727.208,False,2022-2023
+Maharashtra,Other Summer Pulses,1872.43,895.507,False,2022-2023
+Maharashtra,Ragi,77406.0,109505.0,False,2022-2023
+Maharashtra,Rice,1505828.11,3584451.853,True,2022-2023
+Maharashtra,Safflower,31278.54,23977.258,False,2022-2023
+Maharashtra,Sesamum,18548.49,4044.442,True,2022-2023
+Maharashtra,Soyabean,4918328.65,6698717.279,True,2022-2023
+Maharashtra,Sugarcane,1487836.0,135754255.603,False,2022-2023
+Maharashtra,Sunflower,22844.49,14037.276,True,2022-2023
+Maharashtra,Tobacco,848.0,2236.0,False,2022-2023
+Maharashtra,Urad,244531.09,167945.116,True,2022-2023
+Maharashtra,Wheat,1203623.39,2301022.597,False,2022-2023
+Manipur,Maize,25480.0,56560.0,True,2022-2023
+Manipur,Other Kharif Pulses,4600.0,4540.0,False,2022-2023
+Manipur,Other Oilseeds,38980.0,29850.0,True,2022-2023
+Manipur,Other Rabi Pulses,27560.0,27140.0,False,2022-2023
+Manipur,Potato,15000.0,122810.0,False,2022-2023
+Manipur,Rice,186380.0,232820.0,False,2022-2023
+Manipur,Sugarcane,5030.0,289510.0,False,2022-2023
+Manipur,Wheat,2370.0,5880.0,False,2022-2023
+Meghalaya,Arhar/Tur,1214.0,1583.0,False,2022-2023
+Meghalaya,Castor seed,73.0,65.0,False,2022-2023
+Meghalaya,Cotton(Lint),2142.0,1812.0,False,2022-2023
+Meghalaya,Gram,1891.0,2038.0,False,2022-2023
+Meghalaya,Linseed,95.0,57.0,False,2022-2023
+Meghalaya,Maize,19482.0,44131.0,False,2022-2023
+Meghalaya,Potato,13523.0,154474.0,False,2022-2023
+Meghalaya,Rapeseed & Mustard,9884.0,9291.0,False,2022-2023
+Meghalaya,Rice,75947.0,169303.0,True,2022-2023
+Meghalaya,Sesamum,2399.0,2260.0,False,2022-2023
+Meghalaya,Soyabean,1900.0,3665.94,False,2022-2023
+Meghalaya,Sugarcane,121.0,365.0,False,2022-2023
+Meghalaya,Tobacco,810.0,755.0,False,2022-2023
+Meghalaya,Wheat,262.0,469.0,False,2022-2023
+Mizoram,Arhar/Tur,96.0,98.0,True,2022-2023
+Mizoram,Cotton(Lint),9.0,3.0,False,2022-2023
+Mizoram,Maize,6987.0,9997.0,True,2022-2023
+Mizoram,Other Kharif Pulses,1746.0,2054.0,False,2022-2023
+Mizoram,Other Rabi Pulses,1948.0,2459.0,False,2022-2023
+Mizoram,Potato,115.0,850.0,True,2022-2023
+Mizoram,Rapeseed & Mustard,203.0,151.0,True,2022-2023
+Mizoram,Rice,34071.0,58836.0,True,2022-2023
+Mizoram,Sesamum,771.0,536.0,False,2022-2023
+Mizoram,Soyabean,3142.0,3753.0,False,2022-2023
+Mizoram,Sugarcane,1464.0,41371.0,False,2022-2023
+Mizoram,Tobacco,286.0,271.0,False,2022-2023
+Nagaland,Arhar/Tur,663.0,630.0,False,2022-2023
+Nagaland,Bajra,786.0,880.0,False,2022-2023
+Nagaland,Castor seed,2.0,1.0,False,2022-2023
+Nagaland,Cotton(Lint),5.0,3.0,False,2022-2023
+Nagaland,Gram,590.0,488.0,False,2022-2023
+Nagaland,Groundnut,1974.0,2059.0,False,2022-2023
+Nagaland,Jowar,310.0,299.0,False,2022-2023
+Nagaland,Linseed,3930.0,3030.0,False,2022-2023
+Nagaland,Maize,25440.0,50920.0,True,2022-2023
+Nagaland,Moong(Green Gram),656.0,740.0,False,2022-2023
+Nagaland,Other Kharif Pulses,16159.0,19250.0,False,2022-2023
+Nagaland,Other Oilseeds,3200.0,1926.0,False,2022-2023
+Nagaland,Other Rabi Pulses,7500.0,9383.0,False,2022-2023
+Nagaland,Potato,5273.0,58912.0,False,2022-2023
+Nagaland,Ragi,387.0,374.0,False,2022-2023
+Nagaland,Rapeseed & Mustard,15070.0,15978.0,False,2022-2023
+Nagaland,Rice,211130.0,554669.0,False,2022-2023
+Nagaland,Sesamum,1484.0,886.0,False,2022-2023
+Nagaland,Soyabean,13630.0,17010.0,False,2022-2023
+Nagaland,Sugarcane,2490.0,108489.0,False,2022-2023
+Nagaland,Sunflower,210.0,190.0,False,2022-2023
+Nagaland,Urad,310.0,255.0,False,2022-2023
+Nagaland,Wheat,1398.0,2570.0,False,2022-2023
+Odisha,Groundnut,34850.0,59411.0,True,2022-2023
+Odisha,Maize,79239.0,239814.7,True,2022-2023
+Odisha,Moong(Green Gram),158827.0,54518.0,True,2022-2023
+Odisha,Niger Seed,10991.0,3572.4,False,2022-2023
+Odisha,Potato,11307.0,114661.4,False,2022-2023
+Odisha,Ragi,40870.0,36211.9,True,2022-2023
+Odisha,Rapeseed & Mustard,14641.0,5124.0,False,2022-2023
+Odisha,Rice,4064170.0,11932550.0,True,2022-2023
+Odisha,Sesamum,11834.0,2853.2,True,2022-2023
+Odisha,Sugarcane,7333.0,394375.5,False,2022-2023
+Odisha,Urad,74007.0,25911.6,True,2022-2023
+Odisha,Wheat,223.0,345.2,False,2022-2023
+Puducherry,Bajra,30.0,78.0,True,2022-2023
+Puducherry,Cotton(Lint),398.0,1058.0,False,2022-2023
+Puducherry,Groundnut,302.0,893.0,True,2022-2023
+Puducherry,Jowar,4.0,10.0,True,2022-2023
+Puducherry,Moong(Green Gram),561.0,339.0,False,2022-2023
+Puducherry,Other Kharif Pulses,69.0,56.0,False,2022-2023
+Puducherry,Other Rabi Pulses,300.0,240.0,False,2022-2023
+Puducherry,Other Summer Pulses,2.0,2.0,False,2022-2023
+Puducherry,Ragi,72.0,173.0,True,2022-2023
+Puducherry,Rice,19768.0,60515.0,True,2022-2023
+Puducherry,Sesamum,640.0,640.0,True,2022-2023
+Puducherry,Sugarcane,1278.0,153360.0,False,2022-2023
+Puducherry,Urad,292.0,292.0,True,2022-2023
+Punjab,Arhar/Tur,1200.0,1300.0,False,2022-2023
+Punjab,Bajra,600.0,400.0,False,2022-2023
+Punjab,Cotton(Lint),248900.0,443800.0,False,2022-2023
+Punjab,Gram,1700.0,1800.0,False,2022-2023
+Punjab,Groundnut,1700.0,2900.0,False,2022-2023
+Punjab,Maize,93300.0,409900.0,False,2022-2023
+Punjab,Moong(Green Gram),3800.0,3000.0,False,2022-2023
+Punjab,Other Oilseeds,1600.0,2300.0,False,2022-2023
+Punjab,Rapeseed & Mustard,43300.0,70500.0,False,2022-2023
+Punjab,Rice,3167800.0,13751000.0,False,2022-2023
+Punjab,Sesamum,2000.0,700.0,False,2022-2023
+Punjab,Sugarcane,90300.0,7506000.0,False,2022-2023
+Punjab,Sunflower,1500.0,2900.0,False,2022-2023
+Punjab,Urad,1300.0,600.0,False,2022-2023
+Punjab,Wheat,3517500.0,16567400.0,False,2022-2023
+Rajasthan,Arhar/Tur,6332.0,5680.0,False,2022-2023
+Rajasthan,Bajra,4571013.0,5918718.0,False,2022-2023
+Rajasthan,Castor seed,230722.0,346853.0,False,2022-2023
+Rajasthan,Cotton(Lint),814614.0,2776294.13,False,2022-2023
+Rajasthan,Gram,1937321.0,1808708.0,False,2022-2023
+Rajasthan,Groundnut,804749.0,1934188.0,False,2022-2023
+Rajasthan,Jowar,637290.0,567444.0,False,2022-2023
+Rajasthan,Linseed,22550.0,24172.0,False,2022-2023
+Rajasthan,Maize,956861.0,2122619.0,False,2022-2023
+Rajasthan,Moong(Green Gram),2332255.0,1175128.0,False,2022-2023
+Rajasthan,Other Cereals,6331.0,5680.0,False,2022-2023
+Rajasthan,Other Kharif Pulses,48937.0,27101.0,False,2022-2023
+Rajasthan,Other Oilseeds,127573.0,66403.0,False,2022-2023
+Rajasthan,Other Rabi Pulses,2450.0,3277.0,False,2022-2023
+Rajasthan,Potato,10150.0,197380.0,False,2022-2023
+Rajasthan,Rapeseed & Mustard,4552155.0,6684158.0,False,2022-2023
+Rajasthan,Rice,234313.0,577457.0,False,2022-2023
+Rajasthan,Sesamum,216244.0,78567.0,False,2022-2023
+Rajasthan,Soyabean,1179503.0,1207078.0,False,2022-2023
+Rajasthan,Sugarcane,3527.0,314986.0,False,2022-2023
+Rajasthan,Tobacco,264.0,314.0,False,2022-2023
+Rajasthan,Urad,321894.0,135199.0,False,2022-2023
+Rajasthan,Wheat,3009334.0,11321021.0,False,2022-2023
+Sikkim,Maize,37523.0,67046.0,False,2022-2023
+Sikkim,Other Cereals,2631.0,2607.0,False,2022-2023
+Sikkim,Other Kharif Pulses,2415.0,2420.0,False,2022-2023
+Sikkim,Rapeseed & Mustard,2734.0,2399.0,False,2022-2023
+Sikkim,Rice,8190.0,15290.0,False,2022-2023
+Sikkim,Soyabean,2862.0,2794.0,False,2022-2023
+Sikkim,Urad,2743.0,2590.0,False,2022-2023
+Sikkim,Wheat,426.0,486.0,False,2022-2023
+Tamil Nadu,Arhar/Tur,21933.0,22777.0,True,2022-2023
+Tamil Nadu,Bajra,41897.0,105057.0,True,2022-2023
+Tamil Nadu,Castor seed,5814.0,1813.0,False,2022-2023
+Tamil Nadu,Cotton(Lint),166376.0,302360.0,True,2022-2023
+Tamil Nadu,Gram,3836.0,3552.0,False,2022-2023
+Tamil Nadu,Groundnut,349582.0,906944.0,True,2022-2023
+Tamil Nadu,Jowar,349172.0,278313.0,True,2022-2023
+Tamil Nadu,Maize,426681.0,2989791.0,True,2022-2023
+Tamil Nadu,Moong(Green Gram),83474.0,40317.0,True,2022-2023
+Tamil Nadu,Other Cereals,4660.0,6213.0,True,2022-2023
+Tamil Nadu,Other Kharif Pulses,27661.0,16933.0,False,2022-2023
+Tamil Nadu,Other Rabi Pulses,24559.0,13574.001,False,2022-2023
+Tamil Nadu,Potato,4805.0,102819.0,True,2022-2023
+Tamil Nadu,Ragi,69396.0,205716.0,True,2022-2023
+Tamil Nadu,Rapeseed & Mustard,361.0,86.0,False,2022-2023
+Tamil Nadu,Rice,2024236.0,7438496.0,True,2022-2023
+Tamil Nadu,Sesamum,42015.0,22115.0,True,2022-2023
+Tamil Nadu,Sugarcane,158978.0,17658090.0,False,2022-2023
+Tamil Nadu,Sunflower,6418.0,7927.0,True,2022-2023
+Tamil Nadu,Tobacco,2094.0,3194.0,False,2022-2023
+Tamil Nadu,Urad,389949.0,267205.0,True,2022-2023
+Telangana,Arhar/Tur,221447.0,196135.0,True,2022-2023
+Telangana,Bajra,2693.0,8282.0,True,2022-2023
+Telangana,Castor seed,4480.0,4406.0,True,2022-2023
+Telangana,Cotton(Lint),2024711.0,5894192.0,True,2022-2023
+Telangana,Gram,82084.0,131196.0,True,2022-2023
+Telangana,Groundnut,101985.0,250163.0,True,2022-2023
+Telangana,Jowar,67166.0,118298.0,True,2022-2023
+Telangana,Maize,515522.0,2864595.0,True,2022-2023
+Telangana,Moong(Green Gram),31616.0,22956.0,True,2022-2023
+Telangana,Potato,1279.0,25576.0,True,2022-2023
+Telangana,Ragi,303.0,377.0,True,2022-2023
+Telangana,Rice,4955651.0,17211646.0,True,2022-2023
+Telangana,Safflower,4972.0,4342.0,True,2022-2023
+Telangana,Sesamum,844.0,473.0,True,2022-2023
+Telangana,Soyabean,201489.0,324780.0,True,2022-2023
+Telangana,Sugarcane,33328.0,2928516.0,False,2022-2023
+Telangana,Sunflower,3745.0,7434.0,True,2022-2023
+Telangana,Tobacco,2497.0,7683.0,True,2022-2023
+Telangana,Urad,30025.0,36732.0,True,2022-2023
+Telangana,Wheat,1460.0,3022.0,True,2022-2023
+The Dadra And Nagar Haveli And Daman And Diu,Bajra,496.0,753.0,False,2022-2023
+The Dadra And Nagar Haveli And Daman And Diu,Ragi,845.0,1399.0,False,2022-2023
+The Dadra And Nagar Haveli And Daman And Diu,Rice,17287.0,35829.0,False,2022-2023
+Tripura,Arhar/Tur,4292.0,3420.0,False,2022-2023
+Tripura,Cotton(Lint),390.0,604.0,False,2022-2023
+Tripura,Gram,94.0,62.0,False,2022-2023
+Tripura,Groundnut,1223.0,1806.0,True,2022-2023
+Tripura,Maize,14718.0,34409.0,True,2022-2023
+Tripura,Moong(Green Gram),1485.0,1148.0,True,2022-2023
+Tripura,Other Rabi Pulses,1125.0,1001.0,False,2022-2023
+Tripura,Rapeseed & Mustard,6762.0,5736.0,False,2022-2023
+Tripura,Rice,241798.0,788822.0,True,2022-2023
+Tripura,Sesamum,5119.0,3462.0,False,2022-2023
+Tripura,Sugarcane,680.0,37888.0,False,2022-2023
+Tripura,Urad,5907.0,4670.0,True,2022-2023
+Tripura,Wheat,21.0,43.0,False,2022-2023
+Uttar Pradesh,Arhar/Tur,349483.0,427858.0,False,2022-2023
+Uttar Pradesh,Bajra,947023.0,2045552.0,False,2022-2023
+Uttar Pradesh,Cotton(Lint),3218.0,1229.0,False,2022-2023
+Uttar Pradesh,Gram,679679.0,917071.0,False,2022-2023
+Uttar Pradesh,Groundnut,98372.0,114903.0,False,2022-2023
+Uttar Pradesh,Jowar,198011.0,315351.0,False,2022-2023
+Uttar Pradesh,Linseed,49365.0,35311.0,False,2022-2023
+Uttar Pradesh,Maize,856864.0,1907897.0,True,2022-2023
+Uttar Pradesh,Moong(Green Gram),99666.0,72892.0,True,2022-2023
+Uttar Pradesh,Potato,694100.0,24293501.0,False,2022-2023
+Uttar Pradesh,Rapeseed & Mustard,1274889.0,1908905.0,False,2022-2023
+Uttar Pradesh,Rice,3566550.0,9736542.0,True,2022-2023
+Uttar Pradesh,Sesamum,360770.0,84107.0,False,2022-2023
+Uttar Pradesh,Soyabean,20989.0,11443.0,False,2022-2023
+Uttar Pradesh,Sugarcane,2852500.0,239436000.0,False,2022-2023
+Uttar Pradesh,Sunflower,1353.0,1847.0,False,2022-2023
+Uttar Pradesh,Tobacco,13892.0,52017.0,True,2022-2023
+Uttar Pradesh,Urad,381659.0,221821.0,True,2022-2023
+Uttar Pradesh,Wheat,10193110.0,38070490.0,False,2022-2023
+Uttarakhand,Arhar/Tur,3009.0,2990.0,False,2022-2023
+Uttarakhand,Gram,833.0,666.0,False,2022-2023
+Uttarakhand,Groundnut,426.0,694.0,False,2022-2023
+Uttarakhand,Maize,3121.0,9386.0,True,2022-2023
+Uttarakhand,Moong(Green Gram),2.0,2.0,False,2022-2023
+Uttarakhand,Other Kharif Pulses,14425.0,16220.0,False,2022-2023
+Uttarakhand,Other Oilseeds,34.0,23.0,False,2022-2023
+Uttarakhand,Other Rabi Pulses,28.0,21.0,False,2022-2023
+Uttarakhand,Potato,12041.0,144485.0,True,2022-2023
+Uttarakhand,Ragi,75548.0,113549.0,False,2022-2023
+Uttarakhand,Rapeseed & Mustard,20299.0,19089.0,False,2022-2023
+Uttarakhand,Rice,156843.0,493987.0,True,2022-2023
+Uttarakhand,Sesamum,2004.0,507.0,False,2022-2023
+Uttarakhand,Soyabean,7575.0,9581.0,False,2022-2023
+Uttarakhand,Sugarcane,95477.0,9001961.0,False,2022-2023
+Uttarakhand,Sunflower,6.0,4.0,True,2022-2023
+Uttarakhand,Urad,644.0,523.0,True,2022-2023
+Uttarakhand,Wheat,284776.0,830504.0,False,2022-2023
+West Bengal,Arhar/Tur,2581.0,4201.0,False,2022-2023
+West Bengal,Bajra,70.0,30.0,False,2022-2023
+West Bengal,Cotton(Lint),80.0,404.0,False,2022-2023
+West Bengal,Gram,39842.0,50640.0,False,2022-2023
+West Bengal,Groundnut,61618.0,158004.0,True,2022-2023
+West Bengal,Jowar,165.0,93.0,False,2022-2023
+West Bengal,Linseed,3398.0,1328.0,False,2022-2023
+West Bengal,Maize,357724.0,2278362.0,True,2022-2023
+West Bengal,Moong(Green Gram),16040.0,16551.0,True,2022-2023
+West Bengal,Niger Seed,1139.0,603.0,False,2022-2023
+West Bengal,Other Kharif Pulses,690.0,474.0,False,2022-2023
+West Bengal,Other Rabi Pulses,900.0,818.0,False,2022-2023
+West Bengal,Potato,5074.0,80287.0,True,2022-2023
+West Bengal,Ragi,4733.0,5783.0,False,2022-2023
+West Bengal,Rapeseed & Mustard,656768.0,816597.0,False,2022-2023
+West Bengal,Rice,5184419.0,15833365.0,True,2022-2023
+West Bengal,Safflower,10.0,6.0,False,2022-2023
+West Bengal,Sesamum,60829.0,55244.0,True,2022-2023
+West Bengal,Soyabean,235.0,192.0,False,2022-2023
+West Bengal,Sugarcane,18452.0,1442882.0,False,2022-2023
+West Bengal,Sunflower,4671.0,5827.0,False,2022-2023
+West Bengal,Urad,35696.0,24956.0,True,2022-2023
+West Bengal,Wheat,180352.0,556901.0,False,2022-2023
