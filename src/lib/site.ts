@@ -1,11 +1,40 @@
 /** Public site knobs for Node vs GitHub Pages static export. */
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "true";
+/** Hosted Next.js origin that serves /api/assess (Bhuvan needs a server). */
+export const API_BASE = (process.env.NEXT_PUBLIC_API_BASE ?? "").replace(/\/$/, "");
 
 export function withBase(path: string): string {
   if (!path.startsWith("/")) return path;
   if (!BASE_PATH) return path;
   return `${BASE_PATH}${path}`;
+}
+
+/** Absolute assess URL: remote API on Pages, same-origin when the Node app is hosting. */
+export function assessApiUrl(): string {
+  if (API_BASE) return `${API_BASE}/api/assess`;
+  return withBase("/api/assess");
+}
+
+/**
+ * Runtime override for GitHub Pages: /canopy-api.json → { "apiBase": "https://…" }
+ * Lets us point at the hosted API without rebuilding the static bundle.
+ */
+export async function resolveAssessApiUrl(): Promise<string> {
+  if (API_BASE) return `${API_BASE}/api/assess`;
+  if (STATIC_EXPORT && typeof window !== "undefined") {
+    try {
+      const res = await fetch(withBase("/canopy-api.json"), { cache: "no-store" });
+      if (res.ok) {
+        const json = (await res.json()) as { apiBase?: string };
+        const base = (json.apiBase ?? "").replace(/\/$/, "");
+        if (base) return `${base}/api/assess`;
+      }
+    } catch {
+      // fall through
+    }
+  }
+  return withBase("/api/assess");
 }
 
 /** NASA GIBS 8-day NDVI period start (~16 days back). */

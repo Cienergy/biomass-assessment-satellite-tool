@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { useMemo, useState, useTransition } from "react";
 import { plainMoisture, plainVigor } from "@/lib/biomass";
-import { STATIC_EXPORT, withBase } from "@/lib/site";
+import { resolveAssessApiUrl } from "@/lib/site";
 import type { AssessmentResult, AssessRequestBody } from "@/lib/types";
 import { CropPanel } from "./CropPanel";
 import { IndexChart } from "./IndexChart";
@@ -48,23 +48,18 @@ export function Platform() {
               ? { mode, pin, radiusKm }
               : { mode, place, radiusKm };
 
-        let data: AssessmentResult;
-        if (STATIC_EXPORT) {
-          // GitHub Pages has no Node API routes — run the same assess lib in-browser.
-          const { runAssessment } = await import("@/lib/assess");
-          data = await runAssessment(payload);
-        } else {
-          const res = await fetch(withBase("/api/assess"), {
-            method: "POST",
-            headers: { "content-type": "application/json" },
-            body: JSON.stringify(payload),
-          });
-          const json = await res.json();
-          if (!res.ok) {
-            throw new Error(json.error || "Could not load field data");
-          }
-          data = json as AssessmentResult;
+        // Always use the Node /api/assess route (local or hosted). Bhuvan is
+        // blocked in the browser by CORS, so GitHub Pages must call a server API.
+        const res = await fetch(await resolveAssessApiUrl(), {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const json = await res.json();
+        if (!res.ok) {
+          throw new Error(json.error || "Could not load field data");
         }
+        const data = json as AssessmentResult;
         setResult(data);
         requestAnimationFrame(() => {
           document.getElementById("map-section")?.scrollIntoView({ behavior: "smooth", block: "start" });

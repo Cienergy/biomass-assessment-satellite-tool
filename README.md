@@ -22,20 +22,13 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
 ## GitHub Pages
 
-Static export runs the assessment libraries in the browser (no Node API routes).
+Static UI on Pages + **hosted Next.js API** (Bhuvan Jaivoorja blocks browser CORS, so crop calls must hit a server).
 
-```bash
-# locally (API routes are moved aside by CI; for a manual check:)
-mv src/app/api /tmp/canopy-api && GITHUB_PAGES=true npm run build; mv /tmp/canopy-api src/app/api
-```
+1. Publish Canopy on Grok Build as **public** (so `/api/assess` is reachable without sign-in)
+2. Put that origin in [`public/canopy-api.json`](public/canopy-api.json) as `{ "apiBase": "https://…" }`
+3. Pages setting: **Deploy from a branch → `gh-pages` / (root)**
 
-CI workflow: `.github/workflows/github-pages.yml` builds `out/` and publishes the **`gh-pages`** branch.
-
-**Required Pages setting** (this is why a 404 appears if left on “GitHub Actions”):
-
-1. Open [Settings → Pages](https://github.com/Cienergy/biomass-assessment-satellite-tool/settings/pages)
-2. **Build and deployment → Source:** Deploy from a branch
-3. **Branch:** `gh-pages` / **Folder:** `/ (root)` → Save
+CI: `.github/workflows/github-pages.yml` builds `out/` (API routes removed for the static export) and publishes `gh-pages`.
 
 Site: [https://cienergy.github.io/biomass-assessment-satellite-tool/](https://cienergy.github.io/biomass-assessment-satellite-tool/)
 
