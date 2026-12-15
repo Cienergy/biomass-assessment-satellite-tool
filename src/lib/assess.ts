@@ -1,12 +1,17 @@
-import { createCirclePolygon, deletePolygon, fetchVegetationIndices, hasAgromonitoringKey } from "./agromonitoring";
+import {
+  createCirclePolygon,
+  deletePolygon,
+  fetchVegetationIndices,
+  hasAgromonitoringKey,
+} from "./agromonitoring";
 import { estimateBiomass } from "./biomass";
 import { circleAreaHa, circlePolygon, round } from "./geo";
 import { geocodePin, geocodePlace } from "./geocode";
 import { fetchWeather } from "./openmeteo";
+import { fetchPlanetaryIndices } from "./planetary";
 import { buildSampleIndices } from "./sample";
 import type { AssessRequestBody, AssessmentResult, ResolvedLocation, WeatherDay } from "./types";
 
-/** Keep AOI within typical Agromonitoring free-tier polygon sizes (~1000 ha). */
 const MAX_RADIUS_KM = 1.8;
 const MIN_RADIUS_KM = 0.1;
 
@@ -70,6 +75,52 @@ function clampRadius(radiusKm: number): number {
   return round(radiusKm, 3);
 }
 
+async function loadVegetation(
+  ring: number[][],
+  lat: number,
+): Promise<{
+  indices: AssessmentResult["indices"];
+  vegetationSource: AssessmentResult["dataSource"]["vegetation"];
+  sampleNotice?: string;
+}> {
+  // Primary: Microsoft Planetary Computer Sentinel-2 (no API key).
+  try {
+    const indices = await fetchPlanetaryIndices(ring);
+    return { indices, vegetationSource: "planetary-computer" };
+  } catch (pcError) {
+    const pcMsg = pcError instanceof Error ? pcError.message : "Planetary Computer unavailable";
+
+    // Optional: Agromonitoring if a key is bound (site/API may be flaky).
+    if (hasAgromonitoringKey()) {
+      let polyId: string | null = null;
+      try {
+        polyId = await createCirclePolygon(`canopy-${Date.now()}`, ring);
+        const indices = await fetchVegetationIndices(polyId);
+        return {
+          indices,
+          vegetationSource: "agromonitoring",
+          sampleNotice: `Planetary Computer failed (${pcMsg}); using Agromonitoring instead.`,
+        };
+      } catch (agroError) {
+        const agroMsg = agroError instanceof Error ? agroError.message : "Agromonitoring failed";
+        return {
+          indices: buildSampleIndices(lat),
+          vegetationSource: "sample",
+          sampleNotice: `Live satellite pulls failed (PC: ${pcMsg}; Agromonitoring: ${agroMsg}). Showing seasonal sample indices; weather remains live when available.`,
+        };
+      } finally {
+        if (polyId) await deletePolygon(polyId);
+      }
+    }
+
+    return {
+      indices: buildSampleIndices(lat),
+      vegetationSource: "sample",
+      sampleNotice: `Live Sentinel-2 via Planetary Computer failed (${pcMsg}). Showing seasonal sample indices; weather remains live when available.`,
+    };
+  }
+}
+
 export async function runAssessment(body: AssessRequestBody): Promise<AssessmentResult> {
   const location = await resolveLocation(body);
   const ring = circlePolygon(location.lat, location.lon, location.radiusKm);
@@ -83,33 +134,7 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
     weather = [];
   }
 
-  let indices: AssessmentResult["indices"] = [];
-  let vegetationSource: AssessmentResult["dataSource"]["vegetation"] = "sample";
-  let sampleNotice: string | undefined;
-
-  if (hasAgromonitoringKey()) {
-    let polyId: string | null = null;
-    try {
-      polyId = await createCirclePolygon(
-        `canopy-${Date.now()}`,
-        ring,
-      );
-      indices = await fetchVegetationIndices(polyId);
-      vegetationSource = "agromonitoring";
-    } catch (error) {
-      sampleNotice =
-        error instanceof Error
-          ? `Live satellite pull failed (${error.message}). Showing seasonal sample indices for this location.`
-          : "Live satellite pull failed. Showing seasonal sample indices.";
-      indices = buildSampleIndices(location.lat);
-    } finally {
-      if (polyId) await deletePolygon(polyId);
-    }
-  } else {
-    indices = buildSampleIndices(location.lat);
-    sampleNotice =
-      "Add AGROMONITORING_API_KEY in Apps → App Secrets to pull live Sentinel-2 / Landsat NDVI·EVI·NDWI for your polygon. Sample seasonal vegetation is shown until then; weather is live from Open-Meteo.";
-  }
+  const { indices, vegetationSource, sampleNotice } = await loadVegetation(ring, location.lat);
 
   if (!weather.length) {
     weather = synthesizeWeather(location.lat);

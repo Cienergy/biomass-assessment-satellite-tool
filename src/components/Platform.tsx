@@ -167,8 +167,8 @@ export function Platform() {
               </div>
             </div>
             <p className="hint">
-              Live weather via Open-Meteo. Vegetation from Agromonitoring (Sentinel-2 / Landsat) when an API key is
-              bound; otherwise seasonal sample indices for the same AOI.
+              Live Sentinel-2 vegetation via Microsoft Planetary Computer (no key). Weather / soil moisture via
+              Open-Meteo. Agromonitoring is optional if you already have a key.
             </p>
           </form>
         </div>
@@ -319,8 +319,9 @@ export function Platform() {
       </main>
 
       <footer className="footer">
-        Canopy uses Agromonitoring for optical vegetation indices and Open-Meteo for weather / soil moisture. PIN and
-        place lookup via OpenStreetMap Nominatim. Designed for Cienergy biomass aggregation workflows.
+        Canopy uses Microsoft Planetary Computer (Sentinel-2) for vegetation indices and Open-Meteo for weather / soil
+        moisture. PIN and place lookup via OpenStreetMap Nominatim. Designed for Cienergy biomass aggregation
+        workflows.
       </footer>
     </>
   );

@@ -51,7 +51,7 @@ export type BiomassEstimate = {
 export type AssessmentResult = {
   location: ResolvedLocation;
   dataSource: {
-    vegetation: "agromonitoring" | "sample";
+    vegetation: "planetary-computer" | "agromonitoring" | "sample";
     weather: "open-meteo" | "sample";
     sampleNotice?: string;
   };
