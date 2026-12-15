@@ -6,7 +6,7 @@ Single-page platform for farm- / polygon-level cultivation signals:
 - **Vegetation**: plant cover / vigor / moisture from **Microsoft Planetary Computer** Sentinel-2 (no API key). Optional Agromonitoring fallback if `AGROMONITORING_API_KEY` is set.
 - **Weather**: temperature, rainfall, soil wetness (Open-Meteo)
 - **Crop mass**: plant cover %, leaf layer (m²/m²), tonnes per hectare and circle total, growing-readiness score (/100)
-- **Wheat / rice / sugarcane**: estimated for the **selected circle** (ha and t) using satellite plant cover × state crop-mix × state yield from open **UPAg APY**. Bhuvan has no open crop-production API; curated yield priors are used if UPAg is unreachable.
+- **Wheat / rice / sugarcane**: **Bhuvan Jaivoorja** AOI crop-residue biomass / bioenergy for the selected circle (`analysis/getBioPotential.php`). Falls back to UPAg/curated yield scaling if Bhuvan is unreachable.
 - **Map section** (after check): satellite view with search circle (no layer toggles, no dots)
 - **Greenness chart**: dated time series with X (date) and Y (index) axes
 - **Units** shown on metrics, chart axes, weather (°C, mm, m³/m³), and crop tables

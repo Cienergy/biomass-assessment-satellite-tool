@@ -64,18 +64,25 @@ export type CropStat = {
   crop: CropKind;
   label: string;
   areaHa: number;
+  /** Primary display mass for the circle (tonnes) — Bhuvan gross residue when available. */
   productionTonnes: number;
   yieldKgHa: number;
   yieldTonnesPerHa: number;
   year: string;
   series: CropYearPoint[];
+  /** Bhuvan Jaivoorja crop-residue biomass inside the selected circle (tonnes). */
+  grossBiomassTonnes?: number;
+  surplusBiomassTonnes?: number;
+  /** Bhuvan bioenergy potential for this crop in the circle (Giga Joule). */
+  bioenergyGJ?: number;
 };
 
 export type CropProductionBundle = {
   state: string;
   stateSlug: string;
-  source: "upag" | "curated-moa";
-  /** Plant-covered fraction of the selected circle used for the estimate (0–1). */
+  district?: string;
+  source: "bhuvan-jaivoorja" | "upag" | "curated-moa";
+  /** Plant-covered fraction of the selected circle used for scaled estimates (0–1). */
   cultivatedFraction: number;
   aoiAreaHa: number;
   notice?: string;
@@ -87,7 +94,7 @@ export type AssessmentResult = {
   dataSource: {
     vegetation: "planetary-computer" | "agromonitoring" | "sample";
     weather: "open-meteo" | "sample";
-    crops: "upag" | "curated-moa";
+    crops: "bhuvan-jaivoorja" | "upag" | "curated-moa";
     sampleNotice?: string;
   };
   indices: IndexPoint[];

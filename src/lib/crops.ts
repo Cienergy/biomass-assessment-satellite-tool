@@ -1,3 +1,4 @@
+import { bhuvanCropsToStats, fetchBhuvanBioPotential } from "./bhuvanBioenergy";
 import { clamp, round } from "./geo";
 import type { CropKind, CropProductionBundle, CropStat, CropYearPoint } from "./types";
 
@@ -181,9 +182,8 @@ function matchState(text: string): { slug: string; label: string } | null {
 }
 
 /**
- * Estimate wheat / rice / sugarcane inside the selected circle:
- * AOI crop area = circle ha × satellite plant cover × state crop-mix share
- * AOI production = AOI crop area × state yield (t/ha)
+ * Prefer Bhuvan Jaivoorja AOI residue biomass for the selected circle.
+ * Fall back to satellite cover × state yield mix when Bhuvan is unreachable.
  */
 export async function fetchCropProduction(
   lat: number,
@@ -191,9 +191,28 @@ export async function fetchCropProduction(
   locationLabel: string | undefined,
   aoiAreaHa: number,
   cultivatedFraction: number,
+  ring: number[][],
 ): Promise<CropProductionBundle> {
   const state = await resolveIndianState(lat, lon, locationLabel);
   const plantCover = clamp(cultivatedFraction, 0.02, 0.95);
+
+  try {
+    const bhuvan = await fetchBhuvanBioPotential(lat, lon, ring);
+    return {
+      state: bhuvan.state || state.label,
+      stateSlug: state.slug,
+      district: bhuvan.district,
+      source: "bhuvan-jaivoorja",
+      cultivatedFraction: round(plantCover, 3),
+      aoiAreaHa: round(aoiAreaHa, 2),
+      notice: `Crop-residue biomass for your selected circle from Bhuvan Jaivoorja (ISRO/NRSC bioenergy map)${
+        bhuvan.district ? ` · ${bhuvan.district}, ${bhuvan.state}` : ""
+      }.`,
+      crops: bhuvanCropsToStats(bhuvan),
+    };
+  } catch {
+    // fall through to scaled priors
+  }
 
   let stateCrops: StateCropSeries[] = [];
   let source: CropProductionBundle["source"] = "curated-moa";
@@ -225,8 +244,8 @@ export async function fetchCropProduction(
     aoiAreaHa: round(aoiAreaHa, 2),
     notice:
       source === "upag"
-        ? `Wheat, rice and sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} yield / crop-mix from open UPAg APY.`
-        : `Wheat, rice and sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} yield / crop-mix priors (live UPAg unreachable; Bhuvan has no open crop-production API).`,
+        ? `Bhuvan Jaivoorja was unreachable, so wheat/rice/sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} UPAg yields.`
+        : `Bhuvan Jaivoorja was unreachable, so wheat/rice/sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} yield priors.`,
     crops,
   };
 }

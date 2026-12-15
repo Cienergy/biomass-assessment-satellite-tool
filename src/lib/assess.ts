@@ -172,6 +172,7 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
     location.label,
     location.areaHa,
     biomass.fvc,
+    ring,
   );
   const latest = indices.length ? indices[indices.length - 1] : null;
 
