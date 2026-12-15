@@ -29,11 +29,15 @@ Static export runs the assessment libraries in the browser (no Node API routes).
 mv src/app/api /tmp/canopy-api && GITHUB_PAGES=true npm run build; mv /tmp/canopy-api src/app/api
 ```
 
-CI workflow: `.github/workflows/github-pages.yml` builds `out/` and deploys with **GitHub Actions** Pages.
+CI workflow: `.github/workflows/github-pages.yml` builds `out/` and publishes the **`gh-pages`** branch.
+
+**Required Pages setting** (this is why a 404 appears if left on “GitHub Actions”):
+
+1. Open [Settings → Pages](https://github.com/Cienergy/biomass-assessment-satellite-tool/settings/pages)
+2. **Build and deployment → Source:** Deploy from a branch
+3. **Branch:** `gh-pages` / **Folder:** `/ (root)` → Save
 
 Site: [https://cienergy.github.io/biomass-assessment-satellite-tool/](https://cienergy.github.io/biomass-assessment-satellite-tool/)
-
-Pages source should be **GitHub Actions** (Settings → Pages).
 
 ## Live satellite data
 
