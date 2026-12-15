@@ -1,0 +1,1009 @@
+state,crop,residue,unit,rcr,surplus_fraction
+Maharashtra,Arhar/Tur,Stalk,t residue / t crop,2.5,0.3
+Gujarat,Arhar/Tur,Stalk,t residue / t crop,2.68,0.5
+Madhya Pradesh,Arhar/Tur,Stalk,t residue / t crop,2.8,0.71
+Andaman & Nicobar,Arhar/Tur,Stalk,t residue / t crop,3.12,0.091
+Andhra Pradesh,Arhar/Tur,Stalk,t residue / t crop,3.12,0.275
+Arunachal Pradesh,Arhar/Tur,Stalk,t residue / t crop,,
+Assam,Arhar/Tur,Stalk,t residue / t crop,3.12,0.465
+Bihar,Arhar/Tur,Stalk,t residue / t crop,3.12,0.255
+Chandigarh,Arhar/Tur,Stalk,t residue / t crop,,
+Chhattisgarh,Arhar/Tur,Stalk,t residue / t crop,3.12,0.594
+Dadar & Nagar Haveli,Arhar/Tur,Stalk,t residue / t crop,3.12,0.098
+Daman & Diu,Arhar/Tur,Stalk,t residue / t crop,,
+Delhi,Arhar/Tur,Stalk,t residue / t crop,,
+Goa,Arhar/Tur,Stalk,t residue / t crop,,
+Haryana,Arhar/Tur,Stalk,t residue / t crop,3.12,0.148
+Himachal Pradesh,Arhar/Tur,Stalk,t residue / t crop,,
+Jammu & Kashmir,Arhar/Tur,Stalk,t residue / t crop,,
+Jharkhand,Arhar/Tur,Stalk,t residue / t crop,3.12,0.099
+Karnataka,Arhar/Tur,Stalk,t residue / t crop,3.12,0.099
+Kerala,Arhar/Tur,Stalk,t residue / t crop,,
+Lakshadweep,Arhar/Tur,Stalk,t residue / t crop,,
+Manipur,Arhar/Tur,Stalk,t residue / t crop,,
+Meghalaya,Arhar/Tur,Stalk,t residue / t crop,3.12,0.495
+Mizoram,Arhar/Tur,Stalk,t residue / t crop,,
+Nagaland,Arhar/Tur,Stalk,t residue / t crop,3.12,0.347
+Odisha,Arhar/Tur,Stalk,t residue / t crop,3.12,0.297
+Puducherry,Arhar/Tur,Stalk,t residue / t crop,,
+Punjab,Arhar/Tur,Stalk,t residue / t crop,3.12,0.296
+Rajasthan,Arhar/Tur,Stalk,t residue / t crop,3.12,0.228
+Sikkim,Arhar/Tur,Stalk,t residue / t crop,,
+Tamil Nadu,Arhar/Tur,Stalk,t residue / t crop,3.12,0.297
+Telangana,Arhar/Tur,Stalk,t residue / t crop,3.12,0.275
+Tripura,Arhar/Tur,Stalk,t residue / t crop,3.12,0.248
+Uttar Pradesh,Arhar/Tur,Stalk,t residue / t crop,3.12,0.147
+Uttarakhand,Arhar/Tur,Stalk,t residue / t crop,3.12,0.166
+West Bengal,Arhar/Tur,Stalk,t residue / t crop,3.12,0.099
+Maharashtra,Bajra,Stalk,t residue / t crop,2,0.1
+Gujarat,Bajra,Stalk,t residue / t crop,,
+Madhya Pradesh,Bajra,Stalk,t residue / t crop,,
+Andaman & Nicobar,Bajra,Stalk,t residue / t crop,,
+Andhra Pradesh,Bajra,Stalk,t residue / t crop,,
+Arunachal Pradesh,Bajra,Stalk,t residue / t crop,,
+Assam,Bajra,Stalk,t residue / t crop,,
+Bihar,Bajra,Stalk,t residue / t crop,,
+Chandigarh,Bajra,Stalk,t residue / t crop,,
+Chhattisgarh,Bajra,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Bajra,Stalk,t residue / t crop,,
+Daman & Diu,Bajra,Stalk,t residue / t crop,,
+Delhi,Bajra,Stalk,t residue / t crop,,
+Goa,Bajra,Stalk,t residue / t crop,,
+Haryana,Bajra,Stalk,t residue / t crop,,
+Himachal Pradesh,Bajra,Stalk,t residue / t crop,,
+Jammu & Kashmir,Bajra,Stalk,t residue / t crop,,
+Jharkhand,Bajra,Stalk,t residue / t crop,,
+Karnataka,Bajra,Stalk,t residue / t crop,,
+Kerala,Bajra,Stalk,t residue / t crop,,
+Lakshadweep,Bajra,Stalk,t residue / t crop,,
+Manipur,Bajra,Stalk,t residue / t crop,,
+Meghalaya,Bajra,Stalk,t residue / t crop,,
+Mizoram,Bajra,Stalk,t residue / t crop,,
+Nagaland,Bajra,Stalk,t residue / t crop,,
+Odisha,Bajra,Stalk,t residue / t crop,,
+Puducherry,Bajra,Stalk,t residue / t crop,,
+Punjab,Bajra,Stalk,t residue / t crop,,
+Rajasthan,Bajra,Stalk,t residue / t crop,,
+Sikkim,Bajra,Stalk,t residue / t crop,,
+Tamil Nadu,Bajra,Stalk,t residue / t crop,,
+Telangana,Bajra,Stalk,t residue / t crop,,
+Tripura,Bajra,Stalk,t residue / t crop,,
+Uttar Pradesh,Bajra,Stalk,t residue / t crop,,
+Uttarakhand,Bajra,Stalk,t residue / t crop,,
+West Bengal,Bajra,Stalk,t residue / t crop,,
+Maharashtra,Cotton(Lint),Stalk,t residue / ha,3.8,0.687
+Gujarat,Cotton(Lint),Stalk,t residue / ha,8.885,0.6
+Madhya Pradesh,Cotton(Lint),Stalk,t residue / ha,8.885,0.85
+Andaman & Nicobar,Cotton(Lint),Stalk,t residue / ha,,
+Andhra Pradesh,Cotton(Lint),Stalk,t residue / ha,0.8,0.643
+Arunachal Pradesh,Cotton(Lint),Stalk,t residue / ha,,
+Assam,Cotton(Lint),Stalk,t residue / ha,0.8,0.047
+Bihar,Cotton(Lint),Stalk,t residue / ha,,
+Chandigarh,Cotton(Lint),Stalk,t residue / ha,,
+Chhattisgarh,Cotton(Lint),Stalk,t residue / ha,0.8,0
+Dadar & Nagar Haveli,Cotton(Lint),Stalk,t residue / ha,,
+Daman & Diu,Cotton(Lint),Stalk,t residue / ha,,
+Delhi,Cotton(Lint),Stalk,t residue / ha,,
+Goa,Cotton(Lint),Stalk,t residue / ha,,
+Haryana,Cotton(Lint),Stalk,t residue / ha,0.8,0.891
+Himachal Pradesh,Cotton(Lint),Stalk,t residue / ha,0.8,0
+Jammu & Kashmir,Cotton(Lint),Stalk,t residue / ha,,
+Jharkhand,Cotton(Lint),Stalk,t residue / ha,,
+Karnataka,Cotton(Lint),Stalk,t residue / ha,0.8,0.396
+Kerala,Cotton(Lint),Stalk,t residue / ha,,
+Lakshadweep,Cotton(Lint),Stalk,t residue / ha,,
+Manipur,Cotton(Lint),Stalk,t residue / ha,,
+Meghalaya,Cotton(Lint),Stalk,t residue / ha,0.8,0.049
+Mizoram,Cotton(Lint),Stalk,t residue / ha,,
+Nagaland,Cotton(Lint),Stalk,t residue / ha,0.8,0.038
+Odisha,Cotton(Lint),Stalk,t residue / ha,0.8,0.099
+Puducherry,Cotton(Lint),Stalk,t residue / ha,0.8,0.103
+Punjab,Cotton(Lint),Stalk,t residue / ha,0.8,0.842
+Rajasthan,Cotton(Lint),Stalk,t residue / ha,0.8,0.415
+Sikkim,Cotton(Lint),Stalk,t residue / ha,,
+Tamil Nadu,Cotton(Lint),Stalk,t residue / ha,0.8,0.287
+Telangana,Cotton(Lint),Stalk,t residue / ha,0.8,0.643
+Tripura,Cotton(Lint),Stalk,t residue / ha,0.8,0.049
+Uttar Pradesh,Cotton(Lint),Stalk,t residue / ha,0.8,0.247
+Uttarakhand,Cotton(Lint),Stalk,t residue / ha,,
+West Bengal,Cotton(Lint),Stalk,t residue / ha,0.8,0.049
+Maharashtra,Gram,Stalk,t residue / t crop,1.12,0.9
+Gujarat,Gram,Stalk,t residue / t crop,,
+Madhya Pradesh,Gram,Stalk,t residue / t crop,1.1,0.2
+Andaman & Nicobar,Gram,Stalk,t residue / t crop,,
+Andhra Pradesh,Gram,Stalk,t residue / t crop,3.48,0.275
+Arunachal Pradesh,Gram,Stalk,t residue / t crop,,
+Assam,Gram,Stalk,t residue / t crop,3.48,0.465
+Bihar,Gram,Stalk,t residue / t crop,3.48,0.228
+Chandigarh,Gram,Stalk,t residue / t crop,,
+Chhattisgarh,Gram,Stalk,t residue / t crop,3.48,0.297
+Dadar & Nagar Haveli,Gram,Stalk,t residue / t crop,3.48,0
+Daman & Diu,Gram,Stalk,t residue / t crop,,
+Delhi,Gram,Stalk,t residue / t crop,,
+Goa,Gram,Stalk,t residue / t crop,,
+Haryana,Gram,Stalk,t residue / t crop,3.48,0.347
+Himachal Pradesh,Gram,Stalk,t residue / t crop,3.48,0.343
+Jammu & Kashmir,Gram,Stalk,t residue / t crop,3.48,0
+Jharkhand,Gram,Stalk,t residue / t crop,3.48,0.782
+Karnataka,Gram,Stalk,t residue / t crop,3.48,0.79
+Kerala,Gram,Stalk,t residue / t crop,,
+Lakshadweep,Gram,Stalk,t residue / t crop,,
+Manipur,Gram,Stalk,t residue / t crop,,
+Meghalaya,Gram,Stalk,t residue / t crop,3.48,0.891
+Mizoram,Gram,Stalk,t residue / t crop,,
+Nagaland,Gram,Stalk,t residue / t crop,3.48,0.893
+Odisha,Gram,Stalk,t residue / t crop,3.48,0.099
+Puducherry,Gram,Stalk,t residue / t crop,,
+Punjab,Gram,Stalk,t residue / t crop,3.48,0.886
+Rajasthan,Gram,Stalk,t residue / t crop,3.48,0.247
+Sikkim,Gram,Stalk,t residue / t crop,,
+Tamil Nadu,Gram,Stalk,t residue / t crop,3.48,0.297
+Telangana,Gram,Stalk,t residue / t crop,3.48,0.275
+Tripura,Gram,Stalk,t residue / t crop,3.48,0
+Uttar Pradesh,Gram,Stalk,t residue / t crop,3.48,0.279
+Uttarakhand,Gram,Stalk,t residue / t crop,3.48,0.167
+West Bengal,Gram,Stalk,t residue / t crop,3.48,0.347
+Maharashtra,Groundnut,Stalk,t residue / t crop,2,0.2
+Gujarat,Groundnut,Stalk,t residue / t crop,2.3,0.2
+Madhya Pradesh,Groundnut,Stalk,t residue / t crop,2.3,0.05
+Andaman & Nicobar,Groundnut,Stalk,t residue / t crop,1.806,0
+Andhra Pradesh,Groundnut,Stalk,t residue / t crop,1.806,0.307
+Arunachal Pradesh,Groundnut,Stalk,t residue / t crop,,
+Assam,Groundnut,Stalk,t residue / t crop,,
+Bihar,Groundnut,Stalk,t residue / t crop,1.806,0
+Chandigarh,Groundnut,Stalk,t residue / t crop,,
+Chhattisgarh,Groundnut,Stalk,t residue / t crop,1.806,0.099
+Dadar & Nagar Haveli,Groundnut,Stalk,t residue / t crop,1.806,0
+Daman & Diu,Groundnut,Stalk,t residue / t crop,,
+Delhi,Groundnut,Stalk,t residue / t crop,,
+Goa,Groundnut,Stalk,t residue / t crop,1.806,0.099
+Haryana,Groundnut,Stalk,t residue / t crop,1.806,0.197
+Himachal Pradesh,Groundnut,Stalk,t residue / t crop,1.806,0
+Jammu & Kashmir,Groundnut,Stalk,t residue / t crop,,
+Jharkhand,Groundnut,Stalk,t residue / t crop,,
+Karnataka,Groundnut,Stalk,t residue / t crop,1.806,0.297
+Kerala,Groundnut,Stalk,t residue / t crop,,
+Lakshadweep,Groundnut,Stalk,t residue / t crop,,
+Manipur,Groundnut,Stalk,t residue / t crop,,
+Meghalaya,Groundnut,Stalk,t residue / t crop,,
+Mizoram,Groundnut,Stalk,t residue / t crop,,
+Nagaland,Groundnut,Stalk,t residue / t crop,1.806,0.151
+Odisha,Groundnut,Stalk,t residue / t crop,1.806,0.099
+Puducherry,Groundnut,Stalk,t residue / t crop,1.806,0.09
+Punjab,Groundnut,Stalk,t residue / t crop,1.806,0.198
+Rajasthan,Groundnut,Stalk,t residue / t crop,1.806,0.272
+Sikkim,Groundnut,Stalk,t residue / t crop,,
+Tamil Nadu,Groundnut,Stalk,t residue / t crop,1.806,0.693
+Telangana,Groundnut,Stalk,t residue / t crop,1.806,0.307
+Tripura,Groundnut,Stalk,t residue / t crop,1.806,0
+Uttar Pradesh,Groundnut,Stalk,t residue / t crop,1.806,0.24
+Uttarakhand,Groundnut,Stalk,t residue / t crop,1.806,0.227
+West Bengal,Groundnut,Stalk,t residue / t crop,1.806,0.198
+Maharashtra,Jowar,Stalk,t residue / t crop,2,0.2
+Gujarat,Jowar,Stalk,t residue / t crop,,
+Madhya Pradesh,Jowar,Stalk,t residue / t crop,2.4,0.22
+Andaman & Nicobar,Jowar,Stalk,t residue / t crop,,
+Andhra Pradesh,Jowar,Stalk,t residue / t crop,,
+Arunachal Pradesh,Jowar,Stalk,t residue / t crop,,
+Assam,Jowar,Stalk,t residue / t crop,,
+Bihar,Jowar,Stalk,t residue / t crop,,
+Chandigarh,Jowar,Stalk,t residue / t crop,,
+Chhattisgarh,Jowar,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Jowar,Stalk,t residue / t crop,,
+Daman & Diu,Jowar,Stalk,t residue / t crop,,
+Delhi,Jowar,Stalk,t residue / t crop,,
+Goa,Jowar,Stalk,t residue / t crop,,
+Haryana,Jowar,Stalk,t residue / t crop,,
+Himachal Pradesh,Jowar,Stalk,t residue / t crop,,
+Jammu & Kashmir,Jowar,Stalk,t residue / t crop,,
+Jharkhand,Jowar,Stalk,t residue / t crop,,
+Karnataka,Jowar,Stalk,t residue / t crop,,
+Kerala,Jowar,Stalk,t residue / t crop,,
+Lakshadweep,Jowar,Stalk,t residue / t crop,,
+Manipur,Jowar,Stalk,t residue / t crop,,
+Meghalaya,Jowar,Stalk,t residue / t crop,,
+Mizoram,Jowar,Stalk,t residue / t crop,,
+Nagaland,Jowar,Stalk,t residue / t crop,,
+Odisha,Jowar,Stalk,t residue / t crop,,
+Puducherry,Jowar,Stalk,t residue / t crop,,
+Punjab,Jowar,Stalk,t residue / t crop,,
+Rajasthan,Jowar,Stalk,t residue / t crop,,
+Sikkim,Jowar,Stalk,t residue / t crop,,
+Tamil Nadu,Jowar,Stalk,t residue / t crop,,
+Telangana,Jowar,Stalk,t residue / t crop,,
+Tripura,Jowar,Stalk,t residue / t crop,,
+Uttar Pradesh,Jowar,Stalk,t residue / t crop,,
+Uttarakhand,Jowar,Stalk,t residue / t crop,,
+West Bengal,Jowar,Stalk,t residue / t crop,,
+Maharashtra,Linseed,No factor in source,t residue / t crop,0,0
+Gujarat,Linseed,No factor in source,t residue / t crop,,
+Madhya Pradesh,Linseed,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Linseed,No factor in source,t residue / t crop,,
+Andhra Pradesh,Linseed,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Linseed,No factor in source,t residue / t crop,,
+Assam,Linseed,No factor in source,t residue / t crop,,
+Bihar,Linseed,No factor in source,t residue / t crop,,
+Chandigarh,Linseed,No factor in source,t residue / t crop,,
+Chhattisgarh,Linseed,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Linseed,No factor in source,t residue / t crop,,
+Daman & Diu,Linseed,No factor in source,t residue / t crop,,
+Delhi,Linseed,No factor in source,t residue / t crop,,
+Goa,Linseed,No factor in source,t residue / t crop,,
+Haryana,Linseed,No factor in source,t residue / t crop,,
+Himachal Pradesh,Linseed,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Linseed,No factor in source,t residue / t crop,,
+Jharkhand,Linseed,No factor in source,t residue / t crop,,
+Karnataka,Linseed,No factor in source,t residue / t crop,,
+Kerala,Linseed,No factor in source,t residue / t crop,,
+Lakshadweep,Linseed,No factor in source,t residue / t crop,,
+Manipur,Linseed,No factor in source,t residue / t crop,,
+Meghalaya,Linseed,No factor in source,t residue / t crop,,
+Mizoram,Linseed,No factor in source,t residue / t crop,,
+Nagaland,Linseed,No factor in source,t residue / t crop,,
+Odisha,Linseed,No factor in source,t residue / t crop,,
+Puducherry,Linseed,No factor in source,t residue / t crop,,
+Punjab,Linseed,No factor in source,t residue / t crop,,
+Rajasthan,Linseed,No factor in source,t residue / t crop,,
+Sikkim,Linseed,No factor in source,t residue / t crop,,
+Tamil Nadu,Linseed,No factor in source,t residue / t crop,,
+Telangana,Linseed,No factor in source,t residue / t crop,,
+Tripura,Linseed,No factor in source,t residue / t crop,,
+Uttar Pradesh,Linseed,No factor in source,t residue / t crop,,
+Uttarakhand,Linseed,No factor in source,t residue / t crop,,
+West Bengal,Linseed,No factor in source,t residue / t crop,,
+Maharashtra,Maize,Stalk,t residue / t crop,2,0.75
+Gujarat,Maize,Stalk,t residue / t crop,,
+Madhya Pradesh,Maize,Stalk,t residue / t crop,2.3,0.07
+Andaman & Nicobar,Maize,Stalk,t residue / t crop,1.2,0.045
+Andhra Pradesh,Maize,Stalk,t residue / t crop,1.2,0.061
+Arunachal Pradesh,Maize,Stalk,t residue / t crop,1.2,0.099
+Assam,Maize,Stalk,t residue / t crop,1.2,0.247
+Bihar,Maize,Stalk,t residue / t crop,1.2,0.19
+Chandigarh,Maize,Stalk,t residue / t crop,1.2,0
+Chhattisgarh,Maize,Stalk,t residue / t crop,1.2,0.099
+Dadar & Nagar Haveli,Maize,Stalk,t residue / t crop,1.2,0
+Daman & Diu,Maize,Stalk,t residue / t crop,,
+Delhi,Maize,Stalk,t residue / t crop,,
+Goa,Maize,Stalk,t residue / t crop,,
+Haryana,Maize,Stalk,t residue / t crop,1.2,0.099
+Himachal Pradesh,Maize,Stalk,t residue / t crop,1.2,0.346
+Jammu & Kashmir,Maize,Stalk,t residue / t crop,1.2,0.099
+Jharkhand,Maize,Stalk,t residue / t crop,1.2,0.099
+Karnataka,Maize,Stalk,t residue / t crop,1.2,0.396
+Kerala,Maize,Stalk,t residue / t crop,,
+Lakshadweep,Maize,Stalk,t residue / t crop,,
+Manipur,Maize,Stalk,t residue / t crop,1.2,0.693
+Meghalaya,Maize,Stalk,t residue / t crop,1.2,0.693
+Mizoram,Maize,Stalk,t residue / t crop,1.2,0.693
+Nagaland,Maize,Stalk,t residue / t crop,1.2,0.099
+Odisha,Maize,Stalk,t residue / t crop,1.2,0.198
+Puducherry,Maize,Stalk,t residue / t crop,,
+Punjab,Maize,Stalk,t residue / t crop,1.2,0.498
+Rajasthan,Maize,Stalk,t residue / t crop,1.2,0
+Sikkim,Maize,Stalk,t residue / t crop,1.2,0.099
+Tamil Nadu,Maize,Stalk,t residue / t crop,1.2,0.248
+Telangana,Maize,Stalk,t residue / t crop,1.2,0.084
+Tripura,Maize,Stalk,t residue / t crop,1.2,0.05
+Uttar Pradesh,Maize,Stalk,t residue / t crop,1.2,0.369
+Uttarakhand,Maize,Stalk,t residue / t crop,1.2,0.396
+West Bengal,Maize,Stalk,t residue / t crop,1.2,0.099
+Maharashtra,Moong(Green Gram),Stalk,t residue / t crop,1.1,0.1
+Gujarat,Moong(Green Gram),Stalk,t residue / t crop,,
+Madhya Pradesh,Moong(Green Gram),Stalk,t residue / t crop,,
+Andaman & Nicobar,Moong(Green Gram),Stalk,t residue / t crop,,
+Andhra Pradesh,Moong(Green Gram),Stalk,t residue / t crop,,
+Arunachal Pradesh,Moong(Green Gram),Stalk,t residue / t crop,,
+Assam,Moong(Green Gram),Stalk,t residue / t crop,,
+Bihar,Moong(Green Gram),Stalk,t residue / t crop,,
+Chandigarh,Moong(Green Gram),Stalk,t residue / t crop,,
+Chhattisgarh,Moong(Green Gram),Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Moong(Green Gram),Stalk,t residue / t crop,,
+Daman & Diu,Moong(Green Gram),Stalk,t residue / t crop,,
+Delhi,Moong(Green Gram),Stalk,t residue / t crop,,
+Goa,Moong(Green Gram),Stalk,t residue / t crop,,
+Haryana,Moong(Green Gram),Stalk,t residue / t crop,,
+Himachal Pradesh,Moong(Green Gram),Stalk,t residue / t crop,,
+Jammu & Kashmir,Moong(Green Gram),Stalk,t residue / t crop,,
+Jharkhand,Moong(Green Gram),Stalk,t residue / t crop,,
+Karnataka,Moong(Green Gram),Stalk,t residue / t crop,,
+Kerala,Moong(Green Gram),Stalk,t residue / t crop,,
+Lakshadweep,Moong(Green Gram),Stalk,t residue / t crop,,
+Manipur,Moong(Green Gram),Stalk,t residue / t crop,,
+Meghalaya,Moong(Green Gram),Stalk,t residue / t crop,,
+Mizoram,Moong(Green Gram),Stalk,t residue / t crop,,
+Nagaland,Moong(Green Gram),Stalk,t residue / t crop,,
+Odisha,Moong(Green Gram),Stalk,t residue / t crop,,
+Puducherry,Moong(Green Gram),Stalk,t residue / t crop,,
+Punjab,Moong(Green Gram),Stalk,t residue / t crop,,
+Rajasthan,Moong(Green Gram),Stalk,t residue / t crop,,
+Sikkim,Moong(Green Gram),Stalk,t residue / t crop,,
+Tamil Nadu,Moong(Green Gram),Stalk,t residue / t crop,,
+Telangana,Moong(Green Gram),Stalk,t residue / t crop,,
+Tripura,Moong(Green Gram),Stalk,t residue / t crop,,
+Uttar Pradesh,Moong(Green Gram),Stalk,t residue / t crop,,
+Uttarakhand,Moong(Green Gram),Stalk,t residue / t crop,,
+West Bengal,Moong(Green Gram),Stalk,t residue / t crop,,
+Maharashtra,Niger Seed,No factor in source,t residue / t crop,0,0
+Gujarat,Niger Seed,No factor in source,t residue / t crop,,
+Madhya Pradesh,Niger Seed,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Niger Seed,No factor in source,t residue / t crop,,
+Andhra Pradesh,Niger Seed,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Niger Seed,No factor in source,t residue / t crop,,
+Assam,Niger Seed,No factor in source,t residue / t crop,,
+Bihar,Niger Seed,No factor in source,t residue / t crop,,
+Chandigarh,Niger Seed,No factor in source,t residue / t crop,,
+Chhattisgarh,Niger Seed,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Niger Seed,No factor in source,t residue / t crop,,
+Daman & Diu,Niger Seed,No factor in source,t residue / t crop,,
+Delhi,Niger Seed,No factor in source,t residue / t crop,,
+Goa,Niger Seed,No factor in source,t residue / t crop,,
+Haryana,Niger Seed,No factor in source,t residue / t crop,,
+Himachal Pradesh,Niger Seed,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Niger Seed,No factor in source,t residue / t crop,,
+Jharkhand,Niger Seed,No factor in source,t residue / t crop,,
+Karnataka,Niger Seed,No factor in source,t residue / t crop,,
+Kerala,Niger Seed,No factor in source,t residue / t crop,,
+Lakshadweep,Niger Seed,No factor in source,t residue / t crop,,
+Manipur,Niger Seed,No factor in source,t residue / t crop,,
+Meghalaya,Niger Seed,No factor in source,t residue / t crop,,
+Mizoram,Niger Seed,No factor in source,t residue / t crop,,
+Nagaland,Niger Seed,No factor in source,t residue / t crop,,
+Odisha,Niger Seed,No factor in source,t residue / t crop,,
+Puducherry,Niger Seed,No factor in source,t residue / t crop,,
+Punjab,Niger Seed,No factor in source,t residue / t crop,,
+Rajasthan,Niger Seed,No factor in source,t residue / t crop,,
+Sikkim,Niger Seed,No factor in source,t residue / t crop,,
+Tamil Nadu,Niger Seed,No factor in source,t residue / t crop,,
+Telangana,Niger Seed,No factor in source,t residue / t crop,,
+Tripura,Niger Seed,No factor in source,t residue / t crop,,
+Uttar Pradesh,Niger Seed,No factor in source,t residue / t crop,,
+Uttarakhand,Niger Seed,No factor in source,t residue / t crop,,
+West Bengal,Niger Seed,No factor in source,t residue / t crop,,
+Maharashtra,Other Cereals,No factor in source,t residue / t crop,0,0
+Gujarat,Other Cereals,No factor in source,t residue / t crop,,
+Madhya Pradesh,Other Cereals,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Other Cereals,No factor in source,t residue / t crop,,
+Andhra Pradesh,Other Cereals,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Other Cereals,No factor in source,t residue / t crop,,
+Assam,Other Cereals,No factor in source,t residue / t crop,,
+Bihar,Other Cereals,No factor in source,t residue / t crop,,
+Chandigarh,Other Cereals,No factor in source,t residue / t crop,,
+Chhattisgarh,Other Cereals,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Other Cereals,No factor in source,t residue / t crop,,
+Daman & Diu,Other Cereals,No factor in source,t residue / t crop,,
+Delhi,Other Cereals,No factor in source,t residue / t crop,,
+Goa,Other Cereals,No factor in source,t residue / t crop,,
+Haryana,Other Cereals,No factor in source,t residue / t crop,,
+Himachal Pradesh,Other Cereals,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Other Cereals,No factor in source,t residue / t crop,,
+Jharkhand,Other Cereals,No factor in source,t residue / t crop,,
+Karnataka,Other Cereals,No factor in source,t residue / t crop,,
+Kerala,Other Cereals,No factor in source,t residue / t crop,,
+Lakshadweep,Other Cereals,No factor in source,t residue / t crop,,
+Manipur,Other Cereals,No factor in source,t residue / t crop,,
+Meghalaya,Other Cereals,No factor in source,t residue / t crop,,
+Mizoram,Other Cereals,No factor in source,t residue / t crop,,
+Nagaland,Other Cereals,No factor in source,t residue / t crop,,
+Odisha,Other Cereals,No factor in source,t residue / t crop,,
+Puducherry,Other Cereals,No factor in source,t residue / t crop,,
+Punjab,Other Cereals,No factor in source,t residue / t crop,,
+Rajasthan,Other Cereals,No factor in source,t residue / t crop,,
+Sikkim,Other Cereals,No factor in source,t residue / t crop,,
+Tamil Nadu,Other Cereals,No factor in source,t residue / t crop,,
+Telangana,Other Cereals,No factor in source,t residue / t crop,,
+Tripura,Other Cereals,No factor in source,t residue / t crop,,
+Uttar Pradesh,Other Cereals,No factor in source,t residue / t crop,,
+Uttarakhand,Other Cereals,No factor in source,t residue / t crop,,
+West Bengal,Other Cereals,No factor in source,t residue / t crop,,
+Maharashtra,Other Kharif Pulses,Stalk,t residue / t crop,1.1,0.1
+Gujarat,Other Kharif Pulses,Stalk,t residue / t crop,,
+Madhya Pradesh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Andaman & Nicobar,Other Kharif Pulses,Stalk,t residue / t crop,,
+Andhra Pradesh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Arunachal Pradesh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Assam,Other Kharif Pulses,Stalk,t residue / t crop,,
+Bihar,Other Kharif Pulses,Stalk,t residue / t crop,,
+Chandigarh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Chhattisgarh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Other Kharif Pulses,Stalk,t residue / t crop,,
+Daman & Diu,Other Kharif Pulses,Stalk,t residue / t crop,,
+Delhi,Other Kharif Pulses,Stalk,t residue / t crop,,
+Goa,Other Kharif Pulses,Stalk,t residue / t crop,,
+Haryana,Other Kharif Pulses,Stalk,t residue / t crop,,
+Himachal Pradesh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Jammu & Kashmir,Other Kharif Pulses,Stalk,t residue / t crop,,
+Jharkhand,Other Kharif Pulses,Stalk,t residue / t crop,,
+Karnataka,Other Kharif Pulses,Stalk,t residue / t crop,,
+Kerala,Other Kharif Pulses,Stalk,t residue / t crop,,
+Lakshadweep,Other Kharif Pulses,Stalk,t residue / t crop,,
+Manipur,Other Kharif Pulses,Stalk,t residue / t crop,,
+Meghalaya,Other Kharif Pulses,Stalk,t residue / t crop,,
+Mizoram,Other Kharif Pulses,Stalk,t residue / t crop,,
+Nagaland,Other Kharif Pulses,Stalk,t residue / t crop,,
+Odisha,Other Kharif Pulses,Stalk,t residue / t crop,,
+Puducherry,Other Kharif Pulses,Stalk,t residue / t crop,,
+Punjab,Other Kharif Pulses,Stalk,t residue / t crop,,
+Rajasthan,Other Kharif Pulses,Stalk,t residue / t crop,,
+Sikkim,Other Kharif Pulses,Stalk,t residue / t crop,,
+Tamil Nadu,Other Kharif Pulses,Stalk,t residue / t crop,,
+Telangana,Other Kharif Pulses,Stalk,t residue / t crop,,
+Tripura,Other Kharif Pulses,Stalk,t residue / t crop,,
+Uttar Pradesh,Other Kharif Pulses,Stalk,t residue / t crop,,
+Uttarakhand,Other Kharif Pulses,Stalk,t residue / t crop,,
+West Bengal,Other Kharif Pulses,Stalk,t residue / t crop,,
+Maharashtra,Other Oilseeds,No factor in source,t residue / t crop,0,0
+Gujarat,Other Oilseeds,No factor in source,t residue / t crop,,
+Madhya Pradesh,Other Oilseeds,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Other Oilseeds,No factor in source,t residue / t crop,,
+Andhra Pradesh,Other Oilseeds,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Other Oilseeds,No factor in source,t residue / t crop,,
+Assam,Other Oilseeds,No factor in source,t residue / t crop,,
+Bihar,Other Oilseeds,No factor in source,t residue / t crop,,
+Chandigarh,Other Oilseeds,No factor in source,t residue / t crop,,
+Chhattisgarh,Other Oilseeds,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Other Oilseeds,No factor in source,t residue / t crop,,
+Daman & Diu,Other Oilseeds,No factor in source,t residue / t crop,,
+Delhi,Other Oilseeds,No factor in source,t residue / t crop,,
+Goa,Other Oilseeds,No factor in source,t residue / t crop,,
+Haryana,Other Oilseeds,No factor in source,t residue / t crop,,
+Himachal Pradesh,Other Oilseeds,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Other Oilseeds,No factor in source,t residue / t crop,,
+Jharkhand,Other Oilseeds,No factor in source,t residue / t crop,,
+Karnataka,Other Oilseeds,No factor in source,t residue / t crop,,
+Kerala,Other Oilseeds,No factor in source,t residue / t crop,,
+Lakshadweep,Other Oilseeds,No factor in source,t residue / t crop,,
+Manipur,Other Oilseeds,No factor in source,t residue / t crop,,
+Meghalaya,Other Oilseeds,No factor in source,t residue / t crop,,
+Mizoram,Other Oilseeds,No factor in source,t residue / t crop,,
+Nagaland,Other Oilseeds,No factor in source,t residue / t crop,,
+Odisha,Other Oilseeds,No factor in source,t residue / t crop,,
+Puducherry,Other Oilseeds,No factor in source,t residue / t crop,,
+Punjab,Other Oilseeds,No factor in source,t residue / t crop,,
+Rajasthan,Other Oilseeds,No factor in source,t residue / t crop,,
+Sikkim,Other Oilseeds,No factor in source,t residue / t crop,,
+Tamil Nadu,Other Oilseeds,No factor in source,t residue / t crop,,
+Telangana,Other Oilseeds,No factor in source,t residue / t crop,,
+Tripura,Other Oilseeds,No factor in source,t residue / t crop,,
+Uttar Pradesh,Other Oilseeds,No factor in source,t residue / t crop,,
+Uttarakhand,Other Oilseeds,No factor in source,t residue / t crop,,
+West Bengal,Other Oilseeds,No factor in source,t residue / t crop,,
+Maharashtra,Other Rabi Pulses,Stalk,t residue / t crop,1.1,0.1
+Gujarat,Other Rabi Pulses,Stalk,t residue / t crop,,
+Madhya Pradesh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Andaman & Nicobar,Other Rabi Pulses,Stalk,t residue / t crop,,
+Andhra Pradesh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Arunachal Pradesh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Assam,Other Rabi Pulses,Stalk,t residue / t crop,,
+Bihar,Other Rabi Pulses,Stalk,t residue / t crop,,
+Chandigarh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Chhattisgarh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Other Rabi Pulses,Stalk,t residue / t crop,,
+Daman & Diu,Other Rabi Pulses,Stalk,t residue / t crop,,
+Delhi,Other Rabi Pulses,Stalk,t residue / t crop,,
+Goa,Other Rabi Pulses,Stalk,t residue / t crop,,
+Haryana,Other Rabi Pulses,Stalk,t residue / t crop,,
+Himachal Pradesh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Jammu & Kashmir,Other Rabi Pulses,Stalk,t residue / t crop,,
+Jharkhand,Other Rabi Pulses,Stalk,t residue / t crop,,
+Karnataka,Other Rabi Pulses,Stalk,t residue / t crop,,
+Kerala,Other Rabi Pulses,Stalk,t residue / t crop,,
+Lakshadweep,Other Rabi Pulses,Stalk,t residue / t crop,,
+Manipur,Other Rabi Pulses,Stalk,t residue / t crop,,
+Meghalaya,Other Rabi Pulses,Stalk,t residue / t crop,,
+Mizoram,Other Rabi Pulses,Stalk,t residue / t crop,,
+Nagaland,Other Rabi Pulses,Stalk,t residue / t crop,,
+Odisha,Other Rabi Pulses,Stalk,t residue / t crop,,
+Puducherry,Other Rabi Pulses,Stalk,t residue / t crop,,
+Punjab,Other Rabi Pulses,Stalk,t residue / t crop,,
+Rajasthan,Other Rabi Pulses,Stalk,t residue / t crop,,
+Sikkim,Other Rabi Pulses,Stalk,t residue / t crop,,
+Tamil Nadu,Other Rabi Pulses,Stalk,t residue / t crop,,
+Telangana,Other Rabi Pulses,Stalk,t residue / t crop,,
+Tripura,Other Rabi Pulses,Stalk,t residue / t crop,,
+Uttar Pradesh,Other Rabi Pulses,Stalk,t residue / t crop,,
+Uttarakhand,Other Rabi Pulses,Stalk,t residue / t crop,,
+West Bengal,Other Rabi Pulses,Stalk,t residue / t crop,,
+Maharashtra,Other Summer Pulses,No factor in source,t residue / t crop,0,0
+Gujarat,Other Summer Pulses,No factor in source,t residue / t crop,,
+Madhya Pradesh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Other Summer Pulses,No factor in source,t residue / t crop,,
+Andhra Pradesh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Assam,Other Summer Pulses,No factor in source,t residue / t crop,,
+Bihar,Other Summer Pulses,No factor in source,t residue / t crop,,
+Chandigarh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Chhattisgarh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Other Summer Pulses,No factor in source,t residue / t crop,,
+Daman & Diu,Other Summer Pulses,No factor in source,t residue / t crop,,
+Delhi,Other Summer Pulses,No factor in source,t residue / t crop,,
+Goa,Other Summer Pulses,No factor in source,t residue / t crop,,
+Haryana,Other Summer Pulses,No factor in source,t residue / t crop,,
+Himachal Pradesh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Other Summer Pulses,No factor in source,t residue / t crop,,
+Jharkhand,Other Summer Pulses,No factor in source,t residue / t crop,,
+Karnataka,Other Summer Pulses,No factor in source,t residue / t crop,,
+Kerala,Other Summer Pulses,No factor in source,t residue / t crop,,
+Lakshadweep,Other Summer Pulses,No factor in source,t residue / t crop,,
+Manipur,Other Summer Pulses,No factor in source,t residue / t crop,,
+Meghalaya,Other Summer Pulses,No factor in source,t residue / t crop,,
+Mizoram,Other Summer Pulses,No factor in source,t residue / t crop,,
+Nagaland,Other Summer Pulses,No factor in source,t residue / t crop,,
+Odisha,Other Summer Pulses,No factor in source,t residue / t crop,,
+Puducherry,Other Summer Pulses,No factor in source,t residue / t crop,,
+Punjab,Other Summer Pulses,No factor in source,t residue / t crop,,
+Rajasthan,Other Summer Pulses,No factor in source,t residue / t crop,,
+Sikkim,Other Summer Pulses,No factor in source,t residue / t crop,,
+Tamil Nadu,Other Summer Pulses,No factor in source,t residue / t crop,,
+Telangana,Other Summer Pulses,No factor in source,t residue / t crop,,
+Tripura,Other Summer Pulses,No factor in source,t residue / t crop,,
+Uttar Pradesh,Other Summer Pulses,No factor in source,t residue / t crop,,
+Uttarakhand,Other Summer Pulses,No factor in source,t residue / t crop,,
+West Bengal,Other Summer Pulses,No factor in source,t residue / t crop,,
+Maharashtra,Ragi,Stalk,t residue / t crop,2,0.1
+Gujarat,Ragi,Stalk,t residue / t crop,,
+Madhya Pradesh,Ragi,Stalk,t residue / t crop,,
+Andaman & Nicobar,Ragi,Stalk,t residue / t crop,,
+Andhra Pradesh,Ragi,Stalk,t residue / t crop,,
+Arunachal Pradesh,Ragi,Stalk,t residue / t crop,,
+Assam,Ragi,Stalk,t residue / t crop,,
+Bihar,Ragi,Stalk,t residue / t crop,,
+Chandigarh,Ragi,Stalk,t residue / t crop,,
+Chhattisgarh,Ragi,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Ragi,Stalk,t residue / t crop,,
+Daman & Diu,Ragi,Stalk,t residue / t crop,,
+Delhi,Ragi,Stalk,t residue / t crop,,
+Goa,Ragi,Stalk,t residue / t crop,,
+Haryana,Ragi,Stalk,t residue / t crop,,
+Himachal Pradesh,Ragi,Stalk,t residue / t crop,,
+Jammu & Kashmir,Ragi,Stalk,t residue / t crop,,
+Jharkhand,Ragi,Stalk,t residue / t crop,,
+Karnataka,Ragi,Stalk,t residue / t crop,,
+Kerala,Ragi,Stalk,t residue / t crop,,
+Lakshadweep,Ragi,Stalk,t residue / t crop,,
+Manipur,Ragi,Stalk,t residue / t crop,,
+Meghalaya,Ragi,Stalk,t residue / t crop,,
+Mizoram,Ragi,Stalk,t residue / t crop,,
+Nagaland,Ragi,Stalk,t residue / t crop,,
+Odisha,Ragi,Stalk,t residue / t crop,,
+Puducherry,Ragi,Stalk,t residue / t crop,,
+Punjab,Ragi,Stalk,t residue / t crop,,
+Rajasthan,Ragi,Stalk,t residue / t crop,,
+Sikkim,Ragi,Stalk,t residue / t crop,,
+Tamil Nadu,Ragi,Stalk,t residue / t crop,,
+Telangana,Ragi,Stalk,t residue / t crop,,
+Tripura,Ragi,Stalk,t residue / t crop,,
+Uttar Pradesh,Ragi,Stalk,t residue / t crop,,
+Uttarakhand,Ragi,Stalk,t residue / t crop,,
+West Bengal,Ragi,Stalk,t residue / t crop,,
+Maharashtra,Rice,Straw,t residue / t crop,1.5,0.85
+Gujarat,Rice,Straw,t residue / t crop,,
+Madhya Pradesh,Rice,Straw,t residue / t crop,1.5,0.04
+Andaman & Nicobar,Rice,Straw,t residue / t crop,1.376,0.05
+Andhra Pradesh,Rice,Straw,t residue / t crop,1.376,0.079
+Arunachal Pradesh,Rice,Straw,t residue / t crop,1.376,0.099
+Assam,Rice,Straw,t residue / t crop,1.376,0.108
+Bihar,Rice,Straw,t residue / t crop,1.376,0.202
+Chandigarh,Rice,Straw,t residue / t crop,1.376,0
+Chhattisgarh,Rice,Straw,t residue / t crop,1.376,0.099
+Dadar & Nagar Haveli,Rice,Straw,t residue / t crop,1.376,0.049
+Daman & Diu,Rice,Straw,t residue / t crop,1.376,0.049
+Delhi,Rice,Straw,t residue / t crop,,
+Goa,Rice,Straw,t residue / t crop,1.376,0.257
+Haryana,Rice,Straw,t residue / t crop,1.376,0.236
+Himachal Pradesh,Rice,Straw,t residue / t crop,1.376,0.594
+Jammu & Kashmir,Rice,Straw,t residue / t crop,1.376,0.099
+Jharkhand,Rice,Straw,t residue / t crop,1.376,0.198
+Karnataka,Rice,Straw,t residue / t crop,1.376,0.05
+Kerala,Rice,Straw,t residue / t crop,1.376,0.085
+Lakshadweep,Rice,Straw,t residue / t crop,,
+Manipur,Rice,Straw,t residue / t crop,1.376,0.64
+Meghalaya,Rice,Straw,t residue / t crop,1.376,0.297
+Mizoram,Rice,Straw,t residue / t crop,1.376,0.489
+Nagaland,Rice,Straw,t residue / t crop,1.376,0.099
+Odisha,Rice,Straw,t residue / t crop,1.376,0.127
+Puducherry,Rice,Straw,t residue / t crop,1.376,0.049
+Punjab,Rice,Straw,t residue / t crop,1.376,0.728
+Rajasthan,Rice,Straw,t residue / t crop,1.376,0
+Sikkim,Rice,Straw,t residue / t crop,1.376,0.099
+Tamil Nadu,Rice,Straw,t residue / t crop,1.376,0.099
+Telangana,Rice,Straw,t residue / t crop,1.376,0.079
+Tripura,Rice,Straw,t residue / t crop,1.376,0.079
+Uttar Pradesh,Rice,Straw,t residue / t crop,1.376,0.269
+Uttarakhand,Rice,Straw,t residue / t crop,1.376,0.148
+West Bengal,Rice,Straw,t residue / t crop,1.376,0.035
+Maharashtra,Safflower,No factor in source,t residue / t crop,0,0
+Gujarat,Safflower,No factor in source,t residue / t crop,,
+Madhya Pradesh,Safflower,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Safflower,No factor in source,t residue / t crop,,
+Andhra Pradesh,Safflower,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Safflower,No factor in source,t residue / t crop,,
+Assam,Safflower,No factor in source,t residue / t crop,,
+Bihar,Safflower,No factor in source,t residue / t crop,,
+Chandigarh,Safflower,No factor in source,t residue / t crop,,
+Chhattisgarh,Safflower,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Safflower,No factor in source,t residue / t crop,,
+Daman & Diu,Safflower,No factor in source,t residue / t crop,,
+Delhi,Safflower,No factor in source,t residue / t crop,,
+Goa,Safflower,No factor in source,t residue / t crop,,
+Haryana,Safflower,No factor in source,t residue / t crop,,
+Himachal Pradesh,Safflower,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Safflower,No factor in source,t residue / t crop,,
+Jharkhand,Safflower,No factor in source,t residue / t crop,,
+Karnataka,Safflower,No factor in source,t residue / t crop,,
+Kerala,Safflower,No factor in source,t residue / t crop,,
+Lakshadweep,Safflower,No factor in source,t residue / t crop,,
+Manipur,Safflower,No factor in source,t residue / t crop,,
+Meghalaya,Safflower,No factor in source,t residue / t crop,,
+Mizoram,Safflower,No factor in source,t residue / t crop,,
+Nagaland,Safflower,No factor in source,t residue / t crop,,
+Odisha,Safflower,No factor in source,t residue / t crop,,
+Puducherry,Safflower,No factor in source,t residue / t crop,,
+Punjab,Safflower,No factor in source,t residue / t crop,,
+Rajasthan,Safflower,No factor in source,t residue / t crop,,
+Sikkim,Safflower,No factor in source,t residue / t crop,,
+Tamil Nadu,Safflower,No factor in source,t residue / t crop,,
+Telangana,Safflower,No factor in source,t residue / t crop,,
+Tripura,Safflower,No factor in source,t residue / t crop,,
+Uttar Pradesh,Safflower,No factor in source,t residue / t crop,,
+Uttarakhand,Safflower,No factor in source,t residue / t crop,,
+West Bengal,Safflower,No factor in source,t residue / t crop,,
+Maharashtra,Sesamum,Stalk,t residue / t crop,1.2,0.8
+Gujarat,Sesamum,Stalk,t residue / t crop,,
+Madhya Pradesh,Sesamum,Stalk,t residue / t crop,,
+Andaman & Nicobar,Sesamum,Stalk,t residue / t crop,,
+Andhra Pradesh,Sesamum,Stalk,t residue / t crop,,
+Arunachal Pradesh,Sesamum,Stalk,t residue / t crop,,
+Assam,Sesamum,Stalk,t residue / t crop,,
+Bihar,Sesamum,Stalk,t residue / t crop,,
+Chandigarh,Sesamum,Stalk,t residue / t crop,,
+Chhattisgarh,Sesamum,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Sesamum,Stalk,t residue / t crop,,
+Daman & Diu,Sesamum,Stalk,t residue / t crop,,
+Delhi,Sesamum,Stalk,t residue / t crop,,
+Goa,Sesamum,Stalk,t residue / t crop,,
+Haryana,Sesamum,Stalk,t residue / t crop,,
+Himachal Pradesh,Sesamum,Stalk,t residue / t crop,,
+Jammu & Kashmir,Sesamum,Stalk,t residue / t crop,,
+Jharkhand,Sesamum,Stalk,t residue / t crop,,
+Karnataka,Sesamum,Stalk,t residue / t crop,,
+Kerala,Sesamum,Stalk,t residue / t crop,,
+Lakshadweep,Sesamum,Stalk,t residue / t crop,,
+Manipur,Sesamum,Stalk,t residue / t crop,,
+Meghalaya,Sesamum,Stalk,t residue / t crop,,
+Mizoram,Sesamum,Stalk,t residue / t crop,,
+Nagaland,Sesamum,Stalk,t residue / t crop,,
+Odisha,Sesamum,Stalk,t residue / t crop,,
+Puducherry,Sesamum,Stalk,t residue / t crop,,
+Punjab,Sesamum,Stalk,t residue / t crop,,
+Rajasthan,Sesamum,Stalk,t residue / t crop,,
+Sikkim,Sesamum,Stalk,t residue / t crop,,
+Tamil Nadu,Sesamum,Stalk,t residue / t crop,,
+Telangana,Sesamum,Stalk,t residue / t crop,,
+Tripura,Sesamum,Stalk,t residue / t crop,,
+Uttar Pradesh,Sesamum,Stalk,t residue / t crop,,
+Uttarakhand,Sesamum,Stalk,t residue / t crop,,
+West Bengal,Sesamum,Stalk,t residue / t crop,,
+Maharashtra,Soyabean,Stalk,t residue / t crop,1.7,0.2
+Gujarat,Soyabean,Stalk,t residue / t crop,1.7,0.17
+Madhya Pradesh,Soyabean,Stalk,t residue / t crop,1.7,0.17
+Andaman & Nicobar,Soyabean,Stalk,t residue / t crop,,
+Andhra Pradesh,Soyabean,Stalk,t residue / t crop,2.297,0.307
+Arunachal Pradesh,Soyabean,Stalk,t residue / t crop,,
+Assam,Soyabean,Stalk,t residue / t crop,,
+Bihar,Soyabean,Stalk,t residue / t crop,,
+Chandigarh,Soyabean,Stalk,t residue / t crop,,
+Chhattisgarh,Soyabean,Stalk,t residue / t crop,2.297,0.297
+Dadar & Nagar Haveli,Soyabean,Stalk,t residue / t crop,,
+Daman & Diu,Soyabean,Stalk,t residue / t crop,,
+Delhi,Soyabean,Stalk,t residue / t crop,,
+Goa,Soyabean,Stalk,t residue / t crop,,
+Haryana,Soyabean,Stalk,t residue / t crop,,
+Himachal Pradesh,Soyabean,Stalk,t residue / t crop,2.297,0.167
+Jammu & Kashmir,Soyabean,Stalk,t residue / t crop,,
+Jharkhand,Soyabean,Stalk,t residue / t crop,2.297,0.327
+Karnataka,Soyabean,Stalk,t residue / t crop,2.297,0.286
+Kerala,Soyabean,Stalk,t residue / t crop,,
+Lakshadweep,Soyabean,Stalk,t residue / t crop,,
+Manipur,Soyabean,Stalk,t residue / t crop,,
+Meghalaya,Soyabean,Stalk,t residue / t crop,2.297,0.593
+Mizoram,Soyabean,Stalk,t residue / t crop,2.297,0.595
+Nagaland,Soyabean,Stalk,t residue / t crop,2.297,0.158
+Odisha,Soyabean,Stalk,t residue / t crop,,
+Puducherry,Soyabean,Stalk,t residue / t crop,,
+Punjab,Soyabean,Stalk,t residue / t crop,,
+Rajasthan,Soyabean,Stalk,t residue / t crop,2.297,0.331
+Sikkim,Soyabean,Stalk,t residue / t crop,2.297,0.218
+Tamil Nadu,Soyabean,Stalk,t residue / t crop,,
+Telangana,Soyabean,Stalk,t residue / t crop,2.297,0.307
+Tripura,Soyabean,Stalk,t residue / t crop,,
+Uttar Pradesh,Soyabean,Stalk,t residue / t crop,2.297,0.228
+Uttarakhand,Soyabean,Stalk,t residue / t crop,2.297,0.525
+West Bengal,Soyabean,Stalk,t residue / t crop,2.297,0
+Maharashtra,Sugarcane,Tops & trash,t residue / t crop,0.27,0.4
+Gujarat,Sugarcane,Tops & trash,t residue / t crop,0.33,0.28
+Madhya Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.05,0.28
+Andaman & Nicobar,Sugarcane,Tops & trash,t residue / t crop,0.357,0
+Andhra Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.792
+Arunachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.327
+Assam,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Bihar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.248
+Chandigarh,Sugarcane,Tops & trash,t residue / t crop,,
+Chhattisgarh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Dadar & Nagar Haveli,Sugarcane,Tops & trash,t residue / t crop,,
+Daman & Diu,Sugarcane,Tops & trash,t residue / t crop,,
+Delhi,Sugarcane,Tops & trash,t residue / t crop,,
+Goa,Sugarcane,Tops & trash,t residue / t crop,0.357,0.376
+Haryana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.337
+Himachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.376
+Jammu & Kashmir,Sugarcane,Tops & trash,t residue / t crop,0.357,0
+Jharkhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Karnataka,Sugarcane,Tops & trash,t residue / t crop,0.357,0.202
+Kerala,Sugarcane,Tops & trash,t residue / t crop,0.357,0.673
+Lakshadweep,Sugarcane,Tops & trash,t residue / t crop,,
+Manipur,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Meghalaya,Sugarcane,Tops & trash,t residue / t crop,0.357,0.286
+Mizoram,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Nagaland,Sugarcane,Tops & trash,t residue / t crop,0.357,0.297
+Odisha,Sugarcane,Tops & trash,t residue / t crop,0.357,0.198
+Puducherry,Sugarcane,Tops & trash,t residue / t crop,0.357,0.198
+Punjab,Sugarcane,Tops & trash,t residue / t crop,0.357,0.389
+Rajasthan,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Sikkim,Sugarcane,Tops & trash,t residue / t crop,,
+Tamil Nadu,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Telangana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.792
+Tripura,Sugarcane,Tops & trash,t residue / t crop,0.357,0.396
+Uttar Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.362
+Uttarakhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.148
+West Bengal,Sugarcane,Tops & trash,t residue / t crop,,
+Maharashtra,Sunflower,No factor in source,t residue / t crop,0,0
+Gujarat,Sunflower,No factor in source,t residue / t crop,,
+Madhya Pradesh,Sunflower,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Sunflower,No factor in source,t residue / t crop,,
+Andhra Pradesh,Sunflower,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Sunflower,No factor in source,t residue / t crop,,
+Assam,Sunflower,No factor in source,t residue / t crop,,
+Bihar,Sunflower,No factor in source,t residue / t crop,,
+Chandigarh,Sunflower,No factor in source,t residue / t crop,,
+Chhattisgarh,Sunflower,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Sunflower,No factor in source,t residue / t crop,,
+Daman & Diu,Sunflower,No factor in source,t residue / t crop,,
+Delhi,Sunflower,No factor in source,t residue / t crop,,
+Goa,Sunflower,No factor in source,t residue / t crop,,
+Haryana,Sunflower,No factor in source,t residue / t crop,,
+Himachal Pradesh,Sunflower,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Sunflower,No factor in source,t residue / t crop,,
+Jharkhand,Sunflower,No factor in source,t residue / t crop,,
+Karnataka,Sunflower,No factor in source,t residue / t crop,,
+Kerala,Sunflower,No factor in source,t residue / t crop,,
+Lakshadweep,Sunflower,No factor in source,t residue / t crop,,
+Manipur,Sunflower,No factor in source,t residue / t crop,,
+Meghalaya,Sunflower,No factor in source,t residue / t crop,,
+Mizoram,Sunflower,No factor in source,t residue / t crop,,
+Nagaland,Sunflower,No factor in source,t residue / t crop,,
+Odisha,Sunflower,No factor in source,t residue / t crop,,
+Puducherry,Sunflower,No factor in source,t residue / t crop,,
+Punjab,Sunflower,No factor in source,t residue / t crop,,
+Rajasthan,Sunflower,No factor in source,t residue / t crop,,
+Sikkim,Sunflower,No factor in source,t residue / t crop,,
+Tamil Nadu,Sunflower,No factor in source,t residue / t crop,,
+Telangana,Sunflower,No factor in source,t residue / t crop,,
+Tripura,Sunflower,No factor in source,t residue / t crop,,
+Uttar Pradesh,Sunflower,No factor in source,t residue / t crop,,
+Uttarakhand,Sunflower,No factor in source,t residue / t crop,,
+West Bengal,Sunflower,No factor in source,t residue / t crop,,
+Maharashtra,Tobacco,No factor in source,t residue / t crop,0,0
+Gujarat,Tobacco,No factor in source,t residue / t crop,,
+Madhya Pradesh,Tobacco,No factor in source,t residue / t crop,,
+Andaman & Nicobar,Tobacco,No factor in source,t residue / t crop,,
+Andhra Pradesh,Tobacco,No factor in source,t residue / t crop,,
+Arunachal Pradesh,Tobacco,No factor in source,t residue / t crop,,
+Assam,Tobacco,No factor in source,t residue / t crop,,
+Bihar,Tobacco,No factor in source,t residue / t crop,,
+Chandigarh,Tobacco,No factor in source,t residue / t crop,,
+Chhattisgarh,Tobacco,No factor in source,t residue / t crop,,
+Dadar & Nagar Haveli,Tobacco,No factor in source,t residue / t crop,,
+Daman & Diu,Tobacco,No factor in source,t residue / t crop,,
+Delhi,Tobacco,No factor in source,t residue / t crop,,
+Goa,Tobacco,No factor in source,t residue / t crop,,
+Haryana,Tobacco,No factor in source,t residue / t crop,,
+Himachal Pradesh,Tobacco,No factor in source,t residue / t crop,,
+Jammu & Kashmir,Tobacco,No factor in source,t residue / t crop,,
+Jharkhand,Tobacco,No factor in source,t residue / t crop,,
+Karnataka,Tobacco,No factor in source,t residue / t crop,,
+Kerala,Tobacco,No factor in source,t residue / t crop,,
+Lakshadweep,Tobacco,No factor in source,t residue / t crop,,
+Manipur,Tobacco,No factor in source,t residue / t crop,,
+Meghalaya,Tobacco,No factor in source,t residue / t crop,,
+Mizoram,Tobacco,No factor in source,t residue / t crop,,
+Nagaland,Tobacco,No factor in source,t residue / t crop,,
+Odisha,Tobacco,No factor in source,t residue / t crop,,
+Puducherry,Tobacco,No factor in source,t residue / t crop,,
+Punjab,Tobacco,No factor in source,t residue / t crop,,
+Rajasthan,Tobacco,No factor in source,t residue / t crop,,
+Sikkim,Tobacco,No factor in source,t residue / t crop,,
+Tamil Nadu,Tobacco,No factor in source,t residue / t crop,,
+Telangana,Tobacco,No factor in source,t residue / t crop,,
+Tripura,Tobacco,No factor in source,t residue / t crop,,
+Uttar Pradesh,Tobacco,No factor in source,t residue / t crop,,
+Uttarakhand,Tobacco,No factor in source,t residue / t crop,,
+West Bengal,Tobacco,No factor in source,t residue / t crop,,
+Maharashtra,Urad,Stalk,t residue / t crop,1,0.1
+Gujarat,Urad,Stalk,t residue / t crop,,
+Madhya Pradesh,Urad,Stalk,t residue / t crop,1.3,0.5
+Andaman & Nicobar,Urad,Stalk,t residue / t crop,,
+Andhra Pradesh,Urad,Stalk,t residue / t crop,,
+Arunachal Pradesh,Urad,Stalk,t residue / t crop,,
+Assam,Urad,Stalk,t residue / t crop,,
+Bihar,Urad,Stalk,t residue / t crop,,
+Chandigarh,Urad,Stalk,t residue / t crop,,
+Chhattisgarh,Urad,Stalk,t residue / t crop,,
+Dadar & Nagar Haveli,Urad,Stalk,t residue / t crop,,
+Daman & Diu,Urad,Stalk,t residue / t crop,,
+Delhi,Urad,Stalk,t residue / t crop,,
+Goa,Urad,Stalk,t residue / t crop,,
+Haryana,Urad,Stalk,t residue / t crop,,
+Himachal Pradesh,Urad,Stalk,t residue / t crop,,
+Jammu & Kashmir,Urad,Stalk,t residue / t crop,,
+Jharkhand,Urad,Stalk,t residue / t crop,,
+Karnataka,Urad,Stalk,t residue / t crop,,
+Kerala,Urad,Stalk,t residue / t crop,,
+Lakshadweep,Urad,Stalk,t residue / t crop,,
+Manipur,Urad,Stalk,t residue / t crop,,
+Meghalaya,Urad,Stalk,t residue / t crop,,
+Mizoram,Urad,Stalk,t residue / t crop,,
+Nagaland,Urad,Stalk,t residue / t crop,,
+Odisha,Urad,Stalk,t residue / t crop,,
+Puducherry,Urad,Stalk,t residue / t crop,,
+Punjab,Urad,Stalk,t residue / t crop,,
+Rajasthan,Urad,Stalk,t residue / t crop,,
+Sikkim,Urad,Stalk,t residue / t crop,,
+Tamil Nadu,Urad,Stalk,t residue / t crop,,
+Telangana,Urad,Stalk,t residue / t crop,,
+Tripura,Urad,Stalk,t residue / t crop,,
+Uttar Pradesh,Urad,Stalk,t residue / t crop,,
+Uttarakhand,Urad,Stalk,t residue / t crop,,
+West Bengal,Urad,Stalk,t residue / t crop,,
+Maharashtra,Wheat,Straw,t residue / t crop,1.5,0.2
+Gujarat,Wheat,Straw,t residue / t crop,,
+Madhya Pradesh,Wheat,Straw,t residue / t crop,1.8,0.2
+Andaman & Nicobar,Wheat,Straw,t residue / t crop,,
+Andhra Pradesh,Wheat,Straw,t residue / t crop,1.496,0
+Arunachal Pradesh,Wheat,Straw,t residue / t crop,1.496,0.099
+Assam,Wheat,Straw,t residue / t crop,1.496,0.05
+Bihar,Wheat,Straw,t residue / t crop,1.496,0.103
+Chandigarh,Wheat,Straw,t residue / t crop,1.496,0
+Chhattisgarh,Wheat,Straw,t residue / t crop,1.496,0.198
+Dadar & Nagar Haveli,Wheat,Straw,t residue / t crop,,
+Daman & Diu,Wheat,Straw,t residue / t crop,,
+Delhi,Wheat,Straw,t residue / t crop,,
+Goa,Wheat,Straw,t residue / t crop,,
+Haryana,Wheat,Straw,t residue / t crop,1.496,0.083
+Himachal Pradesh,Wheat,Straw,t residue / t crop,1.496,0.198
+Jammu & Kashmir,Wheat,Straw,t residue / t crop,1.496,0.099
+Jharkhand,Wheat,Straw,t residue / t crop,1.496,0.049
+Karnataka,Wheat,Straw,t residue / t crop,1.496,0.079
+Kerala,Wheat,Straw,t residue / t crop,,
+Lakshadweep,Wheat,Straw,t residue / t crop,,
+Manipur,Wheat,Straw,t residue / t crop,1.496,0.049
+Meghalaya,Wheat,Straw,t residue / t crop,1.496,0.048
+Mizoram,Wheat,Straw,t residue / t crop,,
+Nagaland,Wheat,Straw,t residue / t crop,1.496,0
+Odisha,Wheat,Straw,t residue / t crop,,
+Puducherry,Wheat,Straw,t residue / t crop,,
+Punjab,Wheat,Straw,t residue / t crop,1.496,0.368
+Rajasthan,Wheat,Straw,t residue / t crop,1.496,0
+Sikkim,Wheat,Straw,t residue / t crop,1.496,0.098
+Tamil Nadu,Wheat,Straw,t residue / t crop,,
+Telangana,Wheat,Straw,t residue / t crop,1.496,0
+Tripura,Wheat,Straw,t residue / t crop,1.496,0.033
+Uttar Pradesh,Wheat,Straw,t residue / t crop,1.496,0.139
+Uttarakhand,Wheat,Straw,t residue / t crop,1.496,0.099
+West Bengal,Wheat,Straw,t residue / t crop,1.496,0.05
+Maharashtra,Castor seed,Stalk,t residue / t crop,,
+Gujarat,Castor seed,Stalk,t residue / t crop,2,0.68
+Madhya Pradesh,Castor seed,Stalk,t residue / t crop,,
+Andaman & Nicobar,Castor seed,Stalk,t residue / t crop,,
+Andhra Pradesh,Castor seed,Stalk,t residue / t crop,2.36,0.347
+Arunachal Pradesh,Castor seed,Stalk,t residue / t crop,,
+Assam,Castor seed,Stalk,t residue / t crop,2.36,0.479
+Bihar,Castor seed,Stalk,t residue / t crop,2.36,0.053
+Chandigarh,Castor seed,Stalk,t residue / t crop,,
+Chhattisgarh,Castor seed,Stalk,t residue / t crop,2.36,0.214
+Dadar & Nagar Haveli,Castor seed,Stalk,t residue / t crop,,
+Daman & Diu,Castor seed,Stalk,t residue / t crop,,
+Delhi,Castor seed,Stalk,t residue / t crop,,
+Goa,Castor seed,Stalk,t residue / t crop,,
+Haryana,Castor seed,Stalk,t residue / t crop,2.36,0.742
+Himachal Pradesh,Castor seed,Stalk,t residue / t crop,,
+Jammu & Kashmir,Castor seed,Stalk,t residue / t crop,,
+Jharkhand,Castor seed,Stalk,t residue / t crop,,
+Karnataka,Castor seed,Stalk,t residue / t crop,2.36,0.248
+Kerala,Castor seed,Stalk,t residue / t crop,,
+Lakshadweep,Castor seed,Stalk,t residue / t crop,,
+Manipur,Castor seed,Stalk,t residue / t crop,,
+Meghalaya,Castor seed,Stalk,t residue / t crop,2.36,0.25
+Mizoram,Castor seed,Stalk,t residue / t crop,,
+Nagaland,Castor seed,Stalk,t residue / t crop,2.36,0.604
+Odisha,Castor seed,Stalk,t residue / t crop,2.36,0.247
+Puducherry,Castor seed,Stalk,t residue / t crop,,
+Punjab,Castor seed,Stalk,t residue / t crop,,
+Rajasthan,Castor seed,Stalk,t residue / t crop,2.36,0.367
+Sikkim,Castor seed,Stalk,t residue / t crop,,
+Tamil Nadu,Castor seed,Stalk,t residue / t crop,2.36,0.445
+Telangana,Castor seed,Stalk,t residue / t crop,2.36,0.346
+Tripura,Castor seed,Stalk,t residue / t crop,,
+Uttar Pradesh,Castor seed,Stalk,t residue / t crop,,
+Uttarakhand,Castor seed,Stalk,t residue / t crop,,
+West Bengal,Castor seed,Stalk,t residue / t crop,2.36,0
+Maharashtra,Potato,Haulms,t residue / t crop,,
+Gujarat,Potato,Haulms,t residue / t crop,0.81,0.66
+Madhya Pradesh,Potato,Haulms,t residue / t crop,,
+Andaman & Nicobar,Potato,Haulms,t residue / t crop,,
+Andhra Pradesh,Potato,Haulms,t residue / t crop,,
+Arunachal Pradesh,Potato,Haulms,t residue / t crop,,
+Assam,Potato,Haulms,t residue / t crop,,
+Bihar,Potato,Haulms,t residue / t crop,,
+Chandigarh,Potato,Haulms,t residue / t crop,,
+Chhattisgarh,Potato,Haulms,t residue / t crop,,
+Dadar & Nagar Haveli,Potato,Haulms,t residue / t crop,,
+Daman & Diu,Potato,Haulms,t residue / t crop,,
+Delhi,Potato,Haulms,t residue / t crop,,
+Goa,Potato,Haulms,t residue / t crop,,
+Haryana,Potato,Haulms,t residue / t crop,,
+Himachal Pradesh,Potato,Haulms,t residue / t crop,,
+Jammu & Kashmir,Potato,Haulms,t residue / t crop,,
+Jharkhand,Potato,Haulms,t residue / t crop,,
+Karnataka,Potato,Haulms,t residue / t crop,,
+Kerala,Potato,Haulms,t residue / t crop,,
+Lakshadweep,Potato,Haulms,t residue / t crop,,
+Manipur,Potato,Haulms,t residue / t crop,,
+Meghalaya,Potato,Haulms,t residue / t crop,,
+Mizoram,Potato,Haulms,t residue / t crop,,
+Nagaland,Potato,Haulms,t residue / t crop,,
+Odisha,Potato,Haulms,t residue / t crop,,
+Puducherry,Potato,Haulms,t residue / t crop,,
+Punjab,Potato,Haulms,t residue / t crop,,
+Rajasthan,Potato,Haulms,t residue / t crop,,
+Sikkim,Potato,Haulms,t residue / t crop,,
+Tamil Nadu,Potato,Haulms,t residue / t crop,,
+Telangana,Potato,Haulms,t residue / t crop,,
+Tripura,Potato,Haulms,t residue / t crop,,
+Uttar Pradesh,Potato,Haulms,t residue / t crop,,
+Uttarakhand,Potato,Haulms,t residue / t crop,,
+West Bengal,Potato,Haulms,t residue / t crop,,
+Maharashtra,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Gujarat,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Madhya Pradesh,Rapeseed & Mustard,Stalk,t residue / t crop,1.8,0.53
+Andaman & Nicobar,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0
+Andhra Pradesh,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.307
+Arunachal Pradesh,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Assam,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.396
+Bihar,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.346
+Chandigarh,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Chhattisgarh,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.941
+Dadar & Nagar Haveli,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Daman & Diu,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Delhi,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Goa,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Haryana,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.738
+Himachal Pradesh,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.168
+Jammu & Kashmir,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.148
+Jharkhand,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.247
+Karnataka,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.287
+Kerala,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Lakshadweep,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Manipur,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Meghalaya,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0
+Mizoram,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.099
+Nagaland,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0
+Odisha,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.198
+Puducherry,Rapeseed & Mustard,Stalk,t residue / t crop,,
+Punjab,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.842
+Rajasthan,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.299
+Sikkim,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0
+Tamil Nadu,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.037
+Telangana,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.306
+Tripura,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0
+Uttar Pradesh,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.146
+Uttarakhand,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.148
+West Bengal,Rapeseed & Mustard,Stalk,t residue / t crop,2.4,0.05
