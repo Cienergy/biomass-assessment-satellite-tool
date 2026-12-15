@@ -719,42 +719,42 @@ Tripura,Soyabean,Stalk,t residue / t crop,,2.297,0.2915,kept_or_filled
 Uttar Pradesh,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.228,kept_or_filled
 Uttarakhand,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.525,kept_or_filled
 West Bengal,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.2915,kept_or_filled
-Maharashtra,Sugarcane,Tops & trash,t residue / t crop,0.27,0.1409,0.4,calibrated_to_bhuvan
-Gujarat,Sugarcane,Tops & trash,t residue / t crop,0.33,0.2331,0.28,calibrated_to_bhuvan
-Madhya Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.05,0.05,0.28,bhuvan_implausible_skip
-Andaman & Nicobar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,kept_or_filled
-Andhra Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,bhuvan_implausible_skip
-Arunachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.327,kept_or_filled
-Assam,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Bihar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.248,bhuvan_implausible_skip
-Chandigarh,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Chhattisgarh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Dadar & Nagar Haveli,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Daman & Diu,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Delhi,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Goa,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,kept_or_filled
-Haryana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.337,kept_or_filled
-Himachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.3103,0.376,calibrated_to_bhuvan
-Jammu & Kashmir,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,kept_or_filled
-Jharkhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Karnataka,Sugarcane,Tops & trash,t residue / t crop,0.357,0.1434,0.202,calibrated_to_bhuvan
-Kerala,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.673,kept_or_filled
-Lakshadweep,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Manipur,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Meghalaya,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.286,kept_or_filled
-Mizoram,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Nagaland,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.297,kept_or_filled
-Odisha,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.198,kept_or_filled
-Puducherry,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.198,kept_or_filled
-Punjab,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.389,bhuvan_implausible_skip
-Rajasthan,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Sikkim,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
-Tamil Nadu,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Telangana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,kept_or_filled
-Tripura,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,kept_or_filled
-Uttar Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.1639,0.362,calibrated_to_bhuvan
-Uttarakhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.221,0.148,calibrated_to_bhuvan
-West Bengal,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,kept_or_filled
+Maharashtra,Sugarcane,Tops & trash,t residue / t crop,0.27,0.27,0.4,sugarcane_excluded_from_bhuvan
+Gujarat,Sugarcane,Tops & trash,t residue / t crop,0.33,0.33,0.28,sugarcane_excluded_from_bhuvan
+Madhya Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.05,0.05,0.28,sugarcane_excluded_from_bhuvan
+Andaman & Nicobar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,sugarcane_excluded_from_bhuvan
+Andhra Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,sugarcane_excluded_from_bhuvan
+Arunachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.327,sugarcane_excluded_from_bhuvan
+Assam,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Bihar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.248,sugarcane_excluded_from_bhuvan
+Chandigarh,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Chhattisgarh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Dadar & Nagar Haveli,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Daman & Diu,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Delhi,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Goa,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,sugarcane_excluded_from_bhuvan
+Haryana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.337,sugarcane_excluded_from_bhuvan
+Himachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,sugarcane_excluded_from_bhuvan
+Jammu & Kashmir,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,sugarcane_excluded_from_bhuvan
+Jharkhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Karnataka,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.202,sugarcane_excluded_from_bhuvan
+Kerala,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.673,sugarcane_excluded_from_bhuvan
+Lakshadweep,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Manipur,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Meghalaya,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.286,sugarcane_excluded_from_bhuvan
+Mizoram,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Nagaland,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.297,sugarcane_excluded_from_bhuvan
+Odisha,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.198,sugarcane_excluded_from_bhuvan
+Puducherry,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.198,sugarcane_excluded_from_bhuvan
+Punjab,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.389,sugarcane_excluded_from_bhuvan
+Rajasthan,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Sikkim,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
+Tamil Nadu,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Telangana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,sugarcane_excluded_from_bhuvan
+Tripura,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,sugarcane_excluded_from_bhuvan
+Uttar Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.362,sugarcane_excluded_from_bhuvan
+Uttarakhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.148,sugarcane_excluded_from_bhuvan
+West Bengal,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,sugarcane_excluded_from_bhuvan
 Maharashtra,Sunflower,No factor in source,t residue / t crop,0.0,0.0,0.3,kept_or_filled
 Gujarat,Sunflower,No factor in source,t residue / t crop,,0.0,0.3,kept_or_filled
 Madhya Pradesh,Sunflower,No factor in source,t residue / t crop,,0.0,0.3,kept_or_filled
