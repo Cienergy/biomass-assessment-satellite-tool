@@ -1,5 +1,5 @@
 import { round, sampleAoiPoints } from "./geo";
-import type { WeatherDay } from "./types";
+import type { RainfallClimate, WeatherDay } from "./types";
 
 type OpenMeteoDaily = {
   time: string[];
@@ -130,4 +130,92 @@ export async function fetchWeather(
       soilMoisture: soilVals.length ? round(mean(soilVals), 3) : null,
     };
   });
+}
+
+/** Last three complete calendar years (Asia/Kolkata), e.g. 2023–2025 in Dec 2026. */
+function lastThreeCompleteYears(now = new Date()): number[] {
+  const endYear = now.getUTCFullYear() - 1;
+  return [endYear - 2, endYear - 1, endYear];
+}
+
+/**
+ * AOI-average annual rainfall over the last three complete years (mm/year),
+ * from Open-Meteo historical archive, spatially averaged across the circle.
+ */
+export async function fetchAoiAvgRainfall3y(
+  lat: number,
+  lon: number,
+  radiusKm = 0,
+): Promise<RainfallClimate> {
+  const years = lastThreeCompleteYears();
+  const startDate = `${years[0]}-01-01`;
+  const endDate = `${years[years.length - 1]}-12-31`;
+
+  // Fewer sample points than near-term weather — 3y daily payloads are large.
+  const sample = sampleAoiPoints(lat, lon, Math.max(0, radiusKm)).slice(0, 5);
+
+  const url = new URL("https://archive-api.open-meteo.com/v1/archive");
+  url.searchParams.set("latitude", sample.map((p) => p.lat).join(","));
+  url.searchParams.set("longitude", sample.map((p) => p.lon).join(","));
+  url.searchParams.set("start_date", startDate);
+  url.searchParams.set("end_date", endDate);
+  url.searchParams.set("daily", "precipitation_sum");
+  url.searchParams.set("timezone", "Asia/Kolkata");
+
+  const res = await fetch(url.toString(), { next: { revalidate: 0 } });
+  if (!res.ok) {
+    throw new Error(`Open-Meteo archive rainfall failed (${res.status})`);
+  }
+
+  const responses = parseResponses(await res.json());
+  if (!responses.length || !responses[0].daily?.time?.length) {
+    throw new Error("Open-Meteo archive returned no rainfall data");
+  }
+
+  const days = responses[0].daily!.time;
+  const yearly = new Map<number, number>();
+  for (const y of years) yearly.set(y, 0);
+
+  for (let i = 0; i < days.length; i += 1) {
+    const year = Number(days[i].slice(0, 4));
+    if (!yearly.has(year)) continue;
+    const dayMean = mean(
+      responses
+        .map((r) => r.daily?.precipitation_sum?.[i])
+        .filter((v): v is number => Number.isFinite(v)),
+    );
+    yearly.set(year, (yearly.get(year) ?? 0) + dayMean);
+  }
+
+  const yearRows = years.map((year) => ({
+    year,
+    totalMm: round(yearly.get(year) ?? 0, 1),
+  }));
+  const avgAnnualMm = round(mean(yearRows.map((r) => r.totalMm)), 0);
+
+  return {
+    avgAnnualMm,
+    years: yearRows,
+    startYear: years[0],
+    endYear: years[years.length - 1],
+    source: "open-meteo-archive",
+  };
+}
+
+/** Rough India-band fallback when the archive is unreachable. */
+export function synthesizeRainfallClimate(lat: number): RainfallClimate {
+  const years = lastThreeCompleteYears();
+  // Crude lat band: wetter toward west coast / NE is not modeled; use central India prior.
+  const base = lat > 28 ? 720 : lat > 22 ? 980 : lat > 15 ? 1100 : 1450;
+  const yearRows = years.map((year, i) => ({
+    year,
+    totalMm: round(base * (0.92 + i * 0.05), 1),
+  }));
+  return {
+    avgAnnualMm: round(mean(yearRows.map((r) => r.totalMm)), 0),
+    years: yearRows,
+    startYear: years[0],
+    endYear: years[years.length - 1],
+    source: "sample",
+  };
 }

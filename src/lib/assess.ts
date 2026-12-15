@@ -25,10 +25,20 @@ function bboxSpanKm(ring: number[][]): number {
 }
 import { fetchCropProduction } from "./crops";
 import { geocodePin, geocodePlace } from "./geocode";
-import { fetchWeather } from "./openmeteo";
+import {
+  fetchAoiAvgRainfall3y,
+  fetchWeather,
+  synthesizeRainfallClimate,
+} from "./openmeteo";
 import { fetchPlanetaryIndices } from "./planetary";
 import { buildSampleIndices } from "./sample";
-import type { AssessRequestBody, AssessmentResult, ResolvedLocation, WeatherDay } from "./types";
+import type {
+  AssessRequestBody,
+  AssessmentResult,
+  RainfallClimate,
+  ResolvedLocation,
+  WeatherDay,
+} from "./types";
 
 const MAX_RADIUS_KM = 300;
 const MIN_RADIUS_KM = 0;
@@ -152,17 +162,38 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
 
   let weather: WeatherDay[] = [];
   let weatherSource: AssessmentResult["dataSource"]["weather"] = "open-meteo";
-  try {
-    weather = await fetchWeather(location.lat, location.lon, location.radiusKm);
-  } catch {
-    weatherSource = "sample";
-    weather = [];
-  }
+  let rainfallClimate: RainfallClimate | null = null;
 
-  const { indices, vegetationSource, sampleNotice } = await loadVegetation(ring, location.lat);
+  const weatherTask = fetchWeather(location.lat, location.lon, location.radiusKm)
+    .then((days) => {
+      weather = days;
+    })
+    .catch(() => {
+      weatherSource = "sample";
+      weather = [];
+    });
+
+  const rainfallTask = fetchAoiAvgRainfall3y(location.lat, location.lon, location.radiusKm)
+    .then((climate) => {
+      rainfallClimate = climate;
+    })
+    .catch(() => {
+      rainfallClimate = null;
+    });
+
+  const vegetationTask = loadVegetation(ring, location.lat);
+
+  const [{ indices, vegetationSource, sampleNotice }] = await Promise.all([
+    vegetationTask,
+    weatherTask,
+    rainfallTask,
+  ]);
 
   if (!weather.length) {
     weather = synthesizeWeather(location.lat);
+  }
+  if (!rainfallClimate) {
+    rainfallClimate = synthesizeRainfallClimate(location.lat);
   }
 
   const biomass = estimateBiomass(indices, location.areaHa, weather);
@@ -189,6 +220,7 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
     indices,
     latest,
     weather,
+    rainfallClimate,
     biomass,
     crops,
     polygon: {

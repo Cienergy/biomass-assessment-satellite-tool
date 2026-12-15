@@ -33,6 +33,16 @@ export type WeatherDay = {
   humidity: number | null;
 };
 
+/** AOI-average rainfall climate over recent complete years. */
+export type RainfallClimate = {
+  /** Mean annual rainfall across the AOI (mm/year). */
+  avgAnnualMm: number;
+  years: { year: number; totalMm: number }[];
+  startYear: number;
+  endYear: number;
+  source: "open-meteo-archive" | "sample";
+};
+
 export type BiomassEstimate = {
   meanNdvi: number;
   peakNdvi: number;
@@ -100,6 +110,8 @@ export type AssessmentResult = {
   indices: IndexPoint[];
   latest: IndexPoint | null;
   weather: WeatherDay[];
+  /** AOI-average annual rainfall over the last three complete years. */
+  rainfallClimate: RainfallClimate;
   biomass: BiomassEstimate;
   crops: CropProductionBundle;
   polygon: {

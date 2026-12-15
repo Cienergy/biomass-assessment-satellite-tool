@@ -34,10 +34,6 @@ export function Platform() {
   const [pending, startTransition] = useTransition();
 
   const weatherSlice = useMemo(() => result?.weather.slice(-7) ?? [], [result]);
-  const rainfall7dMm = useMemo(
-    () => weatherSlice.reduce((sum, day) => sum + day.precipMm, 0),
-    [weatherSlice],
-  );
 
   function onSubmit(event: React.FormEvent) {
     event.preventDefault();
@@ -259,13 +255,12 @@ export function Platform() {
                 </div>
               </div>
               <div className="metric">
-                <div className="k">Avg rainfall (mm)</div>
-                <div className="v">{rainfall7dMm.toFixed(1)}</div>
+                <div className="k">Avg rainfall (mm/year)</div>
+                <div className="v">{result.rainfallClimate.avgAnnualMm.toLocaleString()}</div>
                 <div className="s">
-                  AOI average · last 7 days
-                  {weatherSlice.length
-                    ? ` · ${(rainfall7dMm / weatherSlice.length).toFixed(1)} mm/day`
-                    : ""}
+                  AOI average · last 3 years ({result.rainfallClimate.startYear}–
+                  {result.rainfallClimate.endYear})
+                  {result.rainfallClimate.source === "sample" ? " · sample" : ""}
                 </div>
               </div>
               <div className="metric">
