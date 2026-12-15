@@ -71,8 +71,8 @@ Tripura,Bajra,Stalk,t residue / t crop,,2.0,0.1,filled_median
 Uttar Pradesh,Bajra,Stalk,t residue / t crop,,2.0,0.1,filled_median
 Uttarakhand,Bajra,Stalk,t residue / t crop,,2.0,0.1,filled_median
 West Bengal,Bajra,Stalk,t residue / t crop,,2.0,0.1,filled_median
-Maharashtra,Cotton(Lint),Stalk,t residue / ha,3.8,1.6077,0.687,calibrated_intersection
-Gujarat,Cotton(Lint),Stalk,t residue / ha,8.885,2.2893,0.6,calibrated_intersection
+Maharashtra,Cotton(Lint),Stalk,t residue / ha,3.8,1.6158,0.687,calibrated_intersection
+Gujarat,Cotton(Lint),Stalk,t residue / ha,8.885,2.5464,0.6,calibrated_intersection
 Madhya Pradesh,Cotton(Lint),Stalk,t residue / ha,8.885,8.885,0.85,conflict_keep_des_priority
 Andaman & Nicobar,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
 Andhra Pradesh,Cotton(Lint),Stalk,t residue / ha,0.8,0.8,0.643,conflict_keep_des_priority
@@ -85,11 +85,11 @@ Dadar & Nagar Haveli,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_em
 Daman & Diu,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
 Delhi,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
 Goa,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
-Haryana,Cotton(Lint),Stalk,t residue / ha,0.8,8.4096,0.891,calibrated_intersection
+Haryana,Cotton(Lint),Stalk,t residue / ha,0.8,8.4557,0.891,calibrated_intersection
 Himachal Pradesh,Cotton(Lint),Stalk,t residue / ha,0.8,0.8,0.3415,no_base_or_empty
 Jammu & Kashmir,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
 Jharkhand,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
-Karnataka,Cotton(Lint),Stalk,t residue / ha,0.8,2.4945,0.396,calibrated_intersection
+Karnataka,Cotton(Lint),Stalk,t residue / ha,0.8,2.5354,0.396,calibrated_intersection
 Kerala,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,bhuvan_missing_keep
 Lakshadweep,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
 Manipur,Cotton(Lint),Stalk,t residue / ha,,0.8,0.3415,no_base_or_empty
@@ -579,12 +579,12 @@ Maharashtra,Rice,Straw,t residue / t crop,1.5,1.5,0.85,conflict_keep_des_priorit
 Gujarat,Rice,Straw,t residue / t crop,,1.376,0.099,bhuvan_missing_keep
 Madhya Pradesh,Rice,Straw,t residue / t crop,1.5,0.8,0.04,calibrated_intersection
 Andaman & Nicobar,Rice,Straw,t residue / t crop,1.376,1.376,0.05,bhuvan_missing_keep
-Andhra Pradesh,Rice,Straw,t residue / t crop,1.376,1.8912,0.079,calibrated_intersection
+Andhra Pradesh,Rice,Straw,t residue / t crop,1.376,2.1824,0.079,calibrated_intersection
 Arunachal Pradesh,Rice,Straw,t residue / t crop,1.376,1.376,0.099,conflict_keep_des_priority
 Assam,Rice,Straw,t residue / t crop,1.376,0.8,0.108,calibrated_intersection
 Bihar,Rice,Straw,t residue / t crop,1.376,1.376,0.202,conflict_keep_des_priority
 Chandigarh,Rice,Straw,t residue / t crop,1.376,1.376,0.099,conflict_keep_des_priority
-Chhattisgarh,Rice,Straw,t residue / t crop,1.376,1.1635,0.099,calibrated_intersection
+Chhattisgarh,Rice,Straw,t residue / t crop,1.376,1.1598,0.099,calibrated_intersection
 Dadar & Nagar Haveli,Rice,Straw,t residue / t crop,1.376,1.376,0.049,no_base_or_empty
 Daman & Diu,Rice,Straw,t residue / t crop,1.376,1.376,0.049,no_base_or_empty
 Delhi,Rice,Straw,t residue / t crop,,1.376,0.099,no_base_or_empty
@@ -593,7 +593,7 @@ Haryana,Rice,Straw,t residue / t crop,1.376,1.376,0.236,keep_already_in_intersec
 Himachal Pradesh,Rice,Straw,t residue / t crop,1.376,1.376,0.594,conflict_keep_des_priority
 Jammu & Kashmir,Rice,Straw,t residue / t crop,1.376,1.376,0.099,no_base_or_empty
 Jharkhand,Rice,Straw,t residue / t crop,1.376,1.376,0.198,keep_already_in_intersection
-Karnataka,Rice,Straw,t residue / t crop,1.376,1.1536,0.05,calibrated_intersection
+Karnataka,Rice,Straw,t residue / t crop,1.376,1.2106,0.05,calibrated_intersection
 Kerala,Rice,Straw,t residue / t crop,1.376,1.376,0.085,conflict_keep_des_priority
 Lakshadweep,Rice,Straw,t residue / t crop,,1.376,0.099,no_base_or_empty
 Manipur,Rice,Straw,t residue / t crop,1.376,1.376,0.64,conflict_keep_des_priority
@@ -601,11 +601,11 @@ Meghalaya,Rice,Straw,t residue / t crop,1.376,1.376,0.297,conflict_keep_des_prio
 Mizoram,Rice,Straw,t residue / t crop,1.376,1.376,0.489,conflict_keep_des_priority
 Nagaland,Rice,Straw,t residue / t crop,1.376,1.376,0.099,conflict_keep_des_priority
 Odisha,Rice,Straw,t residue / t crop,1.376,1.376,0.127,conflict_keep_des_priority
-Puducherry,Rice,Straw,t residue / t crop,1.376,1.0218,0.049,calibrated_intersection
-Punjab,Rice,Straw,t residue / t crop,1.376,1.376,0.728,keep_already_in_intersection
+Puducherry,Rice,Straw,t residue / t crop,1.376,1.376,0.049,conflict_keep_des_priority
+Punjab,Rice,Straw,t residue / t crop,1.376,1.5295,0.728,calibrated_intersection
 Rajasthan,Rice,Straw,t residue / t crop,1.376,1.376,0.099,conflict_keep_des_priority
 Sikkim,Rice,Straw,t residue / t crop,1.376,1.376,0.099,conflict_keep_des_priority
-Tamil Nadu,Rice,Straw,t residue / t crop,1.376,1.1615,0.099,calibrated_intersection
+Tamil Nadu,Rice,Straw,t residue / t crop,1.376,1.1845,0.099,calibrated_intersection
 Telangana,Rice,Straw,t residue / t crop,1.376,1.376,0.079,bhuvan_missing_keep
 Tripura,Rice,Straw,t residue / t crop,1.376,1.376,0.079,conflict_keep_des_priority
 Uttar Pradesh,Rice,Straw,t residue / t crop,1.376,2.5,0.269,calibrated_intersection
@@ -720,7 +720,7 @@ Uttar Pradesh,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.228,kept_existing
 Uttarakhand,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.525,kept_existing
 West Bengal,Soyabean,Stalk,t residue / t crop,2.297,2.297,0.2915,kept_existing
 Maharashtra,Sugarcane,Tops & trash,t residue / t crop,0.27,0.27,0.4,conflict_keep_des_priority
-Gujarat,Sugarcane,Tops & trash,t residue / t crop,0.33,0.2331,0.28,calibrated_intersection
+Gujarat,Sugarcane,Tops & trash,t residue / t crop,0.33,0.33,0.28,conflict_keep_des_priority
 Madhya Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.05,0.05,0.28,conflict_keep_des_priority
 Andaman & Nicobar,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,bhuvan_missing_keep
 Andhra Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,conflict_keep_des_priority
@@ -732,9 +732,9 @@ Chhattisgarh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,bhuvan_
 Dadar & Nagar Haveli,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,no_base_or_empty
 Daman & Diu,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,no_base_or_empty
 Delhi,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,no_base_or_empty
-Goa,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,bhuvan_missing_keep
+Goa,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,conflict_keep_des_priority
 Haryana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.337,no_base_or_empty
-Himachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.3103,0.376,calibrated_intersection
+Himachal Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.303,0.376,calibrated_intersection
 Jammu & Kashmir,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.376,no_base_or_empty
 Jharkhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,no_base_or_empty
 Karnataka,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.202,conflict_keep_des_priority
@@ -753,7 +753,7 @@ Tamil Nadu,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,bhuvan_mi
 Telangana,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.792,bhuvan_missing_keep
 Tripura,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.396,bhuvan_missing_keep
 Uttar Pradesh,Sugarcane,Tops & trash,t residue / t crop,0.357,0.357,0.362,conflict_keep_des_priority
-Uttarakhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.221,0.148,calibrated_intersection
+Uttarakhand,Sugarcane,Tops & trash,t residue / t crop,0.357,0.2412,0.148,calibrated_intersection
 West Bengal,Sugarcane,Tops & trash,t residue / t crop,,0.357,0.376,bhuvan_missing_keep
 Maharashtra,Sunflower,No factor in source,t residue / t crop,0.0,0.0,0.3,no_factor_zero
 Gujarat,Sunflower,No factor in source,t residue / t crop,,0.0,0.3,no_factor_zero
@@ -870,7 +870,7 @@ Andaman & Nicobar,Wheat,Straw,t residue / t crop,,1.496,0.099,no_base_or_empty
 Andhra Pradesh,Wheat,Straw,t residue / t crop,1.496,1.496,0.099,bhuvan_missing_keep
 Arunachal Pradesh,Wheat,Straw,t residue / t crop,1.496,1.496,0.099,bhuvan_missing_keep
 Assam,Wheat,Straw,t residue / t crop,1.496,1.496,0.05,bhuvan_missing_keep
-Bihar,Wheat,Straw,t residue / t crop,1.496,1.0753,0.103,calibrated_intersection
+Bihar,Wheat,Straw,t residue / t crop,1.496,1.0772,0.103,calibrated_intersection
 Chandigarh,Wheat,Straw,t residue / t crop,1.496,1.8097,0.099,calibrated_intersection
 Chhattisgarh,Wheat,Straw,t residue / t crop,1.496,1.496,0.198,conflict_keep_des_priority
 Dadar & Nagar Haveli,Wheat,Straw,t residue / t crop,,1.496,0.099,no_base_or_empty
@@ -896,7 +896,7 @@ Sikkim,Wheat,Straw,t residue / t crop,1.496,1.496,0.098,bhuvan_missing_keep
 Tamil Nadu,Wheat,Straw,t residue / t crop,,1.496,0.099,no_base_or_empty
 Telangana,Wheat,Straw,t residue / t crop,1.496,1.496,0.099,bhuvan_missing_keep
 Tripura,Wheat,Straw,t residue / t crop,1.496,1.496,0.033,bhuvan_missing_keep
-Uttar Pradesh,Wheat,Straw,t residue / t crop,1.496,1.0268,0.139,calibrated_intersection
+Uttar Pradesh,Wheat,Straw,t residue / t crop,1.496,1.0287,0.139,calibrated_intersection
 Uttarakhand,Wheat,Straw,t residue / t crop,1.496,1.496,0.099,conflict_keep_des_priority
 West Bengal,Wheat,Straw,t residue / t crop,1.496,1.496,0.05,bhuvan_missing_keep
 Maharashtra,Castor seed,Stalk,t residue / t crop,,2.36,0.347,filled_median

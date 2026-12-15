@@ -1,0 +1,141 @@
+state,crop,bhuvan_surplus_t,bhuvan_gross_t,districts_ok,districts_fail
+Andaman & Nicobar,Rice,0.0,0.0,2,0
+Andaman & Nicobar,Wheat,0.0,0.0,2,0
+Andaman & Nicobar,Cotton(Lint),0.0,0.0,2,0
+Andaman & Nicobar,Sugarcane,0.0,0.0,2,0
+Andhra Pradesh,Rice,1451670.0,18104860.0,23,0
+Andhra Pradesh,Wheat,0.0,0.0,23,0
+Andhra Pradesh,Cotton(Lint),5240200.0,7991790.0,23,0
+Andhra Pradesh,Sugarcane,59660.0,98340.0,23,0
+Arunachal Pradesh,Rice,11730.0,86730.0,15,0
+Arunachal Pradesh,Wheat,0.0,0.0,15,0
+Arunachal Pradesh,Cotton(Lint),0.0,0.0,15,0
+Arunachal Pradesh,Sugarcane,0.0,0.0,15,0
+Assam,Rice,517040.0,3773500.0,23,0
+Assam,Wheat,0.0,0.0,23,0
+Assam,Cotton(Lint),0.0,0.0,23,0
+Assam,Sugarcane,0.0,0.0,23,0
+Bihar,Rice,478480.0,2032040.0,37,0
+Bihar,Wheat,732300.0,7041460.0,37,0
+Bihar,Cotton(Lint),0.0,0.0,37,0
+Bihar,Sugarcane,12770.0,33940.0,37,0
+Chandigarh,Rice,340.0,820.0,1,0
+Chandigarh,Wheat,490.0,4490.0,1,0
+Chandigarh,Cotton(Lint),0.0,0.0,1,0
+Chandigarh,Sugarcane,0.0,0.0,1,0
+Chhattisgarh,Rice,1288770.0,12859370.0,16,0
+Chhattisgarh,Wheat,2090.0,10570.0,16,0
+Chhattisgarh,Cotton(Lint),910.0,1580.0,16,0
+Chhattisgarh,Sugarcane,0.0,0.0,16,0
+Dadar & Nagar Haveli,Rice,0.0,0.0,1,0
+Dadar & Nagar Haveli,Wheat,0.0,0.0,1,0
+Dadar & Nagar Haveli,Cotton(Lint),0.0,0.0,1,0
+Dadar & Nagar Haveli,Sugarcane,0.0,0.0,1,0
+Daman & Diu,Rice,0.0,0.0,2,0
+Daman & Diu,Wheat,0.0,0.0,2,0
+Daman & Diu,Cotton(Lint),5170.0,20910.0,2,0
+Daman & Diu,Sugarcane,0.0,0.0,2,0
+Delhi,Rice,190.0,2150.0,1,0
+Delhi,Wheat,740.0,10840.0,1,0
+Delhi,Cotton(Lint),0.0,0.0,1,0
+Delhi,Sugarcane,0.0,0.0,1,0
+Goa,Rice,44690.0,168400.0,2,0
+Goa,Wheat,0.0,0.0,2,0
+Goa,Cotton(Lint),0.0,0.0,2,0
+Goa,Sugarcane,90.0,470.0,2,0
+Gujarat,Rice,0.0,0.0,25,0
+Gujarat,Wheat,68600.0,244240.0,25,0
+Gujarat,Cotton(Lint),3894870.0,14655620.0,25,0
+Gujarat,Sugarcane,186930.0,426010.0,25,0
+Haryana,Rice,1785170.0,7316320.0,19,0
+Haryana,Wheat,1392440.0,16239860.0,19,0
+Haryana,Cotton(Lint),4329150.0,4853980.0,19,0
+Haryana,Sugarcane,242590.0,666880.0,19,0
+Himachal Pradesh,Rice,40460.0,108640.0,12,0
+Himachal Pradesh,Wheat,29390.0,120300.0,12,0
+Himachal Pradesh,Cotton(Lint),0.0,0.0,12,0
+Himachal Pradesh,Sugarcane,2500.0,6730.0,12,0
+Jammu & Kashmir,Rice,1400.0,2820.0,14,0
+Jammu & Kashmir,Wheat,670.0,1980.0,14,0
+Jammu & Kashmir,Cotton(Lint),0.0,0.0,14,0
+Jammu & Kashmir,Sugarcane,0.0,0.0,14,0
+Jharkhand,Rice,1300730.0,6573620.0,22,0
+Jharkhand,Wheat,10310.0,204990.0,22,0
+Jharkhand,Cotton(Lint),0.0,0.0,22,0
+Jharkhand,Sugarcane,0.0,0.0,22,0
+Karnataka,Rice,263540.0,4998510.0,27,0
+Karnataka,Wheat,0.0,0.0,27,0
+Karnataka,Cotton(Lint),949130.0,2301310.0,27,0
+Karnataka,Sugarcane,1795870.0,8729090.0,27,0
+Kerala,Rice,4280.0,43290.0,14,0
+Kerala,Wheat,0.0,0.0,14,0
+Kerala,Cotton(Lint),0.0,0.0,14,0
+Kerala,Sugarcane,0.0,0.0,14,0
+Lakshadweep,Rice,0.0,0.0,1,0
+Lakshadweep,Wheat,0.0,0.0,1,0
+Lakshadweep,Cotton(Lint),0.0,0.0,1,0
+Lakshadweep,Sugarcane,0.0,0.0,1,0
+Madhya Pradesh,Rice,405330.0,4020750.0,48,0
+Madhya Pradesh,Wheat,3969010.0,19779810.0,48,0
+Madhya Pradesh,Cotton(Lint),219100.0,1861500.0,48,0
+Madhya Pradesh,Sugarcane,460.0,1840.0,48,0
+Maharashtra,Rice,62800.0,211970.0,34,0
+Maharashtra,Wheat,10.0,40.0,34,0
+Maharashtra,Cotton(Lint),4706660.0,11016430.0,34,0
+Maharashtra,Sugarcane,7719220.0,23547240.0,34,0
+Manipur,Rice,630.0,17590.0,9,0
+Manipur,Wheat,0.0,0.0,9,0
+Manipur,Cotton(Lint),0.0,0.0,9,0
+Manipur,Sugarcane,0.0,0.0,9,0
+Meghalaya,Rice,10190.0,37020.0,7,0
+Meghalaya,Wheat,0.0,0.0,7,0
+Meghalaya,Cotton(Lint),0.0,0.0,7,0
+Meghalaya,Sugarcane,0.0,0.0,7,0
+Mizoram,Rice,520.0,1070.0,8,0
+Mizoram,Wheat,0.0,0.0,8,0
+Mizoram,Cotton(Lint),0.0,0.0,8,0
+Mizoram,Sugarcane,0.0,0.0,8,0
+Nagaland,Rice,8130.0,64270.0,8,0
+Nagaland,Wheat,0.0,0.0,8,0
+Nagaland,Cotton(Lint),0.0,0.0,8,0
+Nagaland,Sugarcane,0.0,0.0,8,0
+Odisha,Rice,678010.0,4899790.0,30,0
+Odisha,Wheat,0.0,0.0,30,0
+Odisha,Cotton(Lint),200.0,310.0,30,0
+Odisha,Sugarcane,0.0,0.0,30,0
+Puducherry,Rice,990.0,11890.0,4,0
+Puducherry,Wheat,0.0,0.0,4,0
+Puducherry,Cotton(Lint),0.0,0.0,4,0
+Puducherry,Sugarcane,0.0,0.0,4,0
+Punjab,Rice,15311430.0,21079870.0,17,0
+Punjab,Wheat,8590470.0,23330860.0,17,0
+Punjab,Cotton(Lint),3128910.0,3716050.0,17,0
+Punjab,Sugarcane,10310.0,26020.0,17,0
+Rajasthan,Rice,4930.0,81800.0,32,0
+Rajasthan,Wheat,34190.0,14079390.0,32,0
+Rajasthan,Cotton(Lint),109260.0,334130.0,32,0
+Rajasthan,Sugarcane,0.0,0.0,32,0
+Sikkim,Rice,850.0,8580.0,4,0
+Sikkim,Wheat,0.0,0.0,4,0
+Sikkim,Cotton(Lint),0.0,0.0,4,0
+Sikkim,Sugarcane,0.0,0.0,4,0
+Tamil Nadu,Rice,872290.0,8816440.0,30,0
+Tamil Nadu,Wheat,0.0,0.0,30,0
+Tamil Nadu,Cotton(Lint),0.0,0.0,30,0
+Tamil Nadu,Sugarcane,0.0,0.0,30,0
+Tripura,Rice,1900.0,2940.0,4,0
+Tripura,Wheat,0.0,0.0,4,0
+Tripura,Cotton(Lint),0.0,0.0,4,0
+Tripura,Sugarcane,0.0,0.0,4,0
+Uttar Pradesh,Rice,6623210.0,24711710.0,70,0
+Uttar Pradesh,Wheat,5443720.0,38992160.0,70,0
+Uttar Pradesh,Cotton(Lint),0.0,0.0,70,0
+Uttar Pradesh,Sugarcane,14236750.0,38522090.0,70,0
+Uttarakhand,Rice,34810.0,130650.0,13,0
+Uttarakhand,Wheat,41940.0,250280.0,13,0
+Uttarakhand,Cotton(Lint),0.0,0.0,13,0
+Uttarakhand,Sugarcane,321330.0,1845730.0,13,0
+West Bengal,Rice,729580.0,14037240.0,19,0
+West Bengal,Wheat,0.0,0.0,19,0
+West Bengal,Cotton(Lint),0.0,0.0,19,0
+West Bengal,Sugarcane,0.0,0.0,19,0
