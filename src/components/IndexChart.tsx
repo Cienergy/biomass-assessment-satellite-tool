@@ -6,9 +6,9 @@ type Props = {
   points: IndexPoint[];
 };
 
-const MIN_Y = -0.2;
+const MIN_Y = -0.4;
 const MAX_Y = 1.0;
-const Y_TICKS = [1.0, 0.8, 0.6, 0.4, 0.2, 0.0, -0.2];
+const Y_TICKS = [1.0, 0.8, 0.6, 0.4, 0.2, 0.0, -0.2, -0.4];
 
 function seriesPath(
   points: IndexPoint[],

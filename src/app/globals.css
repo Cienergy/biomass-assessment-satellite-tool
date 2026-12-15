@@ -647,11 +647,13 @@ button {
   border-top: 1px solid #e3eee6;
   padding: 0.35rem 0.25rem;
   text-align: right;
+  white-space: nowrap;
 }
 
 .crop-series th:first-child,
 .crop-series td:first-child {
   text-align: left;
+  min-width: 4.5rem;
 }
 
 .chart-card h3,
