@@ -228,8 +228,10 @@ export function AoiMap({
       if (map.hasLayer(streets)) map.removeLayer(streets);
     }
 
+    // Re-add labels after the basemap so place names stay above imagery.
     if (layers.labels) {
-      if (!map.hasLayer(labels)) labels.addTo(map);
+      if (map.hasLayer(labels)) map.removeLayer(labels);
+      labels.addTo(map);
     } else if (map.hasLayer(labels)) {
       map.removeLayer(labels);
     }
