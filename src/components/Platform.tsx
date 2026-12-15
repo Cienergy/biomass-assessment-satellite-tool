@@ -34,6 +34,10 @@ export function Platform() {
   const [pending, startTransition] = useTransition();
 
   const weatherSlice = useMemo(() => result?.weather.slice(-7) ?? [], [result]);
+  const rainfall7dMm = useMemo(
+    () => weatherSlice.reduce((sum, day) => sum + day.precipMm, 0),
+    [weatherSlice],
+  );
 
   function onSubmit(event: React.FormEvent) {
     event.preventDefault();
@@ -252,11 +256,9 @@ export function Platform() {
                 </div>
               </div>
               <div className="metric">
-                <div className="k">Plant vigor (index)</div>
-                <div className="v">{result.latest?.evi.toFixed(2) ?? "—"}</div>
-                <div className="s">
-                  Growth strength · avg {result.biomass.meanEvi.toFixed(2)} (0–1)
-                </div>
+                <div className="k">Rainfall (mm)</div>
+                <div className="v">{rainfall7dMm.toFixed(1)}</div>
+                <div className="s">Last 7 days at circle center · mm</div>
               </div>
               <div className="metric">
                 <div className="k">Moisture (index)</div>
