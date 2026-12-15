@@ -1,0 +1,645 @@
+state,district,crop,sheet_base,des_base,base_kind,bhuvan_surplus_t,sheet_residue_old_t,pct_old_vs_bhuvan,sf,rcr_old,rcr_district,primary_base,decision,residue_sheet_t,residue_des_t,pct_sheet_vs_bhuvan,pct_des_vs_bhuvan,primary_pct_vs_bhuvan,primary_within_10pct,primary_exact_100pct,des_also_within_10pct
+Gujarat,Ahmadabad,Cotton(Lint),89065.33,0.0,area_ha,294290.0,146948.06,-50.07,0.6,8.885,5.507006,sheet,exact_sheet_100pct_bhuvan,294289.98,,-0.0,,-0.0,True,True,False
+Gujarat,Ahmadabad,Sugarcane,350.0,0.0,production_t,0.0,32.34,,0.28,0.33,0.33,,no_target_kept,32.34,,,,,False,False,False
+Gujarat,Amreli,Cotton(Lint),328316.0,351764.0,area_ha,532880.0,918690.91,72.4,0.6,8.885,2.705117,sheet,exact_sheet_100pct_bhuvan,532879.92,570937.67,-0.0,7.1419,-0.0,True,True,True
+Gujarat,Amreli,Sugarcane,1372.66,0.0,production_t,0.0,126.83,,0.28,0.33,0.33,,no_target_kept,126.83,,,,,False,False,False
+Gujarat,Amreli,Wheat,0.0,105819.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,15672.22,,,,False,False,False
+Gujarat,Anand,Cotton(Lint),1575.34,1122.0,area_ha,4470.0,4723.85,5.68,0.6,8.885,4.729138,sheet,exact_sheet_100pct_bhuvan,4470.0,3183.66,0.0,-28.7773,0.0,True,True,False
+Gujarat,Anand,Rice,0.0,687666.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,93676.61,,,,False,False,False
+Gujarat,Anand,Wheat,0.0,168691.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,24983.81,,,,False,False,False
+Gujarat,Aravalli,Cotton(Lint),19537.66,0.0,area_ha,0.0,65705.05,,0.6,8.885,8.885,,no_target_kept,104155.27,,,,,False,False,False
+Gujarat,Banas Kantha,Cotton(Lint),38655.02,34430.0,area_ha,5760.0,117467.15,1939.36,0.6,8.885,0.248351,sheet,exact_sheet_100pct_bhuvan,5760.01,5130.43,0.0001,-10.9299,0.0001,True,True,False
+Gujarat,Banas Kantha,Wheat,0.0,199160.0,production_t,28860.0,0.0,,0.099,,1.463723,des,exact_des_100pct_bhuvan,,28859.99,,-0.0,-0.0,True,True,True
+Gujarat,Bharuch,Cotton(Lint),88203.99,91694.0,area_ha,0.0,248295.38,,0.6,8.885,8.885,,no_target_kept,470215.47,488820.71,,,,False,False,False
+Gujarat,Bharuch,Rice,0.0,52810.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,7193.99,,,,False,False,False
+Gujarat,Bharuch,Sugarcane,4818109.34,2664191.0,production_t,0.0,445193.3,,0.28,0.33,0.33,,no_target_kept,445193.3,246171.25,,,,False,False,False
+Gujarat,Bharuch,Wheat,0.0,38764.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,5741.1,,,,False,False,False
+Gujarat,Bhavnagar,Cotton(Lint),228631.0,238908.0,area_ha,424280.0,669103.25,57.7,0.6,8.885,3.092902,sheet,exact_sheet_100pct_bhuvan,424279.97,443351.42,-0.0,4.495,-0.0,True,True,True
+Gujarat,Bhavnagar,Sugarcane,2266.99,980.0,production_t,0.0,209.47,,0.28,0.33,0.33,,no_target_kept,209.47,90.55,,,,False,False,False
+Gujarat,Bhavnagar,Wheat,0.0,69916.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,10354.84,,,,False,False,False
+Gujarat,Botad,Cotton(Lint),145609.33,150451.0,area_ha,0.0,566572.39,,0.6,8.885,8.885,,no_target_kept,776243.34,802054.28,,,,False,False,False
+Gujarat,Botad,Wheat,0.0,43898.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,6501.47,,,,False,False,False
+Gujarat,Chhota Udepur,Cotton(Lint),94200.32,0.0,area_ha,0.0,337874.2,,0.6,8.885,8.885,,no_target_kept,502181.91,,,,,False,False,False
+Gujarat,Dang,Sugarcane,15451.33,0.0,production_t,0.0,1427.7,,0.28,0.33,0.33,,no_target_kept,1427.7,,,,,False,False,False
+Gujarat,Devbhumi Dwarka,Cotton(Lint),6428.67,10219.0,area_ha,0.0,25657.84,,0.6,8.885,8.885,,no_target_kept,34271.24,54477.49,,,,False,False,False
+Gujarat,Devbhumi Dwarka,Wheat,0.0,32326.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,4787.61,,,,False,False,False
+Gujarat,Dohad,Cotton(Lint),298.99,0.0,area_ha,0.0,733.17,,0.6,8.885,8.885,,no_target_kept,1593.92,,,,,False,False,False
+Gujarat,Gandhinagar,Cotton(Lint),19500.33,20568.0,area_ha,54640.0,65451.3,19.79,0.6,8.885,4.670006,sheet,exact_sheet_100pct_bhuvan,54639.99,57631.61,-0.0,5.4751,-0.0,True,True,True
+Gujarat,Gandhinagar,Rice,0.0,63598.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,8663.57,,,,False,False,False
+Gujarat,Gandhinagar,Wheat,0.0,118629.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,17569.43,,,,False,False,False
+Gujarat,Gir Somnath,Cotton(Lint),57281.33,18940.0,area_ha,0.0,310733.27,,0.6,8.885,8.885,,no_target_kept,305366.77,100969.14,,,,False,False,False
+Gujarat,Gir Somnath,Rice,0.0,19.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,2.59,,,,False,False,False
+Gujarat,Gir Somnath,Sugarcane,297967.33,468387.0,production_t,0.0,27532.18,,0.28,0.33,0.33,,no_target_kept,27532.18,43278.96,,,,False,False,False
+Gujarat,Gir Somnath,Wheat,0.0,186995.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,27694.71,,,,False,False,False
+Gujarat,Jamnagar,Cotton(Lint),127521.67,159183.0,area_ha,316810.0,581975.35,83.7,0.6,8.885,4.140603,sheet,exact_sheet_100pct_bhuvan,316809.97,395468.16,-0.0,24.8282,-0.0,True,True,False
+Gujarat,Jamnagar,Wheat,0.0,138550.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,20519.81,,,,False,False,False
+Gujarat,Junagadh,Cotton(Lint),39970.02,50840.0,area_ha,89960.0,128359.07,42.68,0.6,8.885,3.751145,sheet,exact_sheet_100pct_bhuvan,89960.0,114424.93,0.0,27.1953,0.0,True,True,False
+Gujarat,Junagadh,Sugarcane,7301.65,7575.0,production_t,0.0,674.67,,0.28,0.33,0.33,,no_target_kept,674.67,699.93,,,,False,False,False
+Gujarat,Junagadh,Wheat,0.0,373044.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,55249.31,,,,False,False,False
+Gujarat,Kachchh,Cotton(Lint),62150.66,67547.0,area_ha,9030.0,225353.1,2395.6,0.6,8.885,0.242154,sheet,exact_sheet_100pct_bhuvan,9030.02,9814.07,0.0002,8.6829,0.0002,True,True,True
+Gujarat,Kachchh,Wheat,0.0,86195.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,12765.82,,,,False,False,False
+Gujarat,Kheda,Cotton(Lint),15196.67,15617.0,area_ha,8470.0,48253.81,469.7,0.6,8.885,0.928932,sheet,exact_sheet_100pct_bhuvan,8470.0,8704.28,0.0,2.766,0.0,True,True,True
+Gujarat,Kheda,Rice,0.0,735848.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,100240.16,,,,False,False,False
+Gujarat,Kheda,Wheat,0.0,228138.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,33788.15,,,,False,False,False
+Gujarat,Mahesana,Cotton(Lint),35326.34,38131.0,area_ha,45450.0,132917.61,192.45,0.6,8.885,2.144292,sheet,exact_sheet_100pct_bhuvan,45449.99,49058.4,-0.0,7.9393,-0.0,True,True,True
+Gujarat,Mahesana,Rice,0.0,26138.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,3560.62,,,,False,False,False
+Gujarat,Mahesana,Wheat,0.0,211959.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,31391.98,,,,False,False,False
+Gujarat,Mahisagar,Cotton(Lint),7525.34,10105.0,area_ha,0.0,25456.7,,0.6,8.885,8.885,,no_target_kept,40117.59,53869.75,,,,False,False,False
+Gujarat,Mahisagar,Rice,0.0,202972.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,27649.66,,,,False,False,False
+Gujarat,Mahisagar,Wheat,0.0,82690.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,12246.72,,,,False,False,False
+Gujarat,Morbi,Cotton(Lint),127222.33,196231.0,area_ha,0.0,359005.27,,0.6,8.885,8.885,,no_target_kept,678222.24,1046107.46,,,,False,False,False
+Gujarat,Morbi,Sugarcane,123857.0,0.0,production_t,0.0,11444.39,,0.28,0.33,0.33,,no_target_kept,11444.39,,,,,False,False,False
+Gujarat,Morbi,Wheat,0.0,155796.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,23074.01,,,,False,False,False
+Gujarat,Narmada,Cotton(Lint),51583.0,52477.0,area_ha,20830.0,154524.47,641.84,0.6,8.885,0.673025,sheet,exact_sheet_100pct_bhuvan,20829.99,21191.0,-0.0001,1.7331,-0.0001,True,True,True
+Gujarat,Narmada,Rice,0.0,12001.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,1634.82,,,,False,False,False
+Gujarat,Narmada,Sugarcane,445074.34,353691.0,production_t,30640.0,41124.87,34.22,0.28,0.33,0.245866,sheet,exact_sheet_100pct_bhuvan,30640.02,24348.97,0.0001,-20.5321,0.0001,True,True,False
+Gujarat,Narmada,Wheat,0.0,4750.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,703.49,,,,False,False,False
+Gujarat,Navsari,Rice,0.0,296568.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,40399.68,,,,False,False,False
+Gujarat,Navsari,Sugarcane,1085841.34,1116107.0,production_t,119210.0,100331.74,-15.84,0.28,0.33,0.392092,sheet,exact_sheet_100pct_bhuvan,119209.92,122532.66,-0.0001,2.7872,-0.0001,True,True,True
+Gujarat,Navsari,Wheat,0.0,106.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,15.7,,,,False,False,False
+Gujarat,Panch Mahals,Cotton(Lint),12940.0,12214.0,area_ha,7740.0,44254.02,471.76,0.6,8.885,0.996909,sheet,exact_sheet_100pct_bhuvan,7740.0,7305.75,0.0,-5.6105,0.0,True,True,True
+Gujarat,Panch Mahals,Rice,0.0,155510.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,21184.19,,,,False,False,False
+Gujarat,Panch Mahals,Sugarcane,3222.67,4420.0,production_t,0.0,297.77,,0.28,0.33,0.33,,no_target_kept,297.77,408.41,,,,False,False,False
+Gujarat,Panch Mahals,Wheat,0.0,26962.0,production_t,2300.0,0.0,,0.099,,0.861669,des,exact_des_100pct_bhuvan,,2300.0,,-0.0,-0.0,True,True,True
+Gujarat,Patan,Cotton(Lint),46714.66,46981.0,area_ha,33270.0,123568.1,271.41,0.6,8.885,1.186994,sheet,exact_sheet_100pct_bhuvan,33270.01,33459.7,0.0,0.5702,0.0,True,True,True
+Gujarat,Patan,Wheat,0.0,125776.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,18627.93,,,,False,False,False
+Gujarat,Porbandar,Cotton(Lint),6090.0,9835.0,area_ha,15530.0,15340.91,-1.22,0.6,8.885,4.250137,sheet,exact_sheet_100pct_bhuvan,15530.0,25080.06,0.0,61.4943,0.0,True,True,False
+Gujarat,Porbandar,Wheat,0.0,89210.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,13212.36,,,,False,False,False
+Gujarat,Rajkot,Cotton(Lint),210652.01,233606.0,area_ha,678900.0,848895.81,25.04,0.6,8.885,5.371418,sheet,exact_sheet_100pct_bhuvan,678900.0,752877.28,-0.0,10.8966,-0.0,True,True,False
+Gujarat,Rajkot,Sugarcane,4443.99,630.0,production_t,0.0,410.62,,0.28,0.33,0.33,,no_target_kept,410.62,58.21,,,,False,False,False
+Gujarat,Rajkot,Wheat,0.0,347187.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,51419.78,,,,False,False,False
+Gujarat,Sabar Kantha,Cotton(Lint),44565.34,48862.0,area_ha,318500.0,153295.94,-51.87,0.6,8.885,11.911349,sheet,exact_sheet_100pct_bhuvan,318499.99,349207.4,-0.0,9.6413,-0.0,True,True,True
+Gujarat,Sabar Kantha,Rice,0.0,24403.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,3324.27,,,,False,False,False
+Gujarat,Sabar Kantha,Wheat,0.0,278521.0,production_t,34640.0,0.0,,0.099,,1.256275,des,exact_des_100pct_bhuvan,,34640.0,,-0.0,-0.0,True,True,True
+Gujarat,Surat,Cotton(Lint),4450.33,4301.0,area_ha,0.0,11736.73,,0.6,8.885,8.885,,no_target_kept,23724.71,22928.63,,,,False,False,False
+Gujarat,Surat,Rice,0.0,259556.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,35357.76,,,,False,False,False
+Gujarat,Surat,Sugarcane,6590971.0,6271510.0,production_t,0.0,609005.72,,0.28,0.33,0.33,,no_target_kept,609005.72,579487.52,,,,False,False,False
+Gujarat,Surat,Wheat,0.0,10873.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,1610.33,,,,False,False,False
+Gujarat,Surendranagar,Cotton(Lint),356823.0,405612.0,area_ha,661440.0,1062598.38,60.65,0.6,8.885,3.089487,sheet,exact_sheet_100pct_bhuvan,661440.01,751879.8,0.0,13.6732,0.0,True,True,False
+Gujarat,Surendranagar,Rice,0.0,11168.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,1521.35,,,,False,False,False
+Gujarat,Surendranagar,Sugarcane,233.34,0.0,production_t,0.0,21.56,,0.28,0.33,0.33,,no_target_kept,21.56,,,,,False,False,False
+Gujarat,Surendranagar,Wheat,0.0,139354.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,20638.88,,,,False,False,False
+Gujarat,Tapi,Cotton(Lint),10525.01,11543.0,area_ha,0.0,32886.67,,0.6,8.885,8.885,,no_target_kept,56108.83,61535.73,,,,False,False,False
+Gujarat,Tapi,Rice,0.0,395188.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,53834.09,,,,False,False,False
+Gujarat,Tapi,Sugarcane,2058575.33,2135403.0,production_t,0.0,190212.36,,0.28,0.33,0.33,,no_target_kept,190212.36,197311.24,,,,False,False,False
+Gujarat,Tapi,Wheat,0.0,12104.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,1792.65,,,,False,False,False
+Gujarat,Vadodara,Cotton(Lint),78635.66,81686.0,area_ha,372090.0,375593.69,0.94,0.6,8.885,7.886371,sheet,exact_sheet_100pct_bhuvan,372089.99,386523.66,-0.0,3.8791,-0.0,True,True,True
+Gujarat,Vadodara,Rice,0.0,141682.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,19300.49,,,,False,False,False
+Gujarat,Vadodara,Sugarcane,51126.33,12622.0,production_t,11010.0,4724.07,-57.09,0.28,0.33,0.769103,sheet,exact_sheet_100pct_bhuvan,11010.0,2718.13,-0.0,-75.3121,-0.0,True,True,False
+Gujarat,Vadodara,Wheat,0.0,78447.0,production_t,0.0,0.0,,0.099,,1.496,,no_target_kept,,11618.31,,,,False,False,False
+Gujarat,Valsad,Rice,0.0,396110.0,production_t,0.0,0.0,,0.099,,1.376,,no_target_kept,,53959.69,,,,False,False,False
+Gujarat,Valsad,Sugarcane,390863.33,400812.0,production_t,25860.0,36115.77,39.66,0.28,0.33,0.23629,sheet,exact_sheet_100pct_bhuvan,25859.99,26518.2,-0.0001,2.5453,-0.0001,True,True,True
+Madhya Pradesh,Agar-Malwa,Rice,7.0,14.0,production_t,0.0,0.42,,0.04,1.5,1.5,,no_target_kept,0.42,0.84,,,,False,False,False
+Madhya Pradesh,Agar-Malwa,Wheat,517471.0,328316.0,production_t,0.0,186289.56,,0.2,1.8,1.8,,no_target_kept,186289.56,118193.76,,,,False,False,False
+Madhya Pradesh,Alirajpur,Cotton(Lint),0.0,22403.0,area_ha,0.0,116191.29,,0.85,8.885,8.885,,no_target_kept,,169193.06,,,,False,False,False
+Madhya Pradesh,Alirajpur,Rice,10895.0,9876.0,production_t,0.0,653.7,,0.04,1.5,1.5,,no_target_kept,653.7,592.56,,,,False,False,False
+Madhya Pradesh,Alirajpur,Sugarcane,87.68,6.0,production_t,0.0,1.23,,0.28,0.05,0.05,,no_target_kept,1.23,0.08,,,,False,False,False
+Madhya Pradesh,Alirajpur,Wheat,127954.0,93960.0,production_t,0.0,46063.44,,0.2,1.8,1.8,,no_target_kept,46063.44,33825.6,,,,False,False,False
+Madhya Pradesh,Anuppur,Rice,402283.0,320000.0,production_t,17480.0,24136.98,38.08,0.04,1.5,1.0863,sheet,exact_sheet_100pct_bhuvan,17480.0,13904.64,0.0,-20.454,0.0,True,True,False
+Madhya Pradesh,Anuppur,Sugarcane,0.0,31.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,0.43,,,,False,False,False
+Madhya Pradesh,Anuppur,Wheat,40866.0,39453.0,production_t,3800.0,14711.76,287.15,0.2,1.8,0.464934,sheet,exact_sheet_100pct_bhuvan,3800.0,3668.61,-0.0,-3.4577,-0.0,True,True,True
+Madhya Pradesh,Ashoknagar,Rice,117320.0,74908.0,production_t,0.0,7039.2,,0.04,1.5,1.5,,no_target_kept,7039.2,4494.48,,,,False,False,False
+Madhya Pradesh,Ashoknagar,Sugarcane,1082.83,478.0,production_t,0.0,15.16,,0.28,0.05,0.05,,no_target_kept,15.16,6.69,,,,False,False,False
+Madhya Pradesh,Ashoknagar,Wheat,508969.0,424426.0,production_t,80770.0,183228.84,126.85,0.2,1.8,0.793467,sheet,exact_sheet_100pct_bhuvan,80770.02,67353.6,0.0,-16.6106,0.0,True,True,False
+Madhya Pradesh,Balaghat,Rice,1154819.0,897617.0,production_t,78260.0,69289.14,-11.46,0.04,1.5,1.694205,sheet,exact_sheet_100pct_bhuvan,78260.0,60829.89,0.0,-22.2721,0.0,True,True,False
+Madhya Pradesh,Balaghat,Sugarcane,52122.0,15557.0,production_t,0.0,729.71,,0.28,0.05,0.05,,no_target_kept,729.71,217.8,,,,False,False,False
+Madhya Pradesh,Balaghat,Wheat,103622.0,108624.0,production_t,7690.0,37303.92,385.1,0.2,1.8,0.37106,sheet,exact_sheet_100pct_bhuvan,7690.0,8061.2,-0.0001,4.8271,-0.0001,True,True,True
+Madhya Pradesh,Barwani,Cotton(Lint),0.0,90095.0,area_ha,37220.0,426798.57,1046.69,0.85,8.885,0.486023,des,exact_des_100pct_bhuvan,,37220.01,,0.0,0.0,True,True,True
+Madhya Pradesh,Barwani,Rice,288.0,507.0,production_t,0.0,17.28,,0.04,1.5,1.5,,no_target_kept,17.28,30.42,,,,False,False,False
+Madhya Pradesh,Barwani,Sugarcane,86292.0,35743.0,production_t,100.0,1208.09,1108.09,0.28,0.05,0.00413877,sheet,exact_sheet_100pct_bhuvan,100.0,41.42,-0.0,-58.579,-0.0,True,True,False
+Madhya Pradesh,Barwani,Wheat,500566.0,426174.0,production_t,44530.0,180203.76,304.68,0.2,1.8,0.444796,sheet,exact_sheet_100pct_bhuvan,44529.95,37912.1,-0.0001,-14.8617,-0.0001,True,True,False
+Madhya Pradesh,Betul,Cotton(Lint),0.0,1575.0,area_ha,1930.0,1014.27,-47.45,0.85,8.885,1.441643,des,exact_des_100pct_bhuvan,,1930.0,,-0.0,-0.0,True,True,True
+Madhya Pradesh,Betul,Rice,166426.0,96349.0,production_t,0.0,9985.56,,0.04,1.5,1.5,,no_target_kept,9985.56,5780.94,,,,False,False,False
+Madhya Pradesh,Betul,Sugarcane,1388406.87,167912.0,production_t,0.0,19437.7,,0.28,0.05,0.05,,no_target_kept,19437.7,2350.77,,,,False,False,False
+Madhya Pradesh,Betul,Wheat,967602.0,807394.0,production_t,69220.0,348336.72,403.23,0.2,1.8,0.357688,sheet,exact_sheet_100pct_bhuvan,69219.92,57759.03,-0.0001,-16.5573,-0.0001,True,True,False
+Madhya Pradesh,Bhind,Rice,224306.0,109708.0,production_t,0.0,13458.36,,0.04,1.5,1.5,,no_target_kept,13458.36,6582.48,,,,False,False,False
+Madhya Pradesh,Bhind,Sugarcane,370.56,49.0,production_t,0.0,5.19,,0.28,0.05,0.05,,no_target_kept,5.19,0.69,,,,False,False,False
+Madhya Pradesh,Bhind,Wheat,660592.0,439347.0,production_t,93550.0,237813.12,154.21,0.2,1.8,0.708077,sheet,exact_sheet_100pct_bhuvan,93550.0,62218.3,0.0,-33.4919,0.0,True,True,False
+Madhya Pradesh,Bhopal,Rice,128258.0,84872.0,production_t,0.0,7695.48,,0.04,1.5,1.5,,no_target_kept,7695.48,5092.32,,,,False,False,False
+Madhya Pradesh,Bhopal,Sugarcane,0.0,72.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,1.01,,,,False,False,False
+Madhya Pradesh,Bhopal,Wheat,566627.0,501398.0,production_t,106140.0,203985.72,92.19,0.2,1.8,0.936595,sheet,exact_sheet_100pct_bhuvan,106140.0,93921.37,0.0,-11.5118,0.0,True,True,False
+Madhya Pradesh,Burhanpur,Cotton(Lint),0.0,26342.0,area_ha,17490.0,65287.99,273.29,0.85,8.885,0.781128,des,exact_des_100pct_bhuvan,,17490.0,,0.0,0.0,True,True,True
+Madhya Pradesh,Burhanpur,Rice,709.0,1054.0,production_t,0.0,42.54,,0.04,1.5,1.5,,no_target_kept,42.54,63.24,,,,False,False,False
+Madhya Pradesh,Burhanpur,Sugarcane,147125.27,35168.0,production_t,360.0,2059.75,472.15,0.28,0.05,0.00873891,sheet,exact_sheet_100pct_bhuvan,360.0,86.05,0.0,-76.0966,0.0,True,True,False
+Madhya Pradesh,Burhanpur,Wheat,53269.0,72348.0,production_t,8700.0,19176.84,120.42,0.2,1.8,0.81661,sheet,exact_sheet_100pct_bhuvan,8700.0,11816.02,-0.0,35.8163,-0.0,True,True,False
+Madhya Pradesh,Chhatarpur,Rice,4362.0,3576.0,production_t,890.0,261.72,-70.59,0.04,1.5,5.100871,sheet,exact_sheet_100pct_bhuvan,890.0,729.63,-0.0,-18.0193,-0.0,True,True,False
+Madhya Pradesh,Chhatarpur,Sugarcane,436.26,61.0,production_t,0.0,6.11,,0.28,0.05,0.05,,no_target_kept,6.11,0.85,,,,False,False,False
+Madhya Pradesh,Chhatarpur,Wheat,1101775.0,852926.0,production_t,90180.0,396639.0,339.83,0.2,1.8,0.409249,sheet,exact_sheet_100pct_bhuvan,90180.06,69811.82,0.0001,-22.5861,0.0001,True,True,False
+Madhya Pradesh,Chhindwara,Cotton(Lint),0.0,59386.0,area_ha,12960.0,11821.91,-8.78,0.85,8.885,0.256745,des,exact_des_100pct_bhuvan,,12960.0,,-0.0,-0.0,True,True,True
+Madhya Pradesh,Chhindwara,Rice,104204.0,104852.0,production_t,3810.0,6252.24,64.1,0.04,1.5,0.914072,sheet,exact_sheet_100pct_bhuvan,3810.0,3833.69,-0.0,0.6218,-0.0,True,True,True
+Madhya Pradesh,Chhindwara,Sugarcane,369166.48,36153.0,production_t,0.0,5168.33,,0.28,0.05,0.05,,no_target_kept,5168.33,506.14,,,,False,False,False
+Madhya Pradesh,Chhindwara,Wheat,1045602.0,1385078.0,production_t,96590.0,376416.72,289.71,0.2,1.8,0.461887,sheet,exact_sheet_100pct_bhuvan,96589.99,127949.9,-0.0,32.467,-0.0,True,True,False
+Madhya Pradesh,Damoh,Rice,360540.0,345067.0,production_t,10980.0,21632.4,97.02,0.04,1.5,0.761358,sheet,exact_sheet_100pct_bhuvan,10980.0,10508.78,0.0,-4.2916,0.0,True,True,True
+Madhya Pradesh,Damoh,Sugarcane,1168.4,198.0,production_t,0.0,16.36,,0.28,0.05,0.05,,no_target_kept,16.36,2.77,,,,False,False,False
+Madhya Pradesh,Damoh,Wheat,571297.0,517255.0,production_t,45290.0,205666.92,354.11,0.2,1.8,0.396379,sheet,exact_sheet_100pct_bhuvan,45290.03,41005.8,0.0001,-9.4595,0.0001,True,True,True
+Madhya Pradesh,Datia,Rice,366258.0,213549.0,production_t,0.0,21975.48,,0.04,1.5,1.5,,no_target_kept,21975.48,12812.94,,,,False,False,False
+Madhya Pradesh,Datia,Sugarcane,220393.25,41444.0,production_t,0.0,3085.51,,0.28,0.05,0.05,,no_target_kept,3085.51,580.22,,,,False,False,False
+Madhya Pradesh,Datia,Wheat,665848.0,534232.0,production_t,126070.0,239705.28,90.14,0.2,1.8,0.946688,sheet,exact_sheet_100pct_bhuvan,126070.06,101150.2,0.0,-19.7666,0.0,True,True,False
+Madhya Pradesh,Dewas,Cotton(Lint),0.0,561.0,area_ha,1090.0,1070.68,-1.77,0.85,8.885,2.285834,des,exact_des_100pct_bhuvan,,1090.0,,-0.0,-0.0,True,True,True
+Madhya Pradesh,Dewas,Rice,2042.0,171.0,production_t,0.0,122.52,,0.04,1.5,1.5,,no_target_kept,122.52,10.26,,,,False,False,False
+Madhya Pradesh,Dewas,Sugarcane,763.4,237.0,production_t,0.0,10.69,,0.28,0.05,0.05,,no_target_kept,10.69,3.32,,,,False,False,False
+Madhya Pradesh,Dewas,Wheat,1256822.0,1164551.0,production_t,111130.0,452455.92,307.14,0.2,1.8,0.442107,sheet,exact_sheet_100pct_bhuvan,111129.96,102971.23,-0.0,-7.3416,-0.0,True,True,True
+Madhya Pradesh,Dhar,Cotton(Lint),0.0,117816.0,area_ha,42850.0,504352.7,1077.02,0.85,8.885,0.427886,des,exact_des_100pct_bhuvan,,42850.04,,0.0001,0.0001,True,True,True
+Madhya Pradesh,Dhar,Rice,34.0,29.0,production_t,0.0,2.04,,0.04,1.5,1.5,,no_target_kept,2.04,1.74,,,,False,False,False
+Madhya Pradesh,Dhar,Sugarcane,22437.66,20362.0,production_t,0.0,314.13,,0.28,0.05,0.05,,no_target_kept,314.13,285.07,,,,False,False,False
+Madhya Pradesh,Dhar,Wheat,1605411.0,1773206.0,production_t,140540.0,577947.96,311.23,0.2,1.8,0.437707,sheet,exact_sheet_100pct_bhuvan,140539.93,155228.94,-0.0001,10.4518,-0.0001,True,True,False
+Madhya Pradesh,Dindori,Rice,389418.0,352672.0,production_t,18900.0,23365.08,23.62,0.04,1.5,1.213349,sheet,exact_sheet_100pct_bhuvan,18900.0,17116.57,-0.0,-9.4361,-0.0,True,True,True
+Madhya Pradesh,Dindori,Sugarcane,573.6,45.0,production_t,0.0,8.03,,0.28,0.05,0.05,,no_target_kept,8.03,0.63,,,,False,False,False
+Madhya Pradesh,Dindori,Wheat,101968.0,155664.0,production_t,13560.0,36708.48,170.71,0.2,1.8,0.664914,sheet,exact_sheet_100pct_bhuvan,13559.99,20700.63,-0.0001,52.6595,-0.0001,True,True,False
+Madhya Pradesh,Guna,Cotton(Lint),0.0,23.0,area_ha,0.0,0.0,,0.85,8.885,8.885,,no_target_kept,,173.7,,,,False,False,False
+Madhya Pradesh,Guna,Rice,15470.0,32008.0,production_t,0.0,928.2,,0.04,1.5,1.5,,no_target_kept,928.2,1920.48,,,,False,False,False
+Madhya Pradesh,Guna,Sugarcane,250.92,178.0,production_t,0.0,3.51,,0.28,0.05,0.05,,no_target_kept,3.51,2.49,,,,False,False,False
+Madhya Pradesh,Guna,Wheat,986645.0,810724.0,production_t,94230.0,355192.2,276.94,0.2,1.8,0.477527,sheet,exact_sheet_100pct_bhuvan,94229.93,77428.52,-0.0001,-17.8303,-0.0001,True,True,False
+Madhya Pradesh,Gwalior,Rice,534456.0,479848.0,production_t,0.0,32067.36,,0.04,1.5,1.5,,no_target_kept,32067.36,28790.88,,,,False,False,False
+Madhya Pradesh,Gwalior,Sugarcane,23626.72,2773.0,production_t,0.0,330.77,,0.28,0.05,0.05,,no_target_kept,330.77,38.82,,,,False,False,False
+Madhya Pradesh,Gwalior,Wheat,712619.0,502472.0,production_t,61520.0,256542.84,317.01,0.2,1.8,0.431647,sheet,exact_sheet_100pct_bhuvan,61519.97,43378.11,-0.0,-29.4894,-0.0,True,True,False
+Madhya Pradesh,Harda,Cotton(Lint),0.0,0.0,area_ha,120.0,0.0,,0.85,8.885,8.885,,no_target_kept,,,,,,False,False,False
+Madhya Pradesh,Harda,Rice,8240.0,23155.0,production_t,0.0,494.4,,0.04,1.5,1.5,,no_target_kept,494.4,1389.3,,,,False,False,False
+Madhya Pradesh,Harda,Sugarcane,0.0,30.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,0.42,,,,False,False,False
+Madhya Pradesh,Harda,Wheat,645871.0,512931.0,production_t,162630.0,232513.56,42.97,0.2,1.8,1.258998,sheet,exact_sheet_100pct_bhuvan,162630.06,129155.82,0.0,-20.583,0.0,True,True,False
+Madhya Pradesh,Indore,Cotton(Lint),0.0,67.0,area_ha,550.0,123.25,-77.59,0.85,8.885,9.657594,des,exact_des_100pct_bhuvan,,550.0,,-0.0,-0.0,True,True,True
+Madhya Pradesh,Indore,Rice,3.0,38.0,production_t,0.0,0.18,,0.04,1.5,1.5,,no_target_kept,0.18,2.28,,,,False,False,False
+Madhya Pradesh,Indore,Sugarcane,62.91,13.0,production_t,0.0,0.88,,0.28,0.05,0.05,,no_target_kept,0.88,0.18,,,,False,False,False
+Madhya Pradesh,Indore,Wheat,1002858.0,1009701.0,production_t,97260.0,361028.88,271.2,0.2,1.8,0.484914,sheet,exact_sheet_100pct_bhuvan,97259.98,97923.63,-0.0,0.6823,-0.0,True,True,True
+Madhya Pradesh,Jabalpur,Rice,614827.0,673606.0,production_t,16880.0,36889.62,118.54,0.04,1.5,0.686372,sheet,exact_sheet_100pct_bhuvan,16880.0,18493.77,0.0,9.5603,0.0,True,True,True
+Madhya Pradesh,Jabalpur,Sugarcane,58713.6,10679.0,production_t,0.0,821.99,,0.28,0.05,0.05,,no_target_kept,821.99,149.51,,,,False,False,False
+Madhya Pradesh,Jabalpur,Wheat,839752.0,767426.0,production_t,60680.0,302310.72,398.2,0.2,1.8,0.361297,sheet,exact_sheet_100pct_bhuvan,60679.98,55453.74,-0.0,-8.6128,-0.0,True,True,True
+Madhya Pradesh,Jhabua,Cotton(Lint),0.0,23997.0,area_ha,6690.0,84821.06,1167.88,0.85,8.885,0.327982,des,exact_des_100pct_bhuvan,,6690.0,,-0.0001,-0.0001,True,True,True
+Madhya Pradesh,Jhabua,Rice,7868.0,7927.0,production_t,0.0,472.08,,0.04,1.5,1.5,,no_target_kept,472.08,475.62,,,,False,False,False
+Madhya Pradesh,Jhabua,Sugarcane,113.91,12.0,production_t,0.0,1.59,,0.28,0.05,0.05,,no_target_kept,1.59,0.17,,,,False,False,False
+Madhya Pradesh,Jhabua,Wheat,289118.0,283207.0,production_t,40730.0,104082.48,155.54,0.2,1.8,0.704384,sheet,exact_sheet_100pct_bhuvan,40730.02,39897.3,0.0,-2.0444,0.0,True,True,True
+Madhya Pradesh,Katni,Cotton(Lint),0.0,39.0,area_ha,0.0,28.32,,0.85,8.885,8.885,,no_target_kept,,294.54,,,,False,False,False
+Madhya Pradesh,Katni,Rice,904598.0,484447.0,production_t,30260.0,54275.88,79.37,0.04,1.5,0.836283,sheet,exact_sheet_100pct_bhuvan,30260.0,16205.39,-0.0,-46.4462,-0.0,True,True,False
+Madhya Pradesh,Katni,Sugarcane,1387.94,485.0,production_t,0.0,19.43,,0.28,0.05,0.05,,no_target_kept,19.43,6.79,,,,False,False,False
+Madhya Pradesh,Katni,Wheat,770803.0,746119.0,production_t,69760.0,277489.08,297.78,0.2,1.8,0.452515,sheet,exact_sheet_100pct_bhuvan,69759.98,67526.01,-0.0,-3.2024,-0.0,True,True,True
+Madhya Pradesh,Khandwa (East Nimar),Cotton(Lint),0.0,45901.0,area_ha,0.0,214816.73,,0.85,8.885,8.885,,no_target_kept,,346655.83,,,,False,False,False
+Madhya Pradesh,Khandwa (East Nimar),Rice,2075.0,3928.0,production_t,0.0,124.5,,0.04,1.5,1.5,,no_target_kept,124.5,235.68,,,,False,False,False
+Madhya Pradesh,Khandwa (East Nimar),Sugarcane,7127.76,1116.0,production_t,0.0,99.79,,0.28,0.05,0.05,,no_target_kept,99.79,15.62,,,,False,False,False
+Madhya Pradesh,Khandwa (East Nimar),Wheat,637169.0,531108.0,production_t,0.0,229380.84,,0.2,1.8,1.8,,no_target_kept,229380.84,191198.88,,,,False,False,False
+Madhya Pradesh,Khargone (West Nimar),Cotton(Lint),0.0,191341.0,area_ha,0.0,1303258.85,,0.85,8.885,8.885,,no_target_kept,,1445055.07,,,,False,False,False
+Madhya Pradesh,Khargone (West Nimar),Rice,40.0,73.0,production_t,0.0,2.4,,0.04,1.5,1.5,,no_target_kept,2.4,4.38,,,,False,False,False
+Madhya Pradesh,Khargone (West Nimar),Sugarcane,50628.23,27971.0,production_t,0.0,708.8,,0.28,0.05,0.05,,no_target_kept,708.8,391.59,,,,False,False,False
+Madhya Pradesh,Khargone (West Nimar),Wheat,1003521.0,947569.0,production_t,0.0,361267.56,,0.2,1.8,1.8,,no_target_kept,361267.56,341124.84,,,,False,False,False
+Madhya Pradesh,Maihar,Rice,403464.0,0.0,production_t,0.0,24207.84,,0.04,1.5,1.5,,no_target_kept,24207.84,,,,,False,False,False
+Madhya Pradesh,Maihar,Wheat,349228.0,0.0,production_t,0.0,125722.08,,0.2,1.8,1.8,,no_target_kept,125722.08,,,,,False,False,False
+Madhya Pradesh,Mandla,Rice,667000.0,603845.0,production_t,20670.0,40020.0,93.61,0.04,1.5,0.774738,sheet,exact_sheet_100pct_bhuvan,20670.01,18712.87,0.0,-9.4685,0.0,True,True,True
+Madhya Pradesh,Mandla,Sugarcane,26839.71,2986.0,production_t,0.0,375.76,,0.28,0.05,0.05,,no_target_kept,375.76,41.8,,,,False,False,False
+Madhya Pradesh,Mandla,Wheat,213253.0,182391.0,production_t,16710.0,76771.08,359.43,0.2,1.8,0.391788,sheet,exact_sheet_100pct_bhuvan,16709.99,14291.72,-0.0,-14.472,-0.0,True,True,False
+Madhya Pradesh,Mandsaur,Rice,49.0,15.0,production_t,0.0,2.94,,0.04,1.5,1.5,,no_target_kept,2.94,0.9,,,,False,False,False
+Madhya Pradesh,Mandsaur,Sugarcane,586.68,48.0,production_t,0.0,8.21,,0.28,0.05,0.05,,no_target_kept,8.21,0.67,,,,False,False,False
+Madhya Pradesh,Mandsaur,Wheat,1088777.0,774116.0,production_t,86850.0,391959.72,351.31,0.2,1.8,0.398842,sheet,exact_sheet_100pct_bhuvan,86850.0,61749.99,-0.0,-28.9004,-0.0,True,True,False
+Madhya Pradesh,Mauganj,Rice,412808.0,0.0,production_t,0.0,24768.48,,0.04,1.5,1.5,,no_target_kept,24768.48,,,,,False,False,False
+Madhya Pradesh,Mauganj,Wheat,244872.0,0.0,production_t,0.0,88153.92,,0.2,1.8,1.8,,no_target_kept,88153.92,,,,,False,False,False
+Madhya Pradesh,Morena,Rice,56447.0,17505.0,production_t,220.0,3386.82,1439.46,0.04,1.5,0.097437,sheet,exact_sheet_100pct_bhuvan,220.0,68.23,0.0005,-68.9885,0.0005,True,True,False
+Madhya Pradesh,Morena,Sugarcane,624.68,84.0,production_t,0.0,8.75,,0.28,0.05,0.05,,no_target_kept,8.75,1.18,,,,False,False,False
+Madhya Pradesh,Morena,Wheat,604025.0,431436.0,production_t,93160.0,217449.0,133.41,0.2,1.8,0.77116,sheet,exact_sheet_100pct_bhuvan,93159.98,66541.24,-0.0,-28.5732,-0.0,True,True,False
+Madhya Pradesh,Narmadapuram,Rice,833594.0,1019470.0,production_t,0.0,50015.64,,0.04,1.5,1.5,,no_target_kept,50015.64,61168.2,,,,False,False,False
+Madhya Pradesh,Narmadapuram,Sugarcane,94730.61,17723.0,production_t,0.0,1326.23,,0.28,0.05,0.05,,no_target_kept,1326.23,248.12,,,,False,False,False
+Madhya Pradesh,Narmadapuram,Wheat,1334113.0,1388453.0,production_t,0.0,480280.68,,0.2,1.8,1.8,,no_target_kept,480280.68,499843.08,,,,False,False,False
+Madhya Pradesh,Narsimhapur,Cotton(Lint),0.0,24.0,area_ha,0.0,0.0,,0.85,8.885,8.885,,no_target_kept,,181.25,,,,False,False,False
+Madhya Pradesh,Narsimhapur,Rice,335497.0,340011.0,production_t,0.0,20129.82,,0.04,1.5,1.5,,no_target_kept,20129.82,20400.66,,,,False,False,False
+Madhya Pradesh,Narsimhapur,Sugarcane,3700410.0,353442.0,production_t,0.0,51805.74,,0.28,0.05,0.05,,no_target_kept,51805.74,4948.19,,,,False,False,False
+Madhya Pradesh,Narsimhapur,Wheat,806100.0,639060.0,production_t,0.0,290196.0,,0.2,1.8,1.8,,no_target_kept,290196.0,230061.6,,,,False,False,False
+Madhya Pradesh,Neemuch,Rice,122.0,213.0,production_t,0.0,7.32,,0.04,1.5,1.5,,no_target_kept,7.32,12.78,,,,False,False,False
+Madhya Pradesh,Neemuch,Wheat,383725.0,367688.0,production_t,40240.0,138141.0,243.29,0.2,1.8,0.524334,sheet,exact_sheet_100pct_bhuvan,40240.01,38558.26,0.0,-4.1793,0.0,True,True,True
+Madhya Pradesh,Niwari,Rice,792.0,435.0,production_t,0.0,47.52,,0.04,1.5,1.5,,no_target_kept,47.52,26.1,,,,False,False,False
+Madhya Pradesh,Niwari,Wheat,227784.0,209127.0,production_t,0.0,82002.24,,0.2,1.8,1.8,,no_target_kept,82002.24,75285.72,,,,False,False,False
+Madhya Pradesh,Pandhurna,Rice,1364.0,0.0,production_t,0.0,81.84,,0.04,1.5,1.5,,no_target_kept,81.84,,,,,False,False,False
+Madhya Pradesh,Pandhurna,Sugarcane,162.42,0.0,production_t,0.0,2.27,,0.28,0.05,0.05,,no_target_kept,2.27,,,,,False,False,False
+Madhya Pradesh,Pandhurna,Wheat,70704.0,0.0,production_t,0.0,25453.44,,0.2,1.8,1.8,,no_target_kept,25453.44,,,,,False,False,False
+Madhya Pradesh,Panna,Rice,514721.0,384457.0,production_t,13450.0,30883.26,129.62,0.04,1.5,0.653267,sheet,exact_sheet_100pct_bhuvan,13450.01,10046.12,0.0001,-25.3076,0.0001,True,True,False
+Madhya Pradesh,Panna,Sugarcane,2080.81,430.0,production_t,0.0,29.13,,0.28,0.05,0.05,,no_target_kept,29.13,6.02,,,,False,False,False
+Madhya Pradesh,Panna,Wheat,556472.0,387688.0,production_t,34680.0,200329.92,477.65,0.2,1.8,0.311606,sheet,exact_sheet_100pct_bhuvan,34680.0,24161.18,0.0,-30.3311,0.0,True,True,False
+Madhya Pradesh,Raisen,Rice,991647.0,1016498.0,production_t,0.0,59498.82,,0.04,1.5,1.5,,no_target_kept,59498.82,60989.88,,,,False,False,False
+Madhya Pradesh,Raisen,Sugarcane,66672.58,7506.0,production_t,0.0,933.42,,0.28,0.05,0.05,,no_target_kept,933.42,105.08,,,,False,False,False
+Madhya Pradesh,Raisen,Wheat,1226603.0,967586.0,production_t,165530.0,441577.08,166.77,0.2,1.8,0.67475,sheet,exact_sheet_100pct_bhuvan,165530.07,130575.73,0.0,-21.1166,0.0,True,True,False
+Madhya Pradesh,Rajgarh,Rice,67.0,598.0,production_t,0.0,4.02,,0.04,1.5,1.5,,no_target_kept,4.02,35.88,,,,False,False,False
+Madhya Pradesh,Rajgarh,Wheat,1756588.0,1217446.0,production_t,94260.0,632371.68,570.88,0.2,1.8,0.268304,sheet,exact_sheet_100pct_bhuvan,94259.92,65329.13,-0.0001,-30.6926,-0.0001,True,True,False
+Madhya Pradesh,Ratlam,Cotton(Lint),0.0,15334.0,area_ha,190.0,30674.67,16044.56,0.85,8.885,0.014577,des,exact_des_100pct_bhuvan,,190.0,,-0.0025,-0.0025,True,True,True
+Madhya Pradesh,Ratlam,Rice,159.0,77.0,production_t,0.0,9.54,,0.04,1.5,1.5,,no_target_kept,9.54,4.62,,,,False,False,False
+Madhya Pradesh,Ratlam,Sugarcane,128.61,13.0,production_t,0.0,1.8,,0.28,0.05,0.05,,no_target_kept,1.8,0.18,,,,False,False,False
+Madhya Pradesh,Ratlam,Wheat,1108815.0,1153133.0,production_t,68920.0,399173.4,479.18,0.2,1.8,0.310782,sheet,exact_sheet_100pct_bhuvan,68919.95,71674.6,-0.0001,3.9968,-0.0001,True,True,True
+Madhya Pradesh,Rewa,Rice,1015272.0,1117807.0,production_t,33560.0,60916.32,81.51,0.04,1.5,0.82638,sheet,exact_sheet_100pct_bhuvan,33560.02,36949.33,0.0001,10.0993,0.0001,True,True,False
+Madhya Pradesh,Rewa,Sugarcane,75.84,45.0,production_t,0.0,1.06,,0.28,0.05,0.05,,no_target_kept,1.06,0.63,,,,False,False,False
+Madhya Pradesh,Rewa,Wheat,848087.0,991436.0,production_t,95400.0,305311.32,220.03,0.2,1.8,0.562442,sheet,exact_sheet_100pct_bhuvan,95399.95,111525.05,-0.0001,16.9026,-0.0001,True,True,False
+Madhya Pradesh,Sagar,Rice,59759.0,142669.0,production_t,470.0,3585.54,662.88,0.04,1.5,0.196623,sheet,exact_sheet_100pct_bhuvan,470.0,1122.08,-0.0001,138.7405,-0.0001,True,True,False
+Madhya Pradesh,Sagar,Sugarcane,112.06,151.0,production_t,0.0,1.57,,0.28,0.05,0.05,,no_target_kept,1.57,2.11,,,,False,False,False
+Madhya Pradesh,Sagar,Wheat,1082090.0,979482.0,production_t,97630.0,389552.4,299.01,0.2,1.8,0.451118,sheet,exact_sheet_100pct_bhuvan,97630.06,88372.39,0.0001,-9.4823,0.0001,True,True,True
+Madhya Pradesh,Satna,Rice,859433.0,1102983.0,production_t,28260.0,51565.98,82.47,0.04,1.5,0.822054,sheet,exact_sheet_100pct_bhuvan,28260.01,36268.46,0.0,28.3385,0.0,True,True,False
+Madhya Pradesh,Satna,Sugarcane,0.0,126.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,1.76,,,,False,False,False
+Madhya Pradesh,Satna,Wheat,908154.0,882788.0,production_t,103550.0,326935.44,215.73,0.2,1.8,0.570113,sheet,exact_sheet_100pct_bhuvan,103550.08,100657.78,0.0001,-2.7931,0.0001,True,True,True
+Madhya Pradesh,Sehore,Rice,206646.0,243659.0,production_t,0.0,12398.76,,0.04,1.5,1.5,,no_target_kept,12398.76,14619.54,,,,False,False,False
+Madhya Pradesh,Sehore,Sugarcane,1281.23,149.0,production_t,0.0,17.94,,0.28,0.05,0.05,,no_target_kept,17.94,2.09,,,,False,False,False
+Madhya Pradesh,Sehore,Wheat,1579046.0,1177873.0,production_t,151130.0,568456.56,276.14,0.2,1.8,0.478548,sheet,exact_sheet_100pct_bhuvan,151129.86,112733.75,-0.0001,-25.4061,-0.0001,True,True,False
+Madhya Pradesh,Seoni,Cotton(Lint),0.0,112.0,area_ha,0.0,243.86,,0.85,8.885,8.885,,no_target_kept,,845.85,,,,False,False,False
+Madhya Pradesh,Seoni,Rice,601715.0,805376.0,production_t,47510.0,36102.9,-24.01,0.04,1.5,1.973941,sheet,exact_sheet_100pct_bhuvan,47510.0,63590.59,-0.0,33.8467,-0.0,True,True,False
+Madhya Pradesh,Seoni,Sugarcane,18092.74,2822.0,production_t,0.0,253.3,,0.28,0.05,0.05,,no_target_kept,253.3,39.51,,,,False,False,False
+Madhya Pradesh,Seoni,Wheat,1057116.0,1114789.0,production_t,70240.0,380561.76,441.8,0.2,1.8,0.332225,sheet,exact_sheet_100pct_bhuvan,70240.07,74072.16,0.0001,5.4558,0.0001,True,True,True
+Madhya Pradesh,Shahdol,Rice,518804.0,467923.0,production_t,44220.0,31128.24,-29.61,0.04,1.5,2.130863,sheet,exact_sheet_100pct_bhuvan,44220.01,39883.19,0.0,-9.8073,0.0,True,True,True
+Madhya Pradesh,Shahdol,Sugarcane,0.0,13.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,0.18,,,,False,False,False
+Madhya Pradesh,Shahdol,Wheat,170808.0,155612.0,production_t,22680.0,61490.88,171.12,0.2,1.8,0.663903,sheet,exact_sheet_100pct_bhuvan,22679.99,20662.25,-0.0,-8.8966,-0.0,True,True,True
+Madhya Pradesh,Shajapur,Rice,79.0,111.0,production_t,0.0,4.74,,0.04,1.5,1.5,,no_target_kept,4.74,6.66,,,,False,False,False
+Madhya Pradesh,Shajapur,Wheat,938107.0,764578.0,production_t,94360.0,337718.52,257.9,0.2,1.8,0.502928,sheet,exact_sheet_100pct_bhuvan,94360.06,76905.54,0.0001,-18.4977,0.0001,True,True,False
+Madhya Pradesh,Sheopur,Cotton(Lint),0.0,18.0,area_ha,0.0,249.07,,0.85,8.885,8.885,,no_target_kept,,135.94,,,,False,False,False
+Madhya Pradesh,Sheopur,Rice,450448.0,286847.0,production_t,0.0,27026.88,,0.04,1.5,1.5,,no_target_kept,27026.88,17210.82,,,,False,False,False
+Madhya Pradesh,Sheopur,Wheat,621303.0,421361.0,production_t,82910.0,223669.08,169.77,0.2,1.8,0.667227,sheet,exact_sheet_100pct_bhuvan,82910.03,56228.69,0.0,-32.1811,0.0,True,True,False
+Madhya Pradesh,Shivpuri,Rice,266199.0,216257.0,production_t,0.0,15971.94,,0.04,1.5,1.5,,no_target_kept,15971.94,12975.42,,,,False,False,False
+Madhya Pradesh,Shivpuri,Sugarcane,12451.53,1949.0,production_t,0.0,174.32,,0.28,0.05,0.05,,no_target_kept,174.32,27.29,,,,False,False,False
+Madhya Pradesh,Shivpuri,Wheat,1185602.0,833213.0,production_t,129540.0,426816.72,229.49,0.2,1.8,0.546305,sheet,exact_sheet_100pct_bhuvan,129540.06,91037.69,0.0,-29.7223,0.0,True,True,False
+Madhya Pradesh,Sidhi,Rice,445053.0,391862.0,production_t,26710.0,26703.18,-0.03,0.04,1.5,1.500383,sheet,exact_sheet_100pct_bhuvan,26710.0,23517.72,-0.0,-11.9516,-0.0,True,True,False
+Madhya Pradesh,Sidhi,Wheat,310236.0,316855.0,production_t,48880.0,111684.96,128.49,0.2,1.8,0.787787,sheet,exact_sheet_100pct_bhuvan,48879.98,49922.85,-0.0,2.1335,-0.0,True,True,True
+Madhya Pradesh,Singrauli,Rice,456526.0,278633.0,production_t,0.0,27391.56,,0.04,1.5,1.5,,no_target_kept,27391.56,16717.98,,,,False,False,False
+Madhya Pradesh,Singrauli,Sugarcane,0.0,112.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,1.57,,,,False,False,False
+Madhya Pradesh,Singrauli,Wheat,232638.0,349579.0,production_t,0.0,83749.68,,0.2,1.8,1.8,,no_target_kept,83749.68,125848.44,,,,False,False,False
+Madhya Pradesh,Tikamgarh,Rice,3485.0,1561.0,production_t,3580.0,209.1,-94.16,0.04,1.5,25.681492,sheet,exact_sheet_100pct_bhuvan,3580.0,1603.55,-0.0,-55.208,-0.0,True,True,False
+Madhya Pradesh,Tikamgarh,Sugarcane,115.84,19.0,production_t,0.0,1.62,,0.28,0.05,0.05,,no_target_kept,1.62,0.27,,,,False,False,False
+Madhya Pradesh,Tikamgarh,Wheat,721086.0,628632.0,production_t,111300.0,259590.96,133.24,0.2,1.8,0.771753,sheet,exact_sheet_100pct_bhuvan,111300.06,97029.73,0.0001,-12.8214,0.0001,True,True,False
+Madhya Pradesh,Ujjain,Cotton(Lint),0.0,0.0,area_ha,10.0,0.0,,0.85,8.885,8.885,,no_target_kept,,,,,,False,False,False
+Madhya Pradesh,Ujjain,Rice,12.0,75.0,production_t,0.0,0.72,,0.04,1.5,1.5,,no_target_kept,0.72,4.5,,,,False,False,False
+Madhya Pradesh,Ujjain,Sugarcane,162.55,35.0,production_t,0.0,2.28,,0.28,0.05,0.05,,no_target_kept,2.28,0.49,,,,False,False,False
+Madhya Pradesh,Ujjain,Wheat,1936983.0,1624927.0,production_t,141660.0,697313.88,392.24,0.2,1.8,0.365672,sheet,exact_sheet_100pct_bhuvan,141660.09,118838.06,0.0001,-16.1104,0.0001,True,True,False
+Madhya Pradesh,Umaria,Rice,347435.0,188650.0,production_t,7760.0,20846.1,168.64,0.04,1.5,0.558378,sheet,exact_sheet_100pct_bhuvan,7760.0,4213.52,0.0,-45.7021,0.0,True,True,False
+Madhya Pradesh,Umaria,Sugarcane,0.0,2.0,production_t,0.0,0.0,,0.28,0.05,0.05,,no_target_kept,,0.03,,,,False,False,False
+Madhya Pradesh,Umaria,Wheat,234128.0,168542.0,production_t,12480.0,84286.08,575.37,0.2,1.8,0.266521,sheet,exact_sheet_100pct_bhuvan,12480.01,8984.0,0.0,-28.0128,0.0,True,True,False
+Madhya Pradesh,Vidisha,Rice,184208.0,178693.0,production_t,0.0,11052.48,,0.04,1.5,1.5,,no_target_kept,11052.48,10721.58,,,,False,False,False
+Madhya Pradesh,Vidisha,Sugarcane,190.05,81.0,production_t,0.0,2.66,,0.28,0.05,0.05,,no_target_kept,2.66,1.13,,,,False,False,False
+Madhya Pradesh,Vidisha,Wheat,1314811.0,1113638.0,production_t,136260.0,473331.96,247.37,0.2,1.8,0.518173,sheet,exact_sheet_100pct_bhuvan,136259.91,115411.43,-0.0001,-15.3006,-0.0001,True,True,False
+Maharashtra,Ahilyanagar,Cotton(Lint),149799.0,0.0,area_ha,0.0,391065.27,,0.687,3.8,3.8,,no_target_kept,391065.27,,,,,False,False,False
+Maharashtra,Ahilyanagar,Rice,10056.0,0.0,production_t,0.0,12821.4,,0.85,1.5,1.5,,no_target_kept,12821.4,,,,,False,False,False
+Maharashtra,Ahilyanagar,Sugarcane,11987943.0,0.0,production_t,0.0,1294697.84,,0.4,0.27,0.27,,no_target_kept,1294697.84,,,,,False,False,False
+Maharashtra,Ahilyanagar,Wheat,429886.0,0.0,production_t,0.0,128965.8,,0.2,1.5,1.5,,no_target_kept,128965.8,,,,,False,False,False
+Maharashtra,Akola,Cotton(Lint),136858.0,149868.87,area_ha,214180.0,357281.49,66.81,0.687,3.8,2.277991,sheet,exact_sheet_100pct_bhuvan,214180.01,234541.76,0.0,9.5068,0.0,True,True,True
+Maharashtra,Akola,Sugarcane,0.0,8307.0,production_t,0.0,0.0,,0.4,0.27,0.27,,no_target_kept,,897.16,,,,False,False,False
+Maharashtra,Akola,Wheat,76819.0,56821.74,production_t,0.0,23045.7,,0.2,1.5,1.5,,no_target_kept,23045.7,17046.52,,,,False,False,False
+Maharashtra,Amravati,Cotton(Lint),243729.0,272890.17,area_ha,333470.0,636278.93,90.81,0.687,3.8,1.991557,sheet,exact_sheet_100pct_bhuvan,333469.93,373368.24,-0.0,11.9646,-0.0,True,True,False
+Maharashtra,Amravati,Rice,4249.0,2626.44,production_t,0.0,5417.48,,0.85,1.5,1.5,,no_target_kept,5417.48,3348.71,,,,False,False,False
+Maharashtra,Amravati,Sugarcane,24135.0,14071.5,production_t,0.0,2606.58,,0.4,0.27,0.27,,no_target_kept,2606.58,1519.72,,,,False,False,False
+Maharashtra,Amravati,Wheat,124638.0,71245.32,production_t,10.0,37391.4,373814.0,0.2,1.5,0.00040116,sheet,exact_sheet_100pct_bhuvan,10.0,5.72,-0.0004,-42.8385,-0.0004,True,True,False
+Maharashtra,Beed,Cotton(Lint),254360.0,0.0,area_ha,0.0,664032.22,,0.687,3.8,3.8,,no_target_kept,664032.22,,,,,False,False,False
+Maharashtra,Beed,Sugarcane,4899474.0,0.0,production_t,0.0,529143.19,,0.4,0.27,0.27,,no_target_kept,529143.19,,,,,False,False,False
+Maharashtra,Beed,Wheat,187380.0,0.0,production_t,0.0,56214.0,,0.2,1.5,1.5,,no_target_kept,56214.0,,,,,False,False,False
+Maharashtra,Bhandara,Cotton(Lint),944.0,439.06,area_ha,0.0,2464.41,,0.687,3.8,3.8,,no_target_kept,2464.41,1146.21,,,,False,False,False
+Maharashtra,Bhandara,Rice,610124.0,1080778.48,production_t,7640.0,777908.1,10082.04,0.85,1.5,0.014732,sheet,exact_sheet_100pct_bhuvan,7640.09,13533.72,0.0012,77.143,0.0012,True,True,False
+Maharashtra,Bhandara,Sugarcane,145121.0,121458.0,production_t,0.0,15673.07,,0.4,0.27,0.27,,no_target_kept,15673.07,13117.46,,,,False,False,False
+Maharashtra,Bhandara,Wheat,23267.0,14478.45,production_t,0.0,6980.1,,0.2,1.5,1.5,,no_target_kept,6980.1,4343.53,,,,False,False,False
+Maharashtra,Buldhana,Cotton(Lint),129810.0,0.0,area_ha,0.0,338881.99,,0.687,3.8,3.8,,no_target_kept,338881.99,,,,,False,False,False
+Maharashtra,Buldhana,Sugarcane,48467.0,0.0,production_t,0.0,5234.44,,0.4,0.27,0.27,,no_target_kept,5234.44,,,,,False,False,False
+Maharashtra,Buldhana,Wheat,231343.0,0.0,production_t,0.0,69402.9,,0.2,1.5,1.5,,no_target_kept,69402.9,,,,,False,False,False
+Maharashtra,Chandrapur,Cotton(Lint),191437.0,152447.55,area_ha,93520.0,499765.43,434.39,0.687,3.8,0.711086,sheet,exact_sheet_100pct_bhuvan,93520.05,74473.08,0.0001,-20.3667,0.0001,True,True,False
+Maharashtra,Chandrapur,Rice,307013.0,541539.01,production_t,0.0,391441.58,,0.85,1.5,1.5,,no_target_kept,391441.57,690462.24,,,,False,False,False
+Maharashtra,Chandrapur,Sugarcane,2613.0,1080.0,production_t,0.0,282.2,,0.4,0.27,0.27,,no_target_kept,282.2,116.64,,,,False,False,False
+Maharashtra,Chandrapur,Wheat,32954.0,29963.81,production_t,0.0,9886.2,,0.2,1.5,1.5,,no_target_kept,9886.2,8989.14,,,,False,False,False
+Maharashtra,Chhatrapati Sambhajinagar,Cotton(Lint),282985.0,0.0,area_ha,0.0,738760.64,,0.687,3.8,3.8,,no_target_kept,738760.64,,,,,False,False,False
+Maharashtra,Chhatrapati Sambhajinagar,Sugarcane,2139543.0,0.0,production_t,0.0,231070.64,,0.4,0.27,0.27,,no_target_kept,231070.64,,,,,False,False,False
+Maharashtra,Chhatrapati Sambhajinagar,Wheat,317760.0,0.0,production_t,0.0,95328.0,,0.2,1.5,1.5,,no_target_kept,95328.0,,,,,False,False,False
+Maharashtra,Dharashiv,Cotton(Lint),179.0,0.0,area_ha,0.0,467.3,,0.687,3.8,3.8,,no_target_kept,467.3,,,,,False,False,False
+Maharashtra,Dharashiv,Rice,12.0,0.0,production_t,0.0,15.3,,0.85,1.5,1.5,,no_target_kept,15.3,,,,,False,False,False
+Maharashtra,Dharashiv,Sugarcane,2953246.0,0.0,production_t,0.0,318950.57,,0.4,0.27,0.27,,no_target_kept,318950.57,,,,,False,False,False
+Maharashtra,Dharashiv,Wheat,48362.0,0.0,production_t,0.0,14508.6,,0.2,1.5,1.5,,no_target_kept,14508.6,,,,,False,False,False
+Maharashtra,Dhule,Cotton(Lint),181532.0,258513.52,area_ha,285200.0,473907.44,66.17,0.687,3.8,2.28686,sheet,exact_sheet_100pct_bhuvan,285199.99,406143.56,-0.0,42.4066,-0.0,True,True,False
+Maharashtra,Dhule,Rice,7076.0,12358.44,production_t,0.0,9021.9,,0.85,1.5,1.5,,no_target_kept,9021.9,15757.01,,,,False,False,False
+Maharashtra,Dhule,Sugarcane,259431.0,394290.0,production_t,18250.0,28018.55,53.53,0.4,0.27,0.175866,sheet,exact_sheet_100pct_bhuvan,18250.04,27736.88,0.0002,51.9829,0.0002,True,True,False
+Maharashtra,Dhule,Wheat,140064.0,96294.66,production_t,0.0,42019.2,,0.2,1.5,1.5,,no_target_kept,42019.2,28888.4,,,,False,False,False
+Maharashtra,Gadchiroli,Cotton(Lint),16201.0,7106.81,area_ha,6690.0,42294.33,532.2,0.687,3.8,0.601073,sheet,exact_sheet_100pct_bhuvan,6689.99,2934.67,-0.0001,-56.1335,-0.0001,True,True,False
+Maharashtra,Gadchiroli,Rice,319640.0,691848.63,production_t,13290.0,407541.0,2966.52,0.85,1.5,0.048915,sheet,exact_sheet_100pct_bhuvan,13289.91,28765.51,-0.0007,116.4448,-0.0007,True,True,False
+Maharashtra,Gadchiroli,Wheat,154.0,579.62,production_t,0.0,46.2,,0.2,1.5,1.5,,no_target_kept,46.2,173.88,,,,False,False,False
+Maharashtra,Gondia,Cotton(Lint),2.0,0.0,area_ha,0.0,5.22,,0.687,3.8,3.8,,no_target_kept,5.22,,,,,False,False,False
+Maharashtra,Gondia,Rice,559500.0,0.0,production_t,0.0,713362.5,,0.85,1.5,1.5,,no_target_kept,713362.5,,,,,False,False,False
+Maharashtra,Gondia,Sugarcane,80853.0,0.0,production_t,0.0,8732.12,,0.4,0.27,0.27,,no_target_kept,8732.12,,,,,False,False,False
+Maharashtra,Gondia,Wheat,1189.0,0.0,production_t,0.0,356.7,,0.2,1.5,1.5,,no_target_kept,356.7,,,,,False,False,False
+Maharashtra,Hingoli,Cotton(Lint),37259.0,32475.94,area_ha,125660.0,97268.35,-22.59,0.687,3.8,4.909182,sheet,exact_sheet_100pct_bhuvan,125660.0,109528.62,0.0,-12.8373,0.0,True,True,False
+Maharashtra,Hingoli,Sugarcane,1350526.0,1203448.8,production_t,37580.0,145856.81,288.12,0.4,0.27,0.069565,sheet,exact_sheet_100pct_bhuvan,37579.74,33487.17,-0.0007,-10.891,-0.0007,True,True,False
+Maharashtra,Hingoli,Wheat,82348.0,51312.43,production_t,0.0,24704.4,,0.2,1.5,1.5,,no_target_kept,24704.4,15393.73,,,,False,False,False
+Maharashtra,Jalgaon,Cotton(Lint),435787.0,531076.79,area_ha,138970.0,1137665.54,718.64,0.687,3.8,0.464184,sheet,exact_sheet_100pct_bhuvan,138970.04,169357.42,0.0,21.8662,0.0,True,True,False
+Maharashtra,Jalgaon,Sugarcane,169563.0,1120000.0,production_t,93310.0,18312.8,-80.37,0.4,0.27,1.375742,sheet,exact_sheet_100pct_bhuvan,93309.98,616332.42,-0.0,560.5213,-0.0,True,True,False
+Maharashtra,Jalgaon,Wheat,166994.0,166773.46,production_t,0.0,50098.2,,0.2,1.5,1.5,,no_target_kept,50098.2,50032.04,,,,False,False,False
+Maharashtra,Jalna,Cotton(Lint),278924.0,303128.95,area_ha,371890.0,728158.99,95.8,0.687,3.8,1.94076,sheet,exact_sheet_100pct_bhuvan,371889.96,404162.47,-0.0,8.678,-0.0,True,True,True
+Maharashtra,Jalna,Sugarcane,4984870.0,3778160.0,production_t,97100.0,538365.96,454.44,0.4,0.27,0.048697,sheet,exact_sheet_100pct_bhuvan,97099.29,73594.02,-0.0007,-24.208,-0.0007,True,True,False
+Maharashtra,Jalna,Wheat,169099.0,54469.06,production_t,0.0,50729.7,,0.2,1.5,1.5,,no_target_kept,50729.7,16340.72,,,,False,False,False
+Maharashtra,Kolhapur,Cotton(Lint),5.0,0.0,area_ha,1650.0,13.05,-99.21,0.687,3.8,480.349345,sheet,exact_sheet_100pct_bhuvan,1650.0,,0.0,,0.0,True,True,False
+Maharashtra,Kolhapur,Rice,316428.0,583439.75,production_t,26320.0,403445.7,1432.85,0.85,1.5,0.097857,sheet,exact_sheet_100pct_bhuvan,26319.99,48529.61,-0.0,84.383,-0.0,True,True,False
+Maharashtra,Kolhapur,Sugarcane,18288500.0,15817956.0,production_t,1209770.0,1975158.0,63.27,0.4,0.27,0.165373,sheet,exact_sheet_100pct_bhuvan,1209769.64,1046345.14,-0.0,-13.5088,-0.0,True,True,False
+Maharashtra,Kolhapur,Wheat,3256.0,5249.36,production_t,0.0,976.8,,0.2,1.5,1.5,,no_target_kept,976.8,1574.81,,,,False,False,False
+Maharashtra,Latur,Cotton(Lint),14144.0,7283.88,area_ha,17660.0,36924.33,109.08,0.687,3.8,1.817447,sheet,exact_sheet_100pct_bhuvan,17660.0,9094.55,0.0,-48.502,0.0,True,True,False
+Maharashtra,Latur,Rice,43.0,136.7,production_t,0.0,54.82,,0.85,1.5,1.5,,no_target_kept,54.82,174.29,,,,False,False,False
+Maharashtra,Latur,Sugarcane,4876691.0,5585798.78,production_t,257380.0,526682.63,104.63,0.4,0.27,0.131944,sheet,exact_sheet_100pct_bhuvan,257380.05,294805.05,0.0,14.5408,0.0,True,True,False
+Maharashtra,Latur,Wheat,30838.0,21695.98,production_t,0.0,9251.4,,0.2,1.5,1.5,,no_target_kept,9251.4,6508.79,,,,False,False,False
+Maharashtra,Nagpur,Cotton(Lint),221570.0,214085.24,area_ha,48640.0,578430.64,1089.21,0.687,3.8,0.31954,sheet,exact_sheet_100pct_bhuvan,48639.93,46996.84,-0.0001,-3.3782,-0.0001,True,True,True
+Maharashtra,Nagpur,Rice,193466.0,401108.53,production_t,350.0,246669.15,70376.9,0.85,1.5,0.00212836,sheet,exact_sheet_100pct_bhuvan,350.0,725.65,0.0001,107.328,0.0001,True,True,False
+Maharashtra,Nagpur,Sugarcane,95451.0,171210.02,production_t,0.0,10308.71,,0.4,0.27,0.27,,no_target_kept,10308.71,18490.68,,,,False,False,False
+Maharashtra,Nagpur,Wheat,192015.0,224306.49,production_t,0.0,57604.5,,0.2,1.5,1.5,,no_target_kept,57604.5,67291.95,,,,False,False,False
+Maharashtra,Nanded,Cotton(Lint),197644.0,197291.42,area_ha,347830.0,515969.43,48.34,0.687,3.8,2.561691,sheet,exact_sheet_100pct_bhuvan,347830.06,347209.56,0.0,-0.1784,0.0,True,True,True
+Maharashtra,Nanded,Rice,2343.0,6588.73,production_t,2510.0,2987.32,19.02,0.85,1.5,1.260325,sheet,exact_sheet_100pct_bhuvan,2510.0,7058.35,0.0,181.2091,0.0,True,True,False
+Maharashtra,Nanded,Sugarcane,2879960.0,1797150.0,production_t,166650.0,311035.68,86.64,0.4,0.27,0.144663,sheet,exact_sheet_100pct_bhuvan,166649.46,103992.44,-0.0003,-37.5983,-0.0003,True,True,False
+Maharashtra,Nanded,Wheat,116102.0,37862.16,production_t,0.0,34830.6,,0.2,1.5,1.5,,no_target_kept,34830.6,11358.65,,,,False,False,False
+Maharashtra,Nandurbar,Cotton(Lint),107192.0,129061.0,area_ha,37540.0,279835.44,645.43,0.687,3.8,0.509771,sheet,exact_sheet_100pct_bhuvan,37540.0,45198.8,-0.0,20.4017,-0.0,True,True,False
+Maharashtra,Nandurbar,Rice,29555.0,45479.79,production_t,0.0,37682.62,,0.85,1.5,1.5,,no_target_kept,37682.62,57986.73,,,,False,False,False
+Maharashtra,Nandurbar,Sugarcane,2114966.0,2056071.84,production_t,65270.0,228416.33,249.96,0.4,0.27,0.077153,sheet,exact_sheet_100pct_bhuvan,65270.39,63452.84,0.0006,-2.7841,0.0006,True,True,True
+Maharashtra,Nandurbar,Wheat,85418.0,70212.03,production_t,0.0,25625.4,,0.2,1.5,1.5,,no_target_kept,25625.4,21063.61,,,,False,False,False
+Maharashtra,Nashik,Cotton(Lint),30224.0,40082.15,area_ha,17590.0,78902.77,348.57,0.687,3.8,0.847144,sheet,exact_sheet_100pct_bhuvan,17590.0,23327.33,0.0,32.617,0.0,True,True,False
+Maharashtra,Nashik,Rice,211788.0,460351.69,production_t,0.0,270029.7,,0.85,1.5,1.5,,no_target_kept,270029.7,586948.41,,,,False,False,False
+Maharashtra,Nashik,Sugarcane,1437138.0,2836084.35,production_t,175720.0,155210.9,-11.67,0.4,0.27,0.305677,sheet,exact_sheet_100pct_bhuvan,175720.01,346770.3,0.0,97.3425,0.0,True,True,False
+Maharashtra,Nashik,Wheat,242785.0,193456.54,production_t,0.0,72835.5,,0.2,1.5,1.5,,no_target_kept,72835.5,58036.96,,,,False,False,False
+Maharashtra,Palghar,Rice,131264.0,380626.91,production_t,0.0,167361.6,,0.85,1.5,1.5,,no_target_kept,167361.6,485299.31,,,,False,False,False
+Maharashtra,Palghar,Wheat,10.0,24.16,production_t,0.0,3.0,,0.2,1.5,1.5,,no_target_kept,3.0,7.25,,,,False,False,False
+Maharashtra,Parbhani,Cotton(Lint),194786.0,182292.98,area_ha,335700.0,508508.33,51.48,0.687,3.8,2.508631,sheet,exact_sheet_100pct_bhuvan,335699.94,314169.1,-0.0,-6.4137,-0.0,True,True,True
+Maharashtra,Parbhani,Sugarcane,3294447.0,4235220.0,production_t,154990.0,355800.28,129.56,0.4,0.27,0.117615,sheet,exact_sheet_100pct_bhuvan,154990.55,199250.16,0.0004,28.5568,0.0004,True,True,False
+Maharashtra,Parbhani,Wheat,55813.0,61041.28,production_t,0.0,16743.9,,0.2,1.5,1.5,,no_target_kept,16743.9,18312.38,,,,False,False,False
+Maharashtra,Pune,Cotton(Lint),1959.0,423.1,area_ha,0.0,5114.17,,0.687,3.8,3.8,,no_target_kept,5114.17,1104.54,,,,False,False,False
+Maharashtra,Pune,Rice,156618.0,151843.76,production_t,0.0,199687.95,,0.85,1.5,1.5,,no_target_kept,199687.95,193600.79,,,,False,False,False
+Maharashtra,Pune,Sugarcane,14743512.0,16859990.0,production_t,1249240.0,1592299.3,27.46,0.4,0.27,0.211829,sheet,exact_sheet_100pct_bhuvan,1249241.36,1428573.93,0.0001,14.3554,0.0001,True,True,False
+Maharashtra,Pune,Wheat,135193.0,116262.32,production_t,0.0,40557.9,,0.2,1.5,1.5,,no_target_kept,40557.9,34878.7,,,,False,False,False
+Maharashtra,Raigad,Rice,151930.0,515575.09,production_t,0.0,193710.75,,0.85,1.5,1.5,,no_target_kept,193710.75,657358.23,,,,False,False,False
+Maharashtra,Ratnagiri,Rice,105458.0,412955.01,production_t,0.0,134458.95,,0.85,1.5,1.5,,no_target_kept,134458.95,526517.64,,,,False,False,False
+Maharashtra,Ratnagiri,Sugarcane,0.0,1523.8,production_t,12310.0,0.0,,0.4,0.27,20.19622,des,exact_des_100pct_bhuvan,,12310.0,,0.0,0.0,True,True,True
+Maharashtra,Sangli,Cotton(Lint),47.0,125.0,area_ha,4440.0,122.7,-97.24,0.687,3.8,137.50813,sheet,exact_sheet_100pct_bhuvan,4440.0,11808.51,0.0,165.9574,0.0,True,True,False
+Maharashtra,Sangli,Rice,30670.0,38937.54,production_t,0.0,39104.25,,0.85,1.5,1.5,,no_target_kept,39104.25,49645.36,,,,False,False,False
+Maharashtra,Sangli,Sugarcane,15489208.0,14226289.0,production_t,678250.0,1672834.46,146.64,0.4,0.27,0.109471,sheet,exact_sheet_100pct_bhuvan,678247.64,622946.43,-0.0003,-8.1539,-0.0003,True,True,True
+Maharashtra,Sangli,Wheat,64633.0,45490.78,production_t,0.0,19389.9,,0.2,1.5,1.5,,no_target_kept,19389.9,13647.23,,,,False,False,False
+Maharashtra,Satara,Cotton(Lint),585.0,503.36,area_ha,0.0,1527.2,,0.687,3.8,3.8,,no_target_kept,1527.2,1314.07,,,,False,False,False
+Maharashtra,Satara,Rice,83059.0,93200.74,production_t,0.0,105900.22,,0.85,1.5,1.5,,no_target_kept,105900.22,118830.94,,,,False,False,False
+Maharashtra,Satara,Sugarcane,11783489.0,12747112.5,production_t,597730.0,1272616.81,112.91,0.4,0.27,0.126815,sheet,exact_sheet_100pct_bhuvan,597729.26,646610.03,-0.0001,8.1776,-0.0001,True,True,True
+Maharashtra,Satara,Wheat,101491.0,104153.63,production_t,0.0,30447.3,,0.2,1.5,1.5,,no_target_kept,30447.3,31246.09,,,,False,False,False
+Maharashtra,Sindhudurg,Rice,134276.0,344748.44,production_t,12440.0,171201.9,1276.22,0.85,1.5,0.108994,sheet,exact_sheet_100pct_bhuvan,12439.99,31939.18,-0.0001,156.7459,-0.0001,True,True,False
+Maharashtra,Sindhudurg,Sugarcane,0.0,99127.2,production_t,10570.0,0.0,,0.4,0.27,0.266577,des,exact_des_100pct_bhuvan,,10570.01,,0.0001,0.0001,True,True,True
+Maharashtra,Solapur,Cotton(Lint),827.0,413.96,area_ha,390.0,2158.97,453.58,0.687,3.8,0.68644,sheet,exact_sheet_100pct_bhuvan,390.0,195.22,0.0001,-49.9444,0.0001,True,True,False
+Maharashtra,Solapur,Rice,0.0,34.61,production_t,0.0,0.0,,0.85,1.5,1.5,,no_target_kept,,44.12,,,,False,False,False
+Maharashtra,Solapur,Sugarcane,26330550.0,20058059.5,production_t,1279720.0,2843699.4,122.21,0.4,0.27,0.121505,sheet,exact_sheet_100pct_bhuvan,1279717.39,974861.81,-0.0002,-23.8223,-0.0002,True,True,False
+Maharashtra,Solapur,Wheat,154954.0,132188.53,production_t,0.0,46486.2,,0.2,1.5,1.5,,no_target_kept,46486.2,39656.56,,,,False,False,False
+Maharashtra,Thane,Rice,81696.0,293963.65,production_t,0.0,104162.4,,0.85,1.5,1.5,,no_target_kept,104162.4,374803.66,,,,False,False,False
+Maharashtra,Thane,Sugarcane,0.0,882.2,production_t,0.0,0.0,,0.4,0.27,0.27,,no_target_kept,,95.28,,,,False,False,False
+Maharashtra,Thane,Wheat,0.5,0.0,production_t,0.0,0.15,,0.2,1.5,1.5,,no_target_kept,0.15,,,,,False,False,False
+Maharashtra,Wardha,Cotton(Lint),216823.0,254370.99,area_ha,253210.0,566038.12,123.54,0.687,3.8,1.699882,sheet,exact_sheet_100pct_bhuvan,253210.0,297059.26,0.0,17.3173,0.0,True,True,False
+Maharashtra,Wardha,Rice,107.0,0.0,production_t,0.0,136.43,,0.85,1.5,1.5,,no_target_kept,136.43,,,,,False,False,False
+Maharashtra,Wardha,Sugarcane,40951.0,89200.0,production_t,0.0,4422.71,,0.4,0.27,0.27,,no_target_kept,4422.71,9633.6,,,,False,False,False
+Maharashtra,Wardha,Wheat,81068.0,27082.55,production_t,0.0,24320.4,,0.2,1.5,1.5,,no_target_kept,24320.4,8124.76,,,,False,False,False
+Maharashtra,Washim,Cotton(Lint),32195.0,19518.47,area_ha,66860.0,84048.27,25.71,0.687,3.8,3.022882,sheet,exact_sheet_100pct_bhuvan,66860.0,40534.4,-0.0,-39.3742,-0.0,True,True,False
+Maharashtra,Washim,Sugarcane,0.0,5850.0,production_t,0.0,0.0,,0.4,0.27,0.27,,no_target_kept,,631.8,,,,False,False,False
+Maharashtra,Washim,Wheat,91997.0,90782.83,production_t,0.0,27599.1,,0.2,1.5,1.5,,no_target_kept,27599.1,27234.85,,,,False,False,False
+Maharashtra,Yavatmal,Cotton(Lint),496916.0,467608.19,area_ha,582020.0,1297248.91,122.89,0.687,3.8,1.704897,sheet,exact_sheet_100pct_bhuvan,582019.94,547692.75,-0.0,-5.898,-0.0,True,True,True
+Maharashtra,Yavatmal,Sugarcane,1228178.0,763560.0,production_t,22260.0,132643.22,495.88,0.4,0.27,0.045311,sheet,exact_sheet_100pct_bhuvan,22259.99,13839.07,-0.0,-37.8299,-0.0,True,True,False
+Maharashtra,Yavatmal,Wheat,107739.0,55339.67,production_t,0.0,32321.7,,0.2,1.5,1.5,,no_target_kept,32321.7,16601.9,,,,False,False,False
+Uttar Pradesh,Agra,Cotton(Lint),3741.26,390.0,area_ha,0.0,281.44,,0.247,0.8,0.8,,no_target_kept,739.27,77.06,,,,False,False,False
+Uttar Pradesh,Agra,Rice,47435.33,18391.0,production_t,6840.0,17557.9,156.69,0.269,1.376,0.536046,sheet,exact_sheet_100pct_bhuvan,6840.0,2651.92,0.0,-61.2293,0.0,True,True,False
+Uttar Pradesh,Agra,Wheat,521625.05,552753.0,production_t,53290.0,108468.8,103.54,0.139,1.496,0.734975,sheet,exact_sheet_100pct_bhuvan,53290.01,56470.09,0.0,5.9675,0.0,True,True,True
+Uttar Pradesh,Aligarh,Cotton(Lint),1873.13,482.0,area_ha,0.0,71.2,,0.247,0.8,0.8,,no_target_kept,370.13,95.24,,,,False,False,False
+Uttar Pradesh,Aligarh,Rice,491087.65,445180.0,production_t,90200.0,181773.15,101.52,0.269,1.376,0.682803,sheet,exact_sheet_100pct_bhuvan,90200.04,81767.99,0.0,-9.3481,0.0,True,True,True
+Uttar Pradesh,Aligarh,Sugarcane,438267.15,370000.0,production_t,41380.0,56639.02,36.88,0.362,0.357,0.260821,sheet,exact_sheet_100pct_bhuvan,41379.96,34934.36,-0.0001,-15.5767,-0.0001,True,True,False
+Uttar Pradesh,Aligarh,Wheat,694113.44,764238.0,production_t,103750.0,144336.73,39.12,0.139,1.496,1.075333,sheet,exact_sheet_100pct_bhuvan,103750.03,114231.64,0.0,10.1028,0.0,True,True,False
+Uttar Pradesh,Ambedkar Nagar,Cotton(Lint),5.0,0.0,area_ha,0.0,0.33,,0.247,0.8,0.8,,no_target_kept,0.99,,,,,False,False,False
+Uttar Pradesh,Ambedkar Nagar,Rice,475598.11,317116.0,production_t,136520.0,176039.79,28.95,0.269,1.376,1.067097,sheet,exact_sheet_100pct_bhuvan,136520.01,91027.86,0.0,-33.3227,0.0,True,True,False
+Uttar Pradesh,Ambedkar Nagar,Sugarcane,1461863.63,1889000.0,production_t,5140.0,188922.48,3575.53,0.362,0.357,0.00971287,sheet,exact_sheet_100pct_bhuvan,5140.0,6641.84,-0.0,29.2186,-0.0,True,True,False
+Uttar Pradesh,Ambedkar Nagar,Wheat,425966.07,402367.0,production_t,51590.0,88577.09,71.69,0.139,1.496,0.871316,sheet,exact_sheet_100pct_bhuvan,51590.0,48731.84,-0.0,-5.5401,-0.0,True,True,True
+Uttar Pradesh,Amethi,Cotton(Lint),8.99,0.0,area_ha,0.0,0.6,,0.247,0.8,0.8,,no_target_kept,1.78,,,,,False,False,False
+Uttar Pradesh,Amethi,Rice,272606.92,322531.0,production_t,0.0,100903.82,,0.269,1.376,1.376,,no_target_kept,100903.82,119382.91,,,,False,False,False
+Uttar Pradesh,Amethi,Wheat,372788.3,381460.0,production_t,0.0,77519.09,,0.139,1.496,1.496,,no_target_kept,77519.09,79322.32,,,,False,False,False
+Uttar Pradesh,Amroha,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Amroha,Rice,81344.32,71182.0,production_t,0.0,30109.11,,0.269,1.376,1.376,,no_target_kept,30109.11,26347.59,,,,False,False,False
+Uttar Pradesh,Amroha,Sugarcane,7394645.96,8187000.0,production_t,0.0,955639.68,,0.362,0.357,0.357,,no_target_kept,955639.68,1058038.76,,,,False,False,False
+Uttar Pradesh,Amroha,Wheat,318964.7,381508.0,production_t,0.0,66326.8,,0.139,1.496,1.496,,no_target_kept,66326.8,79332.3,,,,False,False,False
+Uttar Pradesh,Auraiya,Cotton(Lint),5.99,0.0,area_ha,0.0,0.4,,0.247,0.8,0.8,,no_target_kept,1.18,,,,,False,False,False
+Uttar Pradesh,Auraiya,Rice,261545.71,430204.0,production_t,71450.0,96809.58,35.49,0.269,1.376,1.015552,sheet,exact_sheet_100pct_bhuvan,71449.97,117524.63,-0.0,64.4851,-0.0,True,True,False
+Uttar Pradesh,Auraiya,Wheat,317021.03,429543.0,production_t,47880.0,65922.62,37.68,0.139,1.496,1.086554,sheet,exact_sheet_100pct_bhuvan,47880.01,64874.31,0.0,35.4935,0.0,True,True,False
+Uttar Pradesh,Ayodhya,Cotton(Lint),3.0,0.0,area_ha,0.0,0.2,,0.247,0.8,0.8,,no_target_kept,0.59,,,,,False,False,False
+Uttar Pradesh,Ayodhya,Rice,280636.46,255157.0,production_t,0.0,103875.9,,0.269,1.376,1.376,,no_target_kept,103875.9,94444.83,,,,False,False,False
+Uttar Pradesh,Ayodhya,Sugarcane,3413518.98,3776000.0,production_t,0.0,441142.71,,0.362,0.357,0.357,,no_target_kept,441142.71,487987.58,,,,False,False,False
+Uttar Pradesh,Ayodhya,Wheat,367433.03,339077.0,production_t,0.0,76405.49,,0.139,1.496,1.496,,no_target_kept,76405.49,70509.03,,,,False,False,False
+Uttar Pradesh,Azamgarh,Cotton(Lint),3.0,0.0,area_ha,0.0,0.2,,0.247,0.8,0.8,,no_target_kept,0.59,,,,,False,False,False
+Uttar Pradesh,Azamgarh,Rice,402338.05,1039976.0,production_t,186450.0,148923.02,-20.13,0.269,1.376,1.722737,sheet,exact_sheet_100pct_bhuvan,186449.99,481941.78,-0.0,158.4831,-0.0,True,True,False
+Uttar Pradesh,Azamgarh,Sugarcane,937807.63,586000.0,production_t,0.0,121196.63,,0.362,0.357,0.357,,no_target_kept,121196.63,75731.12,,,,False,False,False
+Uttar Pradesh,Azamgarh,Wheat,819831.24,840759.0,production_t,186470.0,170478.99,-8.58,0.139,1.496,1.636326,sheet,exact_sheet_100pct_bhuvan,186470.05,191230.06,0.0,2.5527,0.0,True,True,True
+Uttar Pradesh,Baghpat,Cotton(Lint),3.0,30.0,area_ha,0.0,0.2,,0.247,0.8,0.8,,no_target_kept,0.59,5.93,,,,False,False,False
+Uttar Pradesh,Baghpat,Rice,34818.15,13416.0,production_t,6820.0,12887.73,88.97,0.269,1.376,0.728159,sheet,exact_sheet_100pct_bhuvan,6820.0,2627.86,-0.0,-61.4684,-0.0,True,True,False
+Uttar Pradesh,Baghpat,Sugarcane,7074710.66,7643000.0,production_t,630500.0,914293.16,45.01,0.362,0.357,0.246189,sheet,exact_sheet_100pct_bhuvan,630501.17,681147.35,0.0002,8.0329,0.0002,True,True,True
+Uttar Pradesh,Baghpat,Wheat,209264.83,248696.0,production_t,29900.0,43515.37,45.54,0.139,1.496,1.027922,sheet,exact_sheet_100pct_bhuvan,29900.0,35533.97,0.0,18.8427,0.0,True,True,False
+Uttar Pradesh,Bahraich,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Bahraich,Rice,508507.92,397988.0,production_t,119460.0,188221.16,57.56,0.269,1.376,0.873318,sheet,exact_sheet_100pct_bhuvan,119459.97,93496.35,-0.0,-21.7342,-0.0,True,True,False
+Uttar Pradesh,Bahraich,Sugarcane,6447008.21,5815000.0,production_t,181770.0,833172.66,358.37,0.362,0.357,0.077885,sheet,exact_sheet_100pct_bhuvan,181769.33,163950.26,-0.0004,-9.8035,-0.0004,True,True,True
+Uttar Pradesh,Bahraich,Wheat,668693.8,608400.0,production_t,54080.0,139050.86,157.12,0.139,1.496,0.581828,sheet,exact_sheet_100pct_bhuvan,54080.0,49203.8,0.0,-9.0166,0.0,True,True,True
+Uttar Pradesh,Ballia,Rice,175433.92,569298.0,production_t,36250.0,64935.81,79.13,0.269,1.376,0.768143,sheet,exact_sheet_100pct_bhuvan,36249.99,117634.31,-0.0,224.5084,-0.0,True,True,False
+Uttar Pradesh,Ballia,Sugarcane,80056.18,71000.0,production_t,0.0,10345.98,,0.362,0.357,0.357,,no_target_kept,10345.98,9175.61,,,,False,False,False
+Uttar Pradesh,Ballia,Wheat,514672.68,514646.0,production_t,107070.0,107023.1,-0.04,0.139,1.496,1.496656,sheet,exact_sheet_100pct_bhuvan,107070.03,107064.48,0.0,-0.0052,0.0,True,True,True
+Uttar Pradesh,Balrampur,Cotton(Lint),9.99,0.0,area_ha,0.0,0.66,,0.247,0.8,0.8,,no_target_kept,1.97,,,,,False,False,False
+Uttar Pradesh,Balrampur,Rice,331725.12,287313.0,production_t,0.0,122786.06,,0.269,1.376,1.376,,no_target_kept,122786.06,106347.18,,,,False,False,False
+Uttar Pradesh,Balrampur,Sugarcane,5940930.82,6338000.0,production_t,0.0,767770.25,,0.362,0.357,0.357,,no_target_kept,767770.25,819085.09,,,,False,False,False
+Uttar Pradesh,Balrampur,Wheat,320717.06,320828.0,production_t,0.0,66691.19,,0.139,1.496,1.496,,no_target_kept,66691.19,66714.26,,,,False,False,False
+Uttar Pradesh,Banda,Cotton(Lint),5.99,0.0,area_ha,0.0,0.4,,0.247,0.8,0.8,,no_target_kept,1.18,,,,,False,False,False
+Uttar Pradesh,Banda,Rice,295682.08,127801.0,production_t,35400.0,109444.95,209.17,0.269,1.376,0.445068,sheet,exact_sheet_100pct_bhuvan,35400.03,15300.76,0.0001,-56.7775,0.0001,True,True,False
+Uttar Pradesh,Banda,Wheat,506473.54,635086.0,production_t,31030.0,105318.13,239.41,0.139,1.496,0.440768,sheet,exact_sheet_100pct_bhuvan,31029.99,38909.66,-0.0,25.3937,-0.0,True,True,False
+Uttar Pradesh,Bara Banki,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Bara Banki,Rice,596533.44,921904.0,production_t,226360.0,220803.27,-2.45,0.269,1.376,1.410628,sheet,exact_sheet_100pct_bhuvan,226359.94,349824.71,-0.0,54.5435,-0.0,True,True,False
+Uttar Pradesh,Bara Banki,Sugarcane,824191.66,783000.0,production_t,53660.0,106513.58,98.5,0.362,0.357,0.179851,sheet,exact_sheet_100pct_bhuvan,53659.87,50978.05,-0.0002,-4.998,-0.0002,True,True,True
+Uttar Pradesh,Bara Banki,Wheat,631395.55,629698.0,production_t,72470.0,131294.92,81.17,0.139,1.496,0.825737,sheet,exact_sheet_100pct_bhuvan,72469.97,72275.13,-0.0,-0.2689,-0.0,True,True,True
+Uttar Pradesh,Bareilly,Cotton(Lint),7.99,0.0,area_ha,0.0,0.53,,0.247,0.8,0.8,,no_target_kept,1.58,,,,,False,False,False
+Uttar Pradesh,Bareilly,Rice,445693.86,979698.0,production_t,162300.0,164970.91,1.65,0.269,1.376,1.353722,sheet,exact_sheet_100pct_bhuvan,162299.96,356758.22,-0.0,119.8141,-0.0,True,True,False
+Uttar Pradesh,Bareilly,Sugarcane,7041481.63,9530000.0,production_t,634840.0,909998.84,43.34,0.362,0.357,0.249053,sheet,exact_sheet_100pct_bhuvan,634840.17,859197.98,0.0,35.3409,0.0,True,True,False
+Uttar Pradesh,Bareilly,Wheat,673677.13,844527.0,production_t,227260.0,140087.12,-38.36,0.139,1.496,2.426925,sheet,exact_sheet_100pct_bhuvan,227259.98,284894.91,-0.0,25.3608,-0.0,True,True,False
+Uttar Pradesh,Basti,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Basti,Rice,370564.01,715154.0,production_t,87090.0,137162.04,57.49,0.269,1.376,0.873681,sheet,exact_sheet_100pct_bhuvan,87090.02,168075.63,0.0,92.9907,0.0,True,True,False
+Uttar Pradesh,Basti,Sugarcane,4257763.3,3789000.0,production_t,231760.0,550247.78,137.42,0.362,0.357,0.150366,sheet,exact_sheet_100pct_bhuvan,231760.67,206244.71,0.0003,-11.0094,0.0003,True,True,False
+Uttar Pradesh,Basti,Wheat,446047.53,482549.0,production_t,34930.0,92752.91,165.54,0.139,1.496,0.563382,sheet,exact_sheet_100pct_bhuvan,34930.03,37788.46,0.0001,8.1834,0.0001,True,True,True
+Uttar Pradesh,Bhadohi,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Bhadohi,Rice,189933.59,89189.0,production_t,0.0,70302.78,,0.269,1.376,1.376,,no_target_kept,70302.78,33012.77,,,,False,False,False
+Uttar Pradesh,Bhadohi,Wheat,166443.72,136621.0,production_t,0.0,34610.97,,0.139,1.496,1.496,,no_target_kept,34610.97,28409.52,,,,False,False,False
+Uttar Pradesh,Bijnor,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Bijnor,Rice,75801.92,143395.0,production_t,62850.0,28057.63,-55.36,0.269,1.376,3.082285,sheet,exact_sheet_100pct_bhuvan,62850.0,118893.77,-0.0,89.1707,-0.0,True,True,False
+Uttar Pradesh,Bijnor,Sugarcane,20578538.86,23022000.0,production_t,1494480.0,2659446.89,77.95,0.362,0.357,0.200617,sheet,exact_sheet_100pct_bhuvan,1494482.51,1671934.86,0.0002,11.874,0.0002,True,True,False
+Uttar Pradesh,Bijnor,Wheat,461145.76,577887.0,production_t,49270.0,95892.49,94.63,0.139,1.496,0.768652,sheet,exact_sheet_100pct_bhuvan,49270.02,61742.97,0.0001,25.3155,0.0001,True,True,False
+Uttar Pradesh,Budaun,Cotton(Lint),10.99,0.0,area_ha,0.0,0.73,,0.247,0.8,0.8,,no_target_kept,2.17,,,,,False,False,False
+Uttar Pradesh,Budaun,Rice,441494.79,210031.0,production_t,0.0,163416.65,,0.269,1.376,1.376,,no_target_kept,163416.65,77741.71,,,,False,False,False
+Uttar Pradesh,Budaun,Sugarcane,1321030.44,1721000.0,production_t,0.0,170722.05,,0.362,0.357,0.357,,no_target_kept,170722.05,222411.71,,,,False,False,False
+Uttar Pradesh,Budaun,Wheat,772684.66,912619.0,production_t,0.0,160675.14,,0.139,1.496,1.496,,no_target_kept,160675.14,189773.65,,,,False,False,False
+Uttar Pradesh,Bulandshahr,Cotton(Lint),30.97,160.0,area_ha,0.0,2.06,,0.247,0.8,0.8,,no_target_kept,6.12,31.62,,,,False,False,False
+Uttar Pradesh,Bulandshahr,Rice,386287.38,478264.0,production_t,108730.0,142981.96,31.5,0.269,1.376,1.046373,sheet,exact_sheet_100pct_bhuvan,108729.98,134619.04,-0.0,23.8104,-0.0,True,True,False
+Uttar Pradesh,Bulandshahr,Sugarcane,6357862.83,6767000.0,production_t,379050.0,821652.04,116.77,0.362,0.357,0.164694,sheet,exact_sheet_100pct_bhuvan,379050.87,403443.32,0.0002,6.4354,0.0002,True,True,True
+Uttar Pradesh,Bulandshahr,Wheat,703803.74,837712.0,production_t,101850.0,146351.76,43.69,0.139,1.496,1.041105,sheet,exact_sheet_100pct_bhuvan,101849.97,121228.32,-0.0,19.0263,-0.0,True,True,False
+Uttar Pradesh,Chandauli,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Chandauli,Rice,416578.02,380826.0,production_t,281580.0,154193.85,-45.24,0.269,1.376,2.512773,sheet,exact_sheet_100pct_bhuvan,281580.05,257413.98,0.0,-8.5823,0.0,True,True,True
+Uttar Pradesh,Chandauli,Wheat,383577.55,365340.0,production_t,150940.0,79762.65,-47.16,0.139,1.496,2.830977,sheet,exact_sheet_100pct_bhuvan,150939.99,143763.41,-0.0,-4.7546,-0.0,True,True,True
+Uttar Pradesh,Chitrakoot,Rice,82759.67,23594.0,production_t,5770.0,30633.0,430.9,0.269,1.376,0.259182,sheet,exact_sheet_100pct_bhuvan,5770.0,1644.97,0.0,-71.4909,0.0,True,True,False
+Uttar Pradesh,Chitrakoot,Wheat,174526.46,251175.0,production_t,12730.0,36291.73,185.09,0.139,1.496,0.52475,sheet,exact_sheet_100pct_bhuvan,12730.0,18320.77,0.0,43.918,0.0,True,True,False
+Uttar Pradesh,Deoria,Rice,367247.99,718176.0,production_t,119200.0,135934.64,14.04,0.269,1.376,1.206603,sheet,exact_sheet_100pct_bhuvan,119199.96,233102.84,-0.0,95.5561,-0.0,True,True,False
+Uttar Pradesh,Deoria,Sugarcane,884414.97,664000.0,production_t,40200.0,114296.48,184.32,0.362,0.357,0.125563,sheet,exact_sheet_100pct_bhuvan,40200.03,30181.33,0.0001,-24.9221,0.0001,True,True,False
+Uttar Pradesh,Deoria,Wheat,515565.37,636049.0,production_t,56700.0,107208.73,89.08,0.139,1.496,0.791197,sheet,exact_sheet_100pct_bhuvan,56700.01,69950.37,0.0,23.3693,0.0,True,True,False
+Uttar Pradesh,Etah,Cotton(Lint),25.97,4.0,area_ha,0.0,0.94,,0.247,0.8,0.8,,no_target_kept,5.13,0.79,,,,False,False,False
+Uttar Pradesh,Etah,Rice,228525.69,98682.0,production_t,42570.0,84587.41,98.7,0.269,1.376,0.692495,sheet,exact_sheet_100pct_bhuvan,42570.03,18382.6,0.0001,-56.818,0.0001,True,True,False
+Uttar Pradesh,Etah,Sugarcane,0.0,0.0,production_t,5900.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Etah,Wheat,415454.15,562279.0,production_t,98450.0,86391.2,-12.25,0.139,1.496,1.704817,sheet,exact_sheet_100pct_bhuvan,98449.99,133243.01,-0.0,35.3408,-0.0,True,True,False
+Uttar Pradesh,Etawah,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Etawah,Rice,232449.54,153149.0,production_t,64160.0,86039.8,34.1,0.269,1.376,1.026085,sheet,exact_sheet_100pct_bhuvan,64159.99,42271.71,-0.0,-34.1152,-0.0,True,True,False
+Uttar Pradesh,Etawah,Wheat,373000.21,405625.0,production_t,42990.0,77563.16,80.42,0.139,1.496,0.82917,sheet,exact_sheet_100pct_bhuvan,42990.0,46750.16,0.0,8.7466,0.0,True,True,True
+Uttar Pradesh,Farrukhabad,Cotton(Lint),14.99,0.0,area_ha,0.0,1.0,,0.247,0.8,0.8,,no_target_kept,2.96,,,,,False,False,False
+Uttar Pradesh,Farrukhabad,Rice,327293.07,86246.0,production_t,15690.0,121145.57,672.12,0.269,1.376,0.178211,sheet,exact_sheet_100pct_bhuvan,15690.02,4134.53,0.0002,-73.6487,0.0002,True,True,False
+Uttar Pradesh,Farrukhabad,Sugarcane,562591.81,672000.0,production_t,29450.0,72705.99,146.88,0.362,0.357,0.144605,sheet,exact_sheet_100pct_bhuvan,29450.0,35177.19,-0.0,19.4472,-0.0,True,True,False
+Uttar Pradesh,Farrukhabad,Wheat,315241.49,311055.0,production_t,33020.0,65552.58,98.52,0.139,1.496,0.753562,sheet,exact_sheet_100pct_bhuvan,33020.01,32581.49,0.0,-1.328,0.0,True,True,True
+Uttar Pradesh,Fatehpur,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Fatehpur,Rice,479341.04,261914.0,production_t,80090.0,177425.21,121.53,0.269,1.376,0.621128,sheet,exact_sheet_100pct_bhuvan,80089.95,43761.49,-0.0001,-45.3596,-0.0001,True,True,False
+Uttar Pradesh,Fatehpur,Wheat,574898.45,645950.0,production_t,68380.0,119546.68,74.83,0.139,1.496,0.855703,sheet,exact_sheet_100pct_bhuvan,68379.98,76831.05,-0.0,12.3589,-0.0,True,True,False
+Uttar Pradesh,Firozabad,Cotton(Lint),23.98,0.0,area_ha,0.0,1.8,,0.247,0.8,0.8,,no_target_kept,4.74,,,,,False,False,False
+Uttar Pradesh,Firozabad,Rice,164750.88,135822.0,production_t,28320.0,60981.55,115.33,0.269,1.376,0.639018,sheet,exact_sheet_100pct_bhuvan,28319.99,23347.24,-0.0,-17.5592,-0.0,True,True,False
+Uttar Pradesh,Firozabad,Wheat,350505.47,427515.0,production_t,51870.0,72885.51,40.52,0.139,1.496,1.064649,sheet,exact_sheet_100pct_bhuvan,51869.98,63266.32,-0.0,21.9709,-0.0,True,True,False
+Uttar Pradesh,Gautam Buddha Nagar,Cotton(Lint),22.98,0.0,area_ha,0.0,1.53,,0.247,0.8,0.8,,no_target_kept,4.54,,,,,False,False,False
+Uttar Pradesh,Gautam Buddha Nagar,Rice,77674.02,44791.0,production_t,22620.0,28750.57,27.1,0.269,1.376,1.082591,sheet,exact_sheet_100pct_bhuvan,22619.99,13043.9,-0.0,-42.3347,-0.0,True,True,False
+Uttar Pradesh,Gautam Buddha Nagar,Sugarcane,0.0,0.0,production_t,2280.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Gautam Buddha Nagar,Wheat,201319.93,180792.0,production_t,20750.0,41863.27,101.75,0.139,1.496,0.741509,sheet,exact_sheet_100pct_bhuvan,20750.0,18634.19,-0.0,-10.1967,-0.0,True,True,False
+Uttar Pradesh,Ghaziabad,Rice,13989.21,24268.0,production_t,46280.0,5178.02,-88.81,0.269,1.376,12.298379,sheet,exact_sheet_100pct_bhuvan,46280.0,80284.95,-0.0,73.4766,-0.0,True,True,False
+Uttar Pradesh,Ghaziabad,Sugarcane,1942119.08,2147000.0,production_t,482720.0,250987.82,-48.01,0.362,0.357,0.686611,sheet,exact_sheet_100pct_bhuvan,482719.88,533643.68,-0.0,10.5493,-0.0,True,True,False
+Uttar Pradesh,Ghaziabad,Wheat,102413.22,112783.0,production_t,46780.0,21296.21,-54.48,0.139,1.496,3.286165,sheet,exact_sheet_100pct_bhuvan,46780.0,51516.67,-0.0,10.1254,-0.0,True,True,False
+Uttar Pradesh,Ghazipur,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Ghazipur,Rice,535415.18,1007294.0,production_t,149220.0,198180.72,32.81,0.269,1.376,1.036058,sheet,exact_sheet_100pct_bhuvan,149220.0,280732.44,-0.0,88.1333,-0.0,True,True,False
+Uttar Pradesh,Ghazipur,Sugarcane,242418.21,246000.0,production_t,0.0,31328.67,,0.362,0.357,0.357,,no_target_kept,31328.67,31791.56,,,,False,False,False
+Uttar Pradesh,Ghazipur,Wheat,649636.95,675607.0,production_t,62910.0,135088.11,114.73,0.139,1.496,0.696681,sheet,exact_sheet_100pct_bhuvan,62909.97,65424.88,-0.0,3.9976,-0.0,True,True,True
+Uttar Pradesh,Gonda,Cotton(Lint),22.98,0.0,area_ha,0.0,1.53,,0.247,0.8,0.8,,no_target_kept,4.54,,,,,False,False,False
+Uttar Pradesh,Gonda,Rice,353770.05,311366.0,production_t,136470.0,130945.86,-4.05,0.269,1.376,1.434049,sheet,exact_sheet_100pct_bhuvan,136470.04,120112.29,0.0,-11.9863,0.0,True,True,False
+Uttar Pradesh,Gonda,Sugarcane,7676213.65,7518000.0,production_t,491090.0,992027.79,102.01,0.362,0.357,0.176728,sheet,exact_sheet_100pct_bhuvan,491089.88,480968.08,-0.0,-2.0611,-0.0,True,True,True
+Uttar Pradesh,Gonda,Wheat,525322.48,489119.0,production_t,63880.0,109237.66,71.0,0.139,1.496,0.874831,sheet,exact_sheet_100pct_bhuvan,63880.01,59477.61,0.0,-6.8917,0.0,True,True,True
+Uttar Pradesh,Gorakhpur,Cotton(Lint),14.99,0.0,area_ha,0.0,1.0,,0.247,0.8,0.8,,no_target_kept,2.96,,,,,False,False,False
+Uttar Pradesh,Gorakhpur,Rice,442261.36,730284.0,production_t,132830.0,163700.39,23.24,0.269,1.376,1.116516,sheet,exact_sheet_100pct_bhuvan,132830.02,219335.54,0.0,65.125,0.0,True,True,False
+Uttar Pradesh,Gorakhpur,Sugarcane,157351.76,149000.0,production_t,0.0,20335.2,,0.362,0.357,0.357,,no_target_kept,20335.2,19255.87,,,,False,False,False
+Uttar Pradesh,Gorakhpur,Wheat,693428.07,741901.0,production_t,64010.0,144194.21,125.27,0.139,1.496,0.664097,sheet,exact_sheet_100pct_bhuvan,64009.99,68484.5,-0.0,6.9903,-0.0,True,True,True
+Uttar Pradesh,Hamirpur,Cotton(Lint),21.98,0.0,area_ha,0.0,1.46,,0.247,0.8,0.8,,no_target_kept,4.34,,,,,False,False,False
+Uttar Pradesh,Hamirpur,Rice,41286.01,1249.0,production_t,360.0,15281.77,4144.94,0.269,1.376,0.032415,sheet,exact_sheet_100pct_bhuvan,360.0,10.89,-0.0003,-96.9748,-0.0003,True,True,False
+Uttar Pradesh,Hamirpur,Wheat,450825.84,461807.0,production_t,32860.0,93746.53,185.29,0.139,1.496,0.524377,sheet,exact_sheet_100pct_bhuvan,32859.98,33660.37,-0.0001,2.4357,-0.0001,True,True,True
+Uttar Pradesh,Hapur,Rice,38138.52,58626.0,production_t,0.0,14116.74,,0.269,1.376,1.376,,no_target_kept,14116.74,21700.06,,,,False,False,False
+Uttar Pradesh,Hapur,Sugarcane,2989327.83,3570000.0,production_t,0.0,386322.79,,0.362,0.357,0.357,,no_target_kept,386322.79,461365.38,,,,False,False,False
+Uttar Pradesh,Hapur,Wheat,156274.13,173761.0,production_t,0.0,32496.27,,0.139,1.496,1.496,,no_target_kept,32496.27,36132.56,,,,False,False,False
+Uttar Pradesh,Hardoi,Cotton(Lint),18.98,0.0,area_ha,0.0,1.26,,0.247,0.8,0.8,,no_target_kept,3.75,,,,,False,False,False
+Uttar Pradesh,Hardoi,Rice,500563.29,790942.0,production_t,151280.0,185280.5,22.48,0.269,1.376,1.123493,sheet,exact_sheet_100pct_bhuvan,151280.05,239038.19,0.0,58.0104,0.0,True,True,False
+Uttar Pradesh,Hardoi,Sugarcane,5568367.02,6789000.0,production_t,248470.0,719622.34,189.62,0.362,0.357,0.123264,sheet,exact_sheet_100pct_bhuvan,248469.27,302935.83,-0.0003,21.9205,-0.0003,True,True,False
+Uttar Pradesh,Hardoi,Wheat,1136982.9,1196979.0,production_t,145110.0,236428.77,62.93,0.139,1.496,0.918182,sheet,exact_sheet_100pct_bhuvan,145110.06,152767.2,0.0,5.2768,0.0,True,True,True
+Uttar Pradesh,Hathras,Cotton(Lint),2434.57,887.0,area_ha,0.0,84.34,,0.247,0.8,0.8,,no_target_kept,481.07,175.27,,,,False,False,False
+Uttar Pradesh,Hathras,Rice,160846.21,109054.0,production_t,20590.0,59536.26,189.15,0.269,1.376,0.475875,sheet,exact_sheet_100pct_bhuvan,20589.98,13960.04,-0.0001,-32.1999,-0.0001,True,True,False
+Uttar Pradesh,Hathras,Wheat,268605.2,316585.0,production_t,32950.0,55854.84,69.51,0.139,1.496,0.882523,sheet,exact_sheet_100pct_bhuvan,32949.99,38835.7,-0.0,17.8625,-0.0,True,True,False
+Uttar Pradesh,Jalaun,Cotton(Lint),55.94,0.0,area_ha,0.0,3.72,,0.247,0.8,0.8,,no_target_kept,11.05,,,,,False,False,False
+Uttar Pradesh,Jalaun,Rice,116523.78,425.0,production_t,1610.0,43130.58,2578.92,0.269,1.376,0.051364,sheet,exact_sheet_100pct_bhuvan,1610.0,5.87,-0.0,-99.6353,-0.0,True,True,False
+Uttar Pradesh,Jalaun,Wheat,603580.52,583926.0,production_t,51920.0,125510.95,141.74,0.139,1.496,0.618849,sheet,exact_sheet_100pct_bhuvan,51920.0,50229.32,0.0,-3.2563,0.0,True,True,True
+Uttar Pradesh,Jaunpur,Cotton(Lint),11.99,0.0,area_ha,0.0,0.8,,0.247,0.8,0.8,,no_target_kept,2.37,,,,,False,False,False
+Uttar Pradesh,Jaunpur,Rice,468992.28,823502.0,production_t,375040.0,173594.68,-53.71,0.269,1.376,2.972758,sheet,exact_sheet_100pct_bhuvan,375039.95,658531.41,-0.0,75.5896,-0.0,True,True,False
+Uttar Pradesh,Jaunpur,Sugarcane,160369.69,143000.0,production_t,0.0,20725.22,,0.362,0.357,0.357,,no_target_kept,20725.22,18480.46,,,,False,False,False
+Uttar Pradesh,Jaunpur,Wheat,792444.06,857265.0,production_t,486700.0,164783.99,-66.14,0.139,1.496,4.418531,sheet,exact_sheet_100pct_bhuvan,486699.97,526511.42,-0.0,8.1799,-0.0,True,True,True
+Uttar Pradesh,Jhansi,Cotton(Lint),67.93,0.0,area_ha,0.0,4.52,,0.247,0.8,0.8,,no_target_kept,13.42,,,,,False,False,False
+Uttar Pradesh,Jhansi,Rice,137938.87,17833.0,production_t,3820.0,51057.25,1236.58,0.269,1.376,0.10295,sheet,exact_sheet_100pct_bhuvan,3820.02,493.86,0.0004,-87.0718,0.0004,True,True,False
+Uttar Pradesh,Jhansi,Wheat,574237.33,478634.0,production_t,57560.0,119409.21,107.45,0.139,1.496,0.721132,sheet,exact_sheet_100pct_bhuvan,57560.03,47977.0,0.0,-16.6487,0.0,True,True,False
+Uttar Pradesh,Kannauj,Rice,143394.11,61317.0,production_t,25770.0,53076.47,105.96,0.269,1.376,0.668084,sheet,exact_sheet_100pct_bhuvan,25770.01,11019.56,0.0001,-57.2388,0.0001,True,True,False
+Uttar Pradesh,Kannauj,Sugarcane,0.0,0.0,production_t,370.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Kannauj,Wheat,274914.65,260584.0,production_t,32390.0,57166.85,76.5,0.139,1.496,0.847614,sheet,exact_sheet_100pct_bhuvan,32389.99,30701.58,-0.0,-5.2128,-0.0,True,True,True
+Uttar Pradesh,Kanpur Dehat,Cotton(Lint),9.99,0.0,area_ha,0.0,0.66,,0.247,0.8,0.8,,no_target_kept,1.97,,,,,False,False,False
+Uttar Pradesh,Kanpur Dehat,Rice,222294.06,187916.0,production_t,52770.0,82280.81,55.92,0.269,1.376,0.882484,sheet,exact_sheet_100pct_bhuvan,52769.99,44609.04,-0.0,-15.4652,-0.0,True,True,False
+Uttar Pradesh,Kanpur Dehat,Wheat,610987.92,503835.0,production_t,55590.0,127051.27,128.55,0.139,1.496,0.65456,sheet,exact_sheet_100pct_bhuvan,55590.03,45840.84,0.0,-17.5376,0.0,True,True,False
+Uttar Pradesh,Kanpur Nagar,Cotton(Lint),19.98,0.0,area_ha,0.0,1.33,,0.247,0.8,0.8,,no_target_kept,3.95,,,,,False,False,False
+Uttar Pradesh,Kanpur Nagar,Rice,158870.61,95098.0,production_t,0.0,58805.0,,0.269,1.376,1.376,,no_target_kept,58805.0,35199.95,,,,False,False,False
+Uttar Pradesh,Kanpur Nagar,Sugarcane,354060.71,307000.0,production_t,0.0,45756.68,,0.362,0.357,0.357,,no_target_kept,45756.68,39674.84,,,,False,False,False
+Uttar Pradesh,Kanpur Nagar,Wheat,450492.73,407129.0,production_t,0.0,93677.26,,0.139,1.496,1.496,,no_target_kept,93677.26,84660.03,,,,False,False,False
+Uttar Pradesh,Kasganj,Cotton(Lint),2.0,0.0,area_ha,0.0,0.07,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Kasganj,Rice,119303.21,49660.0,production_t,0.0,44159.37,,0.269,1.376,1.376,,no_target_kept,44159.37,18381.35,,,,False,False,False
+Uttar Pradesh,Kasganj,Sugarcane,315466.74,438000.0,production_t,0.0,40769.03,,0.362,0.357,0.357,,no_target_kept,40769.03,56604.49,,,,False,False,False
+Uttar Pradesh,Kasganj,Wheat,359006.92,407121.0,production_t,0.0,74653.33,,0.139,1.496,1.496,,no_target_kept,74653.33,84658.37,,,,False,False,False
+Uttar Pradesh,Kaushambi,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Kaushambi,Rice,266065.21,197674.0,production_t,46800.0,98482.44,110.43,0.269,1.376,0.653891,sheet,exact_sheet_100pct_bhuvan,46799.99,34770.2,-0.0,-25.7047,-0.0,True,True,False
+Uttar Pradesh,Kaushambi,Wheat,350745.04,290682.0,production_t,24220.0,72935.33,201.14,0.139,1.496,0.496784,sheet,exact_sheet_100pct_bhuvan,24219.99,20072.46,-0.0,-17.1245,-0.0,True,True,False
+Uttar Pradesh,Kheri,Rice,380261.49,1042746.0,production_t,0.0,140751.51,,0.269,1.376,1.376,,no_target_kept,140751.51,385966.18,,,,False,False,False
+Uttar Pradesh,Kheri,Sugarcane,28405598.37,30285000.0,production_t,0.0,3670969.1,,0.362,0.357,0.357,,no_target_kept,3670969.1,3913851.69,,,,False,False,False
+Uttar Pradesh,Kheri,Wheat,728379.29,798068.0,production_t,0.0,151462.1,,0.139,1.496,1.496,,no_target_kept,151462.1,165953.45,,,,False,False,False
+Uttar Pradesh,Kushinagar,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Kushinagar,Rice,240074.26,314009.0,production_t,130160.0,88862.05,-31.73,0.269,1.376,2.015485,sheet,exact_sheet_100pct_bhuvan,130159.97,170244.84,-0.0,30.7966,-0.0,True,True,False
+Uttar Pradesh,Kushinagar,Sugarcane,7559735.87,6649000.0,production_t,540810.0,976974.91,80.65,0.362,0.357,0.197619,sheet,exact_sheet_100pct_bhuvan,540808.97,475656.68,-0.0002,-12.0474,-0.0002,True,True,False
+Uttar Pradesh,Kushinagar,Wheat,430042.39,450295.0,production_t,41210.0,89424.73,117.0,0.139,1.496,0.689408,sheet,exact_sheet_100pct_bhuvan,41209.98,43150.74,-0.0001,4.7094,-0.0001,True,True,True
+Uttar Pradesh,Lalitpur,Cotton(Lint),25.97,0.0,area_ha,0.0,1.73,,0.247,0.8,0.8,,no_target_kept,5.13,,,,,False,False,False
+Uttar Pradesh,Lalitpur,Rice,1280.22,5303.0,production_t,340.0,473.87,39.37,0.269,1.376,0.987284,sheet,exact_sheet_100pct_bhuvan,340.0,1408.37,0.0,314.2257,0.0,True,True,False
+Uttar Pradesh,Lalitpur,Wheat,583497.19,623617.0,production_t,47950.0,121334.74,153.04,0.139,1.496,0.591201,sheet,exact_sheet_100pct_bhuvan,47950.01,51246.94,0.0,6.8758,0.0,True,True,True
+Uttar Pradesh,Lucknow,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Lucknow,Rice,100332.63,136500.0,production_t,48700.0,37137.52,-23.74,0.269,1.376,1.804407,sheet,exact_sheet_100pct_bhuvan,48700.0,66255.12,0.0,36.0475,0.0,True,True,False
+Uttar Pradesh,Lucknow,Sugarcane,0.0,0.0,production_t,6940.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Lucknow,Wheat,239706.39,283216.0,production_t,27860.0,49845.51,78.91,0.139,1.496,0.836155,sheet,exact_sheet_100pct_bhuvan,27860.01,32916.93,0.0,18.1512,0.0,True,True,False
+Uttar Pradesh,Mahoba,Cotton(Lint),8.99,0.0,area_ha,0.0,0.6,,0.247,0.8,0.8,,no_target_kept,1.78,,,,,False,False,False
+Uttar Pradesh,Mahoba,Rice,4676.71,251.0,production_t,100.0,1731.06,1631.06,0.269,1.376,0.079489,sheet,exact_sheet_100pct_bhuvan,100.0,5.37,-0.0001,-94.633,-0.0001,True,True,False
+Uttar Pradesh,Mahoba,Wheat,243183.61,308864.0,production_t,11250.0,50568.57,349.5,0.139,1.496,0.332815,sheet,exact_sheet_100pct_bhuvan,11249.99,14288.45,-0.0001,27.0084,-0.0001,True,True,False
+Uttar Pradesh,Mahrajganj,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Mahrajganj,Rice,429218.46,430157.0,production_t,0.0,158872.64,,0.269,1.376,1.376,,no_target_kept,158872.64,159220.03,,,,False,False,False
+Uttar Pradesh,Mahrajganj,Sugarcane,1224519.69,1107000.0,production_t,0.0,158249.58,,0.362,0.357,0.357,,no_target_kept,158249.58,143062.04,,,,False,False,False
+Uttar Pradesh,Mahrajganj,Wheat,482885.98,550174.0,production_t,0.0,100413.24,,0.139,1.496,1.496,,no_target_kept,100413.24,114405.38,,,,False,False,False
+Uttar Pradesh,Mainpuri,Cotton(Lint),2.0,0.0,area_ha,0.0,0.15,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Mainpuri,Rice,199744.95,371344.0,production_t,75480.0,73934.39,-2.05,0.269,1.376,1.404765,sheet,exact_sheet_100pct_bhuvan,75479.98,140324.13,-0.0,85.909,-0.0,True,True,False
+Uttar Pradesh,Mainpuri,Wheat,495757.59,601087.0,production_t,71010.0,103089.82,45.18,0.139,1.496,1.03047,sheet,exact_sheet_100pct_bhuvan,71010.0,86096.89,0.0,21.2462,0.0,True,True,False
+Uttar Pradesh,Mathura,Cotton(Lint),11087.91,1204.0,area_ha,0.0,834.11,,0.247,0.8,0.8,,no_target_kept,2190.97,237.91,,,,False,False,False
+Uttar Pradesh,Mathura,Rice,251251.69,126565.0,production_t,53770.0,92999.31,72.96,0.269,1.376,0.795571,sheet,exact_sheet_100pct_bhuvan,53770.02,27086.0,0.0,-49.6262,0.0,True,True,False
+Uttar Pradesh,Mathura,Sugarcane,20617.83,7000.0,production_t,0.0,2664.52,,0.362,0.357,0.357,,no_target_kept,2664.52,904.64,,,,False,False,False
+Uttar Pradesh,Mathura,Wheat,627469.18,695998.0,production_t,86440.0,130478.45,50.95,0.139,1.496,0.991077,sheet,exact_sheet_100pct_bhuvan,86439.97,95880.48,-0.0,10.9214,-0.0,True,True,False
+Uttar Pradesh,Mau,Rice,241490.37,233315.0,production_t,79780.0,89386.21,12.04,0.269,1.376,1.228123,sheet,exact_sheet_100pct_bhuvan,79779.99,77079.13,-0.0,-3.3854,-0.0,True,True,True
+Uttar Pradesh,Mau,Sugarcane,503297.78,342000.0,production_t,0.0,65043.19,,0.362,0.357,0.357,,no_target_kept,65043.19,44198.03,,,,False,False,False
+Uttar Pradesh,Mau,Wheat,323720.42,323420.0,production_t,37830.0,67315.72,77.94,0.139,1.496,0.84072,sheet,exact_sheet_100pct_bhuvan,37829.99,37794.89,-0.0,-0.0928,-0.0,True,True,True
+Uttar Pradesh,Meerut,Cotton(Lint),123.88,14.0,area_ha,0.0,8.24,,0.247,0.8,0.8,,no_target_kept,24.48,2.77,,,,False,False,False
+Uttar Pradesh,Meerut,Rice,33300.46,76148.0,production_t,20100.0,12325.97,-38.68,0.269,1.376,2.243849,sheet,exact_sheet_100pct_bhuvan,20100.0,45962.58,0.0,128.6696,0.0,True,True,False
+Uttar Pradesh,Meerut,Sugarcane,13367844.78,14232000.0,production_t,1061830.0,1727580.05,62.7,0.362,0.357,0.219424,sheet,exact_sheet_100pct_bhuvan,1061827.8,1130468.94,-0.0002,6.4642,-0.0002,True,True,True
+Uttar Pradesh,Meerut,Wheat,293391.45,333337.0,production_t,42250.0,61008.99,44.4,0.139,1.496,1.036011,sheet,exact_sheet_100pct_bhuvan,42249.99,48002.37,-0.0,13.6151,-0.0,True,True,False
+Uttar Pradesh,Mirzapur,Cotton(Lint),72.93,0.0,area_ha,0.0,4.85,,0.247,0.8,0.8,,no_target_kept,14.41,,,,,False,False,False
+Uttar Pradesh,Mirzapur,Rice,351635.4,278103.0,production_t,86480.0,130155.73,50.5,0.269,1.376,0.914262,sheet,exact_sheet_100pct_bhuvan,86479.97,68395.67,-0.0,-20.9116,-0.0,True,True,False
+Uttar Pradesh,Mirzapur,Wheat,415752.9,478609.0,production_t,68830.0,86453.32,25.6,0.139,1.496,1.191044,sheet,exact_sheet_100pct_bhuvan,68830.02,79236.17,0.0,15.1187,0.0,True,True,False
+Uttar Pradesh,Moradabad,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Moradabad,Rice,260362.96,542372.0,production_t,110180.0,96371.79,-12.53,0.269,1.376,1.573154,sheet,exact_sheet_100pct_bhuvan,110179.99,229520.13,-0.0,108.3138,-0.0,True,True,False
+Uttar Pradesh,Moradabad,Sugarcane,5342145.43,6511000.0,production_t,381420.0,690386.82,81.0,0.362,0.357,0.197233,sheet,exact_sheet_100pct_bhuvan,381420.35,464874.63,0.0001,21.88,0.0001,True,True,False
+Uttar Pradesh,Moradabad,Wheat,453739.23,507285.0,production_t,85280.0,94352.35,10.64,0.139,1.496,1.352154,sheet,exact_sheet_100pct_bhuvan,85280.02,95343.91,0.0,11.801,0.0,True,True,False
+Uttar Pradesh,Muzaffarnagar,Cotton(Lint),4.0,40.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,7.9,,,,False,False,False
+Uttar Pradesh,Muzaffarnagar,Rice,14855.1,34743.0,production_t,49280.0,5498.53,-88.84,0.269,1.376,12.332265,sheet,exact_sheet_100pct_bhuvan,49280.0,115255.71,0.0,133.8793,0.0,True,True,False
+Uttar Pradesh,Muzaffarnagar,Sugarcane,15113583.32,16248000.0,production_t,2023000.0,1953188.83,-3.45,0.362,0.357,0.36976,sheet,exact_sheet_100pct_bhuvan,2023000.28,2174845.49,0.0,7.506,0.0,True,True,True
+Uttar Pradesh,Muzaffarnagar,Wheat,281148.45,343197.0,production_t,71280.0,58463.13,-17.98,0.139,1.496,1.823968,sheet,exact_sheet_100pct_bhuvan,71280.0,87011.27,0.0,22.0697,0.0,True,True,False
+Uttar Pradesh,Pilibhit,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Pilibhit,Rice,348472.22,969550.0,production_t,412920.0,128984.9,-68.76,0.269,1.376,4.404996,sheet,exact_sheet_100pct_bhuvan,412920.04,1148862.38,0.0,178.2288,0.0,True,True,False
+Uttar Pradesh,Pilibhit,Sugarcane,7144106.85,9049000.0,production_t,999870.0,923261.5,-7.66,0.362,0.357,0.386622,sheet,exact_sheet_100pct_bhuvan,999868.93,1266472.38,-0.0001,26.6637,-0.0001,True,True,False
+Uttar Pradesh,Pilibhit,Wheat,633331.65,599192.0,production_t,212450.0,131697.52,-38.01,0.139,1.496,2.413297,sheet,exact_sheet_100pct_bhuvan,212450.01,200997.93,0.0,-5.3905,0.0,True,True,True
+Uttar Pradesh,Pratapgarh,Cotton(Lint),5.0,0.0,area_ha,0.0,0.33,,0.247,0.8,0.8,,no_target_kept,0.99,,,,,False,False,False
+Uttar Pradesh,Pratapgarh,Rice,357279.08,516202.0,production_t,105360.0,132244.71,25.52,0.269,1.376,1.096266,sheet,exact_sheet_100pct_bhuvan,105360.01,152225.67,0.0,44.4815,0.0,True,True,False
+Uttar Pradesh,Pratapgarh,Wheat,486849.85,540296.0,production_t,49380.0,101237.51,105.02,0.139,1.496,0.729695,sheet,exact_sheet_100pct_bhuvan,49380.01,54800.93,0.0,10.978,0.0,True,True,False
+Uttar Pradesh,Prayagraj,Cotton(Lint),5.99,0.0,area_ha,0.0,0.4,,0.247,0.8,0.8,,no_target_kept,1.18,,,,,False,False,False
+Uttar Pradesh,Prayagraj,Rice,614607.58,939944.0,production_t,0.0,227493.31,,0.269,1.376,1.376,,no_target_kept,227493.31,347914.63,,,,False,False,False
+Uttar Pradesh,Prayagraj,Wheat,633592.24,563350.0,production_t,0.0,131751.7,,0.139,1.496,1.496,,no_target_kept,131751.7,117145.25,,,,False,False,False
+Uttar Pradesh,Rae Bareli,Cotton(Lint),5.0,0.0,area_ha,0.0,0.33,,0.247,0.8,0.8,,no_target_kept,0.99,,,,,False,False,False
+Uttar Pradesh,Rae Bareli,Rice,521822.69,247388.0,production_t,152580.0,193149.54,26.59,0.269,1.376,1.086982,sheet,exact_sheet_100pct_bhuvan,152579.99,72335.8,-0.0,-52.5916,-0.0,True,True,False
+Uttar Pradesh,Rae Bareli,Sugarcane,228569.37,235000.0,production_t,0.0,29538.93,,0.362,0.357,0.357,,no_target_kept,29538.93,30369.99,,,,False,False,False
+Uttar Pradesh,Rae Bareli,Wheat,551761.01,586095.0,production_t,68030.0,114735.39,68.65,0.139,1.496,0.887023,sheet,exact_sheet_100pct_bhuvan,68030.03,72263.28,0.0001,6.2227,0.0001,True,True,True
+Uttar Pradesh,Rampur,Rice,351900.62,824140.0,production_t,138520.0,130253.9,-5.97,0.269,1.376,1.463323,sheet,exact_sheet_100pct_bhuvan,138520.01,324409.43,0.0,134.1968,0.0,True,True,False
+Uttar Pradesh,Rampur,Sugarcane,2604093.23,2775000.0,production_t,173930.0,336537.38,93.49,0.362,0.357,0.184506,sheet,exact_sheet_100pct_bhuvan,173930.44,185345.5,0.0003,6.5633,0.0003,True,True,True
+Uttar Pradesh,Rampur,Wheat,591937.41,619990.0,production_t,65670.0,123089.83,87.44,0.139,1.496,0.798135,sheet,exact_sheet_100pct_bhuvan,65669.99,68782.16,-0.0,4.7391,-0.0,True,True,True
+Uttar Pradesh,Saharanpur,Cotton(Lint),3.0,7.0,area_ha,0.0,0.2,,0.247,0.8,0.8,,no_target_kept,0.59,1.38,,,,False,False,False
+Uttar Pradesh,Saharanpur,Rice,133612.23,285240.0,production_t,65880.0,49455.77,-24.93,0.269,1.376,1.832969,sheet,exact_sheet_100pct_bhuvan,65880.0,140642.9,0.0,113.4835,0.0,True,True,False
+Uttar Pradesh,Saharanpur,Sugarcane,9153837.14,10266000.0,production_t,920510.0,1182986.99,28.51,0.362,0.357,0.27779,sheet,exact_sheet_100pct_bhuvan,920509.68,1032348.75,-0.0,12.1497,-0.0,True,True,False
+Uttar Pradesh,Saharanpur,Wheat,492840.12,465912.0,production_t,48870.0,102483.15,109.71,0.139,1.496,0.713381,sheet,exact_sheet_100pct_bhuvan,48870.01,46199.81,0.0,-5.4639,0.0,True,True,True
+Uttar Pradesh,Sambhal,Rice,274543.62,272116.0,production_t,0.0,101620.67,,0.269,1.376,1.376,,no_target_kept,101620.67,100722.1,,,,False,False,False
+Uttar Pradesh,Sambhal,Sugarcane,3330850.83,4303000.0,production_t,0.0,430459.18,,0.362,0.357,0.357,,no_target_kept,430459.18,556093.9,,,,False,False,False
+Uttar Pradesh,Sambhal,Wheat,518532.05,568004.0,production_t,0.0,107825.63,,0.139,1.496,1.496,,no_target_kept,107825.63,118113.02,,,,False,False,False
+Uttar Pradesh,Sant Kabir Nagar,Cotton(Lint),9.99,0.0,area_ha,0.0,0.66,,0.247,0.8,0.8,,no_target_kept,1.97,,,,,False,False,False
+Uttar Pradesh,Sant Kabir Nagar,Rice,236829.97,526262.0,production_t,65080.0,87661.19,34.7,0.269,1.376,1.021548,sheet,exact_sheet_100pct_bhuvan,65080.03,144614.91,0.0,122.211,0.0,True,True,False
+Uttar Pradesh,Sant Kabir Nagar,Sugarcane,0.0,0.0,production_t,15010.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Sant Kabir Nagar,Wheat,378743.17,422981.0,production_t,28720.0,78757.37,174.22,0.139,1.496,0.545538,sheet,exact_sheet_100pct_bhuvan,28720.01,32074.56,0.0,11.6802,0.0,True,True,False
+Uttar Pradesh,Shahjahanpur,Cotton(Lint),13.99,0.0,area_ha,0.0,0.93,,0.247,0.8,0.8,,no_target_kept,2.76,,,,,False,False,False
+Uttar Pradesh,Shahjahanpur,Rice,517844.42,1410236.0,production_t,251690.0,191677.0,-23.84,0.269,1.376,1.806818,sheet,exact_sheet_100pct_bhuvan,251690.02,685422.7,0.0,172.3281,0.0,True,True,False
+Uttar Pradesh,Shahjahanpur,Sugarcane,7764201.76,8044000.0,production_t,304730.0,1003398.85,229.27,0.362,0.357,0.10842,sheet,exact_sheet_100pct_bhuvan,304729.7,315711.23,-0.0001,3.6036,-0.0001,True,True,True
+Uttar Pradesh,Shahjahanpur,Wheat,1006377.58,1006854.0,production_t,136670.0,209270.18,53.12,0.139,1.496,0.977006,sheet,exact_sheet_100pct_bhuvan,136669.93,136734.63,-0.0,0.0473,-0.0,True,True,True
+Uttar Pradesh,Shamli,Rice,62872.58,109240.0,production_t,0.0,23271.91,,0.269,1.376,1.376,,no_target_kept,23271.91,40434.53,,,,False,False,False
+Uttar Pradesh,Shamli,Sugarcane,6988405.85,8195000.0,production_t,0.0,903139.64,,0.362,0.357,0.357,,no_target_kept,903139.64,1059072.63,,,,False,False,False
+Uttar Pradesh,Shamli,Wheat,227320.24,268845.0,production_t,0.0,47269.88,,0.139,1.496,1.496,,no_target_kept,47269.88,55904.7,,,,False,False,False
+Uttar Pradesh,Shrawasti,Rice,295990.97,183135.0,production_t,0.0,109559.28,,0.269,1.376,1.376,,no_target_kept,109559.28,67786.32,,,,False,False,False
+Uttar Pradesh,Shrawasti,Wheat,348354.6,328970.0,production_t,0.0,72438.25,,0.139,1.496,1.496,,no_target_kept,72438.25,68407.34,,,,False,False,False
+Uttar Pradesh,Siddharthnagar,Cotton(Lint),2.0,0.0,area_ha,0.0,0.13,,0.247,0.8,0.8,,no_target_kept,0.4,,,,,False,False,False
+Uttar Pradesh,Siddharthnagar,Rice,380821.43,810250.0,production_t,0.0,140958.77,,0.269,1.376,1.376,,no_target_kept,140958.77,299909.18,,,,False,False,False
+Uttar Pradesh,Siddharthnagar,Sugarcane,32130.54,34000.0,production_t,0.0,4152.36,,0.362,0.357,0.357,,no_target_kept,4152.36,4393.96,,,,False,False,False
+Uttar Pradesh,Siddharthnagar,Wheat,640741.06,723911.0,production_t,0.0,133238.26,,0.139,1.496,1.496,,no_target_kept,133238.26,150532.95,,,,False,False,False
+Uttar Pradesh,Sitapur,Cotton(Lint),5.99,0.0,area_ha,0.0,0.4,,0.247,0.8,0.8,,no_target_kept,1.18,,,,,False,False,False
+Uttar Pradesh,Sitapur,Rice,607784.68,697614.0,production_t,167730.0,224967.85,34.12,0.269,1.376,1.025909,sheet,exact_sheet_100pct_bhuvan,167730.05,192520.2,0.0,14.7798,0.0,True,True,False
+Uttar Pradesh,Sitapur,Sugarcane,16816470.3,17456000.0,production_t,930620.0,2173259.72,133.53,0.362,0.357,0.152872,sheet,exact_sheet_100pct_bhuvan,930617.82,966009.17,-0.0002,3.8028,-0.0002,True,True,True
+Uttar Pradesh,Sitapur,Wheat,742027.32,793305.0,production_t,88180.0,154300.13,74.98,0.139,1.496,0.85494,sheet,exact_sheet_100pct_bhuvan,88180.05,94273.72,0.0001,6.9105,0.0001,True,True,True
+Uttar Pradesh,Sonbhadra,Cotton(Lint),44.96,0.0,area_ha,0.0,2.99,,0.247,0.8,0.8,,no_target_kept,8.88,,,,,False,False,False
+Uttar Pradesh,Sonbhadra,Rice,292732.03,86595.0,production_t,52600.0,108353.0,105.99,0.269,1.376,0.66798,sheet,exact_sheet_100pct_bhuvan,52600.03,15559.96,0.0001,-70.4183,0.0001,True,True,False
+Uttar Pradesh,Sonbhadra,Wheat,200804.59,231058.0,production_t,38560.0,41756.11,8.29,0.139,1.496,1.381493,sheet,exact_sheet_100pct_bhuvan,38560.01,44369.5,0.0,15.0661,0.0,True,True,False
+Uttar Pradesh,Sultanpur,Cotton(Lint),32.97,0.0,area_ha,0.0,2.19,,0.247,0.8,0.8,,no_target_kept,6.51,,,,,False,False,False
+Uttar Pradesh,Sultanpur,Rice,459519.15,262874.0,production_t,154080.0,170088.26,10.39,0.269,1.376,1.246495,sheet,exact_sheet_100pct_bhuvan,154080.06,88143.53,0.0,-42.7937,0.0,True,True,False
+Uttar Pradesh,Sultanpur,Sugarcane,609904.06,603000.0,production_t,0.0,78820.34,,0.362,0.357,0.357,,no_target_kept,78820.34,77928.1,,,,False,False,False
+Uttar Pradesh,Sultanpur,Wheat,471921.09,449568.0,production_t,61290.0,98133.16,60.11,0.139,1.496,0.934341,sheet,exact_sheet_100pct_bhuvan,61290.0,58386.92,-0.0,-4.7366,-0.0,True,True,True
+Uttar Pradesh,Unnao,Cotton(Lint),20.98,0.0,area_ha,0.0,1.4,,0.247,0.8,0.8,,no_target_kept,4.15,,,,,False,False,False
+Uttar Pradesh,Unnao,Rice,297020.26,227644.0,production_t,79070.0,109940.27,39.04,0.269,1.376,0.989631,sheet,exact_sheet_100pct_bhuvan,79069.98,60601.28,-0.0,-23.3574,-0.0,True,True,False
+Uttar Pradesh,Unnao,Sugarcane,0.0,0.0,production_t,7900.0,0.0,,0.362,0.357,0.357,,no_target_kept,,,,,,False,False,False
+Uttar Pradesh,Unnao,Wheat,689289.13,846794.0,production_t,86860.0,143333.54,65.02,0.139,1.496,0.906575,sheet,exact_sheet_100pct_bhuvan,86860.03,106707.84,0.0,22.8504,0.0,True,True,False
+Uttar Pradesh,Varanasi,Cotton(Lint),4.0,0.0,area_ha,0.0,0.26,,0.247,0.8,0.8,,no_target_kept,0.79,,,,,False,False,False
+Uttar Pradesh,Varanasi,Rice,235210.95,135558.0,production_t,28840.0,87061.92,201.88,0.269,1.376,0.455812,sheet,exact_sheet_100pct_bhuvan,28840.02,16621.23,0.0001,-42.3674,0.0001,True,True,False
+Uttar Pradesh,Varanasi,Sugarcane,168973.6,165000.0,production_t,0.0,21837.13,,0.362,0.357,0.357,,no_target_kept,21837.13,21323.61,,,,False,False,False
+Uttar Pradesh,Varanasi,Wheat,223012.92,173726.0,production_t,30160.0,46374.2,53.76,0.139,1.496,0.972941,sheet,exact_sheet_100pct_bhuvan,30160.0,23494.5,-0.0,-22.1005,-0.0,True,True,False

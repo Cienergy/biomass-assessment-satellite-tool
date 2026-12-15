@@ -1,0 +1,1009 @@
+state,crop,sheet_base,des_base,bhuvan_surplus_t,sf,rcr_old,rcr_new,primary_base,decision,pct_sheet_vs_bhuvan,pct_des_vs_bhuvan,primary_pct_vs_bhuvan,primary_exact_100pct,primary_within_10pct
+Maharashtra,Arhar/Tur,1215763.0,859114.0,,0.3,2.5,2.5,,non_bhuvan_kept,,,,False,False
+Gujarat,Arhar/Tur,285201.36,283497.0,,0.5,2.68,2.68,,non_bhuvan_kept,,,,False,False
+Madhya Pradesh,Arhar/Tur,160865.0,146159.0,,0.71,2.8,2.8,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Arhar/Tur,0.0,0.0,,0.091,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Andhra Pradesh,Arhar/Tur,0.0,151499.0,,0.275,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Arhar/Tur,0.0,786.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Assam,Arhar/Tur,0.0,5244.0,,0.465,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Bihar,Arhar/Tur,0.0,24321.0,,0.255,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Chandigarh,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Arhar/Tur,0.0,25649.0,,0.594,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Arhar/Tur,0.0,0.0,,0.098,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Daman & Diu,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Delhi,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Goa,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Haryana,Arhar/Tur,0.0,0.0,,0.148,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Arhar/Tur,0.0,11.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Jharkhand,Arhar/Tur,0.0,210524.0,,0.099,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Karnataka,Arhar/Tur,0.0,936603.0,,0.099,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Kerala,Arhar/Tur,0.0,215.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Lakshadweep,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Manipur,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Meghalaya,Arhar/Tur,0.0,1583.0,,0.495,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Mizoram,Arhar/Tur,0.0,460.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Nagaland,Arhar/Tur,0.0,630.0,,0.347,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Odisha,Arhar/Tur,0.0,0.0,,0.297,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Puducherry,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Punjab,Arhar/Tur,0.0,1300.0,,0.296,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Rajasthan,Arhar/Tur,0.0,5680.0,,0.228,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Sikkim,Arhar/Tur,0.0,0.0,,0.275,,3.12,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Arhar/Tur,0.0,68043.0,,0.297,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Telangana,Arhar/Tur,0.0,397689.0,,0.275,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Tripura,Arhar/Tur,0.0,3420.0,,0.248,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Uttar Pradesh,Arhar/Tur,114514.98,427858.0,,0.147,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Arhar/Tur,0.0,2990.0,,0.166,3.12,3.12,,non_bhuvan_kept,,,,False,False
+West Bengal,Arhar/Tur,0.0,4201.0,,0.099,3.12,3.12,,non_bhuvan_kept,,,,False,False
+Maharashtra,Bajra,420503.1,1105781.4,,0.1,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Bajra,0.0,2520067.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Bajra,0.0,1000041.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Bajra,0.0,90240.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Assam,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Bihar,Bajra,0.0,2681.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Chandigarh,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Bajra,0.0,62.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Daman & Diu,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Delhi,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Goa,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Haryana,Bajra,0.0,1323360.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Bajra,0.0,274.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Jharkhand,Bajra,0.0,135.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Karnataka,Bajra,0.0,342740.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Kerala,Bajra,0.0,12.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Lakshadweep,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Manipur,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Meghalaya,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Mizoram,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Nagaland,Bajra,0.0,880.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Odisha,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Puducherry,Bajra,0.0,156.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Punjab,Bajra,0.0,400.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Rajasthan,Bajra,0.0,5918718.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Sikkim,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Bajra,0.0,218411.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Telangana,Bajra,0.0,17514.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Tripura,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Bajra,1891740.2,2045552.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Uttarakhand,Bajra,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+West Bengal,Bajra,0.0,30.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Maharashtra,Cotton(Lint),3854723.0,4240007.3,4706660.0,0.687,3.8,1.777309,sheet,exact_sheet_100pct_bhuvan,0.0,9.9951,0.0,True,True
+Gujarat,Cotton(Lint),2355195.35,2549241.0,3894870.0,0.6,8.885,2.756226,sheet,exact_sheet_100pct_bhuvan,0.0,8.2391,0.0,True,True
+Madhya Pradesh,Cotton(Lint),0.0,595034.0,219100.0,0.85,8.885,0.433193,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Andaman & Nicobar,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Andhra Pradesh,Cotton(Lint),0.0,1089854.0,5240200.0,0.643,0.8,7.477709,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Arunachal Pradesh,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Assam,Cotton(Lint),0.0,616.0,0.0,0.047,0.8,0.8,,no_target_kept,,,,False,False
+Bihar,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Chandigarh,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Chhattisgarh,Cotton(Lint),0.0,10073.0,910.0,0.3415,0.8,0.26454,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Dadar & Nagar Haveli,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Daman & Diu,Cotton(Lint),0.0,0.0,5170.0,0.3415,,0.8,,no_target_median,,,,False,False
+Delhi,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Goa,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Haryana,Cotton(Lint),0.0,574610.0,4329150.0,0.891,0.8,8.455743,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Himachal Pradesh,Cotton(Lint),0.0,0.0,0.0,0.3415,0.8,0.8,,no_target_kept,,,,False,False
+Jammu & Kashmir,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Jharkhand,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Karnataka,Cotton(Lint),0.0,1894831.0,949130.0,0.396,0.8,1.264911,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Kerala,Cotton(Lint),0.0,5.2,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Lakshadweep,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Manipur,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Meghalaya,Cotton(Lint),0.0,2142.0,0.0,0.049,0.8,0.8,,no_target_kept,,,,False,False
+Mizoram,Cotton(Lint),0.0,9.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Nagaland,Cotton(Lint),0.0,5.0,0.0,0.038,0.8,0.8,,no_target_kept,,,,False,False
+Odisha,Cotton(Lint),0.0,0.0,200.0,0.099,0.8,0.8,,no_target_kept,,,,False,False
+Puducherry,Cotton(Lint),0.0,398.0,0.0,0.103,0.8,0.8,,no_target_kept,,,,False,False
+Punjab,Cotton(Lint),0.0,248900.0,3128910.0,0.842,0.8,14.929872,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Rajasthan,Cotton(Lint),0.0,814614.0,109260.0,0.415,0.8,0.323192,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Sikkim,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+Tamil Nadu,Cotton(Lint),0.0,339646.0,0.0,0.287,0.8,0.8,,no_target_kept,,,,False,False
+Telangana,Cotton(Lint),0.0,4049422.0,0.0,0.643,0.8,0.8,,no_target_kept,,,,False,False
+Tripura,Cotton(Lint),0.0,390.0,0.0,0.049,0.8,0.8,,no_target_kept,,,,False,False
+Uttar Pradesh,Cotton(Lint),20000.1,3218.0,0.0,0.247,0.8,0.8,,no_target_kept,,,,False,False
+Uttarakhand,Cotton(Lint),0.0,0.0,0.0,0.3415,,0.8,,no_target_median,,,,False,False
+West Bengal,Cotton(Lint),0.0,80.0,0.0,0.049,0.8,0.8,,no_target_kept,,,,False,False
+Maharashtra,Gram,3678436.0,2974148.52,,0.9,1.12,1.12,,non_bhuvan_kept,,,,False,False
+Gujarat,Gram,0.0,1298167.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Gram,2020144.0,3562770.0,,0.2,1.1,1.1,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Gram,0.0,538634.0,,0.275,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Assam,Gram,0.0,1964.0,,0.465,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Bihar,Gram,0.0,57228.0,,0.228,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Chandigarh,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Gram,0.0,272655.0,,0.297,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Gram,0.0,0.0,,0.32,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Daman & Diu,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Delhi,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Goa,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Haryana,Gram,0.0,26320.0,,0.347,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Gram,0.0,195.0,,0.343,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Jammu & Kashmir,Gram,0.0,0.0,,0.32,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Jharkhand,Gram,0.0,291636.0,,0.782,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Karnataka,Gram,0.0,559169.0,,0.79,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Kerala,Gram,0.0,439.7,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Lakshadweep,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Manipur,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Meghalaya,Gram,0.0,2038.0,,0.891,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Mizoram,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Nagaland,Gram,0.0,488.0,,0.893,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Odisha,Gram,0.0,0.0,,0.099,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Puducherry,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Punjab,Gram,0.0,1800.0,,0.886,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Rajasthan,Gram,0.0,1808708.0,,0.247,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Sikkim,Gram,0.0,0.0,,0.32,,3.48,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Gram,0.0,3552.0,,0.297,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Telangana,Gram,0.0,362659.0,,0.275,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Tripura,Gram,0.0,62.0,,0.32,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Uttar Pradesh,Gram,808111.1,917071.0,,0.279,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Gram,0.0,666.0,,0.167,3.48,3.48,,non_bhuvan_kept,,,,False,False
+West Bengal,Gram,0.0,50640.0,,0.347,3.48,3.48,,non_bhuvan_kept,,,,False,False
+Maharashtra,Groundnut,328892.0,645351.82,,0.2,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Groundnut,4385728.06,9062137.0,,0.2,2.3,2.3,,non_bhuvan_kept,,,,False,False
+Madhya Pradesh,Groundnut,838856.0,1194850.0,,0.05,2.3,2.3,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Groundnut,0.0,0.0,,0.199,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Andhra Pradesh,Groundnut,0.0,1200389.0,,0.307,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Groundnut,0.0,1143.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Assam,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Bihar,Groundnut,0.0,678.0,,0.199,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Chandigarh,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Groundnut,0.0,38000.0,,0.099,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Groundnut,0.0,0.0,,0.199,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Daman & Diu,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Delhi,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Goa,Groundnut,0.0,210.0,,0.099,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Haryana,Groundnut,0.0,0.0,,0.197,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Groundnut,0.0,35.0,,0.199,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Jammu & Kashmir,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Jharkhand,Groundnut,0.0,26066.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Karnataka,Groundnut,0.0,1161033.0,,0.297,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Kerala,Groundnut,0.0,193.92,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Lakshadweep,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Manipur,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Meghalaya,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Mizoram,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Nagaland,Groundnut,0.0,2059.0,,0.151,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Odisha,Groundnut,0.0,142120.2,,0.099,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Puducherry,Groundnut,0.0,1787.0,,0.09,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Punjab,Groundnut,0.0,2900.0,,0.198,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Rajasthan,Groundnut,0.0,1934188.0,,0.272,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Sikkim,Groundnut,0.0,0.0,,0.199,,1.806,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Groundnut,0.0,1819094.0,,0.693,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Telangana,Groundnut,0.0,502817.0,,0.307,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Tripura,Groundnut,0.0,3847.0,,0.199,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Uttar Pradesh,Groundnut,495535.99,114903.0,,0.24,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Groundnut,0.0,694.0,,0.227,1.806,1.806,,non_bhuvan_kept,,,,False,False
+West Bengal,Groundnut,0.0,396155.0,,0.198,1.806,1.806,,non_bhuvan_kept,,,,False,False
+Maharashtra,Jowar,1698422.0,3101494.42,,0.2,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Jowar,0.0,76041.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Jowar,101816.0,197365.0,,0.22,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Jowar,0.0,560199.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Assam,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Bihar,Jowar,0.0,979.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Chandigarh,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Jowar,0.0,1156.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Daman & Diu,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Delhi,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Goa,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Haryana,Jowar,0.0,14130.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Jharkhand,Jowar,0.0,759.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Karnataka,Jowar,0.0,1388562.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Kerala,Jowar,0.0,1.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Lakshadweep,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Manipur,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Meghalaya,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Mizoram,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Nagaland,Jowar,0.0,299.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Odisha,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Puducherry,Jowar,0.0,20.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Punjab,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Rajasthan,Jowar,0.0,567444.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Sikkim,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Jowar,0.0,571007.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Telangana,Jowar,0.0,236763.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Tripura,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Jowar,434578.08,315351.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Uttarakhand,Jowar,0.0,0.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+West Bengal,Jowar,0.0,93.0,,0.21,,2.2,,non_bhuvan_median,,,,False,False
+Maharashtra,Linseed,2083.0,1890.11,,0.2,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Linseed,0.0,57361.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Assam,Linseed,0.0,2695.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Bihar,Linseed,0.0,4447.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Linseed,0.0,2647.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Delhi,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Goa,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Haryana,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Linseed,0.0,37.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Linseed,0.0,27855.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Linseed,0.0,393.31,,0.2,,0.0,,no_factor_zero,,,,False,False
+Kerala,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Manipur,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Linseed,0.0,57.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Linseed,0.0,3030.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Odisha,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Punjab,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Linseed,0.0,24172.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Telangana,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tripura,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Linseed,26313.45,35311.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Linseed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Linseed,0.0,1328.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Maize,6144162.0,7776194.94,,0.75,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Maize,0.0,1713874.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Maize,10049901.0,4621042.0,,0.07,2.3,2.3,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Maize,0.0,0.0,,0.045,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Andhra Pradesh,Maize,0.0,5498962.0,,0.061,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Maize,0.0,86281.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Assam,Maize,0.0,845685.0,,0.247,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Bihar,Maize,0.0,8671423.0,,0.19,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Chandigarh,Maize,0.0,30.0,,0.1445,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Chhattisgarh,Maize,0.0,473959.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Maize,0.0,0.0,,0.1445,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Daman & Diu,Maize,0.0,0.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Delhi,Maize,0.0,0.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Goa,Maize,0.0,0.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Haryana,Maize,0.0,16010.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Maize,0.0,708415.0,,0.346,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Jammu & Kashmir,Maize,0.0,0.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Jharkhand,Maize,0.0,888269.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Karnataka,Maize,0.0,11815899.0,,0.396,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Kerala,Maize,0.0,258.67,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Lakshadweep,Maize,0.0,0.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Manipur,Maize,0.0,113120.0,,0.693,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Meghalaya,Maize,0.0,44131.0,,0.693,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Mizoram,Maize,0.0,29319.0,,0.693,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Nagaland,Maize,0.0,139851.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Odisha,Maize,0.0,491054.5,,0.198,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Puducherry,Maize,0.0,0.0,,0.1445,,1.2,,non_bhuvan_median,,,,False,False
+Punjab,Maize,0.0,409900.0,,0.498,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Rajasthan,Maize,0.0,2122619.0,,0.1445,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Sikkim,Maize,0.0,67046.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Tamil Nadu,Maize,0.0,5979736.0,,0.248,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Telangana,Maize,0.0,5729190.0,,0.084,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Tripura,Maize,0.0,68818.0,,0.05,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Uttar Pradesh,Maize,1961043.37,3860152.0,,0.369,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Maize,0.0,49197.0,,0.396,1.2,1.2,,non_bhuvan_kept,,,,False,False
+West Bengal,Maize,0.0,4568218.0,,0.099,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Maharashtra,Moong(Green Gram),132325.0,346334.64,,0.1,1.1,1.1,,non_bhuvan_kept,,,,False,False
+Gujarat,Moong(Green Gram),0.0,197813.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Moong(Green Gram),0.0,3399821.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Moong(Green Gram),0.0,139609.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Moong(Green Gram),0.0,1451.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Assam,Moong(Green Gram),0.0,10344.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Bihar,Moong(Green Gram),0.0,222335.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chandigarh,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Moong(Green Gram),0.0,3242.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Daman & Diu,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Delhi,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Goa,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Haryana,Moong(Green Gram),0.0,15090.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Moong(Green Gram),0.0,77.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jharkhand,Moong(Green Gram),0.0,17431.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Karnataka,Moong(Green Gram),0.0,369026.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Kerala,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Lakshadweep,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Manipur,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Meghalaya,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Mizoram,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Nagaland,Moong(Green Gram),0.0,740.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Odisha,Moong(Green Gram),0.0,152851.2,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Puducherry,Moong(Green Gram),0.0,339.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Punjab,Moong(Green Gram),0.0,3000.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Rajasthan,Moong(Green Gram),0.0,1175128.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Sikkim,Moong(Green Gram),0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Moong(Green Gram),0.0,100365.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Telangana,Moong(Green Gram),0.0,46243.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tripura,Moong(Green Gram),0.0,2435.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Moong(Green Gram),210086.99,148854.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttarakhand,Moong(Green Gram),0.0,2.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+West Bengal,Moong(Green Gram),0.0,80042.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Maharashtra,Niger Seed,994.0,2131.44,,0.2,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Niger Seed,0.0,3058.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Niger Seed,0.0,965.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Assam,Niger Seed,0.0,3080.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Bihar,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Niger Seed,0.0,4184.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Delhi,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Goa,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Haryana,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Niger Seed,0.0,670.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Niger Seed,0.0,37.25,,0.2,,0.0,,no_factor_zero,,,,False,False
+Kerala,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Manipur,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Odisha,Niger Seed,0.0,3572.4,,0.2,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Punjab,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Telangana,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tripura,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Niger Seed,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Niger Seed,0.0,603.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Other Cereals,23097.2,54996.85,,0.2,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Other Cereals,0.0,1310.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Assam,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Bihar,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Delhi,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Goa,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Haryana,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Kerala,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Manipur,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Odisha,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Punjab,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Other Cereals,0.0,5680.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Other Cereals,0.0,2607.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Other Cereals,0.0,13950.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Telangana,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tripura,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Other Cereals,519159.52,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Other Cereals,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Other Kharif Pulses,71358.0,75145.33,,0.1,1.1,1.1,,non_bhuvan_kept,,,,False,False
+Gujarat,Other Kharif Pulses,0.0,958.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Other Kharif Pulses,0.0,27346.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Other Kharif Pulses,0.0,2156.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Assam,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Bihar,Other Kharif Pulses,0.0,1906.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chandigarh,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Other Kharif Pulses,0.0,1721.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Daman & Diu,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Delhi,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Goa,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Haryana,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Other Kharif Pulses,0.0,5260.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jharkhand,Other Kharif Pulses,0.0,11885.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Karnataka,Other Kharif Pulses,0.0,8943.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Kerala,Other Kharif Pulses,0.0,5.14,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Lakshadweep,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Manipur,Other Kharif Pulses,0.0,4540.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Meghalaya,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Mizoram,Other Kharif Pulses,0.0,2054.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Nagaland,Other Kharif Pulses,0.0,19250.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Odisha,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Puducherry,Other Kharif Pulses,0.0,56.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Punjab,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Rajasthan,Other Kharif Pulses,0.0,27101.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Sikkim,Other Kharif Pulses,0.0,2420.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Other Kharif Pulses,0.0,16933.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Telangana,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tripura,Other Kharif Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Other Kharif Pulses,595.97,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttarakhand,Other Kharif Pulses,0.0,16220.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+West Bengal,Other Kharif Pulses,0.0,474.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Maharashtra,Other Oilseeds,10875.1,20971.0,,0.2,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Other Oilseeds,0.0,2230781.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Assam,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Bihar,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Delhi,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Goa,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Haryana,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Kerala,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Manipur,Other Oilseeds,0.0,59700.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Other Oilseeds,0.0,1926.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Odisha,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Punjab,Other Oilseeds,0.0,2300.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Other Oilseeds,0.0,66403.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Telangana,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tripura,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Other Oilseeds,0.0,23.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Other Oilseeds,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Other Rabi Pulses,134340.1,73727.21,,0.1,1.1,1.1,,non_bhuvan_kept,,,,False,False
+Gujarat,Other Rabi Pulses,0.0,33915.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Other Rabi Pulses,0.0,858.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Assam,Other Rabi Pulses,0.0,14126.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Bihar,Other Rabi Pulses,0.0,1072.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chandigarh,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Other Rabi Pulses,0.0,241.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Daman & Diu,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Delhi,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Goa,Other Rabi Pulses,0.0,3186.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Haryana,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Other Rabi Pulses,0.0,155.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Jharkhand,Other Rabi Pulses,0.0,11063.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Karnataka,Other Rabi Pulses,0.0,9079.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Kerala,Other Rabi Pulses,0.0,947.28,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Lakshadweep,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Manipur,Other Rabi Pulses,0.0,27140.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Meghalaya,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Mizoram,Other Rabi Pulses,0.0,2459.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Nagaland,Other Rabi Pulses,0.0,9383.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Odisha,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Puducherry,Other Rabi Pulses,0.0,240.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Punjab,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Rajasthan,Other Rabi Pulses,0.0,3277.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Sikkim,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Other Rabi Pulses,0.0,13574.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Telangana,Other Rabi Pulses,0.0,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Tripura,Other Rabi Pulses,0.0,1001.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Other Rabi Pulses,625152.04,0.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Uttarakhand,Other Rabi Pulses,0.0,21.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+West Bengal,Other Rabi Pulses,0.0,818.0,,0.1,,1.1,,non_bhuvan_median,,,,False,False
+Maharashtra,Other Summer Pulses,769.21,895.51,,0.15,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Assam,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Bihar,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Delhi,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Goa,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Haryana,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Kerala,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Manipur,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Odisha,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Other Summer Pulses,0.0,2.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Punjab,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Telangana,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Tripura,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Other Summer Pulses,0.0,0.0,,0.15,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Ragi,83104.0,109505.0,,0.1,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Ragi,0.0,8299.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Ragi,0.0,49419.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Assam,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Bihar,Ragi,0.0,2358.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Chandigarh,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Ragi,0.0,1040.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Daman & Diu,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Delhi,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Goa,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Haryana,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Ragi,0.0,1072.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Jharkhand,Ragi,0.0,12720.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Karnataka,Ragi,0.0,2295994.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Kerala,Ragi,0.0,211.78,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Lakshadweep,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Manipur,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Meghalaya,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Mizoram,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Nagaland,Ragi,0.0,374.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Odisha,Ragi,0.0,73605.3,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Puducherry,Ragi,0.0,346.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Punjab,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Rajasthan,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Sikkim,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Ragi,0.0,412269.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Telangana,Ragi,0.0,945.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Tripura,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Ragi,0.0,0.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Uttarakhand,Ragi,0.0,113549.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+West Bengal,Ragi,0.0,5783.0,,0.1,,2.0,,non_bhuvan_median,,,,False,False
+Maharashtra,Rice,3446371.0,7547893.16,62800.0,0.85,1.5,0.021438,sheet,exact_sheet_100pct_bhuvan,0.0013,119.0127,0.0013,True,True
+Gujarat,Rice,0.0,4697770.0,0.0,0.099,,1.376,,no_target_median,,,,False,False
+Madhya Pradesh,Rice,15152551.0,13126081.0,405330.0,0.04,1.5,0.668749,sheet,exact_sheet_100pct_bhuvan,0.0,-13.3738,0.0,True,True
+Andaman & Nicobar,Rice,0.0,0.0,0.0,0.05,1.376,1.376,,no_target_kept,,,,False,False
+Andhra Pradesh,Rice,0.0,16839868.0,1451670.0,0.079,1.376,1.091194,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Arunachal Pradesh,Rice,0.0,254396.4,11730.0,0.099,1.376,0.465749,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Assam,Rice,0.0,12089798.0,517040.0,0.108,1.376,0.395987,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Bihar,Rice,0.0,12589306.0,478480.0,0.202,1.376,0.188153,des,exact_des_100pct_bhuvan,,0.0001,0.0001,True,True
+Chandigarh,Rice,0.0,462.0,340.0,0.099,1.376,7.433644,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Chhattisgarh,Rice,0.0,11224482.0,1288770.0,0.099,1.376,1.159775,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Dadar & Nagar Haveli,Rice,0.0,0.0,0.0,0.049,1.376,1.376,,no_target_kept,,,,False,False
+Daman & Diu,Rice,0.0,0.0,0.0,0.049,1.376,1.376,,no_target_kept,,,,False,False
+Delhi,Rice,0.0,0.0,190.0,0.099,,1.376,,no_target_median,,,,False,False
+Goa,Rice,0.0,239748.0,44690.0,0.257,1.376,0.725308,des,exact_des_100pct_bhuvan,,0.0001,0.0001,True,True
+Haryana,Rice,0.0,5921470.0,1785170.0,0.236,1.376,1.277433,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Himachal Pradesh,Rice,0.0,130054.0,40460.0,0.594,1.376,0.52374,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Jammu & Kashmir,Rice,0.0,0.0,1400.0,0.099,1.376,1.376,,no_target_kept,,,,False,False
+Jharkhand,Rice,0.0,8969350.0,1300730.0,0.198,1.376,0.732421,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Karnataka,Rice,0.0,8709353.0,263540.0,0.05,1.376,0.605188,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Kerala,Rice,0.0,1185368.98,4280.0,0.085,1.376,0.042479,des,exact_des_100pct_bhuvan,,0.0007,0.0007,True,True
+Lakshadweep,Rice,0.0,0.0,0.0,0.099,,1.376,,no_target_median,,,,False,False
+Manipur,Rice,0.0,232820.0,630.0,0.64,1.376,0.00422805,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Meghalaya,Rice,0.0,391608.0,10190.0,0.297,1.376,0.087613,des,exact_des_100pct_bhuvan,,0.0005,0.0005,True,True
+Mizoram,Rice,0.0,117672.0,520.0,0.489,1.376,0.00903694,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Nagaland,Rice,0.0,554669.0,8130.0,0.099,1.376,0.148054,des,exact_des_100pct_bhuvan,,-0.0003,-0.0003,True,True
+Odisha,Rice,0.0,23865100.0,678010.0,0.127,1.376,0.223702,des,exact_des_100pct_bhuvan,,0.0002,0.0002,True,True
+Puducherry,Rice,0.0,121030.0,990.0,0.049,1.376,0.166934,des,exact_des_100pct_bhuvan,,-0.0003,-0.0003,True,True
+Punjab,Rice,0.0,13751000.0,15311430.0,0.728,1.376,1.529502,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Rajasthan,Rice,0.0,577457.0,4930.0,0.099,1.376,0.086237,des,exact_des_100pct_bhuvan,,0.0004,0.0004,True,True
+Sikkim,Rice,0.0,15290.0,850.0,0.099,1.376,0.561534,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Tamil Nadu,Rice,0.0,14995063.0,872290.0,0.099,1.376,0.587594,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Telangana,Rice,0.0,34423292.0,0.0,0.079,1.376,1.376,,no_target_kept,,,,False,False
+Tripura,Rice,0.0,1577644.0,1900.0,0.079,1.376,0.015245,des,exact_des_100pct_bhuvan,,0.0023,0.0023,True,True
+Uttar Pradesh,Rice,20758689.79,26298440.0,6623210.0,0.269,1.376,1.186086,sheet,exact_sheet_100pct_bhuvan,-0.0,26.6864,-0.0,True,True
+Uttarakhand,Rice,0.0,1127971.0,34810.0,0.148,1.376,0.208518,des,exact_des_100pct_bhuvan,,-0.0002,-0.0002,True,True
+West Bengal,Rice,0.0,31674647.0,729580.0,0.035,1.376,0.658102,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Maharashtra,Safflower,20049.0,23977.26,,0.3,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Safflower,0.0,5306.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Assam,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Bihar,Safflower,0.0,69.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Safflower,0.0,35.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Delhi,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Goa,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Haryana,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Safflower,0.0,36.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Safflower,0.0,55864.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Kerala,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Manipur,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Odisha,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Punjab,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Telangana,Safflower,0.0,12041.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Tripura,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Safflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Safflower,0.0,6.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Sesamum,7751.5,8283.39,,0.8,1.2,1.2,,non_bhuvan_kept,,,,False,False
+Gujarat,Sesamum,0.0,282420.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Sesamum,0.0,145818.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Sesamum,0.0,16160.43,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Sesamum,0.0,2196.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Assam,Sesamum,0.0,8606.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Bihar,Sesamum,0.0,1157.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Chandigarh,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Sesamum,0.0,6886.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Daman & Diu,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Delhi,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Goa,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Haryana,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Sesamum,0.0,470.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Jharkhand,Sesamum,0.0,1648.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Karnataka,Sesamum,0.0,12889.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Kerala,Sesamum,0.0,163.09,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Lakshadweep,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Manipur,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Meghalaya,Sesamum,0.0,2260.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Mizoram,Sesamum,0.0,536.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Nagaland,Sesamum,0.0,886.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Odisha,Sesamum,0.0,8303.3,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Puducherry,Sesamum,0.0,1294.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Punjab,Sesamum,0.0,700.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Rajasthan,Sesamum,0.0,78567.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Sikkim,Sesamum,0.0,0.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Sesamum,0.0,47186.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Telangana,Sesamum,0.0,10769.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Tripura,Sesamum,0.0,3462.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Sesamum,121929.02,84107.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Uttarakhand,Sesamum,0.0,507.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+West Bengal,Sesamum,0.0,316641.0,,0.8,,1.2,,non_bhuvan_median,,,,False,False
+Maharashtra,Soyabean,4843609.2,13397438.16,,0.2,1.7,1.7,,non_bhuvan_kept,,,,False,False
+Gujarat,Soyabean,313676.69,372535.0,,0.17,1.7,1.7,,non_bhuvan_kept,,,,False,False
+Madhya Pradesh,Soyabean,5939664.0,6332061.0,,0.17,1.7,1.7,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Soyabean,0.0,53558.0,,0.307,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Soyabean,0.0,5231.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Assam,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Bihar,Soyabean,0.0,17355.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Chandigarh,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Soyabean,0.0,27107.0,,0.297,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Daman & Diu,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Delhi,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Goa,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Haryana,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Soyabean,0.0,341.0,,0.167,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Jammu & Kashmir,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Jharkhand,Soyabean,0.0,922.0,,0.327,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Karnataka,Soyabean,0.0,544687.0,,0.286,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Kerala,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Lakshadweep,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Manipur,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Meghalaya,Soyabean,0.0,3665.94,,0.593,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Mizoram,Soyabean,0.0,3753.0,,0.595,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Nagaland,Soyabean,0.0,17010.0,,0.158,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Odisha,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Puducherry,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Punjab,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Rajasthan,Soyabean,0.0,1207078.0,,0.331,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Sikkim,Soyabean,0.0,2794.0,,0.218,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Tamil Nadu,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Telangana,Soyabean,0.0,651042.0,,0.307,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Tripura,Soyabean,0.0,0.0,,0.2915,,2.297,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Soyabean,30947.18,11443.0,,0.228,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Soyabean,0.0,9581.0,,0.525,2.297,2.297,,non_bhuvan_kept,,,,False,False
+West Bengal,Soyabean,0.0,192.0,,0.2915,2.297,2.297,,non_bhuvan_kept,,,,False,False
+Maharashtra,Sugarcane,131648826.0,135754255.6,7719220.0,0.4,0.27,0.146587,sheet,exact_sheet_100pct_bhuvan,-0.0002,3.1182,-0.0002,True,True
+Gujarat,Sugarcane,15897027.97,13461256.0,186930.0,0.28,0.33,0.041996,sheet,exact_sheet_100pct_bhuvan,0.0007,-15.3216,0.0007,True,True
+Madhya Pradesh,Sugarcane,6357056.19,784509.0,460.0,0.28,0.05,0.00025843,sheet,exact_sheet_100pct_bhuvan,-0.0002,-87.6593,-0.0002,True,True
+Andaman & Nicobar,Sugarcane,0.0,0.0,0.0,0.376,0.357,0.357,,no_target_kept,,,,False,False
+Andhra Pradesh,Sugarcane,0.0,3078865.0,59660.0,0.792,0.357,0.024466,des,exact_des_100pct_bhuvan,,-0.001,-0.001,True,True
+Arunachal Pradesh,Sugarcane,0.0,46569.0,0.0,0.327,0.357,0.357,,no_target_kept,,,,False,False
+Assam,Sugarcane,0.0,1299006.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Bihar,Sugarcane,0.0,14452034.0,12770.0,0.248,0.357,0.00356295,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Chandigarh,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Chhattisgarh,Sugarcane,0.0,161903.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Dadar & Nagar Haveli,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Daman & Diu,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Delhi,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Goa,Sugarcane,0.0,30501.0,90.0,0.376,0.357,0.00784767,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Haryana,Sugarcane,0.0,0.0,242590.0,0.337,0.357,0.357,,no_target_kept,,,,False,False
+Himachal Pradesh,Sugarcane,0.0,21943.0,2500.0,0.376,0.357,0.303009,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Jammu & Kashmir,Sugarcane,0.0,0.0,0.0,0.376,0.357,0.357,,no_target_kept,,,,False,False
+Jharkhand,Sugarcane,0.0,0.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Karnataka,Sugarcane,0.0,62141822.0,1795870.0,0.202,0.357,0.143067,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Kerala,Sugarcane,0.0,10123.87,0.0,0.673,0.357,0.357,,no_target_kept,,,,False,False
+Lakshadweep,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Manipur,Sugarcane,0.0,289510.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Meghalaya,Sugarcane,0.0,365.0,0.0,0.286,0.357,0.357,,no_target_kept,,,,False,False
+Mizoram,Sugarcane,0.0,41371.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Nagaland,Sugarcane,0.0,108489.0,0.0,0.297,0.357,0.357,,no_target_kept,,,,False,False
+Odisha,Sugarcane,0.0,394375.5,0.0,0.198,0.357,0.357,,no_target_kept,,,,False,False
+Puducherry,Sugarcane,0.0,153360.0,0.0,0.198,0.357,0.357,,no_target_kept,,,,False,False
+Punjab,Sugarcane,0.0,7506000.0,10310.0,0.389,0.357,0.00353102,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+Rajasthan,Sugarcane,0.0,314986.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Sikkim,Sugarcane,0.0,0.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Tamil Nadu,Sugarcane,0.0,17658090.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Telangana,Sugarcane,0.0,2928516.0,0.0,0.792,0.357,0.357,,no_target_kept,,,,False,False
+Tripura,Sugarcane,0.0,37888.0,0.0,0.396,0.357,0.357,,no_target_kept,,,,False,False
+Uttar Pradesh,Sugarcane,220801266.01,239436000.0,14236750.0,0.362,0.357,0.178115,sheet,exact_sheet_100pct_bhuvan,-0.0001,8.4395,-0.0001,True,True
+Uttarakhand,Sugarcane,0.0,9001961.0,321330.0,0.148,0.357,0.241186,des,exact_des_100pct_bhuvan,,-0.0001,-0.0001,True,True
+West Bengal,Sugarcane,0.0,1442882.0,0.0,0.376,,0.357,,no_target_median,,,,False,False
+Maharashtra,Sunflower,7690.33,28500.9,,0.3,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Sunflower,0.0,34165.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Sunflower,0.0,571.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Assam,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Bihar,Sunflower,0.0,8997.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Sunflower,0.0,530.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Delhi,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Goa,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Haryana,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Sunflower,0.0,164.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Sunflower,0.0,465543.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Kerala,Sunflower,0.0,9.48,,0.3,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Manipur,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Sunflower,0.0,190.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Odisha,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Punjab,Sunflower,0.0,2900.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Sunflower,0.0,18045.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Telangana,Sunflower,0.0,21703.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Tripura,Sunflower,0.0,0.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Sunflower,1850.99,1847.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Sunflower,0.0,8.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Sunflower,0.0,5827.0,,0.3,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Tobacco,0.0,2236.0,,0.2,0.0,0.0,,no_factor_zero,,,,False,False
+Gujarat,Tobacco,0.0,784228.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Madhya Pradesh,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andaman & Nicobar,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Andhra Pradesh,Tobacco,0.0,187665.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Arunachal Pradesh,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Assam,Tobacco,0.0,45.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Bihar,Tobacco,0.0,18136.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chandigarh,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Chhattisgarh,Tobacco,0.0,26.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Dadar & Nagar Haveli,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Daman & Diu,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Delhi,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Goa,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Haryana,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Himachal Pradesh,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jammu & Kashmir,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Jharkhand,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Karnataka,Tobacco,0.0,56715.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Kerala,Tobacco,0.0,10.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Lakshadweep,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Manipur,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Meghalaya,Tobacco,0.0,755.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Mizoram,Tobacco,0.0,271.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Nagaland,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Odisha,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Puducherry,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Punjab,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Rajasthan,Tobacco,0.0,314.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Sikkim,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tamil Nadu,Tobacco,0.0,3194.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Telangana,Tobacco,0.0,16647.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Tripura,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttar Pradesh,Tobacco,140483.77,144448.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Uttarakhand,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+West Bengal,Tobacco,0.0,0.0,,0.2,,0.0,,no_factor_zero,,,,False,False
+Maharashtra,Urad,238554.0,401634.77,,0.1,1.0,1.0,,non_bhuvan_kept,,,,False,False
+Gujarat,Urad,0.0,143159.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Urad,319866.0,1675436.0,,0.5,1.3,1.3,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Urad,0.0,862284.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Urad,0.0,5182.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Assam,Urad,0.0,39545.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Bihar,Urad,0.0,5569.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Chandigarh,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Urad,0.0,45246.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Daman & Diu,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Delhi,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Goa,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Haryana,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Urad,0.0,4222.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Jharkhand,Urad,0.0,99877.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Karnataka,Urad,0.0,64197.9,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Kerala,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Lakshadweep,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Manipur,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Meghalaya,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Mizoram,Urad,0.0,0.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Nagaland,Urad,0.0,255.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Odisha,Urad,0.0,58351.7,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Puducherry,Urad,0.0,658.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Punjab,Urad,0.0,600.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Rajasthan,Urad,0.0,135199.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Sikkim,Urad,0.0,2590.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Urad,0.0,535030.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Telangana,Urad,0.0,73511.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Tripura,Urad,0.0,9340.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Urad,337102.03,546978.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Uttarakhand,Urad,0.0,11667.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+West Bengal,Urad,0.0,79208.0,,0.3,,1.15,,non_bhuvan_median,,,,False,False
+Maharashtra,Wheat,3495569.5,2301022.6,10.0,0.2,1.5,1.4303821e-05,sheet,exact_sheet_100pct_bhuvan,0.0,-34.1732,0.0,True,True
+Gujarat,Wheat,0.0,4103948.0,68600.0,0.099,,0.168845,des,exact_des_100pct_bhuvan,,0.0003,0.0003,True,True
+Madhya Pradesh,Wheat,40395871.0,34977038.0,3969010.0,0.2,1.8,0.491264,sheet,exact_sheet_100pct_bhuvan,-0.0001,-13.4144,-0.0001,True,True
+Andaman & Nicobar,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Andhra Pradesh,Wheat,0.0,72.0,0.0,0.099,1.496,1.496,,no_target_kept,,,,False,False
+Arunachal Pradesh,Wheat,0.0,7945.0,0.0,0.099,1.496,1.496,,no_target_kept,,,,False,False
+Assam,Wheat,0.0,12614.0,0.0,0.05,1.496,1.496,,no_target_kept,,,,False,False
+Bihar,Wheat,0.0,6600113.0,732300.0,0.103,1.496,1.07721,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Chandigarh,Wheat,0.0,2735.0,490.0,0.099,1.496,1.809687,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Chhattisgarh,Wheat,0.0,206899.0,2090.0,0.198,1.496,0.051018,des,exact_des_100pct_bhuvan,,0.0002,0.0002,True,True
+Dadar & Nagar Haveli,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Daman & Diu,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Delhi,Wheat,0.0,0.0,740.0,0.099,,1.496,,no_target_median,,,,False,False
+Goa,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Haryana,Wheat,0.0,11064250.0,1392440.0,0.083,1.496,1.51627,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Himachal Pradesh,Wheat,0.0,609314.0,29390.0,0.198,1.496,0.243609,des,exact_des_100pct_bhuvan,,0.0,0.0,True,True
+Jammu & Kashmir,Wheat,0.0,0.0,670.0,0.099,1.496,1.496,,no_target_kept,,,,False,False
+Jharkhand,Wheat,0.0,438543.0,10310.0,0.049,1.496,0.479789,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Karnataka,Wheat,0.0,199919.0,0.0,0.079,1.496,1.496,,no_target_kept,,,,False,False
+Kerala,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Lakshadweep,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Manipur,Wheat,0.0,5880.0,0.0,0.049,1.496,1.496,,no_target_kept,,,,False,False
+Meghalaya,Wheat,0.0,469.0,0.0,0.048,1.496,1.496,,no_target_kept,,,,False,False
+Mizoram,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Nagaland,Wheat,0.0,2570.0,0.0,0.099,1.496,1.496,,no_target_kept,,,,False,False
+Odisha,Wheat,0.0,345.2,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Puducherry,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Punjab,Wheat,0.0,16567400.0,8590470.0,0.368,1.496,1.409012,des,exact_des_100pct_bhuvan,,-0.0,-0.0,True,True
+Rajasthan,Wheat,0.0,11321021.0,34190.0,0.099,1.496,0.030506,des,exact_des_100pct_bhuvan,,0.0016,0.0016,True,True
+Sikkim,Wheat,0.0,486.0,0.0,0.098,1.496,1.496,,no_target_kept,,,,False,False
+Tamil Nadu,Wheat,0.0,0.0,0.0,0.099,,1.496,,no_target_median,,,,False,False
+Telangana,Wheat,0.0,8485.0,0.0,0.099,1.496,1.496,,no_target_kept,,,,False,False
+Tripura,Wheat,0.0,43.0,0.0,0.033,1.496,1.496,,no_target_kept,,,,False,False
+Uttar Pradesh,Wheat,35652860.0,38070490.0,5443720.0,0.139,1.496,1.098466,sheet,exact_sheet_100pct_bhuvan,0.0,6.781,0.0,True,True
+Uttarakhand,Wheat,0.0,830504.0,41940.0,0.099,1.496,0.510096,des,exact_des_100pct_bhuvan,,0.0001,0.0001,True,True
+West Bengal,Wheat,0.0,556901.0,0.0,0.05,1.496,1.496,,no_target_kept,,,,False,False
+Maharashtra,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Gujarat,Castor seed,1449988.0,0.0,,0.68,2.0,2.0,,non_bhuvan_kept,,,,False,False
+Madhya Pradesh,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Castor seed,0.0,0.0,,0.347,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Assam,Castor seed,0.0,0.0,,0.479,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Bihar,Castor seed,0.0,0.0,,0.053,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Chandigarh,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Castor seed,0.0,0.0,,0.214,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Daman & Diu,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Delhi,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Goa,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Haryana,Castor seed,0.0,0.0,,0.742,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Jharkhand,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Karnataka,Castor seed,0.0,0.0,,0.248,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Kerala,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Lakshadweep,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Manipur,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Meghalaya,Castor seed,0.0,0.0,,0.25,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Mizoram,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Nagaland,Castor seed,0.0,0.0,,0.604,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Odisha,Castor seed,0.0,0.0,,0.247,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Puducherry,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Punjab,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Rajasthan,Castor seed,0.0,0.0,,0.367,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Sikkim,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Castor seed,0.0,0.0,,0.445,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Telangana,Castor seed,0.0,0.0,,0.346,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Tripura,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+Uttarakhand,Castor seed,0.0,0.0,,0.347,,2.36,,non_bhuvan_median,,,,False,False
+West Bengal,Castor seed,0.0,0.0,,0.347,2.36,2.36,,non_bhuvan_kept,,,,False,False
+Maharashtra,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Gujarat,Potato,4013397.37,4176113.0,,0.66,0.81,0.81,,non_bhuvan_kept,,,,False,False
+Madhya Pradesh,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Andaman & Nicobar,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Andhra Pradesh,Potato,0.0,40737.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Arunachal Pradesh,Potato,0.0,48146.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Assam,Potato,0.0,965654.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Bihar,Potato,0.0,4422954.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Chandigarh,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Potato,0.0,102267.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Dadar & Nagar Haveli,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Daman & Diu,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Delhi,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Goa,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Haryana,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Himachal Pradesh,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Jammu & Kashmir,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Jharkhand,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Karnataka,Potato,0.0,448143.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Kerala,Potato,0.0,5949.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Lakshadweep,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Manipur,Potato,0.0,122810.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Meghalaya,Potato,0.0,154474.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Mizoram,Potato,0.0,2200.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Nagaland,Potato,0.0,58912.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Odisha,Potato,0.0,114661.4,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Puducherry,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Punjab,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Rajasthan,Potato,0.0,197380.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Sikkim,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Tamil Nadu,Potato,0.0,205682.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Telangana,Potato,0.0,54287.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Tripura,Potato,0.0,0.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Uttar Pradesh,Potato,0.0,24293501.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Uttarakhand,Potato,0.0,297434.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+West Bengal,Potato,0.0,14988997.0,,0.66,,0.81,,non_bhuvan_median,,,,False,False
+Maharashtra,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Gujarat,Rapeseed & Mustard,0.0,603773.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Madhya Pradesh,Rapeseed & Mustard,1298865.0,1960934.0,,0.53,1.8,1.8,,non_bhuvan_kept,,,,False,False
+Andaman & Nicobar,Rapeseed & Mustard,0.0,0.0,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Andhra Pradesh,Rapeseed & Mustard,0.0,1341.0,,0.307,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Arunachal Pradesh,Rapeseed & Mustard,0.0,29778.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Assam,Rapeseed & Mustard,0.0,250815.0,,0.396,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Bihar,Rapeseed & Mustard,0.0,106777.0,,0.346,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Chandigarh,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Chhattisgarh,Rapeseed & Mustard,0.0,17267.0,,0.941,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Dadar & Nagar Haveli,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Daman & Diu,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Delhi,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Goa,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Haryana,Rapeseed & Mustard,0.0,1414710.0,,0.738,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Himachal Pradesh,Rapeseed & Mustard,0.0,7247.0,,0.168,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Jammu & Kashmir,Rapeseed & Mustard,0.0,0.0,,0.148,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Jharkhand,Rapeseed & Mustard,0.0,320138.0,,0.247,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Karnataka,Rapeseed & Mustard,0.0,60.07,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Kerala,Rapeseed & Mustard,0.0,2.1,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Lakshadweep,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Manipur,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Meghalaya,Rapeseed & Mustard,0.0,9291.0,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Mizoram,Rapeseed & Mustard,0.0,560.0,,0.099,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Nagaland,Rapeseed & Mustard,0.0,15978.0,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Odisha,Rapeseed & Mustard,0.0,5124.0,,0.198,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Puducherry,Rapeseed & Mustard,0.0,0.0,,0.287,,2.4,,non_bhuvan_median,,,,False,False
+Punjab,Rapeseed & Mustard,0.0,70500.0,,0.842,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Rajasthan,Rapeseed & Mustard,0.0,6684158.0,,0.299,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Sikkim,Rapeseed & Mustard,0.0,2399.0,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Tamil Nadu,Rapeseed & Mustard,0.0,86.0,,0.037,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Telangana,Rapeseed & Mustard,0.0,0.0,,0.306,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Tripura,Rapeseed & Mustard,0.0,5736.0,,0.287,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Uttar Pradesh,Rapeseed & Mustard,2409179.33,1908905.0,,0.146,2.4,2.4,,non_bhuvan_kept,,,,False,False
+Uttarakhand,Rapeseed & Mustard,0.0,19089.0,,0.148,2.4,2.4,,non_bhuvan_kept,,,,False,False
+West Bengal,Rapeseed & Mustard,0.0,816597.0,,0.05,2.4,2.4,,non_bhuvan_kept,,,,False,False
