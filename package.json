@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --port 3000",
     "build": "next build",
+    "build:pages": "GITHUB_PAGES=true npm run build",
     "start": "next start --port 3000",
     "lint": "next lint"
   },

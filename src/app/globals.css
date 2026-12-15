@@ -15,8 +15,8 @@
   --ok: #067647;
   --shadow: 0 24px 60px rgba(6, 38, 28, 0.18);
   --radius: 18px;
-  --font-display: var(--font-display-loaded), Georgia, serif;
-  --font-body: var(--font-body-loaded), "Segoe UI", sans-serif;
+  --font-display: var(--font-display-loaded), "Fraunces", Georgia, serif;
+  --font-body: var(--font-body-loaded), "Manrope", "Segoe UI", sans-serif;
 }
 
 * {

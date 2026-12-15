@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Circle, CircleMarker, LayerGroup, Map as LeafletMap, TileLayer } from "leaflet";
+import { mapTileUrlTemplate, snapshotImageUrl } from "@/lib/site";
 
 export type Basemap = "satellite" | "road" | "vegetation";
 
@@ -33,17 +34,6 @@ const BASEMAPS: Array<{ id: Basemap; label: string; hint: string }> = [
   { id: "vegetation", label: "Vegetation", hint: "Plant greenness" },
 ];
 
-function snapshotUrl(lat: number, lon: number, radiusKm: number): string {
-  const q = new URLSearchParams({
-    lat: String(lat),
-    lon: String(lon),
-    radiusKm: String(radiusKm),
-    w: "1400",
-    h: "800",
-  });
-  return `/api/map/snapshot?${q}`;
-}
-
 export function AoiMap({
   lat,
   lon,
@@ -68,7 +58,7 @@ export function AoiMap({
     else setBasemapLocal(next);
   }
 
-  const snapshot = useMemo(() => snapshotUrl(lat, lon, radiusKm), [lat, lon, radiusKm]);
+  const snapshot = useMemo(() => snapshotImageUrl(lat, lon, radiusKm), [lat, lon, radiusKm]);
   const mapKey = `${lat.toFixed(5)}:${lon.toFixed(5)}:${radiusKm}`;
 
   useEffect(() => {
@@ -112,23 +102,23 @@ export function AoiMap({
         scrollWheelZoom: true,
       });
 
-      const satellite = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=satellite", {
+      const satellite = L.tileLayer(mapTileUrlTemplate("satellite"), {
         maxZoom: 18,
-        attribution: "Imagery © Esri / Maxar (proxied)",
+        attribution: "Imagery © Esri / Maxar",
       });
-      const road = L.tileLayer("/api/map/tile/{z}/{x}/{y}.png?layer=road", {
+      const road = L.tileLayer(mapTileUrlTemplate("road"), {
         maxZoom: 19,
-        attribution: "&copy; OpenStreetMap (proxied)",
+        attribution: "&copy; OpenStreetMap",
       });
-      const vegetation = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=vegetation", {
+      const vegetation = L.tileLayer(mapTileUrlTemplate("vegetation"), {
         maxZoom: 9,
         opacity: 0.92,
-        attribution: "MODIS NDVI © NASA GIBS (proxied)",
+        attribution: "MODIS NDVI © NASA GIBS",
       });
-      const labels = L.tileLayer("/api/map/tile/{z}/{x}/{y}?layer=labels", {
+      const labels = L.tileLayer(mapTileUrlTemplate("labels"), {
         maxZoom: 18,
         opacity: 0.95,
-        attribution: "Labels © Esri (proxied)",
+        attribution: "Labels © Esri",
       });
 
       const overlays = L.layerGroup().addTo(map);

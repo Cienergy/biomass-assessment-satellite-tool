@@ -20,6 +20,23 @@ npm run dev
 
 Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
+## GitHub Pages
+
+Static export runs the assessment libraries in the browser (no Node API routes).
+
+```bash
+# locally (API routes are moved aside by CI; for a manual check:)
+mv src/app/api /tmp/canopy-api && GITHUB_PAGES=true npm run build; mv /tmp/canopy-api src/app/api
+```
+
+CI workflow: `.github/workflows/github-pages.yml` builds `out/` and deploys with Actions.
+
+1. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**
+2. Push to `main` (or run the workflow from this branch)
+3. Site URL: `https://cienergy.github.io/biomass-assessment-satellite-tool/`
+
+Note: the repository is currently **private**. Public Pages URLs need a public repo (or an org plan that allows Pages on private repos).
+
 ## Live satellite data
 
 Primary path uses the public [Planetary Computer](https://planetarycomputer.microsoft.com/) STAC + statistics API over your AOI polygon. `AGROMONITORING_API_KEY` is optional and only used if Planetary Computer fails.
