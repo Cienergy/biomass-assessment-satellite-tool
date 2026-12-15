@@ -483,7 +483,7 @@ If sheet base is 0: `RCR = T / (DES_base × SF)`.
 | Solvable districts | {len(solvable)} |
 | Primary exact ~100% | **{n100}/{len(solvable)} ({100 * n100 / len(solvable):.2f}%)** |
 | Within ±10% | **{n10}/{len(solvable)}** |
-| Max \|error\| | {max_abs:.8f}% |
+| Max |error| | {max_abs:.8f}% |
 | State exact 100% | **{st100}/{len(st_solv)}** |
 
 ## Pune sugarcane
