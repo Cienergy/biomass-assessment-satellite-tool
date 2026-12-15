@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useMemo, useState, useTransition } from "react";
 import type { AssessmentResult } from "@/lib/types";
+import { DEFAULT_LAYERS, type MapLayers } from "./AoiMap";
 import { IndexChart } from "./IndexChart";
 
 const AoiMap = dynamic(() => import("./AoiMap").then((m) => m.AoiMap), {
@@ -30,32 +31,9 @@ export function Platform() {
   const [result, setResult] = useState<AssessmentResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
+  const [layers, setLayers] = useState<MapLayers>(DEFAULT_LAYERS);
 
   const weatherSlice = useMemo(() => result?.weather.slice(-7) ?? [], [result]);
-
-  const mapView = useMemo(() => {
-    if (result) {
-      return {
-        lat: result.location.lat,
-        lon: result.location.lon,
-        radiusKm: result.location.radiusKm,
-        label: result.location.label,
-        vigor: result.biomass.vigor,
-        moistureStress: result.biomass.moistureStress,
-      };
-    }
-    const parsedLat = Number(lat);
-    const parsedLon = Number(lon);
-    const parsedRadius = Number(radiusKm);
-    return {
-      lat: Number.isFinite(parsedLat) ? parsedLat : 19.076,
-      lon: Number.isFinite(parsedLon) ? parsedLon : 72.8777,
-      radiusKm: Number.isFinite(parsedRadius) && parsedRadius > 0 ? parsedRadius : 1,
-      label: mode === "pin" ? `PIN ${pin || "—"}` : mode === "place" ? place || "Place" : "Coordinates",
-      vigor: "—",
-      moistureStress: "—",
-    };
-  }, [result, lat, lon, radiusKm, mode, pin, place]);
 
   function onSubmit(event: React.FormEvent) {
     event.preventDefault();
@@ -79,8 +57,9 @@ export function Platform() {
           throw new Error(data.error || "Assessment failed");
         }
         setResult(data as AssessmentResult);
+        setLayers({ ...DEFAULT_LAYERS, ndviPoints: true });
         requestAnimationFrame(() => {
-          document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" });
+          document.getElementById("map-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
         });
       } catch (err) {
         setResult(null);
@@ -92,18 +71,8 @@ export function Platform() {
   return (
     <>
       <header className="hero">
-        <div className="hero-map-bleed" aria-label="Satellite map">
-          <AoiMap
-            variant="full"
-            lat={mapView.lat}
-            lon={mapView.lon}
-            radiusKm={mapView.radiusKm}
-            label={mapView.label}
-            vigor={mapView.vigor}
-            moistureStress={mapView.moistureStress}
-          />
-        </div>
-        <div className="hero-scrim" aria-hidden />
+        <div className="hero-sky" aria-hidden />
+        <div className="field-mosaic" aria-hidden />
         <div className="hero-content">
           <h1 className="brand">
             <span>Cienergy · satellite cultivation</span>
@@ -207,8 +176,8 @@ export function Platform() {
               </div>
             </div>
             <p className="hint">
-              Live Sentinel-2 vegetation via Microsoft Planetary Computer (no key). Weather / soil moisture via
-              Open-Meteo. Map imagery is proxied Esri World Imagery.
+              Live Sentinel-2 vegetation via Microsoft Planetary Computer. After assess, open the Satellite map
+              section to toggle layers.
             </p>
           </form>
         </div>
@@ -229,18 +198,43 @@ export function Platform() {
               </div>
             )}
 
+            <section id="map-section" className="map-section">
+              <div className="section-head">
+                <div>
+                  <h2>Satellite map</h2>
+                  <p>
+                    {result.location.label} — turn layers on or off to inspect the AOI.
+                  </p>
+                </div>
+                <div className="meta">
+                  <div>
+                    {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
+                  </div>
+                  <div>
+                    r = {result.location.radiusKm} km · {result.location.areaHa} ha
+                  </div>
+                </div>
+              </div>
+
+              <AoiMap
+                lat={result.location.lat}
+                lon={result.location.lon}
+                radiusKm={result.location.radiusKm}
+                label={result.location.label}
+                vigor={result.biomass.vigor}
+                moistureStress={result.biomass.moistureStress}
+                layers={layers}
+                onLayersChange={setLayers}
+                indices={result.indices}
+              />
+            </section>
+
             <div className="section-head">
               <div>
                 <h2>Field pulse</h2>
-                <p>{result.location.label}</p>
+                <p>Vegetation indices and biomass for the AOI.</p>
               </div>
               <div className="meta">
-                <div>
-                  {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
-                </div>
-                <div>
-                  r = {result.location.radiusKm} km · {result.location.areaHa} ha
-                </div>
                 <div>
                   veg · {result.dataSource.vegetation} · weather · {result.dataSource.weather}
                 </div>
@@ -346,8 +340,7 @@ export function Platform() {
 
       <footer className="footer">
         Canopy uses Microsoft Planetary Computer (Sentinel-2) for vegetation indices and Open-Meteo for weather / soil
-        moisture. PIN and place lookup via OpenStreetMap Nominatim. Designed for Cienergy biomass aggregation
-        workflows.
+        moisture. Map tiles are proxied Esri / OSM. Designed for Cienergy biomass aggregation workflows.
       </footer>
     </>
   );

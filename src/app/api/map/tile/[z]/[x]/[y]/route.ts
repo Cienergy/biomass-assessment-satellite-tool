@@ -20,7 +20,9 @@ export async function GET(request: Request, context: Ctx) {
   const upstream =
     layer === "streets"
       ? `https://tile.openstreetmap.org/${zi}/${xi}/${yi}.png`
-      : `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${zi}/${yi}/${xi}`;
+      : layer === "labels"
+        ? `https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/${zi}/${yi}/${xi}`
+        : `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${zi}/${yi}/${xi}`;
 
   const res = await fetch(upstream, {
     headers: {
