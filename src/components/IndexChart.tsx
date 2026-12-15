@@ -34,7 +34,7 @@ export function IndexChart({ points }: Props) {
   const height = 220;
   const padLeft = 44;
   const padRight = 8;
-  const padTop = 8;
+  const padTop = 18;
   const padBottom = 8;
   const plotW = width - padLeft - padRight;
   const plotH = height - padTop - padBottom;
@@ -59,12 +59,8 @@ export function IndexChart({ points }: Props) {
         role="img"
         aria-label="Plant health over time with Y-axis index values"
       >
-        <text
-          x={4}
-          y={padTop + 10}
-          className="chart-axis-unit"
-        >
-          index
+        <text x={padLeft} y={padTop - 2} className="chart-axis-unit">
+          index (0–1)
         </text>
         {Y_TICKS.map((value) => {
           const yNorm = (value - MIN_Y) / (MAX_Y - MIN_Y);

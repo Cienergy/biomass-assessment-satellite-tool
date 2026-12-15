@@ -309,7 +309,7 @@ export function Platform() {
                   <div className="bar">
                     <label>
                       <span>Peak plant cover (index)</span>
-                      <span>{result.biomass.peakNdvi.toFixed(2)}</span>
+                      <span>{result.biomass.peakNdvi.toFixed(2)} index</span>
                     </label>
                     <div className="track">
                       <div className="fill" style={{ width: `${Math.min(100, result.biomass.peakNdvi * 100)}%` }} />
