@@ -48,17 +48,48 @@ export type BiomassEstimate = {
   notes: string[];
 };
 
+export type CropKind = "wheat" | "rice" | "sugarcane";
+
+export type CropYearPoint = {
+  year: string;
+  areaLakhHa: number;
+  productionLakhT: number;
+  yieldKgHa: number;
+  yieldTonnesPerHa: number;
+};
+
+export type CropStat = {
+  crop: CropKind;
+  label: string;
+  areaLakhHa: number;
+  productionLakhT: number;
+  yieldKgHa: number;
+  yieldTonnesPerHa: number;
+  year: string;
+  series: CropYearPoint[];
+};
+
+export type CropProductionBundle = {
+  state: string;
+  stateSlug: string;
+  source: "upag" | "curated-moa";
+  notice?: string;
+  crops: CropStat[];
+};
+
 export type AssessmentResult = {
   location: ResolvedLocation;
   dataSource: {
     vegetation: "planetary-computer" | "agromonitoring" | "sample";
     weather: "open-meteo" | "sample";
+    crops: "upag" | "curated-moa";
     sampleNotice?: string;
   };
   indices: IndexPoint[];
   latest: IndexPoint | null;
   weather: WeatherDay[];
   biomass: BiomassEstimate;
+  crops: CropProductionBundle;
   polygon: {
     type: "Polygon";
     coordinates: number[][][];

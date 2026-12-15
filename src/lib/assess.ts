@@ -23,6 +23,7 @@ function bboxSpanKm(ring: number[][]): number {
   const dLon = (maxX - minX) * 111.32 * Math.cos((midLat * Math.PI) / 180);
   return Math.max(dLat, dLon);
 }
+import { fetchCropProduction } from "./crops";
 import { geocodePin, geocodePlace } from "./geocode";
 import { fetchWeather } from "./openmeteo";
 import { fetchPlanetaryIndices } from "./planetary";
@@ -164,20 +165,25 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
     weather = synthesizeWeather(location.lat);
   }
 
+  const crops = await fetchCropProduction(location.lat, location.lon, location.label);
   const biomass = estimateBiomass(indices, location.areaHa, weather);
   const latest = indices.length ? indices[indices.length - 1] : null;
+
+  const notices = [sampleNotice, crops.notice].filter(Boolean).join(" ");
 
   return {
     location,
     dataSource: {
       vegetation: vegetationSource,
       weather: weatherSource,
-      sampleNotice,
+      crops: crops.source,
+      sampleNotice: notices || undefined,
     },
     indices,
     latest,
     weather,
     biomass,
+    crops,
     polygon: {
       type: "Polygon",
       coordinates: [ring],

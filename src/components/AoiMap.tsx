@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Circle, CircleMarker, LayerGroup, Map as LeafletMap, TileLayer } from "leaflet";
-import type { IndexPoint } from "@/lib/types";
 
 type Props = {
   lat: number;
@@ -11,7 +10,6 @@ type Props = {
   label?: string;
   vigor?: string;
   moistureStress?: string;
-  indices?: IndexPoint[];
 };
 
 type MapBundle = {
@@ -21,7 +19,6 @@ type MapBundle = {
   labels: TileLayer;
   aoi: Circle | null;
   center: CircleMarker | null;
-  ndviGroup: LayerGroup;
 };
 
 function snapshotUrl(lat: number, lon: number, radiusKm: number): string {
@@ -35,14 +32,6 @@ function snapshotUrl(lat: number, lon: number, radiusKm: number): string {
   return `/api/map/snapshot?${q}`;
 }
 
-function ndviColor(ndvi: number): string {
-  if (ndvi < 0.2) return "#a56b3a";
-  if (ndvi < 0.4) return "#c6a15b";
-  if (ndvi < 0.55) return "#7fad4a";
-  if (ndvi < 0.7) return "#1f6a4f";
-  return "#0b3d2e";
-}
-
 export function AoiMap({
   lat,
   lon,
@@ -50,7 +39,6 @@ export function AoiMap({
   label = "Area of interest",
   vigor,
   moistureStress,
-  indices = [],
 }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const bundleRef = useRef<MapBundle | null>(null);
@@ -114,7 +102,6 @@ export function AoiMap({
       }).addTo(map);
 
       const overlays = L.layerGroup().addTo(map);
-      const ndviGroup = L.layerGroup().addTo(map);
 
       const aoi = L.circle([lat, lon], {
         radius: Math.max(radiusKm, 0.05) * 1000, // metres
@@ -152,7 +139,6 @@ export function AoiMap({
         labels,
         aoi,
         center,
-        ndviGroup,
       };
       setReady(true);
 
@@ -184,44 +170,6 @@ export function AoiMap({
       setReady(false);
     };
   }, [mapKey, lat, lon, radiusKm, label, vigor, moistureStress]);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    async function paintNdvi() {
-      const bundle = bundleRef.current;
-      if (!bundle || !ready || cancelled) return;
-      const leafletMod = await import("leaflet");
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const L = ((leafletMod as any).default ?? leafletMod) as typeof import("leaflet");
-      if (cancelled || !bundleRef.current) return;
-
-      const { ndviGroup } = bundleRef.current;
-      ndviGroup.clearLayers();
-
-      const recent = indices.slice(-8);
-      recent.forEach((point, i) => {
-        const angle = (i / Math.max(recent.length, 1)) * Math.PI * 2;
-        const ring = radiusKm * 0.55;
-        const dLat = (Math.sin(angle) * ring) / 111.32;
-        const dLon = (Math.cos(angle) * ring) / (111.32 * Math.cos((lat * Math.PI) / 180) || 1);
-        L.circleMarker([lat + dLat, lon + dLon], {
-          radius: 8,
-          color: "#fff",
-          weight: 1,
-          fillColor: ndviColor(point.ndvi),
-          fillOpacity: 0.85,
-        })
-          .bindPopup(`Plant cover ${point.ndvi.toFixed(2)} (index) · ${point.date}`)
-          .addTo(ndviGroup);
-      });
-    }
-
-    void paintNdvi();
-    return () => {
-      cancelled = true;
-    };
-  }, [indices, ready, lat, lon, radiusKm, mapKey]);
 
   return (
     <div className="map-shell map-shell-section" id="satellite-map">
