@@ -165,8 +165,14 @@ export async function runAssessment(body: AssessRequestBody): Promise<Assessment
     weather = synthesizeWeather(location.lat);
   }
 
-  const crops = await fetchCropProduction(location.lat, location.lon, location.label);
   const biomass = estimateBiomass(indices, location.areaHa, weather);
+  const crops = await fetchCropProduction(
+    location.lat,
+    location.lon,
+    location.label,
+    location.areaHa,
+    biomass.fvc,
+  );
   const latest = indices.length ? indices[indices.length - 1] : null;
 
   const notices = [sampleNotice, crops.notice].filter(Boolean).join(" ");

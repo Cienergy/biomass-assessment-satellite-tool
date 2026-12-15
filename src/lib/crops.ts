@@ -1,14 +1,14 @@
-import { round } from "./geo";
-import type { CropProductionBundle, CropStat } from "./types";
+import { clamp, round } from "./geo";
+import type { CropKind, CropProductionBundle, CropStat, CropYearPoint } from "./types";
 
 const UPAG =
   "https://data.upag.gov.in/v1/upag/api-data-share/apy/estimates";
 
 const CROPS = [
-  { key: "wheat", upag: "wheat", label: "Wheat" },
-  { key: "rice", upag: "rice", label: "Rice" },
-  { key: "sugarcane", upag: "sugarcane_used_as_such", label: "Sugarcane" },
-] as const;
+  { key: "wheat" as const, upag: "wheat", label: "Wheat" },
+  { key: "rice" as const, upag: "rice", label: "Rice" },
+  { key: "sugarcane" as const, upag: "sugarcane_used_as_such", label: "Sugarcane" },
+];
 
 /** Map common Nominatim / place strings to UPAg state slugs. */
 const STATE_SLUGS: Array<{ match: RegExp; slug: string; label: string }> = [
@@ -46,17 +46,26 @@ type UpagRow = {
   value_tonnes_per_ha?: number | null;
 };
 
+type StateYearRow = {
+  year: string;
+  /** State sown area in hectares. */
+  areaHa: number;
+  yieldKgHa: number;
+};
+
+type StateCropSeries = {
+  crop: CropKind;
+  label: string;
+  series: StateYearRow[];
+};
+
 /**
  * Published DES / MoA-style state APY (area lakh ha, production lakh t, yield kg/ha).
- * Used when live UPAg / data.gov.in cannot be reached from the server.
- * Figures are rounded reference values for planning UI, not a substitute for official releases.
+ * Used only as yield + crop-mix priors; results are scaled to the selected circle.
  */
 const CURATED: Record<
   string,
-  Record<
-    string,
-    Array<{ year: string; areaLakhHa: number; productionLakhT: number; yieldKgHa: number }>
-  >
+  Record<string, Array<{ year: string; areaLakhHa: number; productionLakhT: number; yieldKgHa: number }>>
 > = {
   all_india: {
     wheat: [
@@ -171,24 +180,107 @@ function matchState(text: string): { slug: string; label: string } | null {
   return null;
 }
 
+/**
+ * Estimate wheat / rice / sugarcane inside the selected circle:
+ * AOI crop area = circle ha × satellite plant cover × state crop-mix share
+ * AOI production = AOI crop area × state yield (t/ha)
+ */
 export async function fetchCropProduction(
   lat: number,
   lon: number,
-  locationLabel?: string,
+  locationLabel: string | undefined,
+  aoiAreaHa: number,
+  cultivatedFraction: number,
 ): Promise<CropProductionBundle> {
   const state = await resolveIndianState(lat, lon, locationLabel);
+  const plantCover = clamp(cultivatedFraction, 0.02, 0.95);
+
+  let stateCrops: StateCropSeries[] = [];
+  let source: CropProductionBundle["source"] = "curated-moa";
+  let yieldLabel = state.label;
 
   try {
-    const live = await fetchUpag(state.slug, state.label);
-    if (live.crops.length) return live;
+    stateCrops = await fetchUpagStateSeries(state.slug);
+    if (stateCrops.length) {
+      source = "upag";
+    }
   } catch {
-    // try curated
+    stateCrops = [];
   }
 
-  return curatedBundle(state.slug, state.label, "live-unavailable");
+  if (!stateCrops.length) {
+    const curated = curatedStateSeries(state.slug);
+    stateCrops = curated.crops;
+    yieldLabel = curated.label;
+    source = "curated-moa";
+  }
+
+  const crops = scaleStateSeriesToAoi(stateCrops, aoiAreaHa, plantCover);
+
+  return {
+    state: yieldLabel,
+    stateSlug: state.slug,
+    source,
+    cultivatedFraction: round(plantCover, 3),
+    aoiAreaHa: round(aoiAreaHa, 2),
+    notice:
+      source === "upag"
+        ? `Wheat, rice and sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} yield / crop-mix from open UPAg APY.`
+        : `Wheat, rice and sugarcane are estimated for your ${round(aoiAreaHa, 1)} ha circle using satellite plant cover (${(plantCover * 100).toFixed(0)}%) and ${yieldLabel} yield / crop-mix priors (live UPAg unreachable; Bhuvan has no open crop-production API).`,
+    crops,
+  };
 }
 
-async function fetchUpag(stateSlug: string, stateLabel: string): Promise<CropProductionBundle> {
+function scaleStateSeriesToAoi(
+  stateCrops: StateCropSeries[],
+  aoiAreaHa: number,
+  plantCover: number,
+): CropStat[] {
+  const years = new Set<string>();
+  for (const crop of stateCrops) {
+    for (const row of crop.series) years.add(row.year);
+  }
+  const yearList = [...years].sort();
+
+  return stateCrops.map((crop) => {
+    const byYear = new Map(crop.series.map((r) => [r.year, r]));
+    const series: CropYearPoint[] = yearList
+      .map((year) => {
+        const row = byYear.get(year);
+        if (!row) return null;
+        const totalMixHa = stateCrops.reduce((sum, c) => {
+          const peer = c.series.find((s) => s.year === year);
+          return sum + (peer?.areaHa ?? 0);
+        }, 0);
+        const share = totalMixHa > 0 ? row.areaHa / totalMixHa : 1 / stateCrops.length;
+        const areaHa = aoiAreaHa * plantCover * share;
+        const yieldTonnesPerHa = row.yieldKgHa / 1000;
+        const productionTonnes = areaHa * yieldTonnesPerHa;
+        return {
+          year,
+          areaHa: round(areaHa, 2),
+          productionTonnes: round(productionTonnes, 1),
+          yieldKgHa: round(row.yieldKgHa, 0),
+          yieldTonnesPerHa: round(yieldTonnesPerHa, 2),
+        } satisfies CropYearPoint;
+      })
+      .filter((r): r is CropYearPoint => r != null);
+
+    const latest = series[series.length - 1];
+    return {
+      crop: crop.crop,
+      label: crop.label,
+      areaHa: latest?.areaHa ?? 0,
+      productionTonnes: latest?.productionTonnes ?? 0,
+      yieldKgHa: latest?.yieldKgHa ?? 0,
+      yieldTonnesPerHa: latest?.yieldTonnesPerHa ?? 0,
+      year: latest?.year ?? "—",
+      series,
+    } satisfies CropStat;
+  });
+}
+
+async function fetchUpagStateSeries(stateSlug: string): Promise<StateCropSeries[]> {
   const cropParam = CROPS.map((c) => c.upag).join(",");
   const url = new URL(UPAG);
   url.searchParams.set("from_year", "2021-22");
@@ -211,31 +303,22 @@ async function fetchUpag(stateSlug: string, stateLabel: string): Promise<CropPro
     throw new Error(`UPAg crop API failed (${res.status})`);
   }
 
-  const body = (await res.json()) as { data?: UpagRow[]; records?: UpagRow[]; meta?: unknown };
-  const rows = body.data ?? body.records ?? (Array.isArray(body) ? (body as UpagRow[]) : []);
+  const body = (await res.json()) as { data?: UpagRow[]; records?: UpagRow[] };
+  const rows = body.data ?? body.records ?? [];
   if (!Array.isArray(rows) || !rows.length) {
     throw new Error("UPAg returned no crop rows");
   }
 
-  const crops = CROPS.map((crop) => assembleCrop(crop.key, crop.label, rows)).filter(
-    (c): c is CropStat => c != null,
+  return CROPS.map((crop) => assembleStateSeries(crop.key, crop.label, rows)).filter(
+    (c): c is StateCropSeries => c != null,
   );
-
-  return {
-    state: stateLabel,
-    stateSlug,
-    source: "upag",
-    notice:
-      "State crop area, production and yield from the open UPAg (Ministry of Agriculture) APY API. Bhuvan does not publish an open wheat/rice/sugarcane production API.",
-    crops,
-  };
 }
 
-function assembleCrop(
-  key: CropStat["crop"],
+function assembleStateSeries(
+  key: CropKind,
   label: string,
   rows: UpagRow[],
-): CropStat | null {
+): StateCropSeries | null {
   const relevant = rows.filter((r) => {
     const crop = (r.crop ?? "").toLowerCase();
     if (key === "wheat") return crop.includes("wheat");
@@ -244,11 +327,7 @@ function assembleCrop(
   });
   if (!relevant.length) return null;
 
-  const byYear = new Map<
-    string,
-    { areaLakhHa?: number; productionLakhT?: number; yieldKgHa?: number }
-  >();
-
+  const byYear = new Map<string, { areaLakhHa?: number; yieldKgHa?: number }>();
   for (const row of relevant) {
     const year = row.crop_year ?? "";
     if (!year) continue;
@@ -256,7 +335,6 @@ function assembleCrop(
     const metric = (row.metric ?? "").toLowerCase();
     const value = typeof row.value === "number" ? row.value : null;
     if (metric.includes("area") && value != null) bucket.areaLakhHa = value;
-    if (metric.includes("production") && value != null) bucket.productionLakhT = value;
     if (metric.includes("yield")) {
       if (typeof row.value_kg_per_ha === "number") bucket.yieldKgHa = row.value_kg_per_ha;
       else if (value != null) bucket.yieldKgHa = value;
@@ -267,68 +345,34 @@ function assembleCrop(
   const series = [...byYear.entries()]
     .map(([year, v]) => ({
       year,
-      areaLakhHa: round(v.areaLakhHa ?? 0, 2),
-      productionLakhT: round(v.productionLakhT ?? 0, 2),
+      areaHa: round((v.areaLakhHa ?? 0) * 100_000, 0),
       yieldKgHa: round(v.yieldKgHa ?? 0, 0),
-      yieldTonnesPerHa: round((v.yieldKgHa ?? 0) / 1000, 2),
     }))
-    .filter((s) => s.productionLakhT > 0 || s.areaLakhHa > 0)
+    .filter((s) => s.areaHa > 0 || s.yieldKgHa > 0)
     .sort((a, b) => a.year.localeCompare(b.year));
 
   if (!series.length) return null;
-  const latest = series[series.length - 1];
-
-  return {
-    crop: key,
-    label,
-    areaLakhHa: latest.areaLakhHa,
-    productionLakhT: latest.productionLakhT,
-    yieldKgHa: latest.yieldKgHa,
-    yieldTonnesPerHa: latest.yieldTonnesPerHa,
-    year: latest.year,
-    series,
-  };
+  return { crop: key, label, series };
 }
 
-function curatedBundle(
-  stateSlug: string,
-  stateLabel: string,
-  reason: "live-unavailable",
-): CropProductionBundle {
+function curatedStateSeries(stateSlug: string): { label: string; crops: StateCropSeries[] } {
   const table = CURATED[stateSlug] ?? CURATED.all_india;
-  const usedLabel = CURATED[stateSlug] ? stateLabel : "All India";
-  const usedSlug = CURATED[stateSlug] ? stateSlug : "all_india";
+  const label = CURATED[stateSlug]
+    ? STATE_SLUGS.find((s) => s.slug === stateSlug)?.label ?? stateSlug
+    : "All India";
 
-  const crops: CropStat[] = CROPS.map((crop) => {
+  const crops: StateCropSeries[] = CROPS.map((crop) => {
     const seriesRaw = table[crop.key] ?? CURATED.all_india[crop.key];
-    const series = seriesRaw.map((s) => ({
-      year: s.year,
-      areaLakhHa: s.areaLakhHa,
-      productionLakhT: s.productionLakhT,
-      yieldKgHa: s.yieldKgHa,
-      yieldTonnesPerHa: round(s.yieldKgHa / 1000, 2),
-    }));
-    const latest = series[series.length - 1];
     return {
       crop: crop.key,
       label: crop.label,
-      areaLakhHa: latest.areaLakhHa,
-      productionLakhT: latest.productionLakhT,
-      yieldKgHa: latest.yieldKgHa,
-      yieldTonnesPerHa: latest.yieldTonnesPerHa,
-      year: latest.year,
-      series,
+      series: seriesRaw.map((s) => ({
+        year: s.year,
+        areaHa: round(s.areaLakhHa * 100_000, 0),
+        yieldKgHa: s.yieldKgHa,
+      })),
     };
   });
 
-  return {
-    state: usedLabel,
-    stateSlug: usedSlug,
-    source: "curated-moa",
-    notice:
-      reason === "live-unavailable"
-        ? `Bhuvan has no open crop-production API for wheat/rice/sugarcane. Live UPAg open APY could not be reached from this server, so showing published MoA-style reference figures for ${usedLabel}.`
-        : undefined,
-    crops,
-  };
+  return { label, crops };
 }

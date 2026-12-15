@@ -52,8 +52,10 @@ export type CropKind = "wheat" | "rice" | "sugarcane";
 
 export type CropYearPoint = {
   year: string;
-  areaLakhHa: number;
-  productionLakhT: number;
+  /** Estimated crop area inside the selected circle (hectares). */
+  areaHa: number;
+  /** Estimated production inside the selected circle (tonnes). */
+  productionTonnes: number;
   yieldKgHa: number;
   yieldTonnesPerHa: number;
 };
@@ -61,8 +63,8 @@ export type CropYearPoint = {
 export type CropStat = {
   crop: CropKind;
   label: string;
-  areaLakhHa: number;
-  productionLakhT: number;
+  areaHa: number;
+  productionTonnes: number;
   yieldKgHa: number;
   yieldTonnesPerHa: number;
   year: string;
@@ -73,6 +75,9 @@ export type CropProductionBundle = {
   state: string;
   stateSlug: string;
   source: "upag" | "curated-moa";
+  /** Plant-covered fraction of the selected circle used for the estimate (0–1). */
+  cultivatedFraction: number;
+  aoiAreaHa: number;
   notice?: string;
   crops: CropStat[];
 };

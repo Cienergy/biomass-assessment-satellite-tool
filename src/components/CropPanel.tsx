@@ -13,6 +13,17 @@ const ACCENT: Record<CropStat["crop"], string> = {
   sugarcane: "#6a9a2a",
 };
 
+function formatTonnes(value: number): string {
+  if (value >= 1000) return value.toLocaleString(undefined, { maximumFractionDigits: 0 });
+  if (value >= 100) return value.toLocaleString(undefined, { maximumFractionDigits: 1 });
+  return value.toLocaleString(undefined, { maximumFractionDigits: 2 });
+}
+
+function formatHa(value: number): string {
+  if (value >= 100) return value.toLocaleString(undefined, { maximumFractionDigits: 0 });
+  return value.toLocaleString(undefined, { maximumFractionDigits: 1 });
+}
+
 export function CropPanel({ crops }: Props) {
   const list = crops.crops;
   const [active, setActive] = useState<CropStat["crop"]>(list[0]?.crop ?? "wheat");
@@ -23,12 +34,12 @@ export function CropPanel({ crops }: Props) {
 
   if (!crop) return null;
 
-  const maxProduction = Math.max(...crop.series.map((s) => s.productionLakhT), 1);
+  const maxProduction = Math.max(...crop.series.map((s) => s.productionTonnes), 1);
   const accent = ACCENT[crop.crop];
   const prev = crop.series.length > 1 ? crop.series[crop.series.length - 2] : null;
   const deltaPct =
-    prev && prev.productionLakhT > 0
-      ? ((crop.productionLakhT - prev.productionLakhT) / prev.productionLakhT) * 100
+    prev && prev.productionTonnes > 0
+      ? ((crop.productionTonnes - prev.productionTonnes) / prev.productionTonnes) * 100
       : null;
 
   return (
@@ -37,11 +48,14 @@ export function CropPanel({ crops }: Props) {
         <div>
           <h2 id="crop-panel-title">Wheat, rice & sugarcane</h2>
           <p>
-            State production for {crops.state} · latest year {crop.year}
+            Estimated for your selected circle ({formatHa(crops.aoiAreaHa)} ha ·{" "}
+            {(crops.cultivatedFraction * 100).toFixed(0)}% plant cover) using {crops.state} yields
           </p>
         </div>
         <div className="meta">
-          <div>{crops.source === "upag" ? "Live UPAg APY" : "MoA-style reference"}</div>
+          <div>
+            {crops.source === "upag" ? "UPAg yields · AOI scaled" : "Reference yields · AOI scaled"}
+          </div>
         </div>
       </div>
 
@@ -64,13 +78,15 @@ export function CropPanel({ crops }: Props) {
         <div className="crop-body" role="tabpanel">
           <div className="crop-hero">
             <div className="crop-hero-copy">
-              <p className="crop-kicker">{crop.label} · {crop.year}</p>
+              <p className="crop-kicker">
+                {crop.label} in this circle · {crop.year}
+              </p>
               <div className="crop-hero-value">
-                {crop.productionLakhT.toLocaleString()}
-                <span>lakh t</span>
+                {formatTonnes(crop.productionTonnes)}
+                <span>t</span>
               </div>
               <p className="crop-hero-note">
-                State production
+                Estimated production in selected area
                 {deltaPct != null && (
                   <>
                     {" "}
@@ -86,9 +102,9 @@ export function CropPanel({ crops }: Props) {
 
             <div className="crop-stat-rail">
               <div className="crop-stat">
-                <span className="k">Area</span>
+                <span className="k">Crop area in circle</span>
                 <strong>
-                  {crop.areaLakhHa.toLocaleString()} <small>lakh ha</small>
+                  {formatHa(crop.areaHa)} <small>ha</small>
                 </strong>
               </div>
               <div className="crop-stat">
@@ -108,21 +124,21 @@ export function CropPanel({ crops }: Props) {
 
           <div className="crop-trend">
             <div className="crop-trend-head">
-              <h3>Production over years</h3>
-              <span>lakh t</span>
+              <h3>Production in this circle over years</h3>
+              <span>t</span>
             </div>
             <ul className="crop-bars">
               {crop.series.map((row) => {
-                const width = Math.max(6, (row.productionLakhT / maxProduction) * 100);
+                const width = Math.max(6, (row.productionTonnes / maxProduction) * 100);
                 const isLatest = row.year === crop.year;
                 return (
                   <li key={row.year} className={isLatest ? "is-latest" : undefined}>
                     <div className="crop-bar-meta">
                       <span className="year">{row.year}</span>
                       <span className="vals">
-                        {row.productionLakhT.toLocaleString()} lakh t
+                        {formatTonnes(row.productionTonnes)} t
                         <span className="sep">·</span>
-                        {row.areaLakhHa.toLocaleString()} lakh ha
+                        {formatHa(row.areaHa)} ha
                         <span className="sep">·</span>
                         {row.yieldKgHa.toLocaleString()} kg/ha
                       </span>
