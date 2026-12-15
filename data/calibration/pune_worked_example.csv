@@ -1,0 +1,5 @@
+location,crop,sheet_base,des_base,base_kind,sheet_residue_old_t,bhuvan_surplus_t,pct_sheet_old_vs_bhuvan,sheet_old_within_10pct_bhuvan,sheet_vs_des_base_pct,sf,rcr_old,rcr_star_sheet,rcr_star_des,rcr_band_lo,rcr_band_hi,rcr_new,decision,residue_sheet_new_t,residue_des_new_t,pct_sheet_new_vs_bhuvan,pct_des_new_vs_bhuvan,both_within_10pct
+"Pune, Maharashtra",Cotton(Lint),1959.0,423.1,area_ha,5114.17,0.0,,False,363.01,0.687,3.8,,,,,3.8,fallback,5114.17,1104.54,,,False
+"Pune, Maharashtra",Rice,156618.0,151843.76,production_t,199687.95,0.0,,False,3.14,0.85,1.5,,,,,1.5,fallback,199687.95,193600.79,,,False
+"Pune, Maharashtra",Sugarcane,14743512.0,16859990.0,production_t,1592299.3,1249240.0,27.46,False,-12.55,0.4,0.27,0.211829,0.185237,0.190646,0.203761,0.197203,dual_band_midpoint,1162985.92,1329936.24,-6.9,6.46,True
+"Pune, Maharashtra",Wheat,135193.0,116262.32,production_t,40557.9,0.0,,False,16.28,0.2,1.5,,,,,1.5,fallback,40557.9,34878.7,,,False
