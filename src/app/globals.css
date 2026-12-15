@@ -122,6 +122,15 @@ button {
   color: var(--mist);
 }
 
+.hero-map {
+  margin-top: 1.1rem;
+}
+
+.hero-map .map-shell {
+  margin: 0;
+  background: rgba(244, 250, 245, 0.96);
+}
+
 .hero-sky {
   position: absolute;
   inset: 0;

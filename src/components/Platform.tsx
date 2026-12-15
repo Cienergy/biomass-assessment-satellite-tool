@@ -201,6 +201,17 @@ export function Platform() {
               Open-Meteo. Agromonitoring is optional if you already have a key.
             </p>
           </form>
+
+          <div className="hero-map">
+            <AoiMap
+              lat={mapView.lat}
+              lon={mapView.lon}
+              radiusKm={mapView.radiusKm}
+              label={mapView.label}
+              vigor={mapView.vigor}
+              moistureStress={mapView.moistureStress}
+            />
+          </div>
         </div>
       </header>
 
@@ -210,39 +221,6 @@ export function Platform() {
             {error}
           </div>
         )}
-
-        <div className="section-head">
-          <div>
-            <h2>Field view</h2>
-            <p>
-              {result
-                ? result.location.label
-                : "Satellite preview of your AOI — assess a PIN, place, or coordinate to refresh it."}
-            </p>
-          </div>
-          {result && (
-            <div className="meta">
-              <div>
-                {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
-              </div>
-              <div>
-                r = {result.location.radiusKm} km · {result.location.areaHa} ha
-              </div>
-              <div>
-                veg · {result.dataSource.vegetation} · weather · {result.dataSource.weather}
-              </div>
-            </div>
-          )}
-        </div>
-
-        <AoiMap
-          lat={mapView.lat}
-          lon={mapView.lon}
-          radiusKm={mapView.radiusKm}
-          label={mapView.label}
-          vigor={mapView.vigor}
-          moistureStress={mapView.moistureStress}
-        />
 
         {result && (
           <>
@@ -255,7 +233,18 @@ export function Platform() {
             <div className="section-head">
               <div>
                 <h2>Field pulse</h2>
-                <p>Vegetation indices and biomass for the AOI above.</p>
+                <p>{result.location.label}</p>
+              </div>
+              <div className="meta">
+                <div>
+                  {result.location.lat.toFixed(5)}, {result.location.lon.toFixed(5)}
+                </div>
+                <div>
+                  r = {result.location.radiusKm} km · {result.location.areaHa} ha
+                </div>
+                <div>
+                  veg · {result.dataSource.vegetation} · weather · {result.dataSource.weather}
+                </div>
               </div>
             </div>
 
