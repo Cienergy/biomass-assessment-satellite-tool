@@ -1,3 +1,3 @@
 scope,successful,failed,na,scored,pct,rule
-mh_gj_all,162,0,0,162,100.0,AND_then_OR_then_RCR_adjust
-all,523,0,53,523,100.0,AND_then_OR_then_RCR_adjust
+mh_gj_all,122,40,0,162,75.31,state_RCR_only_AND_OR_adjust
+all,361,162,53,523,69.02,state_RCR_only_AND_OR_adjust

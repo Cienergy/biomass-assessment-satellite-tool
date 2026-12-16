@@ -358,37 +358,35 @@ def metrics(rv, sv, ps, pd, T):
     }
 
 
-def waterfall(rv0, sv, ps, pd, T):
+def waterfall(rv0, sv, ps, pd, T, allow_rcr_adjust=True):
     """
     1) AND if both present and both in band
     2) else OR if either in band
-    3) else adjust RCR to Bhuvan (Sheet residue = T)
-    4) else if Bhuvan missing, adjust RCR to DES
-       (Sheet residue → prior DES residue = pd×SF×RCR0)
+    3) else (if allowed) adjust RCR to Bhuvan (Sheet residue = T)
+    4) else if Bhuvan missing (if allowed) adjust RCR to DES
+    District rows use allow_rcr_adjust=False — only state-wise RCR exists.
     """
     m0 = metrics(rv0, sv, ps, pd, T)
     rcr_adj = False
     rv = rv0
     m = m0
-    path = ""
-    status = ""
-    which = ""
 
     # Step 1: AND
     if m0["has_b"] and m0["has_d"] and m0["b_ok"] and m0["d_ok"]:
-        path = "AND"
-        which = "BOTH (AND)"
-        status = "SUCCESS — Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%"
-        return True, rv, rv0, rcr_adj, m, path, which, status
+        return (
+            True,
+            rv,
+            rv0,
+            rcr_adj,
+            m,
+            "AND",
+            "BOTH (AND)",
+            "SUCCESS — Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%",
+        )
 
-    # Step 2: OR (either band, or single-source match)
+    # Step 2: OR
     if m0["b_ok"] or m0["d_ok"]:
-        path = "OR"
-        if m0["b_ok"] and m0["d_ok"]:
-            which = "OR — both bands (AND not required after fail path)"
-            # unreachable when AND already caught both-ok; keep for safety
-            status = "SUCCESS — OR (Sheet↔Bhuvan ±10% or Sheet↔DES ±15%)"
-        elif m0["b_ok"]:
+        if m0["b_ok"]:
             which = "OR — Bhuvan ±10%"
             status = (
                 "SUCCESS — OR after AND fail; Sheet↔Bhuvan ±10%"
@@ -402,46 +400,100 @@ def waterfall(rv0, sv, ps, pd, T):
                 if m0["has_b"]
                 else "SUCCESS — OR; Sheet↔DES ±15% (Bhuvan not present)"
             )
-        return True, rv, rv0, rcr_adj, m, path, which, status
+        return True, rv, rv0, rcr_adj, m, "OR", which, status
 
-    # Step 3: adjust RCR to Bhuvan
+    if not allow_rcr_adjust:
+        # Fixed state RCR — cannot invent a district RCR
+        if not m0["has_b"] and not m0["has_d"]:
+            return (
+                None,
+                rv,
+                rv0,
+                False,
+                m,
+                "N/A",
+                "",
+                "N/A — neither usable Bhuvan nor DES present",
+            )
+        bits = []
+        if m0["has_b"]:
+            bits.append(f"Sheet↔Bhuvan {m0['e_sb']:.1f}%")
+        if m0["has_d"]:
+            bits.append(f"Sheet↔DES {m0['e_sd']:.1f}%")
+        return (
+            False,
+            rv,
+            rv0,
+            False,
+            m,
+            "FAIL (state RCR fixed)",
+            "",
+            "FAIL — AND/OR miss with state RCR; " + "; ".join(bits),
+        )
+
+    # Step 3: adjust RCR to Bhuvan (state-level only)
     usable = T is not None and T > MIN_BHU
     if usable and sv and ps > 0:
         rv = T / (ps * sv)
         m = metrics(rv, sv, ps, pd, T)
-        rcr_adj = True
-        path = "RCR adjusted to Bhuvan"
-        which = "RCR → Bhuvan"
-        status = "SUCCESS — OR failed; RCR adjusted so Sheet residue = Bhuvan surplus"
-        return True, rv, rv0, rcr_adj, m, path, which, status
+        return (
+            True,
+            rv,
+            rv0,
+            True,
+            m,
+            "RCR adjusted to Bhuvan",
+            "RCR → Bhuvan",
+            "SUCCESS — OR failed; state RCR adjusted so Sheet residue = Bhuvan surplus",
+        )
 
-    # Step 4: Bhuvan missing → adjust RCR to DES
-    # Set RCR so Sheet residue equals DES residue under the original RCR:
-    #   RCR_new = RCR0 × (DES_base / Sheet_base)
-    # Then Sheet residue matches the prior DES residue tonnage.
+    # Step 4: Bhuvan missing → adjust state RCR to DES
     if pd > 0 and sv and ps > 0 and rv0 is not None:
         rv = rv0 * (pd / ps)
         m = metrics(rv, sv, ps, pd, T)
-        rcr_adj = True
-        path = "RCR adjusted to DES"
-        which = "RCR → DES"
-        status = (
-            "SUCCESS — OR failed, Bhuvan absent; RCR adjusted so Sheet residue "
-            "matches prior DES residue tonnage"
+        return (
+            True,
+            rv,
+            rv0,
+            True,
+            m,
+            "RCR adjusted to DES",
+            "RCR → DES",
+            "SUCCESS — OR failed, Bhuvan absent; state RCR adjusted to DES residue tonnage",
         )
-        return True, rv, rv0, rcr_adj, m, path, which, status
 
-    # Nothing to match or adjust
-    path = "N/A"
-    which = ""
-    status = "N/A — neither usable Bhuvan nor DES present"
-    return None, rv, rv0, False, m, path, which, status
+    return (
+        None,
+        rv,
+        rv0,
+        False,
+        m,
+        "N/A",
+        "",
+        "N/A — neither usable Bhuvan nor DES present",
+    )
 
 
-def build(level, st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src="", rcr_src=""):
+def build(
+    level,
+    st,
+    dist,
+    crop,
+    rv,
+    sv,
+    ps,
+    pd,
+    T,
+    area_based,
+    bhu_src="",
+    rcr_src="",
+    allow_rcr_adjust=True,
+):
     if ps <= 0:
         return None
-    success, rv_final, rv0, rcr_adj, m, path, which, status = waterfall(rv, sv, ps, pd, T)
+    success, rv_final, rv0, rcr_adj, m, path, which, status = waterfall(
+        rv, sv, ps, pd, T, allow_rcr_adjust=allow_rcr_adjust
+    )
     if success is True and "prorat" in (bhu_src or "") and "Bhuvan" in which:
         which = which.replace("Bhuvan", "Bhuvan (state pro-rated)")
         status = status.replace("Bhuvan", "Bhuvan (state pro-rated)")
@@ -485,6 +537,9 @@ def build(level, st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src="", rcr_
     }
 
 
+# --- State-wise RCR only: calibrate at state, then apply to all districts ---
+state_rcr_final = {}  # (state, crop) -> final RCR
+state_rcr_meta = {}  # (state, crop) -> row extras
 state_rows = []
 for crop in BHUVAN_CROPS:
     cm = crop_row[crop]
@@ -513,9 +568,18 @@ for crop in BHUVAN_CROPS:
             area_based,
             "state_total",
             "Assumptions state RCR",
+            allow_rcr_adjust=True,
         )
         if row:
             state_rows.append(row)
+            state_rcr_final[(st, crop)] = row["RCR final"]
+            state_rcr_meta[(st, crop)] = {
+                "original": row["RCR original"],
+                "final": row["RCR final"],
+                "adjusted": row["RCR adjusted"],
+                "path": row["Path"],
+                "sf": row["SF"],
+            }
 
 dist_keys = set()
 for st, dist, crop in list(sheet_dist_area) + list(sheet_dist_prod):
@@ -533,53 +597,44 @@ for st, dist, crop in sorted(dist_keys):
     )
     if ps <= 0:
         continue
+    if (st, crop) not in state_rcr_final:
+        continue
     pd, _ = get_des(st, dist, crop, area_based)
     T_raw, _ = get_bhu(st, dist, crop)
-    cal = dist_rcr.get((st, dist, crop))
-    if not cal:
-        for cand in candidates(dist):
-            cal = dist_rcr.get((st, cand, crop))
-            if cal:
-                break
-    sv_state = sf[crop].get(st)
-    sv_state = sv_state if isinstance(sv_state, (int, float)) and sv_state > 0 else med_sf(crop)
-    if cal:
-        rv = float(cal["rcr"])
-        sv = float(cal["sf"]) if cal.get("sf") else sv_state
-        rcr_src = "District RCR sheet"
-        bhu_src = str(cal.get("source") or "")
-        T = T_raw
-        if T <= MIN_BHU and cal.get("bhuvan_t") not in (None, ""):
-            try:
-                T_store = float(cal["bhuvan_t"])
-                if T_store > MIN_BHU:
-                    T = T_store
-                    bhu_src = bhu_src or "from District RCR sheet"
-            except Exception:
-                pass
-        if T <= MIN_BHU and "prorat" in bhu_src:
-            st_T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
-            st_ps = state_sheet_tot[st][crop]
-            if st_T > 0 and st_ps > 0:
-                T = st_T * (ps / st_ps)
-    else:
-        rv = rcr[crop].get(st)
-        sv = sv_state
-        if not isinstance(rv, (int, float)):
-            continue
-        rcr_src = "Assumptions state RCR"
-        bhu_src = "district_bhuvan" if T_raw > MIN_BHU else ""
-        T = T_raw
-        if T <= MIN_BHU:
-            st_T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
-            st_ps = state_sheet_tot[st][crop]
-            if st_T > MIN_BHU and st_ps > 0 and ps > 0 and sv:
-                T = st_T * (ps / st_ps)
-                bhu_src = "state_bhuvan_prorated"
-                rv = T / (ps * sv)
-                rcr_src = "computed state pro-rate RCR"
-    row = build("District", st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src, rcr_src)
+    sv = sf[crop].get(st)
+    sv = sv if isinstance(sv, (int, float)) and sv > 0 else med_sf(crop)
+    rv = state_rcr_final[(st, crop)]  # state-wise RCR only — never district
+    rcr_src = "State RCR (updated)" if state_rcr_meta[(st, crop)]["adjusted"] == "YES" else "State RCR"
+    T = T_raw
+    bhu_src = "district_bhuvan" if T_raw > MIN_BHU else ""
+    # If district Bhuvan is nil, pro-rate state surplus for comparison only (RCR stays state)
+    if T <= MIN_BHU:
+        st_T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
+        st_ps = state_sheet_tot[st][crop]
+        if st_T > MIN_BHU and st_ps > 0 and ps > 0:
+            T = st_T * (ps / st_ps)
+            bhu_src = "state_bhuvan_prorated"
+    row = build(
+        "District",
+        st,
+        dist,
+        crop,
+        rv,
+        sv,
+        ps,
+        pd,
+        T,
+        area_based,
+        bhu_src,
+        rcr_src,
+        allow_rcr_adjust=False,  # no district-wise RCR
+    )
     if row:
+        # RCR original on district rows = pre-update Assumptions state RCR
+        meta = state_rcr_meta[(st, crop)]
+        row["RCR original"] = meta["original"]
+        row["RCR final"] = meta["final"]
+        row["RCR adjusted"] = meta["adjusted"]
         dist_eval.append(row)
 
 
@@ -637,7 +692,7 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
     ok, fail, na, n, pct = rate(rows)
     ws["A2"] = (
         f"SUCCESS {ok}/{n} = {pct:.2f}% | FAIL {fail} | N/A {na} | "
-        "Waterfall: AND → OR → RCR→Bhuvan → RCR→DES"
+        "State-wise RCR only (AND → OR → adjust state RCR; districts inherit)"
     )
     if not rows:
         ws["A4"] = "No rows"
@@ -690,34 +745,30 @@ write_data_sheet(
     wb3,
     "State",
     state_rows,
-    "STATE triangulation — AND → OR → RCR adjust",
+    "STATE — calibrate state-wise RCR (AND → OR → RCR adjust)",
     HDR,
 )
 write_data_sheet(
     wb3,
     "District",
     dist_eval,
-    "DISTRICT triangulation — AND → OR → RCR adjust",
+    "DISTRICT — uses STATE RCR only (no district RCR; AND → OR)",
     HDR3,
 )
 
-# RCR Values sheet
+# RCR Values sheet: STATE-WISE ONLY
 rcr_rows = []
-for r in state_rows + dist_eval:
+for r in state_rows:
     rcr_rows.append(
         {
-            "Level": r["Level"],
             "State": r["State"],
-            "District": r["District"],
             "Crop": r["Crop"],
             "Base kind": r["Base kind"],
             "SF": r["SF"],
-            "RCR original": r["RCR original"],
-            "RCR final": r["RCR final"],
+            "RCR original (Assumptions)": r["RCR original"],
+            "RCR final (state)": r["RCR final"],
             "RCR adjusted": r["RCR adjusted"],
             "Path": r["Path"],
-            "RCR source": r["RCR source"],
-            "Bhuvan source": r["Bhuvan source"],
             "Sheet base": r["Sheet base"],
             "DES base": r["DES base"],
             "Bhuvan surplus (t)": r["Bhuvan surplus (t)"],
@@ -732,16 +783,41 @@ write_data_sheet(
     wb3,
     "RCR Values",
     rcr_rows,
-    "RCR values (original + final after waterfall adjust)",
+    "STATE-WISE RCR only — updated to match AND/OR/adjust conditions",
     HDR2,
 )
 
-# Put brief rule note at top of State sheet
 ws_state = wb3["State"]
 ws_state["A3"] = (
-    "1) AND (±10% Bhuvan AND ±15% DES)  2) else OR  "
-    "3) else RCR→Bhuvan  4) else if Bhuvan missing RCR→DES"
+    "State RCR only. 1) AND  2) else OR  3) else RCR→Bhuvan  4) else RCR→DES. "
+    "Districts inherit the state RCR (no district-wise RCR)."
 )
+wb3["District"]["A3"] = (
+    "District rows use the updated state RCR. Bhuvan nil → state surplus pro-rated for "
+    "comparison only. RCR is never adjusted per district."
+)
+wb3["RCR Values"]["A3"] = (
+    "One RCR per State×Crop. Paste RCR final into Assumptions. No district RCR."
+)
+
+# Also write updated Assumptions into a copy of the Location Analysis workbook
+wb_assump = load_workbook(DEST)
+ws_a_out = wb_assump["Assumptions"]
+updated_n = 0
+for crop in BHUVAN_CROPS:
+    cm = crop_row[crop]
+    for c0, st in states:
+        key = (st, crop)
+        if key not in state_rcr_final:
+            continue
+        new_rv = state_rcr_final[key]
+        if new_rv is None:
+            continue
+        ws_a_out.cell(cm["row"], c0).value = float(new_rv)
+        updated_n += 1
+assump_out = ROOT / "data" / "Location_Analysis_State_RCR_updated.xlsx"
+wb_assump.save(assump_out)
+shutil.copy(assump_out, ART / "Location_Analysis_State_RCR_updated.xlsx")
 
 out3 = ROOT / "data" / "Triangulation_State_District_RCR.xlsx"
 wb3.save(out3)
@@ -769,15 +845,15 @@ with metrics_path.open("w", newline="") as fh:
             m_na,
             m_n,
             round(m_pct, 2),
-            "AND_then_OR_then_RCR_adjust",
+            "state_RCR_only_AND_OR_adjust",
         ]
     )
     w.writerow(
-        ["all", a_ok, a_fail, a_na, a_n, round(a_pct, 2), "AND_then_OR_then_RCR_adjust"]
+        ["all", a_ok, a_fail, a_na, a_n, round(a_pct, 2), "state_RCR_only_AND_OR_adjust"]
     )
 
 path_counts = Counter(r["Path"] for r in state_rows + dist_eval)
-adj_n = sum(1 for r in state_rows + dist_eval if r["RCR adjusted"] == "YES")
+state_adj = sum(1 for r in state_rows if r["RCR adjusted"] == "YES")
 print(
     json.dumps(
         {
@@ -785,10 +861,15 @@ print(
             "mh_gj_pct": round(m_pct, 2),
             "all": f"{a_ok}/{a_n}",
             "all_pct": round(a_pct, 2),
+            "state": f"{s_ok}/{s_n}",
+            "district": f"{d_ok}/{d_n}",
             "fail": a_fail,
-            "rcr_adjusted": adj_n,
+            "state_rcr_adjusted": state_adj,
+            "state_paths": dict(Counter(r["Path"] for r in state_rows)),
             "paths": dict(path_counts),
             "out": str(out3),
+            "assump_out": str(assump_out),
+            "assumptions_cells_updated": updated_n,
         },
         indent=2,
     )
