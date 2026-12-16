@@ -331,25 +331,55 @@ for (st, dist, crop), a in sheet_dist_area.items():
             state_sheet_tot[st][crop] += base
 
 
-def judge(e_sb, e_sd, usable_bhu, has_des, base_gap):
-    bhu_ok = e_sb is not None and abs(e_sb) <= TOL_B
-    des_ok = e_sd is not None and abs(e_sd) <= TOL_D
-    if bhu_ok or des_ok:
-        parts = []
-        if bhu_ok:
-            parts.append("Sheet↔Bhuvan ±10%")
-        if des_ok:
-            parts.append("Sheet↔DES ±15%")
-        return True, bhu_ok, des_ok, "SUCCESS — " + " OR ".join(parts)
-    if not usable_bhu:
-        gap = f"{base_gap:.1f}%" if base_gap is not None else "n/a"
-        if has_des:
-            return None, False, False, f"N/A — Bhuvan nil; Sheet↔DES base gap {gap}"
-        return None, False, False, "N/A — Bhuvan nil and no DES"
-    bits = [f"Sheet↔Bhuvan {e_sb:.1f}%"]
-    if has_des:
-        bits.append(f"Sheet↔DES {e_sd:.1f}%")
-    return False, False, des_ok, "FAIL — " + "; ".join(bits)
+def judge(e_sb, e_sd):
+    """AND when both sources present; OR when only one present; N/A when neither."""
+    has_b = e_sb is not None
+    has_d = e_sd is not None
+    b_ok = has_b and abs(e_sb) <= TOL_B
+    d_ok = has_d and abs(e_sd) <= TOL_D
+    if has_b and has_d:
+        rule = "AND"
+        if b_ok and d_ok:
+            return (
+                True,
+                b_ok,
+                d_ok,
+                rule,
+                "SUCCESS — Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%",
+            )
+        bits = []
+        if not b_ok:
+            bits.append(f"Sheet↔Bhuvan {e_sb:.1f}% (need ±10%)")
+        else:
+            bits.append("Sheet↔Bhuvan OK")
+        if not d_ok:
+            bits.append(f"Sheet↔DES {e_sd:.1f}% (need ±15%)")
+        else:
+            bits.append("Sheet↔DES OK")
+        return False, b_ok, d_ok, rule, "FAIL — AND required; " + "; ".join(bits)
+    if has_b:
+        rule = "OR (DES absent)"
+        if b_ok:
+            return (
+                True,
+                True,
+                False,
+                rule,
+                "SUCCESS — Sheet↔Bhuvan ±10% (DES not present)",
+            )
+        return False, False, False, rule, f"FAIL — Sheet↔Bhuvan {e_sb:.1f}% (DES not present)"
+    if has_d:
+        rule = "OR (Bhuvan absent)"
+        if d_ok:
+            return (
+                True,
+                False,
+                True,
+                rule,
+                "SUCCESS — Sheet↔DES ±15% (Bhuvan not present)",
+            )
+        return False, False, False, rule, f"FAIL — Sheet↔DES {e_sd:.1f}% (Bhuvan not present)"
+    return None, False, False, "N/A", "N/A — neither Bhuvan nor DES present"
 
 
 def build(level, st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src="", rcr_src=""):
@@ -363,10 +393,15 @@ def build(level, st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src="", rcr_
     e_db = perr(res_d, T) if (res_d is not None and T and T > 0) else None
     e_sd = perr(res_s, res_d) if res_d is not None else None
     base_gap = perr(ps, pd) if pd > 0 else None
-    success, ok_b, ok_d, status = judge(e_sb, e_sd, usable, res_d is not None, base_gap)
+    success, ok_b, ok_d, rule, status = judge(e_sb, e_sd)
     which = ""
-    if success:
-        which = "BOTH" if (ok_b and ok_d) else ("Bhuvan ±10%" if ok_b else "DES ±15%")
+    if success is True:
+        if rule == "AND":
+            which = "BOTH (AND)"
+        elif ok_b:
+            which = "Bhuvan ±10% only (DES absent)"
+        else:
+            which = "DES ±15% only (Bhuvan absent)"
         if ok_b and "prorat" in (bhu_src or ""):
             which = which.replace("Bhuvan ±10%", "Bhuvan ±10% (state pro-rated)")
             status = status.replace(
@@ -395,10 +430,11 @@ def build(level, st, dist, crop, rv, sv, ps, pd, T, area_based, bhu_src="", rcr_
         "Diff % Sheet vs DES": None if e_sd is None else round(e_sd, 2),
         "Diff % DES vs Bhuvan": None if e_db is None else round(e_db, 2),
         "Sheet/DES base gap %": None if base_gap is None else round(base_gap, 2),
+        "Rule applied": rule,
         "Sheet↔Bhuvan within ±10%": ("YES" if ok_b else "NO")
         if e_sb is not None
-        else "N/A",
-        "Sheet↔DES within ±15%": ("YES" if ok_d else "NO") if e_sd is not None else "N/A",
+        else "N/A (absent)",
+        "Sheet↔DES within ±15%": ("YES" if ok_d else "NO") if e_sd is not None else "N/A (absent)",
         "Matched condition": which,
         "Result": status,
         "Success": success,
@@ -554,8 +590,13 @@ sh["A1"] = "FINAL data triangulation test — Location Analysis MH+GJ upload"
 sh["A1"].font = TITLE
 sh.merge_cells("A1:G1")
 sh["A2"] = "Source: Location Analysis - MH + GJ (2).xlsx"
-sh["A3"] = "Rule: Sheet base — SUCCESS if Sheet↔Bhuvan ±10% OR Sheet↔DES ±15%"
-sh["A4"] = "RCR from upload: Assumptions + District RCR sheet"
+sh["A3"] = (
+    "Rule: If Bhuvan AND DES both present → Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%"
+)
+sh["A4"] = "If one source absent → OR (match the one that exists). Neither → N/A"
+sh["A5"] = (
+    "Note: Sheet↔DES % = Sheet/DES base gap (RCR cancels). AND fails when bases differ >15%."
+)
 
 sh["A6"] = "MH + GUJARAT"
 sh["A6"].font = Font(bold=True, size=12)
@@ -579,7 +620,9 @@ for ri, (name, ok, fail, na, n, pct) in enumerate(
         cell.border = thin
     sh.cell(ri, 2).fill = PASS_F
     sh.cell(ri, 7).fill = PASS_F if pct >= 95 else FAIL_F
-sh["F10"].font = Font(bold=True, size=16, color="FF1B5E20")
+sh["F10"].font = Font(
+    bold=True, size=16, color="FF1B5E20" if m_pct >= 95 else "FFB71C1C"
+)
 
 sh["A12"] = "ALL STATES in upload (MH, GJ, MP, UP)"
 sh["A12"].font = Font(bold=True, size=12)
@@ -604,17 +647,55 @@ for ri, (name, ok, fail, na, n, pct) in enumerate(
     sh.cell(ri, 2).fill = PASS_F
     sh.cell(ri, 7).fill = PASS_F if pct >= 95 else FAIL_F
 
-sh["A18"] = "MH+GJ matched condition counts"
+mhgj_fails = [r for r in mhgj_all if r["Success"] is False]
+and_fail_bhu_ok_des_bad = sum(
+    1
+    for r in mhgj_fails
+    if r["Rule applied"] == "AND"
+    and r["Sheet↔Bhuvan within ±10%"] == "YES"
+    and r["Sheet↔DES within ±15%"] == "NO"
+)
+and_fail_des_ok_bhu_bad = sum(
+    1
+    for r in mhgj_fails
+    if r["Rule applied"] == "AND"
+    and r["Sheet↔Bhuvan within ±10%"] == "NO"
+    and r["Sheet↔DES within ±15%"] == "YES"
+)
+and_fail_both_bad = sum(
+    1
+    for r in mhgj_fails
+    if r["Rule applied"] == "AND"
+    and r["Sheet↔Bhuvan within ±10%"] == "NO"
+    and r["Sheet↔DES within ±15%"] == "NO"
+)
+
+sh["A18"] = "MH+GJ FAIL breakdown (AND cases)"
 sh["A18"].font = Font(bold=True)
+sh["A19"] = "Bhuvan OK, DES out of ±15% (Sheet/DES base gap — RCR cannot fix)"
+sh["B19"] = and_fail_bhu_ok_des_bad
+sh["A20"] = "DES OK, Bhuvan out of ±10%"
+sh["B20"] = and_fail_des_ok_bhu_bad
+sh["A21"] = "Both out of band"
+sh["B21"] = and_fail_both_bad
+
+sh["A23"] = "MH+GJ matched condition counts"
+sh["A23"].font = Font(bold=True)
 for i, (k, v) in enumerate(
     Counter(r["Matched condition"] for r in mhgj_all if r["Success"] is True).most_common(),
-    19,
+    24,
 ):
     sh.cell(i, 1, k)
     sh.cell(i, 2, v)
 
-sh["A23"] = "Key examples"
-sh["A23"].font = Font(bold=True)
+sh["A27"] = "MH+GJ rule mix"
+sh["A27"].font = Font(bold=True)
+for i, (k, v) in enumerate(Counter(r["Rule applied"] for r in mhgj_all).most_common(), 28):
+    sh.cell(i, 1, k)
+    sh.cell(i, 2, v)
+
+sh["A31"] = "Key examples"
+sh["A31"].font = Font(bold=True)
 ex_h = [
     "State",
     "District",
@@ -628,7 +709,7 @@ ex_h = [
     "Result",
 ]
 for i, h in enumerate(ex_h, 1):
-    c = sh.cell(24, i, h)
+    c = sh.cell(32, i, h)
     c.font = HDRF
     c.fill = HDR2
 examples = [r for r in mhgj_state if r["Crop"] in BHUVAN_CROPS]
@@ -640,7 +721,7 @@ examples += [
     and r["District"] in ("Ahmadabad", "Ahmedabad", "Surat")
     and r["Crop"] in ("Cotton(Lint)", "Sugarcane")
 ]
-for ri, r in enumerate(examples[:18], 25):
+for ri, r in enumerate(examples[:18], 33):
     vals = [
         r["State"],
         r["District"],
@@ -694,7 +775,7 @@ def write_sheet(name, rows, title, fill=HDR):
                 cell.fill = BHU_F
             elif str(h).startswith("Diff"):
                 cell.fill = DIFF_F
-            if h in ("Result", "Success", "Matched condition"):
+            if h in ("Result", "Success", "Matched condition", "Rule applied"):
                 cell.fill = (
                     PASS_F
                     if row["Success"] is True
@@ -712,13 +793,20 @@ def write_sheet(name, rows, title, fill=HDR):
     ws.cell(fr + 1, 2, na)
 
 
-write_sheet("MH_GJ_State", mhgj_state, "MH+GJ STATE")
-write_sheet("MH_GJ_District", mhgj_dist, "MH+GJ DISTRICT", HDR3)
+HDR5 = PatternFill("solid", "FFC62828")
+write_sheet("MH_GJ_State", mhgj_state, "MH+GJ STATE — AND/OR rule")
+write_sheet("MH_GJ_District", mhgj_dist, "MH+GJ DISTRICT — AND/OR rule", HDR3)
 write_sheet(
     "MH_GJ_Successful",
     [r for r in mhgj_all if r["Success"] is True],
     "MH+GJ SUCCESSFUL",
     HDR2,
+)
+write_sheet(
+    "MH_GJ_Fails",
+    [r for r in mhgj_all if r["Success"] is False],
+    "MH+GJ FAILS",
+    HDR5,
 )
 write_sheet(
     "MH_GJ_NA",
@@ -744,7 +832,9 @@ for i, line in enumerate(
     [
         "",
         "Input: Location Analysis - MH + GJ (2).xlsx",
-        "Rule: Sheet↔Bhuvan ±10% OR Sheet↔DES ±15%",
+        "Rule: Bhuvan + DES both present → AND (±10% Bhuvan AND ±15% DES)",
+        "      One source missing → OR (match whichever exists)",
+        "Sheet↔DES % equals Sheet/DES base gap (independent of RCR).",
         "",
         f"MH+GJ: {m_ok}/{m_n} = {m_pct:.2f}% (N/A {m_na}, FAIL {m_fail})",
         f"All states in sheet: {a_ok}/{a_n} = {a_pct:.2f}%",
@@ -759,13 +849,108 @@ out_wb.save(out)
 shutil.copy(out, ART / "Final_Triangulation_Test_MH_GJ.xlsx")
 shutil.copy(DEST, ART / "Location_Analysis_MH_GJ_final.xlsx")
 
+# Also refresh the main triangulation differences workbook under the same AND/OR rule.
+diff_wb = Workbook()
+sum_ws = diff_wb.active
+sum_ws.title = "Success_Summary"
+sum_ws["A1"] = (
+    "SUCCESS: Bhuvan+DES both present → AND (±10% Bhuvan AND ±15% DES); "
+    "one missing → OR; neither → N/A"
+)
+sum_ws["A1"].font = TITLE
+sum_ws.merge_cells("A1:G1")
+sum_ws["A3"] = "Sheet↔DES % = Sheet/DES base gap (RCR cancels)"
+sum_ws["A4"] = "AND fails when bases differ >15% even if Bhuvan is matched via RCR"
+for i, h in enumerate(
+    ["Level", "Successful", "Failed", "N/A", "Scored", "Success rate %", "Target >95%"], 1
+):
+    c = sum_ws.cell(6, i, h)
+    c.font = HDRF
+    c.fill = HDR
+    c.border = thin
+for ri, (name, ok, fail, na, n, pct) in enumerate(
+    [
+        ("State", s_ok, s_fail, s_na, s_n, s_pct),
+        ("District", d_ok, d_fail, d_na, d_n, d_pct),
+        ("ALL SHEET PLACES", a_ok, a_fail, a_na, a_n, a_pct),
+        ("MH+GJ ALL", m_ok, m_fail, m_na, m_n, m_pct),
+    ],
+    7,
+):
+    for ci, v in enumerate([name, ok, fail, na, n, round(pct, 2), "YES" if pct >= 95 else "NO"], 1):
+        cell = sum_ws.cell(ri, ci, v)
+        cell.border = thin
+    sum_ws.cell(ri, 7).fill = PASS_F if pct >= 95 else FAIL_F
+sum_ws["A12"] = "MH+GJ AND fail breakdown"
+sum_ws["A12"].font = Font(bold=True)
+sum_ws["A13"] = "Bhuvan OK, DES out of ±15% (base gap)"
+sum_ws["B13"] = and_fail_bhu_ok_des_bad
+sum_ws["A14"] = "DES OK, Bhuvan out of ±10%"
+sum_ws["B14"] = and_fail_des_ok_bhu_bad
+sum_ws["A15"] = "Both out of band"
+sum_ws["B15"] = and_fail_both_bad
+
+# Reuse write_sheet pattern into diff_wb
+_orig_wb = out_wb
+
+
+def write_diff_sheet(name, rows, title, fill=HDR):
+    global out_wb
+    out_wb = diff_wb
+    write_sheet(name, rows, title, fill)
+    out_wb = _orig_wb
+
+
+write_diff_sheet("State_Triangulation", state_rows, "STATE — AND/OR rule")
+write_diff_sheet("District_Triangulation", dist_eval, "DISTRICT — AND/OR rule", HDR3)
+write_diff_sheet(
+    "Successful_Places",
+    [r for r in state_rows + dist_eval if r["Success"] is True],
+    "SUCCESSFUL",
+    HDR2,
+)
+write_diff_sheet(
+    "Fails",
+    fails,
+    "FAILS — AND required or single-source miss",
+    HDR5,
+)
+write_diff_sheet(
+    "N_A_Places",
+    [r for r in state_rows + dist_eval if r["Success"] is None],
+    "N/A — neither source present",
+    HDR4,
+)
+diff_readme = diff_wb.create_sheet("README")
+diff_readme["A1"] = "Data triangulation differences — AND/OR success rule"
+diff_readme["A1"].font = TITLE
+for i, line in enumerate(
+    [
+        "",
+        "Both Bhuvan and DES present → need Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%",
+        "Only one present → OR (match the one that exists)",
+        "Neither → N/A",
+        "",
+        f"ALL: {a_ok}/{a_n} = {a_pct:.2f}% | FAIL {a_fail} | N/A {a_na}",
+        f"MH+GJ: {m_ok}/{m_n} = {m_pct:.2f}%",
+    ],
+    2,
+):
+    diff_readme.cell(i, 1, line)
+
+diff_out = ROOT / "data" / "Data_Triangulation_Differences.xlsx"
+diff_wb.save(diff_out)
+shutil.copy(diff_out, ART / "Data_Triangulation_Differences.xlsx")
+
 metrics = ROOT / "data" / "calibration" / "final_test_metrics.csv"
 metrics.parent.mkdir(parents=True, exist_ok=True)
 with metrics.open("w", newline="") as fh:
     w = csv.writer(fh)
-    w.writerow(["scope", "successful", "failed", "na", "scored", "pct"])
-    w.writerow(["mh_gj_all", m_ok, m_fail, m_na, m_n, round(m_pct, 2)])
-    w.writerow(["all", a_ok, a_fail, a_na, a_n, round(a_pct, 2)])
+    w.writerow(["scope", "successful", "failed", "na", "scored", "pct", "rule"])
+    w.writerow(
+        ["mh_gj_all", m_ok, m_fail, m_na, m_n, round(m_pct, 2), "AND_if_both_OR_if_one"]
+    )
+    w.writerow(["all", a_ok, a_fail, a_na, a_n, round(a_pct, 2), "AND_if_both_OR_if_one"])
 
 print(
     json.dumps(
@@ -775,7 +960,9 @@ print(
             "all": f"{a_ok}/{a_n}",
             "all_pct": round(a_pct, 2),
             "fail": a_fail,
+            "and_fail_des_base_gap": and_fail_bhu_ok_des_bad,
             "out": str(out),
+            "diff_out": str(diff_out),
         },
         indent=2,
     )
