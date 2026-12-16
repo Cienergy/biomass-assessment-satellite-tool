@@ -1,0 +1,145 @@
+state,crop,rcr,sf,sheet_base,des_base,base_kind,residue_sheet_t,residue_des_t,bhuvan_surplus_t,agro_net_surplus_t,err_sheet_vs_bhuvan_pct,err_des_vs_bhuvan_pct,err_sheet_vs_des_pct,err_sheet_base_vs_des_base_pct,ok_sheet_bhuvan_15,ok_des_bhuvan_15,ok_sheet_des_15,triangulation_pass_15,n_checks
+Maharashtra,Cotton(Lint),1.777309,0.687,3854723.0,4240007.3,area_ha,4706660.28,5177096.75,4706660.0,4706660.28,0.0,10.0,-9.09,-9.09,True,True,True,True,3
+Gujarat,Cotton(Lint),2.756226,0.6,2355195.35,2549241.0,area_ha,3894870.4,4215770.59,3894870.0,2420258.47,0.0,8.24,-7.61,-7.61,True,True,True,True,3
+Madhya Pradesh,Cotton(Lint),0.433193,0.85,0.0,595034.0,area_ha,,219099.88,219100.0,145754.21,,-0.0,,,,True,,True,1
+Andaman & Nicobar,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Andhra Pradesh,Cotton(Lint),7.477709,0.643,0.0,1089854.0,area_ha,,5240199.91,5240200.0,,,-0.0,,,,True,,True,1
+Arunachal Pradesh,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Assam,Cotton(Lint),0.8,0.047,0.0,616.0,area_ha,,23.16,0.0,,,,,,,,,,0
+Bihar,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Chandigarh,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Chhattisgarh,Cotton(Lint),0.26454,0.3415,0.0,10073.0,area_ha,,910.0,910.0,,,-0.0,,,,True,,True,1
+Dadar & Nagar Haveli,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Daman & Diu,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,5170.0,,,,,,,,,,0
+Delhi,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Goa,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Haryana,Cotton(Lint),8.455743,0.891,0.0,574610.0,area_ha,,4329150.25,4329150.0,,,0.0,,,,True,,True,1
+Himachal Pradesh,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Jammu & Kashmir,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Jharkhand,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Karnataka,Cotton(Lint),1.264911,0.396,0.0,1894831.0,area_ha,,949129.86,949130.0,,,-0.0,,,,True,,True,1
+Kerala,Cotton(Lint),0.8,0.3415,0.0,5.2,area_ha,,1.42,0.0,,,,,,,,,,0
+Lakshadweep,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Manipur,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Meghalaya,Cotton(Lint),0.8,0.049,0.0,2142.0,area_ha,,83.97,0.0,,,,,,,,,,0
+Mizoram,Cotton(Lint),0.8,0.3415,0.0,9.0,area_ha,,2.46,0.0,,,,,,,,,,0
+Nagaland,Cotton(Lint),0.8,0.038,0.0,5.0,area_ha,,0.15,0.0,,,,,,,,,,0
+Odisha,Cotton(Lint),0.8,0.099,0.0,0.0,area_ha,,,200.0,,,,,,,,,,0
+Puducherry,Cotton(Lint),0.8,0.103,0.0,398.0,area_ha,,32.8,0.0,,,,,,,,,,0
+Punjab,Cotton(Lint),14.929872,0.842,0.0,248900.0,area_ha,,3128910.01,3128910.0,,,0.0,,,,True,,True,1
+Rajasthan,Cotton(Lint),0.323192,0.415,0.0,814614.0,area_ha,,109259.84,109260.0,,,-0.0,,,,True,,True,1
+Sikkim,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+Tamil Nadu,Cotton(Lint),0.8,0.287,0.0,339646.0,area_ha,,77982.72,0.0,,,,,,,,,,0
+Telangana,Cotton(Lint),0.8,0.643,0.0,4049422.0,area_ha,,2083022.68,0.0,,,,,,,,,,0
+Tripura,Cotton(Lint),0.8,0.049,0.0,390.0,area_ha,,15.29,0.0,,,,,,,,,,0
+Uttar Pradesh,Cotton(Lint),0.8,0.247,20000.1,3218.0,area_ha,3952.02,635.88,0.0,1327.86,,,521.51,521.51,,,False,False,1
+Uttarakhand,Cotton(Lint),0.8,0.3415,0.0,0.0,area_ha,,,0.0,,,,,,,,,,0
+West Bengal,Cotton(Lint),0.8,0.049,0.0,80.0,area_ha,,3.14,0.0,,,,,,,,,,0
+Maharashtra,Rice,0.021438,0.85,3446371.0,7547893.16,production_t,62800.81,137539.97,62800.0,62800.81,0.0,119.01,-54.34,-54.34,True,False,False,False,3
+Gujarat,Rice,1.376,0.099,0.0,4697770.0,production_t,,639949.02,0.0,,,,,,,,,,0
+Madhya Pradesh,Rice,0.668749,0.04,15152551.0,13126081.0,production_t,405330.13,351122.14,405330.0,405330.13,0.0,-13.37,15.44,15.44,True,True,False,False,3
+Andaman & Nicobar,Rice,1.376,0.05,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Andhra Pradesh,Rice,1.091194,0.079,0.0,16839868.0,production_t,,1451669.47,1451670.0,,,-0.0,,,,True,,True,1
+Arunachal Pradesh,Rice,0.465749,0.099,0.0,254396.4,production_t,,11730.0,11730.0,,,0.0,,,,True,,True,1
+Assam,Rice,0.395987,0.108,0.0,12089798.0,production_t,,517039.51,517040.0,,,-0.0,,,,True,,True,1
+Bihar,Rice,0.188153,0.202,0.0,12589306.0,production_t,,478480.57,478480.0,,,0.0,,,,True,,True,1
+Chandigarh,Rice,7.433644,0.099,0.0,462.0,production_t,,340.0,340.0,,,0.0,,,,True,,True,1
+Chhattisgarh,Rice,1.159775,0.099,0.0,11224482.0,production_t,,1288769.49,1288770.0,,,-0.0,,,,True,,True,1
+Dadar & Nagar Haveli,Rice,1.376,0.049,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Daman & Diu,Rice,1.376,0.049,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Delhi,Rice,1.376,0.099,0.0,0.0,production_t,,,190.0,,,,,,,,,,0
+Goa,Rice,0.725308,0.257,0.0,239748.0,production_t,,44690.02,44690.0,,,0.0,,,,True,,True,1
+Haryana,Rice,1.376,0.236,0.0,5921470.0,production_t,,1922914.48,1785170.0,,,7.72,,,,True,,True,1
+Himachal Pradesh,Rice,0.52374,0.594,0.0,130054.0,production_t,,40460.0,40460.0,,,0.0,,,,True,,True,1
+Jammu & Kashmir,Rice,1.376,0.099,0.0,0.0,production_t,,,1400.0,,,,,,,,,,0
+Jharkhand,Rice,0.732421,0.198,0.0,8969350.0,production_t,,1300729.38,1300730.0,,,-0.0,,,,True,,True,1
+Karnataka,Rice,0.605188,0.05,0.0,8709353.0,production_t,,263539.8,263540.0,,,-0.0,,,,True,,True,1
+Kerala,Rice,0.042479,0.085,0.0,1185368.98,production_t,,4280.03,4280.0,,,0.0,,,,True,,True,1
+Lakshadweep,Rice,1.376,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Manipur,Rice,0.00422805,0.64,0.0,232820.0,production_t,,630.0,630.0,,,-0.0,,,,True,,True,1
+Meghalaya,Rice,0.087613,0.297,0.0,391608.0,production_t,,10190.06,10190.0,,,0.0,,,,True,,True,1
+Mizoram,Rice,0.00903694,0.489,0.0,117672.0,production_t,,520.0,520.0,,,0.0,,,,True,,True,1
+Nagaland,Rice,0.148054,0.099,0.0,554669.0,production_t,,8129.98,8130.0,,,-0.0,,,,True,,True,1
+Odisha,Rice,0.223702,0.127,0.0,23865100.0,production_t,,678011.17,678010.0,,,0.0,,,,True,,True,1
+Puducherry,Rice,0.166934,0.049,0.0,121030.0,production_t,,990.0,990.0,,,-0.0,,,,True,,True,1
+Punjab,Rice,1.529502,0.728,0.0,13751000.0,production_t,,15311428.5,15311430.0,,,-0.0,,,,True,,True,1
+Rajasthan,Rice,0.086237,0.099,0.0,577457.0,production_t,,4930.02,4930.0,,,0.0,,,,True,,True,1
+Sikkim,Rice,0.561534,0.099,0.0,15290.0,production_t,,850.0,850.0,,,-0.0,,,,True,,True,1
+Tamil Nadu,Rice,0.587594,0.099,0.0,14995063.0,production_t,,872289.9,872290.0,,,-0.0,,,,True,,True,1
+Telangana,Rice,1.376,0.079,0.0,34423292.0,production_t,,3741949.53,0.0,,,,,,,,,,0
+Tripura,Rice,0.015245,0.079,0.0,1577644.0,production_t,,1900.04,1900.0,,,0.0,,,,True,,True,1
+Uttar Pradesh,Rice,1.072076,0.269,20758689.79,26298440.0,production_t,5986566.25,7584166.19,6623210.0,5986566.25,-9.61,14.51,-21.06,-21.06,True,True,False,False,3
+Uttarakhand,Rice,0.208518,0.148,0.0,1127971.0,production_t,,34809.93,34810.0,,,-0.0,,,,True,,True,1
+West Bengal,Rice,0.658102,0.035,0.0,31674647.0,production_t,,729580.2,729580.0,,,0.0,,,,True,,True,1
+Maharashtra,Sugarcane,0.146587,0.4,131648826.0,135754255.6,production_t,7719202.58,7959923.63,7719220.0,7719202.58,-0.0,3.12,-3.02,-3.02,True,True,True,True,3
+Gujarat,Sugarcane,0.044175,0.28,15897027.97,13461256.0,production_t,196630.34,166502.28,186930.0,196630.34,5.19,-10.93,18.09,18.09,True,True,False,False,3
+Madhya Pradesh,Sugarcane,0.00025843,0.28,6357056.19,784509.0,production_t,460.0,56.77,460.0,460.0,-0.0,-87.66,710.32,710.32,True,False,False,False,3
+Andaman & Nicobar,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Andhra Pradesh,Sugarcane,0.024466,0.792,0.0,3078865.0,production_t,,59659.39,59660.0,,,-0.0,,,,True,,True,1
+Arunachal Pradesh,Sugarcane,0.357,0.327,0.0,46569.0,production_t,,5436.42,0.0,,,,,,,,,,0
+Assam,Sugarcane,0.357,0.396,0.0,1299006.0,production_t,,183643.08,0.0,,,,,,,,,,0
+Bihar,Sugarcane,0.00356295,0.248,0.0,14452034.0,production_t,,12769.98,12770.0,,,-0.0,,,,True,,True,1
+Chandigarh,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Chhattisgarh,Sugarcane,0.357,0.396,0.0,161903.0,production_t,,22888.55,0.0,,,,,,,,,,0
+Dadar & Nagar Haveli,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Daman & Diu,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Delhi,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Goa,Sugarcane,0.00784767,0.376,0.0,30501.0,production_t,,90.0,90.0,,,0.0,,,,True,,True,1
+Haryana,Sugarcane,0.357,0.337,0.0,0.0,production_t,,,242590.0,,,,,,,,,,0
+Himachal Pradesh,Sugarcane,0.303009,0.376,0.0,21943.0,production_t,,2500.0,2500.0,,,-0.0,,,,True,,True,1
+Jammu & Kashmir,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Jharkhand,Sugarcane,0.357,0.396,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Karnataka,Sugarcane,0.143067,0.202,0.0,62141822.0,production_t,,1795869.7,1795870.0,,,-0.0,,,,True,,True,1
+Kerala,Sugarcane,0.357,0.673,0.0,10123.87,production_t,,2432.37,0.0,,,,,,,,,,0
+Lakshadweep,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Manipur,Sugarcane,0.357,0.396,0.0,289510.0,production_t,,40928.61,0.0,,,,,,,,,,0
+Meghalaya,Sugarcane,0.357,0.286,0.0,365.0,production_t,,37.27,0.0,,,,,,,,,,0
+Mizoram,Sugarcane,0.357,0.396,0.0,41371.0,production_t,,5848.7,0.0,,,,,,,,,,0
+Nagaland,Sugarcane,0.357,0.297,0.0,108489.0,production_t,,11502.98,0.0,,,,,,,,,,0
+Odisha,Sugarcane,0.357,0.198,0.0,394375.5,production_t,,27876.83,0.0,,,,,,,,,,0
+Puducherry,Sugarcane,0.357,0.198,0.0,153360.0,production_t,,10840.4,0.0,,,,,,,,,,0
+Punjab,Sugarcane,0.00353102,0.389,0.0,7506000.0,production_t,,10309.99,10310.0,,,-0.0,,,,True,,True,1
+Rajasthan,Sugarcane,0.357,0.396,0.0,314986.0,production_t,,44530.2,0.0,,,,,,,,,,0
+Sikkim,Sugarcane,0.357,0.376,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Tamil Nadu,Sugarcane,0.357,0.396,0.0,17658090.0,production_t,,2496359.5,0.0,,,,,,,,,,0
+Telangana,Sugarcane,0.357,0.792,0.0,2928516.0,production_t,,828020.33,0.0,,,,,,,,,,0
+Tripura,Sugarcane,0.357,0.396,0.0,37888.0,production_t,,5356.3,0.0,,,,,,,,,,0
+Uttar Pradesh,Sugarcane,0.178115,0.362,220801266.01,239436000.0,production_t,14236742.33,15438265.82,14236750.0,14236742.33,-0.0,8.44,-7.78,-7.78,True,True,True,True,3
+Uttarakhand,Sugarcane,0.241186,0.148,0.0,9001961.0,production_t,,321329.75,321330.0,,,-0.0,,,,True,,True,1
+West Bengal,Sugarcane,0.357,0.376,0.0,1442882.0,production_t,,193680.94,0.0,,,,,,,,,,0
+Maharashtra,Wheat,1.4303821e-05,0.2,3495569.5,2301022.6,production_t,10.0,6.58,10.0,10.0,0.0,-34.17,51.91,51.91,True,False,False,False,3
+Gujarat,Wheat,0.168845,0.099,0.0,4103948.0,production_t,,68600.18,68600.0,,,0.0,,,,True,,True,1
+Madhya Pradesh,Wheat,0.491264,0.2,40395871.0,34977038.0,production_t,3969007.43,3436591.92,3969010.0,3969007.43,-0.0,-13.41,15.49,15.49,True,True,False,False,3
+Andaman & Nicobar,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Andhra Pradesh,Wheat,1.496,0.099,0.0,72.0,production_t,,10.66,0.0,,,,,,,,,,0
+Arunachal Pradesh,Wheat,1.496,0.099,0.0,7945.0,production_t,,1176.69,0.0,,,,,,,,,,0
+Assam,Wheat,1.496,0.05,0.0,12614.0,production_t,,943.53,0.0,,,,,,,,,,0
+Bihar,Wheat,1.07721,0.103,0.0,6600113.0,production_t,,732299.9,732300.0,,,-0.0,,,,True,,True,1
+Chandigarh,Wheat,1.809687,0.099,0.0,2735.0,production_t,,490.0,490.0,,,-0.0,,,,True,,True,1
+Chhattisgarh,Wheat,0.051018,0.198,0.0,206899.0,production_t,,2090.0,2090.0,,,0.0,,,,True,,True,1
+Dadar & Nagar Haveli,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Daman & Diu,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Delhi,Wheat,1.496,0.099,0.0,0.0,production_t,,,740.0,,,,,,,,,,0
+Goa,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Haryana,Wheat,1.496,0.083,0.0,11064250.0,production_t,,1373825.79,1392440.0,,,-1.34,,,,True,,True,1
+Himachal Pradesh,Wheat,0.243609,0.198,0.0,609314.0,production_t,,29390.01,29390.0,,,0.0,,,,True,,True,1
+Jammu & Kashmir,Wheat,1.496,0.099,0.0,0.0,production_t,,,670.0,,,,,,,,,,0
+Jharkhand,Wheat,0.479789,0.049,0.0,438543.0,production_t,,10310.0,10310.0,,,-0.0,,,,True,,True,1
+Karnataka,Wheat,1.496,0.079,0.0,199919.0,production_t,,23627.23,0.0,,,,,,,,,,0
+Kerala,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Lakshadweep,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Manipur,Wheat,1.496,0.049,0.0,5880.0,production_t,,431.03,0.0,,,,,,,,,,0
+Meghalaya,Wheat,1.496,0.048,0.0,469.0,production_t,,33.68,0.0,,,,,,,,,,0
+Mizoram,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Nagaland,Wheat,1.496,0.099,0.0,2570.0,production_t,,380.63,0.0,,,,,,,,,,0
+Odisha,Wheat,1.496,0.099,0.0,345.2,production_t,,51.13,0.0,,,,,,,,,,0
+Puducherry,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Punjab,Wheat,1.496,0.368,0.0,16567400.0,production_t,,9120817.59,8590470.0,,,6.17,,,,True,,True,1
+Rajasthan,Wheat,0.030506,0.099,0.0,11321021.0,production_t,,34190.55,34190.0,,,0.0,,,,True,,True,1
+Sikkim,Wheat,1.496,0.098,0.0,486.0,production_t,,71.25,0.0,,,,,,,,,,0
+Tamil Nadu,Wheat,1.496,0.099,0.0,0.0,production_t,,,0.0,,,,,,,,,,0
+Telangana,Wheat,1.496,0.099,0.0,8485.0,production_t,,1256.66,0.0,,,,,,,,,,0
+Tripura,Wheat,1.496,0.033,0.0,43.0,production_t,,2.12,0.0,,,,,,,,,,0
+Uttar Pradesh,Wheat,1.098466,0.139,35652860.0,38070490.0,production_t,5443720.18,5812860.3,5443720.0,5443720.18,0.0,6.78,-6.35,-6.35,True,True,True,True,3
+Uttarakhand,Wheat,0.510096,0.099,0.0,830504.0,production_t,,41940.04,41940.0,,,0.0,,,,True,,True,1
+West Bengal,Wheat,1.496,0.05,0.0,556901.0,production_t,,41656.19,0.0,,,,,,,,,,0

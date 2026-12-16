@@ -1,0 +1,716 @@
+state,district,crop,rcr_state,sf,sheet_base,des_base,bhuvan_t,residue_sheet_t,residue_des_t,err_sheet_bhuvan,err_des_bhuvan,triangulation_ok
+Gujarat,Ahmadabad,Cotton(Lint),2.756226,0.6,89065.33,0.0,294290.0,147290.51,,-49.95,,False
+Gujarat,Ahmadabad,Sugarcane,0.044175,0.28,350.0,0.0,0.0,4.33,,,,
+Gujarat,Ahmedabad,Cotton(Lint),2.756226,0.6,0.0,53957.0,0.0,,89230.61,,,
+Gujarat,Ahmedabad,Rice,1.376,0.099,0.0,1037116.0,0.0,,141280.09,,,
+Gujarat,Ahmedabad,Wheat,1.5,0.099,0.0,360170.0,0.0,,53485.25,,,
+Gujarat,Amreli,Cotton(Lint),2.756226,0.6,328316.0,351764.0,532880.0,542947.86,581724.65,1.89,9.17,True
+Gujarat,Amreli,Sugarcane,0.044175,0.28,1372.66,0.0,0.0,16.98,,,,
+Gujarat,Amreli,Wheat,1.5,0.099,0.0,105819.0,0.0,,15714.12,,,
+Gujarat,Anand,Cotton(Lint),2.756226,0.6,1575.34,1122.0,4470.0,2605.2,1855.49,-41.72,-58.49,False
+Gujarat,Anand,Rice,1.376,0.099,0.0,687666.0,0.0,,93676.61,,,
+Gujarat,Anand,Wheat,1.5,0.099,0.0,168691.0,0.0,,25050.61,,,
+Gujarat,Aravalli,Cotton(Lint),2.756226,0.6,19537.66,0.0,0.0,32310.12,,,,
+Gujarat,Arvalli,Cotton(Lint),2.756226,0.6,0.0,28275.0,0.0,,46759.37,,,
+Gujarat,Arvalli,Rice,1.376,0.099,0.0,3804.0,0.0,,518.2,,,
+Gujarat,Arvalli,Wheat,1.5,0.099,0.0,229195.0,0.0,,34035.46,,,
+Gujarat,Banas Kantha,Cotton(Lint),2.756226,0.6,38655.02,34430.0,5760.0,63925.18,56938.12,1009.81,888.51,False
+Gujarat,Banas Kantha,Wheat,1.5,0.099,0.0,199160.0,28860.0,,29575.26,,2.48,True
+Gujarat,Bharuch,Cotton(Lint),2.756226,0.6,88203.99,91694.0,0.0,145866.08,151637.63,,,
+Gujarat,Bharuch,Rice,1.376,0.099,0.0,52810.0,0.0,,7193.99,,,
+Gujarat,Bharuch,Sugarcane,0.044175,0.28,4818109.34,2664191.0,0.0,59595.19,32953.38,,,
+Gujarat,Bharuch,Wheat,1.5,0.099,0.0,38764.0,0.0,,5756.45,,,
+Gujarat,Bhavnagar,Cotton(Lint),2.756226,0.6,228631.0,238908.0,424280.0,378095.22,395090.66,-10.89,-6.88,True
+Gujarat,Bhavnagar,Sugarcane,0.044175,0.28,2266.99,980.0,0.0,28.04,12.12,,,
+Gujarat,Bhavnagar,Wheat,1.5,0.099,0.0,69916.0,0.0,,10382.53,,,
+Gujarat,Botad,Cotton(Lint),2.756226,0.6,145609.33,150451.0,0.0,240799.33,248806.17,,,
+Gujarat,Botad,Wheat,1.5,0.099,0.0,43898.0,0.0,,6518.85,,,
+Gujarat,Chhota Udepur,Cotton(Lint),2.756226,0.6,94200.32,0.0,0.0,155782.42,,,,
+Gujarat,Chhotaudepur,Cotton(Lint),2.756226,0.6,0.0,103793.0,0.0,,171646.18,,,
+Gujarat,Chhotaudepur,Rice,1.376,0.099,0.0,41004.0,0.0,,5585.73,,,
+Gujarat,Chhotaudepur,Wheat,1.5,0.099,0.0,2947.0,0.0,,437.63,,,
+Gujarat,Dahod,Cotton(Lint),2.756226,0.6,0.0,349.0,510.0,,577.15,,13.17,
+Gujarat,Dahod,Rice,1.376,0.099,0.0,54527.0,0.0,,7427.89,,,
+Gujarat,Dahod,Wheat,1.5,0.099,0.0,157663.0,2800.0,,23412.96,,736.18,False
+Gujarat,Dang,Sugarcane,0.044175,0.28,15451.33,0.0,0.0,191.12,,,,
+Gujarat,Dangs,Rice,1.376,0.099,0.0,100082.0,0.0,,13633.57,,,
+Gujarat,Dangs,Sugarcane,0.044175,0.28,0.0,24928.0,0.0,,308.33,,,
+Gujarat,Dangs,Wheat,1.5,0.099,0.0,113.0,0.0,,16.78,,,
+Gujarat,Devbhumi Dwarka,Cotton(Lint),2.756226,0.6,6428.67,10219.0,0.0,10631.32,16899.52,,,
+Gujarat,Devbhumi Dwarka,Wheat,1.5,0.099,0.0,32326.0,0.0,,4800.41,,,
+Gujarat,Dohad,Cotton(Lint),2.756226,0.6,298.99,0.0,0.0,494.45,,,,
+Gujarat,Gandhinagar,Cotton(Lint),2.756226,0.6,19500.33,20568.0,54640.0,32248.39,34014.03,-40.98,-37.75,False
+Gujarat,Gandhinagar,Rice,1.376,0.099,0.0,63598.0,0.0,,8663.57,,,
+Gujarat,Gandhinagar,Wheat,1.5,0.099,0.0,118629.0,0.0,,17616.41,,,
+Gujarat,Gir Somnath,Cotton(Lint),2.756226,0.6,57281.33,18940.0,0.0,94728.17,31321.75,,,
+Gujarat,Gir Somnath,Rice,1.376,0.099,0.0,19.0,0.0,,2.59,,,
+Gujarat,Gir Somnath,Sugarcane,0.044175,0.28,297967.33,468387.0,0.0,3685.56,5793.48,,,
+Gujarat,Gir Somnath,Wheat,1.5,0.099,0.0,186995.0,0.0,,27768.76,,,
+Gujarat,Jamnagar,Cotton(Lint),2.756226,0.6,127521.67,159183.0,316810.0,210887.13,263246.59,-33.43,-16.91,False
+Gujarat,Jamnagar,Wheat,1.5,0.099,0.0,138550.0,0.0,,20574.68,,,
+Gujarat,Junagadh,Cotton(Lint),2.756226,0.6,39970.02,50840.0,89960.0,66099.85,84075.92,-26.52,-6.54,False
+Gujarat,Junagadh,Sugarcane,0.044175,0.28,7301.65,7575.0,0.0,90.31,93.7,,,
+Gujarat,Junagadh,Wheat,1.5,0.099,0.0,373044.0,0.0,,55397.03,,,
+Gujarat,Kachchh,Cotton(Lint),2.756226,0.6,62150.66,67547.0,9030.0,102780.76,111704.88,1038.21,1137.04,False
+Gujarat,Kachchh,Wheat,1.5,0.099,0.0,86195.0,0.0,,12799.96,,,
+Gujarat,Kheda,Cotton(Lint),2.756226,0.6,15196.67,15617.0,8470.0,25131.27,25826.39,196.71,204.92,False
+Gujarat,Kheda,Rice,1.376,0.099,0.0,735848.0,0.0,,100240.16,,,
+Gujarat,Kheda,Wheat,1.5,0.099,0.0,228138.0,0.0,,33878.49,,,
+Gujarat,Mahesana,Cotton(Lint),2.756226,0.6,35326.34,38131.0,45450.0,58420.43,63058.59,28.54,38.74,False
+Gujarat,Mahesana,Rice,1.376,0.099,0.0,26138.0,0.0,,3560.62,,,
+Gujarat,Mahesana,Wheat,1.5,0.099,0.0,211959.0,0.0,,31475.91,,,
+Gujarat,Mahisagar,Cotton(Lint),2.756226,0.6,7525.34,10105.0,0.0,12444.92,16711.0,,,
+Gujarat,Mahisagar,Rice,1.376,0.099,0.0,202972.0,0.0,,27649.66,,,
+Gujarat,Mahisagar,Wheat,1.5,0.099,0.0,82690.0,0.0,,12279.47,,,
+Gujarat,Morbi,Cotton(Lint),2.756226,0.6,127222.33,196231.0,0.0,210392.1,324514.19,,,
+Gujarat,Morbi,Sugarcane,0.044175,0.28,123857.0,0.0,0.0,1531.99,,,,
+Gujarat,Morbi,Wheat,1.5,0.099,0.0,155796.0,0.0,,23135.71,,,
+Gujarat,Narmada,Cotton(Lint),2.756226,0.6,51583.0,52477.0,20830.0,85304.64,86783.08,309.53,316.63,False
+Gujarat,Narmada,Rice,1.376,0.099,0.0,12001.0,0.0,,1634.82,,,
+Gujarat,Narmada,Sugarcane,0.044175,0.28,445074.34,353691.0,30640.0,5505.12,4374.8,-82.03,-85.72,False
+Gujarat,Narmada,Wheat,1.5,0.099,0.0,4750.0,0.0,,705.38,,,
+Gujarat,Navsari,Rice,1.376,0.099,0.0,296568.0,0.0,,40399.68,,,
+Gujarat,Navsari,Sugarcane,0.044175,0.28,1085841.34,1116107.0,119210.0,13430.77,13805.13,-88.73,-88.42,False
+Gujarat,Navsari,Wheat,1.5,0.099,0.0,106.0,0.0,,15.74,,,
+Gujarat,Panch Mahals,Cotton(Lint),2.756226,0.6,12940.0,12214.0,7740.0,21399.34,20198.73,176.48,160.97,False
+Gujarat,Panch Mahals,Rice,1.376,0.099,0.0,155510.0,0.0,,21184.19,,,
+Gujarat,Panch Mahals,Sugarcane,0.044175,0.28,3222.67,4420.0,0.0,39.86,54.67,,,
+Gujarat,Panch Mahals,Wheat,1.5,0.099,0.0,26962.0,2300.0,,4003.86,,74.08,False
+Gujarat,Patan,Cotton(Lint),2.756226,0.6,46714.66,46981.0,33270.0,77253.7,77694.15,132.2,133.53,False
+Gujarat,Patan,Wheat,1.5,0.099,0.0,125776.0,0.0,,18677.74,,,
+Gujarat,Porbandar,Cotton(Lint),2.756226,0.6,6090.0,9835.0,15530.0,10071.25,16264.49,-35.15,4.73,False
+Gujarat,Porbandar,Wheat,1.5,0.099,0.0,89210.0,0.0,,13247.69,,,
+Gujarat,Rajkot,Cotton(Lint),2.756226,0.6,210652.01,233606.0,678900.0,348362.73,386322.56,-48.69,-43.1,False
+Gujarat,Rajkot,Sugarcane,0.044175,0.28,4443.99,630.0,0.0,54.97,7.79,,,
+Gujarat,Rajkot,Wheat,1.5,0.099,0.0,347187.0,0.0,,51557.27,,,
+Gujarat,Sabar Kantha,Cotton(Lint),2.756226,0.6,44565.34,48862.0,318500.0,73699.29,80804.83,-76.86,-74.63,False
+Gujarat,Sabar Kantha,Rice,1.376,0.099,0.0,24403.0,0.0,,3324.27,,,
+Gujarat,Sabar Kantha,Wheat,1.5,0.099,0.0,278521.0,34640.0,,41360.37,,19.4,False
+Gujarat,Surat,Cotton(Lint),2.756226,0.6,4450.33,4301.0,0.0,7359.67,7112.72,,,
+Gujarat,Surat,Rice,1.376,0.099,0.0,259556.0,0.0,,35357.76,,,
+Gujarat,Surat,Sugarcane,0.044175,0.28,6590971.0,6271510.0,0.0,81523.72,77572.31,,,
+Gujarat,Surat,Wheat,1.5,0.099,0.0,10873.0,0.0,,1614.64,,,
+Gujarat,Surendranagar,Cotton(Lint),2.756226,0.6,356823.0,405612.0,661440.0,590090.9,670775.0,-10.79,1.41,True
+Gujarat,Surendranagar,Rice,1.376,0.099,0.0,11168.0,0.0,,1521.35,,,
+Gujarat,Surendranagar,Sugarcane,0.044175,0.28,233.34,0.0,0.0,2.89,,,,
+Gujarat,Surendranagar,Wheat,1.5,0.099,0.0,139354.0,0.0,,20694.07,,,
+Gujarat,Tapi,Cotton(Lint),2.756226,0.6,10525.01,11543.0,0.0,17405.58,19089.07,,,
+Gujarat,Tapi,Rice,1.376,0.099,0.0,395188.0,0.0,,53834.09,,,
+Gujarat,Tapi,Sugarcane,0.044175,0.28,2058575.33,2135403.0,0.0,25462.52,26412.8,,,
+Gujarat,Tapi,Wheat,1.5,0.099,0.0,12104.0,0.0,,1797.44,,,
+Gujarat,The Dangs,Cotton(Lint),2.756226,0.6,0.0,0.0,20.0,,,,,
+Gujarat,The Dangs,Sugarcane,0.044175,0.28,0.0,0.0,210.0,,,,,
+Gujarat,Vadodara,Cotton(Lint),2.756226,0.6,78635.66,81686.0,372090.0,130042.59,135087.05,-65.05,-63.7,False
+Gujarat,Vadodara,Rice,1.376,0.099,0.0,141682.0,0.0,,19300.49,,,
+Gujarat,Vadodara,Sugarcane,0.044175,0.28,51126.33,12622.0,11010.0,632.38,156.12,-94.26,-98.58,False
+Gujarat,Vadodara,Wheat,1.5,0.099,0.0,78447.0,0.0,,11649.38,,,
+Gujarat,Valsad,Rice,1.376,0.099,0.0,396110.0,0.0,,53959.69,,,
+Gujarat,Valsad,Sugarcane,0.044175,0.28,390863.33,400812.0,25860.0,4834.59,4957.64,-81.3,-80.83,False
+Madhya Pradesh,Agar-Malwa,Rice,0.668749,0.04,7.0,14.0,0.0,0.19,0.37,,,
+Madhya Pradesh,Agar-Malwa,Wheat,0.491264,0.2,517471.0,328316.0,0.0,50842.97,32257.97,,,
+Madhya Pradesh,Alirajpur,Cotton(Lint),0.433193,0.85,0.0,22403.0,0.0,,8249.1,,,
+Madhya Pradesh,Alirajpur,Rice,0.668749,0.04,10895.0,9876.0,0.0,291.44,264.18,,,
+Madhya Pradesh,Alirajpur,Sugarcane,0.3,0.28,87.68,6.0,0.0,7.37,0.5,,,
+Madhya Pradesh,Alirajpur,Wheat,0.491264,0.2,127954.0,93960.0,0.0,12571.84,9231.83,,,
+Madhya Pradesh,Anuppur,Rice,0.668749,0.04,402283.0,320000.0,17480.0,10761.05,8559.99,-38.44,-51.03,False
+Madhya Pradesh,Anuppur,Sugarcane,0.3,0.28,0.0,31.0,0.0,,2.6,,,
+Madhya Pradesh,Anuppur,Wheat,0.491264,0.2,40866.0,39453.0,3800.0,4015.2,3876.37,5.66,2.01,True
+Madhya Pradesh,Ashoknagar,Rice,0.668749,0.04,117320.0,74908.0,0.0,3138.31,2003.79,,,
+Madhya Pradesh,Ashoknagar,Sugarcane,0.3,0.28,1082.83,478.0,0.0,90.96,40.15,,,
+Madhya Pradesh,Ashoknagar,Wheat,0.491264,0.2,508969.0,424426.0,80770.0,50007.63,41701.04,-38.09,-48.37,False
+Madhya Pradesh,Balaghat,Rice,0.668749,0.04,1154819.0,897617.0,78260.0,30891.36,24011.22,-60.53,-69.32,False
+Madhya Pradesh,Balaghat,Sugarcane,0.3,0.28,52122.0,15557.0,0.0,4378.25,1306.79,,,
+Madhya Pradesh,Balaghat,Wheat,0.491264,0.2,103622.0,108624.0,7690.0,10181.15,10672.61,32.39,38.79,False
+Madhya Pradesh,Barwani,Cotton(Lint),0.433193,0.85,0.0,90095.0,37220.0,,33174.24,,-10.87,True
+Madhya Pradesh,Barwani,Rice,0.668749,0.04,288.0,507.0,0.0,7.7,13.56,,,
+Madhya Pradesh,Barwani,Sugarcane,0.3,0.28,86292.0,35743.0,100.0,7248.53,3002.41,7148.53,2902.41,
+Madhya Pradesh,Barwani,Wheat,0.491264,0.2,500566.0,426174.0,44530.0,49182.01,41872.79,10.45,-5.97,True
+Madhya Pradesh,Betul,Cotton(Lint),0.433193,0.85,0.0,1575.0,1930.0,,579.94,,-69.95,False
+Madhya Pradesh,Betul,Rice,0.668749,0.04,166426.0,96349.0,0.0,4451.89,2577.33,,,
+Madhya Pradesh,Betul,Sugarcane,0.3,0.28,1388406.87,167912.0,0.0,116626.18,14104.61,,,
+Madhya Pradesh,Betul,Wheat,0.491264,0.2,967602.0,807394.0,69220.0,95069.61,79328.72,37.34,14.6,False
+Madhya Pradesh,Bhind,Rice,0.668749,0.04,224306.0,109708.0,0.0,6000.18,2934.68,,,
+Madhya Pradesh,Bhind,Sugarcane,0.3,0.28,370.56,49.0,0.0,31.13,4.12,,,
+Madhya Pradesh,Bhind,Wheat,0.491264,0.2,660592.0,439347.0,93550.0,64905.01,43167.07,-30.62,-53.86,False
+Madhya Pradesh,Bhopal,Rice,0.668749,0.04,128258.0,84872.0,0.0,3430.9,2270.32,,,
+Madhya Pradesh,Bhopal,Sugarcane,0.3,0.28,0.0,72.0,0.0,,6.05,,,
+Madhya Pradesh,Bhopal,Wheat,0.491264,0.2,566627.0,501398.0,106140.0,55672.69,49263.76,-47.55,-53.59,False
+Madhya Pradesh,Burhanpur,Cotton(Lint),0.433193,0.85,0.0,26342.0,17490.0,,9699.49,,-44.54,False
+Madhya Pradesh,Burhanpur,Rice,0.668749,0.04,709.0,1054.0,0.0,18.97,28.19,,,
+Madhya Pradesh,Burhanpur,Sugarcane,0.3,0.28,147125.27,35168.0,360.0,12358.52,2954.11,3332.92,720.59,
+Madhya Pradesh,Burhanpur,Wheat,0.491264,0.2,53269.0,72348.0,8700.0,5233.83,7108.39,-39.84,-18.29,False
+Madhya Pradesh,Chhatarpur,Rice,0.668749,0.04,4362.0,3576.0,890.0,116.68,95.66,-86.89,-89.25,
+Madhya Pradesh,Chhatarpur,Sugarcane,0.3,0.28,436.26,61.0,0.0,36.65,5.12,,,
+Madhya Pradesh,Chhatarpur,Wheat,0.491264,0.2,1101775.0,852926.0,90180.0,108252.48,83802.37,20.04,-7.07,False
+Madhya Pradesh,Chhindwara,Cotton(Lint),0.433193,0.85,0.0,59386.0,12960.0,,21866.76,,68.72,False
+Madhya Pradesh,Chhindwara,Rice,0.668749,0.04,104204.0,104852.0,3810.0,2787.45,2804.79,-26.84,-26.38,False
+Madhya Pradesh,Chhindwara,Sugarcane,0.3,0.28,369166.48,36153.0,0.0,31009.98,3036.85,,,
+Madhya Pradesh,Chhindwara,Wheat,0.491264,0.2,1045602.0,1385078.0,96590.0,102733.32,136087.79,6.36,40.89,False
+Madhya Pradesh,Damoh,Rice,0.668749,0.04,360540.0,345067.0,10980.0,9644.43,9230.53,-12.16,-15.93,False
+Madhya Pradesh,Damoh,Sugarcane,0.3,0.28,1168.4,198.0,0.0,98.15,16.63,,,
+Madhya Pradesh,Damoh,Wheat,0.491264,0.2,571297.0,517255.0,45290.0,56131.53,50821.75,23.94,12.21,False
+Madhya Pradesh,Datia,Rice,0.668749,0.04,366258.0,213549.0,0.0,9797.39,5712.43,,,
+Madhya Pradesh,Datia,Sugarcane,0.3,0.28,220393.25,41444.0,0.0,18513.03,3481.3,,,
+Madhya Pradesh,Datia,Wheat,0.491264,0.2,665848.0,534232.0,126070.0,65421.43,52489.79,-48.11,-58.36,False
+Madhya Pradesh,Dewas,Cotton(Lint),0.433193,0.85,0.0,561.0,1090.0,,206.57,,-81.05,False
+Madhya Pradesh,Dewas,Rice,0.668749,0.04,2042.0,171.0,0.0,54.62,4.57,,,
+Madhya Pradesh,Dewas,Sugarcane,0.3,0.28,763.4,237.0,0.0,64.13,19.91,,,
+Madhya Pradesh,Dewas,Wheat,0.491264,0.2,1256822.0,1164551.0,111130.0,123486.28,114420.4,11.12,2.96,True
+Madhya Pradesh,Dhar,Cotton(Lint),0.433193,0.85,0.0,117816.0,42850.0,,43381.51,,1.24,True
+Madhya Pradesh,Dhar,Rice,0.668749,0.04,34.0,29.0,0.0,0.91,0.78,,,
+Madhya Pradesh,Dhar,Sugarcane,0.3,0.28,22437.66,20362.0,0.0,1884.76,1710.41,,,
+Madhya Pradesh,Dhar,Wheat,0.491264,0.2,1605411.0,1773206.0,140540.0,157736.13,174222.45,12.24,23.97,False
+Madhya Pradesh,Dindori,Rice,0.668749,0.04,389418.0,352672.0,18900.0,10416.92,9433.96,-44.88,-50.08,False
+Madhya Pradesh,Dindori,Sugarcane,0.3,0.28,573.6,45.0,0.0,48.18,3.78,,,
+Madhya Pradesh,Dindori,Wheat,0.491264,0.2,101968.0,155664.0,13560.0,10018.64,15294.42,-26.12,12.79,False
+Madhya Pradesh,East Nimar,Cotton(Lint),0.433193,0.85,0.0,0.0,20280.0,,,,,
+Madhya Pradesh,East Nimar,Wheat,0.491264,0.2,0.0,0.0,51920.0,,,,,
+Madhya Pradesh,Guna,Cotton(Lint),0.433193,0.85,0.0,23.0,0.0,,8.47,,,
+Madhya Pradesh,Guna,Rice,0.668749,0.04,15470.0,32008.0,0.0,413.82,856.21,,,
+Madhya Pradesh,Guna,Sugarcane,0.3,0.28,250.92,178.0,0.0,21.08,14.95,,,
+Madhya Pradesh,Guna,Wheat,0.491264,0.2,986645.0,810724.0,94230.0,96940.63,79655.9,2.88,-15.47,False
+Madhya Pradesh,Gwalior,Rice,0.668749,0.04,534456.0,479848.0,0.0,14296.68,12835.91,,,
+Madhya Pradesh,Gwalior,Sugarcane,0.3,0.28,23626.72,2773.0,0.0,1984.64,232.93,,,
+Madhya Pradesh,Gwalior,Wheat,0.491264,0.2,712619.0,502472.0,61520.0,70016.81,49369.28,13.81,-19.75,False
+Madhya Pradesh,Harda,Cotton(Lint),0.433193,0.85,0.0,0.0,120.0,,,,,
+Madhya Pradesh,Harda,Rice,0.668749,0.04,8240.0,23155.0,0.0,220.42,619.4,,,
+Madhya Pradesh,Harda,Sugarcane,0.3,0.28,0.0,30.0,0.0,,2.52,,,
+Madhya Pradesh,Harda,Wheat,0.491264,0.2,645871.0,512931.0,162630.0,63458.63,50396.91,-60.98,-69.01,False
+Madhya Pradesh,Hoshangabad,Wheat,0.491264,0.2,0.0,0.0,253490.0,,,,,
+Madhya Pradesh,Indore,Cotton(Lint),0.433193,0.85,0.0,67.0,550.0,,24.67,,-95.51,
+Madhya Pradesh,Indore,Rice,0.668749,0.04,3.0,38.0,0.0,0.08,1.02,,,
+Madhya Pradesh,Indore,Sugarcane,0.3,0.28,62.91,13.0,0.0,5.28,1.09,,,
+Madhya Pradesh,Indore,Wheat,0.491264,0.2,1002858.0,1009701.0,97260.0,98533.61,99205.95,1.31,2.0,True
+Madhya Pradesh,Jabalpur,Rice,0.668749,0.04,614827.0,673606.0,16880.0,16446.6,18018.93,-2.57,6.75,True
+Madhya Pradesh,Jabalpur,Sugarcane,0.3,0.28,58713.6,10679.0,0.0,4931.94,897.04,,,
+Madhya Pradesh,Jabalpur,Wheat,0.491264,0.2,839752.0,767426.0,60680.0,82507.99,75401.75,35.97,24.26,False
+Madhya Pradesh,Jhabua,Cotton(Lint),0.433193,0.85,0.0,23997.0,6690.0,,8836.03,,32.08,False
+Madhya Pradesh,Jhabua,Rice,0.668749,0.04,7868.0,7927.0,0.0,210.47,212.05,,,
+Madhya Pradesh,Jhabua,Sugarcane,0.3,0.28,113.91,12.0,0.0,9.57,1.01,,,
+Madhya Pradesh,Jhabua,Wheat,0.491264,0.2,289118.0,283207.0,40730.0,28406.65,27825.88,-30.26,-31.68,False
+Madhya Pradesh,Katni,Cotton(Lint),0.433193,0.85,0.0,39.0,0.0,,14.36,,,
+Madhya Pradesh,Katni,Rice,0.668749,0.04,904598.0,484447.0,30260.0,24197.96,12958.94,-20.03,-57.17,False
+Madhya Pradesh,Katni,Sugarcane,0.3,0.28,1387.94,485.0,0.0,116.59,40.74,,,
+Madhya Pradesh,Katni,Wheat,0.491264,0.2,770803.0,746119.0,69760.0,75733.55,73308.28,8.56,5.09,True
+Madhya Pradesh,Khandwa (East Nimar),Cotton(Lint),0.433193,0.85,0.0,45901.0,0.0,,16901.39,,,
+Madhya Pradesh,Khandwa (East Nimar),Rice,0.668749,0.04,2075.0,3928.0,0.0,55.51,105.07,,,
+Madhya Pradesh,Khandwa (East Nimar),Sugarcane,0.3,0.28,7127.76,1116.0,0.0,598.73,93.74,,,
+Madhya Pradesh,Khandwa (East Nimar),Wheat,0.491264,0.2,637169.0,531108.0,0.0,62603.64,52182.85,,,
+Madhya Pradesh,Khargone (West Nimar),Cotton(Lint),0.433193,0.85,0.0,191341.0,0.0,,70454.44,,,
+Madhya Pradesh,Khargone (West Nimar),Rice,0.668749,0.04,40.0,73.0,0.0,1.07,1.95,,,
+Madhya Pradesh,Khargone (West Nimar),Sugarcane,0.3,0.28,50628.23,27971.0,0.0,4252.77,2349.56,,,
+Madhya Pradesh,Khargone (West Nimar),Wheat,0.491264,0.2,1003521.0,947569.0,0.0,98598.75,93101.31,,,
+Madhya Pradesh,Maihar,Rice,0.668749,0.04,403464.0,0.0,0.0,10792.65,,,,
+Madhya Pradesh,Maihar,Wheat,0.491264,0.2,349228.0,0.0,0.0,34312.63,,,,
+Madhya Pradesh,Mandla,Rice,0.668749,0.04,667000.0,603845.0,20670.0,17842.22,16152.83,-13.68,-21.85,False
+Madhya Pradesh,Mandla,Sugarcane,0.3,0.28,26839.71,2986.0,0.0,2254.54,250.82,,,
+Madhya Pradesh,Mandla,Wheat,0.491264,0.2,213253.0,182391.0,16710.0,20952.7,17920.43,25.39,7.24,False
+Madhya Pradesh,Mandsaur,Rice,0.668749,0.04,49.0,15.0,0.0,1.31,0.4,,,
+Madhya Pradesh,Mandsaur,Sugarcane,0.3,0.28,586.68,48.0,0.0,49.28,4.03,,,
+Madhya Pradesh,Mandsaur,Wheat,0.491264,0.2,1088777.0,774116.0,86850.0,106975.39,76059.06,23.17,-12.42,False
+Madhya Pradesh,Mauganj,Rice,0.668749,0.04,412808.0,0.0,0.0,11042.6,,,,
+Madhya Pradesh,Mauganj,Wheat,0.491264,0.2,244872.0,0.0,0.0,24059.36,,,,
+Madhya Pradesh,Morena,Rice,0.668749,0.04,56447.0,17505.0,220.0,1509.95,468.26,586.34,112.84,
+Madhya Pradesh,Morena,Sugarcane,0.3,0.28,624.68,84.0,0.0,52.47,7.06,,,
+Madhya Pradesh,Morena,Wheat,0.491264,0.2,604025.0,431436.0,93160.0,59347.15,42389.8,-36.3,-54.5,False
+Madhya Pradesh,Narmadapuram,Rice,0.668749,0.04,833594.0,1019470.0,0.0,22298.61,27270.78,,,
+Madhya Pradesh,Narmadapuram,Sugarcane,0.3,0.28,94730.61,17723.0,0.0,7957.37,1488.73,,,
+Madhya Pradesh,Narmadapuram,Wheat,0.491264,0.2,1334113.0,1388453.0,0.0,131080.34,136419.39,,,
+Madhya Pradesh,Narsimhapur,Cotton(Lint),0.433193,0.85,0.0,24.0,0.0,,8.84,,,
+Madhya Pradesh,Narsimhapur,Rice,0.668749,0.04,335497.0,340011.0,0.0,8974.53,9095.28,,,
+Madhya Pradesh,Narsimhapur,Sugarcane,0.3,0.28,3700410.0,353442.0,0.0,310834.44,29689.13,,,
+Madhya Pradesh,Narsimhapur,Wheat,0.491264,0.2,806100.0,639060.0,0.0,79201.58,62789.43,,,
+Madhya Pradesh,Narsinghpur,Rice,0.668749,0.04,0.0,0.0,1460.0,,,,,
+Madhya Pradesh,Narsinghpur,Wheat,0.491264,0.2,0.0,0.0,59380.0,,,,,
+Madhya Pradesh,Neemuch,Rice,0.668749,0.04,122.0,213.0,0.0,3.26,5.7,,,
+Madhya Pradesh,Neemuch,Wheat,0.491264,0.2,383725.0,367688.0,40240.0,37702.06,36126.38,-6.31,-10.22,True
+Madhya Pradesh,Niwari,Rice,0.668749,0.04,792.0,435.0,0.0,21.19,11.64,,,
+Madhya Pradesh,Niwari,Wheat,0.491264,0.2,227784.0,209127.0,0.0,22380.42,20547.31,,,
+Madhya Pradesh,Pandhurna,Rice,0.668749,0.04,1364.0,0.0,0.0,36.49,,,,
+Madhya Pradesh,Pandhurna,Sugarcane,0.3,0.28,162.42,0.0,0.0,13.64,,,,
+Madhya Pradesh,Pandhurna,Wheat,0.491264,0.2,70704.0,0.0,0.0,6946.87,,,,
+Madhya Pradesh,Panna,Rice,0.668749,0.04,514721.0,384457.0,13450.0,13768.77,10284.21,2.37,-23.54,False
+Madhya Pradesh,Panna,Sugarcane,0.3,0.28,2080.81,430.0,0.0,174.79,36.12,,,
+Madhya Pradesh,Panna,Wheat,0.491264,0.2,556472.0,387688.0,34680.0,54674.93,38091.43,57.66,9.84,False
+Madhya Pradesh,Raisen,Rice,0.668749,0.04,991647.0,1016498.0,0.0,26526.52,27191.28,,,
+Madhya Pradesh,Raisen,Sugarcane,0.3,0.28,66672.58,7506.0,0.0,5600.5,630.5,,,
+Madhya Pradesh,Raisen,Wheat,0.491264,0.2,1226603.0,967586.0,165530.0,120517.18,95068.03,-27.19,-42.57,False
+Madhya Pradesh,Rajgarh,Rice,0.668749,0.04,67.0,598.0,0.0,1.79,16.0,,,
+Madhya Pradesh,Rajgarh,Wheat,0.491264,0.2,1756588.0,1217446.0,94260.0,172589.69,119617.48,83.1,26.9,False
+Madhya Pradesh,Ratlam,Cotton(Lint),0.433193,0.85,0.0,15334.0,190.0,,5646.19,,2871.68,
+Madhya Pradesh,Ratlam,Rice,0.668749,0.04,159.0,77.0,0.0,4.25,2.06,,,
+Madhya Pradesh,Ratlam,Sugarcane,0.3,0.28,128.61,13.0,0.0,10.8,1.09,,,
+Madhya Pradesh,Ratlam,Wheat,0.491264,0.2,1108815.0,1153133.0,68920.0,108944.18,113298.55,58.07,64.39,False
+Madhya Pradesh,Rewa,Rice,0.668749,0.04,1015272.0,1117807.0,33560.0,27158.49,29901.29,-19.07,-10.9,False
+Madhya Pradesh,Rewa,Sugarcane,0.3,0.28,75.84,45.0,0.0,6.37,3.78,,,
+Madhya Pradesh,Rewa,Wheat,0.491264,0.2,848087.0,991436.0,95400.0,83326.92,97411.36,-12.66,2.11,True
+Madhya Pradesh,Sagar,Rice,0.668749,0.04,59759.0,142669.0,470.0,1598.55,3816.39,240.12,712.0,
+Madhya Pradesh,Sagar,Sugarcane,0.3,0.28,112.06,151.0,0.0,9.41,12.68,,,
+Madhya Pradesh,Sagar,Wheat,0.491264,0.2,1082090.0,979482.0,97630.0,106318.37,96236.85,8.9,-1.43,True
+Madhya Pradesh,Satna,Rice,0.668749,0.04,859433.0,1102983.0,28260.0,22989.8,29504.75,-18.65,4.4,False
+Madhya Pradesh,Satna,Sugarcane,0.3,0.28,0.0,126.0,0.0,,10.58,,,
+Madhya Pradesh,Satna,Wheat,0.491264,0.2,908154.0,882788.0,103550.0,89228.67,86736.39,-13.83,-16.24,False
+Madhya Pradesh,Sehore,Rice,0.668749,0.04,206646.0,243659.0,0.0,5527.77,6517.87,,,
+Madhya Pradesh,Sehore,Sugarcane,0.3,0.28,1281.23,149.0,0.0,107.62,12.52,,,
+Madhya Pradesh,Sehore,Wheat,0.491264,0.2,1579046.0,1177873.0,151130.0,155145.69,115729.32,2.66,-23.42,False
+Madhya Pradesh,Seoni,Cotton(Lint),0.433193,0.85,0.0,112.0,0.0,,41.24,,,
+Madhya Pradesh,Seoni,Rice,0.668749,0.04,601715.0,805376.0,47510.0,16095.85,21543.78,-66.12,-54.65,False
+Madhya Pradesh,Seoni,Sugarcane,0.3,0.28,18092.74,2822.0,0.0,1519.79,237.05,,,
+Madhya Pradesh,Seoni,Wheat,0.491264,0.2,1057116.0,1114789.0,70240.0,103864.61,109531.14,47.87,55.94,False
+Madhya Pradesh,Shahdol,Rice,0.668749,0.04,518804.0,467923.0,44220.0,13877.99,12516.92,-68.62,-71.69,False
+Madhya Pradesh,Shahdol,Sugarcane,0.3,0.28,0.0,13.0,0.0,,1.09,,,
+Madhya Pradesh,Shahdol,Wheat,0.491264,0.2,170808.0,155612.0,22680.0,16782.36,15289.31,-26.0,-32.59,False
+Madhya Pradesh,Shajapur,Rice,0.668749,0.04,79.0,111.0,0.0,2.11,2.97,,,
+Madhya Pradesh,Shajapur,Wheat,0.491264,0.2,938107.0,764578.0,94360.0,92171.64,75121.93,-2.32,-20.39,False
+Madhya Pradesh,Sheopur,Cotton(Lint),0.433193,0.85,0.0,18.0,0.0,,6.63,,,
+Madhya Pradesh,Sheopur,Rice,0.668749,0.04,450448.0,286847.0,0.0,12049.47,7673.15,,,
+Madhya Pradesh,Sheopur,Wheat,0.491264,0.2,621303.0,421361.0,82910.0,61044.76,41399.9,-26.37,-50.07,False
+Madhya Pradesh,Shivpuri,Rice,0.668749,0.04,266199.0,216257.0,0.0,7120.81,5784.87,,,
+Madhya Pradesh,Shivpuri,Sugarcane,0.3,0.28,12451.53,1949.0,0.0,1045.93,163.72,,,
+Madhya Pradesh,Shivpuri,Wheat,0.491264,0.2,1185602.0,833213.0,129540.0,116488.72,81865.51,-10.08,-36.8,False
+Madhya Pradesh,Sidhi,Rice,0.668749,0.04,445053.0,391862.0,26710.0,11905.15,10482.29,-55.43,-60.76,False
+Madhya Pradesh,Sidhi,Wheat,0.491264,0.2,310236.0,316855.0,48880.0,30481.56,31131.89,-37.64,-36.31,False
+Madhya Pradesh,Singrauli,Rice,0.668749,0.04,456526.0,278633.0,0.0,12212.05,7453.42,,,
+Madhya Pradesh,Singrauli,Sugarcane,0.3,0.28,0.0,112.0,0.0,,9.41,,,
+Madhya Pradesh,Singrauli,Wheat,0.491264,0.2,232638.0,349579.0,0.0,22857.33,34347.12,,,
+Madhya Pradesh,Tikamgarh,Rice,0.668749,0.04,3485.0,1561.0,3580.0,93.22,41.76,-97.4,-98.83,False
+Madhya Pradesh,Tikamgarh,Sugarcane,0.3,0.28,115.84,19.0,0.0,9.73,1.6,,,
+Madhya Pradesh,Tikamgarh,Wheat,0.491264,0.2,721086.0,628632.0,111300.0,70848.72,61764.85,-36.34,-44.51,False
+Madhya Pradesh,Ujjain,Cotton(Lint),0.433193,0.85,0.0,0.0,10.0,,,,,
+Madhya Pradesh,Ujjain,Rice,0.668749,0.04,12.0,75.0,0.0,0.32,2.01,,,
+Madhya Pradesh,Ujjain,Sugarcane,0.3,0.28,162.55,35.0,0.0,13.65,2.94,,,
+Madhya Pradesh,Ujjain,Wheat,0.491264,0.2,1936983.0,1624927.0,141660.0,190314.0,159653.63,34.35,12.7,False
+Madhya Pradesh,Umaria,Rice,0.668749,0.04,347435.0,188650.0,7760.0,9293.87,5046.38,19.77,-34.97,False
+Madhya Pradesh,Umaria,Sugarcane,0.3,0.28,0.0,2.0,0.0,,0.17,,,
+Madhya Pradesh,Umaria,Wheat,0.491264,0.2,234128.0,168542.0,12480.0,23003.73,16559.72,84.32,32.69,False
+Madhya Pradesh,Vidisha,Rice,0.668749,0.04,184208.0,178693.0,0.0,4927.56,4780.03,,,
+Madhya Pradesh,Vidisha,Sugarcane,0.3,0.28,190.05,81.0,0.0,15.96,6.8,,,
+Madhya Pradesh,Vidisha,Wheat,0.491264,0.2,1314811.0,1113638.0,136260.0,129183.86,109418.05,-5.19,-19.7,False
+Madhya Pradesh,West Nimar,Cotton(Lint),0.433193,0.85,0.0,0.0,77720.0,,,,,
+Madhya Pradesh,West Nimar,Wheat,0.491264,0.2,0.0,0.0,81280.0,,,,,
+Maharashtra,Ahilyanagar,Cotton(Lint),1.777309,0.687,149799.0,0.0,0.0,182906.27,,,,
+Maharashtra,Ahilyanagar,Rice,1.5,0.85,10056.0,0.0,0.0,12821.4,,,,
+Maharashtra,Ahilyanagar,Sugarcane,0.146587,0.4,11987943.0,0.0,0.0,702910.64,,,,
+Maharashtra,Ahilyanagar,Wheat,1.5,0.2,429886.0,0.0,0.0,128965.8,,,,
+Maharashtra,Ahmednagar,Cotton(Lint),1.777309,0.687,0.0,131229.17,75900.0,,160232.3,,111.11,False
+Maharashtra,Ahmednagar,Rice,1.5,0.85,0.0,34228.07,0.0,,43640.79,,,
+Maharashtra,Ahmednagar,Sugarcane,0.146587,0.4,0.0,17600000.0,900220.0,,1031972.48,,14.64,True
+Maharashtra,Ahmednagar,Wheat,1.5,0.2,0.0,191159.19,0.0,,57347.76,,,
+Maharashtra,Akola,Cotton(Lint),1.777309,0.687,136858.0,149868.87,214180.0,167105.16,182991.58,-21.98,-14.56,False
+Maharashtra,Akola,Sugarcane,0.146587,0.4,0.0,8307.0,0.0,,487.08,,,
+Maharashtra,Akola,Wheat,1.5,0.2,76819.0,56821.74,0.0,23045.7,17046.52,,,
+Maharashtra,Amravati,Cotton(Lint),1.777309,0.687,243729.0,272890.17,333470.0,297595.86,333201.98,-10.76,-0.08,True
+Maharashtra,Amravati,Rice,1.5,0.85,4249.0,2626.44,0.0,5417.48,3348.71,,,
+Maharashtra,Amravati,Sugarcane,0.146587,0.4,24135.0,14071.5,0.0,1415.15,825.08,,,
+Maharashtra,Amravati,Wheat,1.5,0.2,124638.0,71245.32,10.0,37391.4,21373.6,373814.0,213635.95,
+Maharashtra,Aurangabad,Cotton(Lint),1.777309,0.687,0.0,400404.99,607950.0,,488899.01,,-19.58,False
+Maharashtra,Aurangabad,Sugarcane,0.146587,0.4,0.0,3209600.0,120000.0,,188194.25,,56.83,False
+Maharashtra,Aurangabad,Wheat,1.5,0.2,0.0,70616.54,0.0,,21184.96,,,
+Maharashtra,Beed,Cotton(Lint),1.777309,0.687,254360.0,0.0,0.0,310576.43,,,,
+Maharashtra,Beed,Sugarcane,0.146587,0.4,4899474.0,0.0,0.0,287279.68,,,,
+Maharashtra,Beed,Wheat,1.5,0.2,187380.0,0.0,0.0,56214.0,,,,
+Maharashtra,Bhandara,Cotton(Lint),1.777309,0.687,944.0,439.06,0.0,1152.63,536.1,,,
+Maharashtra,Bhandara,Rice,1.5,0.85,610124.0,1080778.48,7640.0,777908.1,1377992.57,10082.04,17936.55,False
+Maharashtra,Bhandara,Sugarcane,0.146587,0.4,145121.0,121458.0,0.0,8509.14,7121.67,,,
+Maharashtra,Bhandara,Wheat,1.5,0.2,23267.0,14478.45,0.0,6980.1,4343.53,,,
+Maharashtra,Bid,Cotton(Lint),1.777309,0.687,0.0,273118.0,390710.0,,333480.16,,-14.65,True
+Maharashtra,Bid,Sugarcane,0.146587,0.4,0.0,6736640.0,316490.0,,395001.54,,24.81,False
+Maharashtra,Bid,Wheat,1.5,0.2,0.0,124072.02,0.0,,37221.61,,,
+Maharashtra,Buldana,Cotton(Lint),1.777309,0.687,0.0,212220.31,333850.0,,259123.39,,-22.38,False
+Maharashtra,Buldana,Sugarcane,0.146587,0.4,0.0,63237.72,1550.0,,3707.93,,139.22,False
+Maharashtra,Buldana,Wheat,1.5,0.2,0.0,133188.37,0.0,,39956.51,,,
+Maharashtra,Buldhana,Cotton(Lint),1.777309,0.687,129810.0,0.0,0.0,158499.47,,,,
+Maharashtra,Buldhana,Sugarcane,0.146587,0.4,48467.0,0.0,0.0,2841.85,,,,
+Maharashtra,Buldhana,Wheat,1.5,0.2,231343.0,0.0,0.0,69402.9,,,,
+Maharashtra,Chandrapur,Cotton(Lint),1.777309,0.687,191437.0,152447.55,93520.0,233746.74,186140.18,149.94,99.04,False
+Maharashtra,Chandrapur,Rice,1.5,0.85,307013.0,541539.01,0.0,391441.57,690462.24,,,
+Maharashtra,Chandrapur,Sugarcane,0.146587,0.4,2613.0,1080.0,0.0,153.21,63.33,,,
+Maharashtra,Chandrapur,Wheat,1.5,0.2,32954.0,29963.81,0.0,9886.2,8989.14,,,
+Maharashtra,Chhatrapati Sambhajinagar,Cotton(Lint),1.777309,0.687,282985.0,0.0,0.0,345527.88,,,,
+Maharashtra,Chhatrapati Sambhajinagar,Sugarcane,0.146587,0.4,2139543.0,0.0,0.0,125451.68,,,,
+Maharashtra,Chhatrapati Sambhajinagar,Wheat,1.5,0.2,317760.0,0.0,0.0,95328.0,,,,
+Maharashtra,Dharashiv,Cotton(Lint),1.777309,0.687,179.0,0.0,0.0,218.56,,,,
+Maharashtra,Dharashiv,Rice,1.5,0.85,12.0,0.0,0.0,15.3,,,,
+Maharashtra,Dharashiv,Sugarcane,0.146587,0.4,2953246.0,0.0,0.0,173162.99,,,,
+Maharashtra,Dharashiv,Wheat,1.5,0.2,48362.0,0.0,0.0,14508.6,,,,
+Maharashtra,Dhule,Cotton(Lint),1.777309,0.687,181532.0,258513.52,285200.0,221652.62,315647.92,-22.28,10.68,False
+Maharashtra,Dhule,Rice,1.5,0.85,7076.0,12358.44,0.0,9021.9,15757.01,,,
+Maharashtra,Dhule,Sugarcane,0.146587,0.4,259431.0,394290.0,18250.0,15211.68,23119.12,-16.65,26.68,False
+Maharashtra,Dhule,Wheat,1.5,0.2,140064.0,96294.66,0.0,42019.2,28888.4,,,
+Maharashtra,Gadchiroli,Cotton(Lint),1.777309,0.687,16201.0,7106.81,6690.0,19781.6,8677.5,195.69,29.71,False
+Maharashtra,Gadchiroli,Rice,1.5,0.85,319640.0,691848.63,13290.0,407541.0,882107.0,2966.52,6537.37,False
+Maharashtra,Gadchiroli,Wheat,1.5,0.2,154.0,579.62,0.0,46.2,173.88,,,
+Maharashtra,Gondia,Cotton(Lint),1.777309,0.687,2.0,0.0,0.0,2.44,,,,
+Maharashtra,Gondia,Rice,1.5,0.85,559500.0,0.0,0.0,713362.5,,,,
+Maharashtra,Gondia,Sugarcane,0.146587,0.4,80853.0,0.0,0.0,4740.8,,,,
+Maharashtra,Gondia,Wheat,1.5,0.2,1189.0,0.0,0.0,356.7,,,,
+Maharashtra,Gondiya,Rice,1.5,0.85,0.0,1455379.8,250.0,,1855609.24,,742143.7,
+Maharashtra,Gondiya,Sugarcane,0.146587,0.4,0.0,105632.64,0.0,,6193.75,,,
+Maharashtra,Gondiya,Wheat,1.5,0.2,0.0,2911.74,0.0,,873.52,,,
+Maharashtra,Hingoli,Cotton(Lint),1.777309,0.687,37259.0,32475.94,125660.0,45493.66,39653.49,-63.8,-68.44,False
+Maharashtra,Hingoli,Sugarcane,0.146587,0.4,1350526.0,1203448.8,37580.0,79187.82,70563.98,110.72,87.77,False
+Maharashtra,Hingoli,Wheat,1.5,0.2,82348.0,51312.43,0.0,24704.4,15393.73,,,
+Maharashtra,Jalgaon,Cotton(Lint),1.777309,0.687,435787.0,531076.79,138970.0,532100.84,648450.75,282.89,366.61,False
+Maharashtra,Jalgaon,Sugarcane,0.146587,0.4,169563.0,1120000.0,93310.0,9942.29,65670.98,-89.34,-29.62,False
+Maharashtra,Jalgaon,Wheat,1.5,0.2,166994.0,166773.46,0.0,50098.2,50032.04,,,
+Maharashtra,Jalna,Cotton(Lint),1.777309,0.687,278924.0,303128.95,371890.0,340569.35,370123.87,-8.42,-0.47,True
+Maharashtra,Jalna,Sugarcane,0.146587,0.4,4984870.0,3778160.0,97100.0,292286.86,221531.66,201.02,128.15,False
+Maharashtra,Jalna,Wheat,1.5,0.2,169099.0,54469.06,0.0,50729.7,16340.72,,,
+Maharashtra,Kolhapur,Cotton(Lint),1.777309,0.687,5.0,0.0,1650.0,6.11,,-99.63,,False
+Maharashtra,Kolhapur,Rice,1.5,0.85,316428.0,583439.75,26320.0,403445.7,743885.68,1432.85,2726.31,False
+Maharashtra,Kolhapur,Sugarcane,0.146587,0.4,18288500.0,15817956.0,1209770.0,1072342.54,927482.69,-11.36,-23.33,False
+Maharashtra,Kolhapur,Wheat,1.5,0.2,3256.0,5249.36,0.0,976.8,1574.81,,,
+Maharashtra,Latur,Cotton(Lint),1.777309,0.687,14144.0,7283.88,17660.0,17269.98,8893.7,-2.21,-49.64,False
+Maharashtra,Latur,Rice,1.5,0.85,43.0,136.7,0.0,54.82,174.29,,,
+Maharashtra,Latur,Sugarcane,0.146587,0.4,4876691.0,5585798.78,257380.0,285943.8,327522.19,11.1,27.25,False
+Maharashtra,Latur,Wheat,1.5,0.2,30838.0,21695.98,0.0,9251.4,6508.79,,,
+Maharashtra,Nagpur,Cotton(Lint),1.777309,0.687,221570.0,214085.24,48640.0,270539.47,261400.49,456.21,437.42,False
+Maharashtra,Nagpur,Rice,1.5,0.85,193466.0,401108.53,350.0,246669.15,511413.38,70376.9,146018.11,
+Maharashtra,Nagpur,Sugarcane,0.146587,0.4,95451.0,171210.02,0.0,5596.75,10038.87,,,
+Maharashtra,Nagpur,Wheat,1.5,0.2,192015.0,224306.49,0.0,57604.5,67291.95,,,
+Maharashtra,Nanded,Cotton(Lint),1.777309,0.687,197644.0,197291.42,347830.0,241325.55,240895.05,-30.62,-30.74,False
+Maharashtra,Nanded,Rice,1.5,0.85,2343.0,6588.73,2510.0,2987.33,8400.63,19.02,234.69,False
+Maharashtra,Nanded,Sugarcane,0.146587,0.4,2879960.0,1797150.0,166650.0,168865.88,105375.53,1.33,-36.77,False
+Maharashtra,Nanded,Wheat,1.5,0.2,116102.0,37862.16,0.0,34830.6,11358.65,,,
+Maharashtra,Nandurbar,Cotton(Lint),1.777309,0.687,107192.0,129061.0,37540.0,130882.64,157584.94,248.65,319.78,False
+Maharashtra,Nandurbar,Rice,1.5,0.85,29555.0,45479.79,0.0,37682.62,57986.73,,,
+Maharashtra,Nandurbar,Sugarcane,0.146587,0.4,2114966.0,2056071.84,65270.0,124010.61,120557.36,90.0,84.71,False
+Maharashtra,Nandurbar,Wheat,1.5,0.2,85418.0,70212.03,0.0,25625.4,21063.61,,,
+Maharashtra,Nashik,Cotton(Lint),1.777309,0.687,30224.0,40082.15,17590.0,36903.85,48940.76,109.8,178.23,False
+Maharashtra,Nashik,Rice,1.5,0.85,211788.0,460351.69,0.0,270029.7,586948.41,,,
+Maharashtra,Nashik,Sugarcane,0.146587,0.4,1437138.0,2836084.35,175720.0,84266.3,166293.24,-52.05,-5.36,False
+Maharashtra,Nashik,Wheat,1.5,0.2,242785.0,193456.54,0.0,72835.5,58036.96,,,
+Maharashtra,Osmanabad,Cotton(Lint),1.777309,0.687,0.0,2027.43,15140.0,,2475.51,,-83.65,False
+Maharashtra,Osmanabad,Rice,1.5,0.85,0.0,143.37,0.0,,182.8,,,
+Maharashtra,Osmanabad,Sugarcane,0.146587,0.4,0.0,4047244.75,254860.0,,237309.39,,-6.89,True
+Maharashtra,Osmanabad,Wheat,1.5,0.2,0.0,51987.88,0.0,,15596.37,,,
+Maharashtra,Palghar,Rice,1.5,0.85,131264.0,380626.91,0.0,167361.6,485299.31,,,
+Maharashtra,Palghar,Wheat,1.5,0.2,10.0,24.16,0.0,3.0,7.25,,,
+Maharashtra,Parbhani,Cotton(Lint),1.777309,0.687,194786.0,182292.98,335700.0,237835.9,222581.79,-29.15,-33.7,False
+Maharashtra,Parbhani,Sugarcane,0.146587,0.4,3294447.0,4235220.0,154990.0,193169.24,248331.28,24.63,60.22,False
+Maharashtra,Parbhani,Wheat,1.5,0.2,55813.0,61041.28,0.0,16743.9,18312.38,,,
+Maharashtra,Pune,Cotton(Lint),1.777309,0.687,1959.0,423.1,0.0,2391.96,516.61,,,
+Maharashtra,Pune,Rice,1.5,0.85,156618.0,151843.76,0.0,199687.95,193600.79,,,
+Maharashtra,Pune,Sugarcane,0.146587,0.4,14743512.0,16859990.0,1249240.0,864482.88,988582.14,-30.8,-20.87,False
+Maharashtra,Pune,Wheat,1.5,0.2,135193.0,116262.32,0.0,40557.9,34878.7,,,
+Maharashtra,Raigad,Rice,1.5,0.85,151930.0,515575.09,0.0,193710.75,657358.23,,,
+Maharashtra,Ratnagiri,Rice,1.5,0.85,105458.0,412955.01,0.0,134458.95,526517.64,,,
+Maharashtra,Ratnagiri,Sugarcane,0.146587,0.4,0.0,1523.8,12310.0,,89.35,,-99.27,False
+Maharashtra,Sangli,Cotton(Lint),1.777309,0.687,47.0,125.0,4440.0,57.39,152.63,-98.71,-96.56,False
+Maharashtra,Sangli,Rice,1.5,0.85,30670.0,38937.54,0.0,39104.25,49645.36,,,
+Maharashtra,Sangli,Sugarcane,0.146587,0.4,15489208.0,14226289.0,678250.0,908206.61,834155.61,33.9,22.99,False
+Maharashtra,Sangli,Wheat,1.5,0.2,64633.0,45490.78,0.0,19389.9,13647.23,,,
+Maharashtra,Satara,Cotton(Lint),1.777309,0.687,585.0,503.36,0.0,714.29,614.61,,,
+Maharashtra,Satara,Rice,1.5,0.85,83059.0,93200.74,0.0,105900.22,118830.94,,,
+Maharashtra,Satara,Sugarcane,0.146587,0.4,11783489.0,12747112.5,597730.0,690922.52,747424.39,15.59,25.04,False
+Maharashtra,Satara,Wheat,1.5,0.2,101491.0,104153.63,0.0,30447.3,31246.09,,,
+Maharashtra,Sindhudurg,Rice,1.5,0.85,134276.0,344748.44,12440.0,171201.9,439554.26,1276.22,3433.39,False
+Maharashtra,Sindhudurg,Sugarcane,0.146587,0.4,0.0,99127.2,10570.0,,5812.3,,-45.01,False
+Maharashtra,Solapur,Cotton(Lint),1.777309,0.687,827.0,413.96,390.0,1009.78,505.45,158.92,29.6,
+Maharashtra,Solapur,Rice,1.5,0.85,0.0,34.61,0.0,,44.12,,,
+Maharashtra,Solapur,Sugarcane,0.146587,0.4,26330550.0,20058059.5,1279720.0,1543886.53,1176100.31,20.64,-8.1,False
+Maharashtra,Solapur,Wheat,1.5,0.2,154954.0,132188.53,0.0,46486.2,39656.56,,,
+Maharashtra,Thane,Rice,1.5,0.85,81696.0,293963.65,0.0,104162.4,374803.66,,,
+Maharashtra,Thane,Sugarcane,0.146587,0.4,0.0,882.2,0.0,,51.73,,,
+Maharashtra,Thane,Wheat,1.5,0.2,0.5,0.0,0.0,0.15,,,,
+Maharashtra,Wardha,Cotton(Lint),1.777309,0.687,216823.0,254370.99,253210.0,264743.33,310589.85,4.55,22.66,False
+Maharashtra,Wardha,Rice,1.5,0.85,107.0,0.0,0.0,136.43,,,,
+Maharashtra,Wardha,Sugarcane,0.146587,0.4,40951.0,89200.0,0.0,2401.15,5230.22,,,
+Maharashtra,Wardha,Wheat,1.5,0.2,81068.0,27082.55,0.0,24320.4,8124.76,,,
+Maharashtra,Washim,Cotton(Lint),1.777309,0.687,32195.0,19518.47,66860.0,39310.46,23832.27,-41.2,-64.35,False
+Maharashtra,Washim,Sugarcane,0.146587,0.4,0.0,5850.0,0.0,,343.01,,,
+Maharashtra,Washim,Wheat,1.5,0.2,91997.0,90782.83,0.0,27599.1,27234.85,,,
+Maharashtra,Yavatmal,Cotton(Lint),1.777309,0.687,496916.0,467608.19,582020.0,606740.04,570954.88,4.25,-1.9,True
+Maharashtra,Yavatmal,Sugarcane,0.146587,0.4,1228178.0,763560.0,22260.0,72013.97,44771.19,223.51,101.13,False
+Maharashtra,Yavatmal,Wheat,1.5,0.2,107739.0,55339.67,0.0,32321.7,16601.9,,,
+Uttar Pradesh,Agra,Cotton(Lint),0.8,0.247,3741.26,390.0,0.0,739.27,77.06,,,
+Uttar Pradesh,Agra,Rice,1.072076,0.269,47435.33,18391.0,6840.0,13679.8,5303.75,100.0,-22.46,False
+Uttar Pradesh,Agra,Wheat,1.098466,0.139,521625.05,552753.0,53290.0,79645.25,84398.07,49.46,58.38,False
+Uttar Pradesh,Aligarh,Cotton(Lint),0.8,0.247,1873.13,482.0,0.0,370.13,95.24,,,
+Uttar Pradesh,Aligarh,Rice,1.072076,0.269,491087.65,445180.0,90200.0,141624.0,128384.77,57.01,42.33,False
+Uttar Pradesh,Aligarh,Sugarcane,0.178115,0.362,438267.15,370000.0,41380.0,28258.43,23856.72,-31.71,-42.35,False
+Uttar Pradesh,Aligarh,Wheat,1.098466,0.139,694113.44,764238.0,103750.0,105981.94,116689.03,2.15,12.47,True
+Uttar Pradesh,Allahabad,Rice,1.072076,0.269,0.0,0.0,161160.0,,,,,
+Uttar Pradesh,Allahabad,Wheat,1.098466,0.139,0.0,0.0,64110.0,,,,,
+Uttar Pradesh,Ambedkar Nagar,Cotton(Lint),0.8,0.247,5.0,0.0,0.0,0.99,,,,
+Uttar Pradesh,Ambedkar Nagar,Rice,1.072076,0.269,475598.11,317116.0,136520.0,137157.0,91452.59,0.47,-33.01,False
+Uttar Pradesh,Ambedkar Nagar,Sugarcane,0.178115,0.362,1461863.63,1889000.0,5140.0,94257.5,121798.24,1733.8,2269.62,False
+Uttar Pradesh,Ambedkar Nagar,Wheat,1.098466,0.139,425966.07,402367.0,51590.0,65039.39,61436.12,26.07,19.09,False
+Uttar Pradesh,Amethi,Cotton(Lint),0.8,0.247,8.99,0.0,0.0,1.78,,,,
+Uttar Pradesh,Amethi,Rice,1.072076,0.269,272606.92,322531.0,0.0,78616.69,93014.21,,,
+Uttar Pradesh,Amethi,Wheat,1.098466,0.139,372788.3,381460.0,0.0,56919.84,58243.9,,,
+Uttar Pradesh,Amroha,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Amroha,Rice,1.072076,0.269,81344.32,71182.0,0.0,23458.76,20528.07,,,
+Uttar Pradesh,Amroha,Sugarcane,0.178115,0.362,7394645.96,8187000.0,0.0,476789.25,527878.36,,,
+Uttar Pradesh,Amroha,Wheat,1.098466,0.139,318964.7,381508.0,0.0,48701.69,58251.23,,,
+Uttar Pradesh,Auraiya,Cotton(Lint),0.8,0.247,5.99,0.0,0.0,1.18,,,,
+Uttar Pradesh,Auraiya,Rice,1.072076,0.269,261545.71,430204.0,71450.0,75426.76,124065.86,5.57,73.64,False
+Uttar Pradesh,Auraiya,Wheat,1.098466,0.139,317021.03,429543.0,47880.0,48404.92,65585.53,1.1,36.98,False
+Uttar Pradesh,Ayodhya,Cotton(Lint),0.8,0.247,3.0,0.0,0.0,0.59,,,,
+Uttar Pradesh,Ayodhya,Rice,1.072076,0.269,280636.46,255157.0,0.0,80932.31,73584.33,,,
+Uttar Pradesh,Ayodhya,Sugarcane,0.178115,0.362,3413518.98,3776000.0,0.0,220095.61,243467.53,,,
+Uttar Pradesh,Ayodhya,Wheat,1.098466,0.139,367433.03,339077.0,0.0,56102.16,51772.57,,,
+Uttar Pradesh,Azamgarh,Cotton(Lint),0.8,0.247,3.0,0.0,0.0,0.59,,,,
+Uttar Pradesh,Azamgarh,Rice,1.072076,0.269,402338.05,1039976.0,186450.0,116029.64,299917.06,-37.77,60.86,False
+Uttar Pradesh,Azamgarh,Sugarcane,0.178115,0.362,937807.63,586000.0,0.0,60467.61,37783.89,,,
+Uttar Pradesh,Azamgarh,Wheat,1.098466,0.139,819831.24,840759.0,186470.0,125177.39,128372.78,-32.87,-31.16,False
+Uttar Pradesh,Badaun,Rice,1.072076,0.269,0.0,0.0,103540.0,,,,,
+Uttar Pradesh,Badaun,Sugarcane,0.178115,0.362,0.0,0.0,135360.0,,,,,
+Uttar Pradesh,Badaun,Wheat,1.098466,0.139,0.0,0.0,64250.0,,,,,
+Uttar Pradesh,Baghpat,Cotton(Lint),0.8,0.247,3.0,30.0,0.0,0.59,5.93,,,
+Uttar Pradesh,Baghpat,Rice,1.072076,0.269,34818.15,13416.0,6820.0,10041.15,3869.02,47.23,-43.27,False
+Uttar Pradesh,Baghpat,Sugarcane,0.178115,0.362,7074710.66,7643000.0,630500.0,456160.58,492802.53,-27.65,-21.84,False
+Uttar Pradesh,Baghpat,Wheat,1.098466,0.139,209264.83,248696.0,29900.0,31951.97,37972.59,6.86,27.0,False
+Uttar Pradesh,Bahraich,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Bahraich,Rice,1.072076,0.269,508507.92,397988.0,119460.0,146647.81,114775.14,22.76,-3.92,False
+Uttar Pradesh,Bahraich,Sugarcane,0.178115,0.362,6447008.21,5815000.0,181770.0,415687.81,374937.42,128.69,106.27,False
+Uttar Pradesh,Bahraich,Wheat,1.098466,0.139,668693.8,608400.0,54080.0,102100.7,92894.63,88.8,71.77,False
+Uttar Pradesh,Ballia,Rice,1.072076,0.269,175433.92,569298.0,36250.0,50593.12,164178.96,39.57,352.91,False
+Uttar Pradesh,Ballia,Sugarcane,0.178115,0.362,80056.18,71000.0,0.0,5161.83,4577.91,,,
+Uttar Pradesh,Ballia,Wheat,1.098466,0.139,514672.68,514646.0,107070.0,78583.71,78579.64,-26.61,-26.61,False
+Uttar Pradesh,Balrampur,Cotton(Lint),0.8,0.247,9.99,0.0,0.0,1.97,,,,
+Uttar Pradesh,Balrampur,Rice,1.072076,0.269,331725.12,287313.0,0.0,95665.69,82857.75,,,
+Uttar Pradesh,Balrampur,Sugarcane,0.178115,0.362,5940930.82,6338000.0,0.0,383057.14,408659.22,,,
+Uttar Pradesh,Balrampur,Wheat,1.098466,0.139,320717.06,320828.0,0.0,48969.25,48986.19,,,
+Uttar Pradesh,Banda,Cotton(Lint),0.8,0.247,5.99,0.0,0.0,1.18,,,,
+Uttar Pradesh,Banda,Rice,1.072076,0.269,295682.08,127801.0,35400.0,85271.29,36856.33,140.88,4.11,False
+Uttar Pradesh,Banda,Wheat,1.098466,0.139,506473.54,635086.0,31030.0,77331.81,96969.23,149.22,212.5,False
+Uttar Pradesh,Bara Banki,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Bara Banki,Rice,1.072076,0.269,596533.44,921904.0,226360.0,172033.35,265866.46,-24.0,17.45,False
+Uttar Pradesh,Bara Banki,Sugarcane,0.178115,0.362,824191.66,783000.0,53660.0,53141.92,50485.98,-0.97,-5.92,True
+Uttar Pradesh,Bara Banki,Wheat,1.098466,0.139,631395.55,629698.0,72470.0,96405.75,96146.56,33.03,32.67,False
+Uttar Pradesh,Bareilly,Cotton(Lint),0.8,0.247,7.99,0.0,0.0,1.58,,,,
+Uttar Pradesh,Bareilly,Rice,1.072076,0.269,445693.86,979698.0,162300.0,128532.96,282533.58,-20.81,74.08,False
+Uttar Pradesh,Bareilly,Sugarcane,0.178115,0.362,7041481.63,9530000.0,634840.0,454018.05,614471.81,-28.48,-3.21,False
+Uttar Pradesh,Bareilly,Wheat,1.098466,0.139,673677.13,844527.0,227260.0,102861.59,128948.1,-54.74,-43.26,False
+Uttar Pradesh,Basti,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Basti,Rice,1.072076,0.269,370564.01,715154.0,87090.0,106866.38,206242.15,22.71,136.81,False
+Uttar Pradesh,Basti,Sugarcane,0.178115,0.362,4257763.3,3789000.0,231760.0,274530.49,244305.74,18.45,5.41,False
+Uttar Pradesh,Basti,Wheat,1.098466,0.139,446047.53,482549.0,34930.0,68105.56,73678.85,94.98,110.93,False
+Uttar Pradesh,Bhadohi,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Bhadohi,Rice,1.072076,0.269,189933.59,89189.0,0.0,54774.65,25721.08,,,
+Uttar Pradesh,Bhadohi,Wheat,1.098466,0.139,166443.72,136621.0,0.0,25413.75,20860.22,,,
+Uttar Pradesh,Bijnor,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Bijnor,Rice,1.072076,0.269,75801.92,143395.0,62850.0,21860.4,41353.46,-65.22,-34.2,False
+Uttar Pradesh,Bijnor,Sugarcane,0.178115,0.362,20578538.86,23022000.0,1494480.0,1326855.41,1484404.0,-11.22,-0.67,True
+Uttar Pradesh,Bijnor,Wheat,1.098466,0.139,461145.76,577887.0,49270.0,70410.86,88235.7,42.91,79.09,False
+Uttar Pradesh,Budaun,Cotton(Lint),0.8,0.247,10.99,0.0,0.0,2.17,,,,
+Uttar Pradesh,Budaun,Rice,1.072076,0.269,441494.79,210031.0,0.0,127322.0,60570.51,,,
+Uttar Pradesh,Budaun,Sugarcane,0.178115,0.362,1321030.44,1721000.0,0.0,85176.91,110966.0,,,
+Uttar Pradesh,Budaun,Wheat,1.098466,0.139,772684.66,912619.0,0.0,117978.73,139344.85,,,
+Uttar Pradesh,Bulandshahr,Cotton(Lint),0.8,0.247,30.97,160.0,0.0,6.12,31.62,,,
+Uttar Pradesh,Bulandshahr,Rice,1.072076,0.269,386287.38,478264.0,108730.0,111400.82,137925.81,2.46,26.85,False
+Uttar Pradesh,Bulandshahr,Sugarcane,0.178115,0.362,6357862.83,6767000.0,379050.0,409939.93,436320.12,8.15,15.11,False
+Uttar Pradesh,Bulandshahr,Wheat,1.098466,0.139,703803.74,837712.0,101850.0,107461.52,127907.54,5.51,25.58,False
+Uttar Pradesh,Chandauli,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Chandauli,Rice,1.072076,0.269,416578.02,380826.0,281580.0,120136.29,109825.82,-57.33,-61.0,False
+Uttar Pradesh,Chandauli,Wheat,1.098466,0.139,383577.55,365340.0,150940.0,58567.22,55782.59,-61.2,-63.04,False
+Uttar Pradesh,Chitrakoot,Rice,1.072076,0.269,82759.67,23594.0,5770.0,23866.93,6804.24,313.64,17.92,False
+Uttar Pradesh,Chitrakoot,Wheat,1.098466,0.139,174526.46,251175.0,12730.0,26647.88,38351.1,109.33,201.27,False
+Uttar Pradesh,Deoria,Rice,1.072076,0.269,367247.99,718176.0,119200.0,105910.08,207113.66,-11.15,73.75,False
+Uttar Pradesh,Deoria,Sugarcane,0.178115,0.362,884414.97,664000.0,40200.0,57024.98,42813.15,41.85,6.5,False
+Uttar Pradesh,Deoria,Wheat,1.098466,0.139,515565.37,636049.0,56700.0,78720.01,97116.27,38.84,71.28,False
+Uttar Pradesh,Etah,Cotton(Lint),0.8,0.247,25.97,4.0,0.0,5.13,0.79,,,
+Uttar Pradesh,Etah,Rice,1.072076,0.269,228525.69,98682.0,42570.0,65904.17,28458.75,54.81,-33.15,False
+Uttar Pradesh,Etah,Sugarcane,0.178115,0.362,0.0,0.0,5900.0,,,,,
+Uttar Pradesh,Etah,Wheat,1.098466,0.139,415454.15,562279.0,98450.0,63434.35,85852.57,-35.57,-12.8,False
+Uttar Pradesh,Etawah,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Etawah,Rice,1.072076,0.269,232449.54,153149.0,64160.0,67035.76,44166.4,4.48,-31.16,False
+Uttar Pradesh,Etawah,Wheat,1.098466,0.139,373000.21,405625.0,42990.0,56952.2,61933.57,32.48,44.07,False
+Uttar Pradesh,Faizabad,Rice,1.072076,0.269,0.0,0.0,105510.0,,,,,
+Uttar Pradesh,Faizabad,Sugarcane,0.178115,0.362,0.0,0.0,7820.0,,,,,
+Uttar Pradesh,Faizabad,Wheat,1.098466,0.139,0.0,0.0,38060.0,,,,,
+Uttar Pradesh,Farrukhabad,Cotton(Lint),0.8,0.247,14.99,0.0,0.0,2.96,,,,
+Uttar Pradesh,Farrukhabad,Rice,1.072076,0.269,327293.07,86246.0,15690.0,94387.54,24872.35,501.58,58.52,False
+Uttar Pradesh,Farrukhabad,Sugarcane,0.178115,0.362,562591.81,672000.0,29450.0,36274.59,43328.97,23.17,47.13,False
+Uttar Pradesh,Farrukhabad,Wheat,1.098466,0.139,315241.49,311055.0,33020.0,48133.21,47493.98,45.77,43.83,False
+Uttar Pradesh,Fatehpur,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Fatehpur,Rice,1.072076,0.269,479341.04,261914.0,80090.0,138236.42,75532.97,72.6,-5.69,False
+Uttar Pradesh,Fatehpur,Wheat,1.098466,0.139,574898.45,645950.0,68380.0,87779.39,98628.02,28.37,44.24,False
+Uttar Pradesh,Firozabad,Cotton(Lint),0.8,0.247,23.98,0.0,0.0,4.74,,,,
+Uttar Pradesh,Firozabad,Rice,1.072076,0.269,164750.88,135822.0,28320.0,47512.25,39169.5,67.77,38.31,False
+Uttar Pradesh,Firozabad,Wheat,1.098466,0.139,350505.47,427515.0,51870.0,53517.55,65275.89,3.18,25.85,False
+Uttar Pradesh,Gautam Buddha Nagar,Cotton(Lint),0.8,0.247,22.98,0.0,0.0,4.54,,,,
+Uttar Pradesh,Gautam Buddha Nagar,Rice,1.072076,0.269,77674.02,44791.0,22620.0,22400.29,12917.21,-0.97,-42.89,False
+Uttar Pradesh,Gautam Buddha Nagar,Sugarcane,0.178115,0.362,0.0,0.0,2280.0,,,,,
+Uttar Pradesh,Gautam Buddha Nagar,Wheat,1.098466,0.139,201319.93,180792.0,20750.0,30738.89,27604.55,48.14,33.03,False
+Uttar Pradesh,Ghaziabad,Rice,1.072076,0.269,13989.21,24268.0,46280.0,4034.33,6998.61,-91.28,-84.88,False
+Uttar Pradesh,Ghaziabad,Sugarcane,0.178115,0.362,1942119.08,2147000.0,482720.0,125223.24,138433.47,-74.06,-71.32,False
+Uttar Pradesh,Ghaziabad,Wheat,1.098466,0.139,102413.22,112783.0,46780.0,15637.14,17220.47,-66.57,-63.19,False
+Uttar Pradesh,Ghazipur,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Ghazipur,Rice,1.072076,0.269,535415.18,1007294.0,149220.0,154407.55,290491.95,3.48,94.67,False
+Uttar Pradesh,Ghazipur,Sugarcane,0.178115,0.362,242418.21,246000.0,0.0,15630.55,15861.5,,,
+Uttar Pradesh,Ghazipur,Wheat,1.098466,0.139,649636.95,675607.0,62910.0,99190.97,103156.25,57.67,63.97,False
+Uttar Pradesh,Gonda,Cotton(Lint),0.8,0.247,22.98,0.0,0.0,4.54,,,,
+Uttar Pradesh,Gonda,Rice,1.072076,0.269,353770.05,311366.0,136470.0,102023.19,89794.36,-25.24,-34.2,False
+Uttar Pradesh,Gonda,Sugarcane,0.178115,0.362,7676213.65,7518000.0,491090.0,494944.06,484742.82,0.78,-1.29,True
+Uttar Pradesh,Gonda,Wheat,1.098466,0.139,525322.48,489119.0,63880.0,80209.79,74682.0,25.56,16.91,False
+Uttar Pradesh,Gorakhpur,Cotton(Lint),0.8,0.247,14.99,0.0,0.0,2.96,,,,
+Uttar Pradesh,Gorakhpur,Rice,1.072076,0.269,442261.36,730284.0,132830.0,127543.07,210605.47,-3.98,58.55,False
+Uttar Pradesh,Gorakhpur,Sugarcane,0.178115,0.362,157351.76,149000.0,0.0,10145.67,9607.17,,,
+Uttar Pradesh,Gorakhpur,Wheat,1.098466,0.139,693428.07,741901.0,64010.0,105877.3,113278.47,65.41,76.97,False
+Uttar Pradesh,Hamirpur,Cotton(Lint),0.8,0.247,21.98,0.0,0.0,4.34,,,,
+Uttar Pradesh,Hamirpur,Rice,1.072076,0.269,41286.01,1249.0,360.0,11906.41,360.2,3207.34,0.05,
+Uttar Pradesh,Hamirpur,Wheat,1.098466,0.139,450825.84,461807.0,32860.0,68835.14,70511.82,109.48,114.58,False
+Uttar Pradesh,Hapur,Rice,1.072076,0.269,38138.52,58626.0,0.0,10998.71,16907.06,,,
+Uttar Pradesh,Hapur,Sugarcane,0.178115,0.362,2989327.83,3570000.0,0.0,192744.77,230185.14,,,
+Uttar Pradesh,Hapur,Wheat,1.098466,0.139,156274.13,173761.0,0.0,23860.99,26531.01,,,
+Uttar Pradesh,Hardoi,Cotton(Lint),0.8,0.247,18.98,0.0,0.0,3.75,,,,
+Uttar Pradesh,Hardoi,Rice,1.072076,0.269,500563.29,790942.0,151280.0,144356.67,228098.53,-4.58,50.78,False
+Uttar Pradesh,Hardoi,Sugarcane,0.178115,0.362,5568367.02,6789000.0,248470.0,359035.11,437738.63,44.5,76.17,False
+Uttar Pradesh,Hardoi,Wheat,1.098466,0.139,1136982.9,1196979.0,145110.0,173602.25,182762.86,19.63,25.95,False
+Uttar Pradesh,Hathras,Cotton(Lint),0.8,0.247,2434.57,887.0,0.0,481.07,175.27,,,
+Uttar Pradesh,Hathras,Rice,1.072076,0.269,160846.21,109054.0,20590.0,46386.19,31449.91,125.29,52.74,False
+Uttar Pradesh,Hathras,Wheat,1.098466,0.139,268605.2,316585.0,32950.0,41012.46,48338.34,24.47,46.7,False
+Uttar Pradesh,Jalaun,Cotton(Lint),0.8,0.247,55.94,0.0,0.0,11.05,,,,
+Uttar Pradesh,Jalaun,Rice,1.072076,0.269,116523.78,425.0,1610.0,33604.11,122.57,1987.21,-92.39,False
+Uttar Pradesh,Jalaun,Wheat,1.098466,0.139,603580.52,583926.0,51920.0,92158.76,89157.78,77.5,71.72,False
+Uttar Pradesh,Jaunpur,Cotton(Lint),0.8,0.247,11.99,0.0,0.0,2.37,,,,
+Uttar Pradesh,Jaunpur,Rice,1.072076,0.269,468992.28,823502.0,375040.0,135251.95,237488.46,-63.94,-36.68,False
+Uttar Pradesh,Jaunpur,Sugarcane,0.178115,0.362,160369.69,143000.0,0.0,10340.26,9220.3,,,
+Uttar Pradesh,Jaunpur,Wheat,1.098466,0.139,792444.06,857265.0,486700.0,120995.73,130893.03,-75.14,-73.11,False
+Uttar Pradesh,Jhansi,Cotton(Lint),0.8,0.247,67.93,0.0,0.0,13.42,,,,
+Uttar Pradesh,Jhansi,Rice,1.072076,0.269,137938.87,17833.0,3820.0,39779.98,5142.83,941.36,34.63,False
+Uttar Pradesh,Jhansi,Wheat,1.098466,0.139,574237.33,478634.0,57560.0,87678.45,73081.08,52.33,26.97,False
+Uttar Pradesh,Jyotiba Phule Nagar,Rice,1.072076,0.269,0.0,0.0,34960.0,,,,,
+Uttar Pradesh,Jyotiba Phule Nagar,Sugarcane,0.178115,0.362,0.0,0.0,679190.0,,,,,
+Uttar Pradesh,Jyotiba Phule Nagar,Wheat,1.098466,0.139,0.0,0.0,39690.0,,,,,
+Uttar Pradesh,Kannauj,Rice,1.072076,0.269,143394.11,61317.0,25770.0,41353.2,17683.11,60.47,-31.38,False
+Uttar Pradesh,Kannauj,Sugarcane,0.178115,0.362,0.0,0.0,370.0,,,,,
+Uttar Pradesh,Kannauj,Wheat,1.098466,0.139,274914.65,260584.0,32390.0,41975.83,39787.73,29.6,22.84,False
+Uttar Pradesh,Kanpur,Rice,1.072076,0.269,0.0,0.0,34300.0,,,,,
+Uttar Pradesh,Kanpur,Wheat,1.098466,0.139,0.0,0.0,40230.0,,,,,
+Uttar Pradesh,Kanpur Dehat,Cotton(Lint),0.8,0.247,9.99,0.0,0.0,1.97,,,,
+Uttar Pradesh,Kanpur Dehat,Rice,1.072076,0.269,222294.06,187916.0,52770.0,64107.04,54192.8,21.48,2.7,False
+Uttar Pradesh,Kanpur Dehat,Wheat,1.098466,0.139,610987.92,503835.0,55590.0,93289.77,76928.94,67.82,38.39,False
+Uttar Pradesh,Kanpur Nagar,Cotton(Lint),0.8,0.247,19.98,0.0,0.0,3.95,,,,
+Uttar Pradesh,Kanpur Nagar,Rice,1.072076,0.269,158870.61,95098.0,0.0,45816.45,27425.16,,,
+Uttar Pradesh,Kanpur Nagar,Sugarcane,0.178115,0.362,354060.71,307000.0,0.0,22829.0,19794.63,,,
+Uttar Pradesh,Kanpur Nagar,Wheat,1.098466,0.139,450492.73,407129.0,0.0,68784.28,62163.21,,,
+Uttar Pradesh,Kasganj,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Kasganj,Rice,1.072076,0.269,119303.21,49660.0,0.0,34405.67,14321.37,,,
+Uttar Pradesh,Kasganj,Sugarcane,0.178115,0.362,315466.74,438000.0,0.0,20340.55,28241.2,,,
+Uttar Pradesh,Kasganj,Wheat,1.098466,0.139,359006.92,407121.0,0.0,54815.61,62161.99,,,
+Uttar Pradesh,Kaushambi,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Kaushambi,Rice,1.072076,0.269,266065.21,197674.0,46800.0,76730.13,57006.9,63.95,21.81,False
+Uttar Pradesh,Kaushambi,Wheat,1.098466,0.139,350745.04,290682.0,24220.0,53554.13,44383.3,121.12,83.25,False
+Uttar Pradesh,Kheri,Rice,1.072076,0.269,380261.49,1042746.0,0.0,109663.02,300715.9,,,
+Uttar Pradesh,Kheri,Sugarcane,0.178115,0.362,28405598.37,30285000.0,0.0,1831525.66,1952705.02,,,
+Uttar Pradesh,Kheri,Wheat,1.098466,0.139,728379.29,798068.0,0.0,111213.88,121854.43,,,
+Uttar Pradesh,Kushinagar,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Kushinagar,Rice,1.072076,0.269,240074.26,314009.0,130160.0,69234.64,90556.57,-46.81,-30.43,False
+Uttar Pradesh,Kushinagar,Sugarcane,0.178115,0.362,7559735.87,6649000.0,540810.0,487433.85,428711.76,-9.87,-20.73,False
+Uttar Pradesh,Kushinagar,Wheat,1.098466,0.139,430042.39,450295.0,41210.0,65661.79,68754.09,59.33,66.84,False
+Uttar Pradesh,Lakhimpur Kheri,Rice,1.072076,0.269,0.0,0.0,167730.0,,,,,
+Uttar Pradesh,Lakhimpur Kheri,Sugarcane,0.178115,0.362,0.0,0.0,973720.0,,,,,
+Uttar Pradesh,Lakhimpur Kheri,Wheat,1.098466,0.139,0.0,0.0,642040.0,,,,,
+Uttar Pradesh,Lalitpur,Cotton(Lint),0.8,0.247,25.97,0.0,0.0,5.13,,,,
+Uttar Pradesh,Lalitpur,Rice,1.072076,0.269,1280.22,5303.0,340.0,369.2,1529.32,8.59,349.8,
+Uttar Pradesh,Lalitpur,Wheat,1.098466,0.139,583497.19,623617.0,47950.0,89092.3,95218.07,85.8,98.58,False
+Uttar Pradesh,Lucknow,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Lucknow,Rice,1.072076,0.269,100332.63,136500.0,48700.0,28934.77,39365.02,-40.59,-19.17,False
+Uttar Pradesh,Lucknow,Sugarcane,0.178115,0.362,0.0,0.0,6940.0,,,,,
+Uttar Pradesh,Lucknow,Wheat,1.098466,0.139,239706.39,283216.0,27860.0,36600.0,43243.34,31.37,55.22,False
+Uttar Pradesh,Maharajganj,Rice,1.072076,0.269,0.0,0.0,190830.0,,,,,
+Uttar Pradesh,Maharajganj,Sugarcane,0.178115,0.362,0.0,0.0,24770.0,,,,,
+Uttar Pradesh,Maharajganj,Wheat,1.098466,0.139,0.0,0.0,66580.0,,,,,
+Uttar Pradesh,Mahoba,Cotton(Lint),0.8,0.247,8.99,0.0,0.0,1.78,,,,
+Uttar Pradesh,Mahoba,Rice,1.072076,0.269,4676.71,251.0,100.0,1348.71,72.39,1248.71,-27.61,
+Uttar Pradesh,Mahoba,Wheat,1.098466,0.139,243183.61,308864.0,11250.0,37130.92,47159.45,230.05,319.2,False
+Uttar Pradesh,Mahrajganj,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Mahrajganj,Rice,1.072076,0.269,429218.46,430157.0,0.0,123781.64,124052.31,,,
+Uttar Pradesh,Mahrajganj,Sugarcane,0.178115,0.362,1224519.69,1107000.0,0.0,78954.13,71376.74,,,
+Uttar Pradesh,Mahrajganj,Wheat,1.098466,0.139,482885.98,550174.0,0.0,73730.3,84004.29,,,
+Uttar Pradesh,Mainpuri,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Mainpuri,Rice,1.072076,0.269,199744.95,371344.0,75480.0,57604.14,107091.32,-23.68,41.88,False
+Uttar Pradesh,Mainpuri,Wheat,1.098466,0.139,495757.59,601087.0,71010.0,75695.63,91778.03,6.6,29.25,False
+Uttar Pradesh,Mathura,Cotton(Lint),0.8,0.247,11087.91,1204.0,0.0,2190.97,237.91,,,
+Uttar Pradesh,Mathura,Rice,1.072076,0.269,251251.69,126565.0,53770.0,72458.08,36499.88,34.76,-32.12,False
+Uttar Pradesh,Mathura,Sugarcane,0.178115,0.362,20617.83,7000.0,0.0,1329.39,451.34,,,
+Uttar Pradesh,Mathura,Wheat,1.098466,0.139,627469.18,695998.0,86440.0,95806.24,106269.69,10.84,22.94,False
+Uttar Pradesh,Mau,Rice,1.072076,0.269,241490.37,233315.0,79780.0,69643.03,67285.35,-12.71,-15.66,False
+Uttar Pradesh,Mau,Sugarcane,0.178115,0.362,503297.78,342000.0,0.0,32451.45,22051.35,,,
+Uttar Pradesh,Mau,Wheat,1.098466,0.139,323720.42,323420.0,37830.0,49427.83,49381.96,30.66,30.54,False
+Uttar Pradesh,Meerut,Cotton(Lint),0.8,0.247,123.88,14.0,0.0,24.48,2.77,,,
+Uttar Pradesh,Meerut,Rice,1.072076,0.269,33300.46,76148.0,20100.0,9603.47,21960.2,-52.22,9.25,False
+Uttar Pradesh,Meerut,Sugarcane,0.178115,0.362,13367844.78,14232000.0,1061830.0,861926.95,917645.63,-18.83,-13.58,False
+Uttar Pradesh,Meerut,Wheat,1.098466,0.139,293391.45,333337.0,42250.0,44796.99,50896.15,6.03,20.46,False
+Uttar Pradesh,Mirzapur,Cotton(Lint),0.8,0.247,72.93,0.0,0.0,14.41,,,,
+Uttar Pradesh,Mirzapur,Rice,1.072076,0.269,351635.4,278103.0,86480.0,101407.59,80201.69,17.26,-7.26,False
+Uttar Pradesh,Mirzapur,Wheat,1.098466,0.139,415752.9,478609.0,68830.0,63479.97,73077.26,-7.77,6.17,True
+Uttar Pradesh,Moradabad,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Moradabad,Rice,1.072076,0.269,260362.96,542372.0,110180.0,75085.67,156413.82,-31.85,41.96,False
+Uttar Pradesh,Moradabad,Sugarcane,0.178115,0.362,5342145.43,6511000.0,381420.0,344448.88,419813.85,-9.69,10.07,True
+Uttar Pradesh,Moradabad,Wheat,1.098466,0.139,453739.23,507285.0,85280.0,69279.98,77455.71,-18.76,-9.17,False
+Uttar Pradesh,Muzaffarnagar,Cotton(Lint),0.8,0.247,4.0,40.0,0.0,0.79,7.9,,,
+Uttar Pradesh,Muzaffarnagar,Rice,1.072076,0.269,14855.1,34743.0,49280.0,4284.04,10019.48,-91.31,-79.67,False
+Uttar Pradesh,Muzaffarnagar,Sugarcane,0.178115,0.362,15113583.32,16248000.0,2023000.0,974488.03,1047632.53,-51.83,-48.21,False
+Uttar Pradesh,Muzaffarnagar,Wheat,1.098466,0.139,281148.45,343197.0,71280.0,42927.65,52401.64,-39.78,-26.48,False
+Uttar Pradesh,Pilibhit,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Pilibhit,Rice,1.072076,0.269,348472.22,969550.0,412920.0,100495.36,279607.02,-75.66,-32.29,False
+Uttar Pradesh,Pilibhit,Sugarcane,0.178115,0.362,7144106.85,9049000.0,999870.0,460635.08,583458.07,-53.93,-41.65,False
+Uttar Pradesh,Pilibhit,Wheat,1.098466,0.139,633331.65,599192.0,212450.0,96701.37,91488.69,-54.48,-56.94,False
+Uttar Pradesh,Pratapgarh,Cotton(Lint),0.8,0.247,5.0,0.0,0.0,0.99,,,,
+Uttar Pradesh,Pratapgarh,Rice,1.072076,0.269,357279.08,516202.0,105360.0,103035.16,148866.69,-2.21,41.29,False
+Uttar Pradesh,Pratapgarh,Wheat,1.098466,0.139,486849.85,540296.0,49380.0,74335.53,82496.05,50.54,67.06,False
+Uttar Pradesh,Prayagraj,Cotton(Lint),0.8,0.247,5.99,0.0,0.0,1.18,,,,
+Uttar Pradesh,Prayagraj,Rice,1.072076,0.269,614607.58,939944.0,0.0,177245.72,271068.99,,,
+Uttar Pradesh,Prayagraj,Wheat,1.098466,0.139,633592.24,563350.0,0.0,96741.16,86016.09,,,
+Uttar Pradesh,Rae Bareli,Cotton(Lint),0.8,0.247,5.0,0.0,0.0,0.99,,,,
+Uttar Pradesh,Rae Bareli,Rice,1.072076,0.269,521822.69,247388.0,152580.0,150487.63,71343.84,-1.37,-53.24,False
+Uttar Pradesh,Rae Bareli,Sugarcane,0.178115,0.362,228569.37,235000.0,0.0,14737.61,15152.24,,,
+Uttar Pradesh,Rae Bareli,Wheat,1.098466,0.139,551761.01,586095.0,68030.0,84246.61,89488.95,23.84,31.54,False
+Uttar Pradesh,Rampur,Rice,1.072076,0.269,351900.62,824140.0,138520.0,101484.07,237672.45,-26.74,71.58,False
+Uttar Pradesh,Rampur,Sugarcane,0.178115,0.362,2604093.23,2775000.0,173930.0,167905.76,178925.42,-3.46,2.87,True
+Uttar Pradesh,Rampur,Wheat,1.098466,0.139,591937.41,619990.0,65670.0,90381.01,94664.27,37.63,44.15,False
+Uttar Pradesh,Saharanpur,Cotton(Lint),0.8,0.247,3.0,7.0,0.0,0.59,1.38,,,
+Uttar Pradesh,Saharanpur,Rice,1.072076,0.269,133612.23,285240.0,65880.0,38532.22,82259.92,-41.51,24.86,False
+Uttar Pradesh,Saharanpur,Sugarcane,0.178115,0.362,9153837.14,10266000.0,920510.0,590217.72,661927.35,-35.88,-28.09,False
+Uttar Pradesh,Saharanpur,Wheat,1.098466,0.139,492840.12,465912.0,48870.0,75250.17,71138.6,53.98,45.57,False
+Uttar Pradesh,Sambhal,Rice,1.072076,0.269,274543.62,272116.0,0.0,79175.21,78475.11,,,
+Uttar Pradesh,Sambhal,Sugarcane,0.178115,0.362,3330850.83,4303000.0,0.0,214765.37,277447.24,,,
+Uttar Pradesh,Sambhal,Wheat,1.098466,0.139,518532.05,568004.0,0.0,79172.99,86726.7,,,
+Uttar Pradesh,Sant Kabir Nagar,Cotton(Lint),0.8,0.247,9.99,0.0,0.0,1.97,,,,
+Uttar Pradesh,Sant Kabir Nagar,Rice,1.072076,0.269,236829.97,526262.0,65080.0,68299.03,151767.88,4.95,133.2,False
+Uttar Pradesh,Sant Kabir Nagar,Sugarcane,0.178115,0.362,0.0,0.0,15010.0,,,,,
+Uttar Pradesh,Sant Kabir Nagar,Wheat,1.098466,0.139,378743.17,422981.0,28720.0,57829.07,64583.6,101.35,124.87,False
+Uttar Pradesh,Sant Ravi Das Nagar,Rice,1.072076,0.269,0.0,0.0,1810.0,,,,,
+Uttar Pradesh,Sant Ravi Das Nagar,Wheat,1.098466,0.139,0.0,0.0,17750.0,,,,,
+Uttar Pradesh,Shahjahanpur,Cotton(Lint),0.8,0.247,13.99,0.0,0.0,2.76,,,,
+Uttar Pradesh,Shahjahanpur,Rice,1.072076,0.269,517844.42,1410236.0,251690.0,149340.35,406695.77,-40.66,61.59,False
+Uttar Pradesh,Shahjahanpur,Sugarcane,0.178115,0.362,7764201.76,8044000.0,304730.0,500617.33,518658.06,64.28,70.2,False
+Uttar Pradesh,Shahjahanpur,Wheat,1.098466,0.139,1006377.58,1006854.0,136670.0,153660.55,153733.29,12.43,12.49,True
+Uttar Pradesh,Shamli,Rice,1.072076,0.269,62872.58,109240.0,0.0,18131.73,31503.55,,,
+Uttar Pradesh,Shamli,Sugarcane,0.178115,0.362,6988405.85,8195000.0,0.0,450595.85,528394.18,,,
+Uttar Pradesh,Shamli,Wheat,1.098466,0.139,227320.24,268845.0,0.0,34708.79,41049.08,,,
+Uttar Pradesh,Shravasti,Rice,1.072076,0.269,0.0,0.0,118100.0,,,,,
+Uttar Pradesh,Shravasti,Sugarcane,0.178115,0.362,0.0,0.0,48900.0,,,,,
+Uttar Pradesh,Shravasti,Wheat,1.098466,0.139,0.0,0.0,37280.0,,,,,
+Uttar Pradesh,Shrawasti,Rice,1.072076,0.269,295990.97,183135.0,0.0,85360.38,52814.02,,,
+Uttar Pradesh,Shrawasti,Wheat,1.098466,0.139,348354.6,328970.0,0.0,53189.14,50229.37,,,
+Uttar Pradesh,Siddharth Nagar,Rice,1.072076,0.269,0.0,0.0,236990.0,,,,,
+Uttar Pradesh,Siddharth Nagar,Sugarcane,0.178115,0.362,0.0,0.0,47360.0,,,,,
+Uttar Pradesh,Siddharth Nagar,Wheat,1.098466,0.139,0.0,0.0,84150.0,,,,,
+Uttar Pradesh,Siddharthnagar,Cotton(Lint),0.8,0.247,2.0,0.0,0.0,0.4,,,,
+Uttar Pradesh,Siddharthnagar,Rice,1.072076,0.269,380821.43,810250.0,0.0,109824.5,233666.74,,,
+Uttar Pradesh,Siddharthnagar,Sugarcane,0.178115,0.362,32130.54,34000.0,0.0,2071.7,2192.24,,,
+Uttar Pradesh,Siddharthnagar,Wheat,1.098466,0.139,640741.06,723911.0,0.0,97832.69,110531.64,,,
+Uttar Pradesh,Sitapur,Cotton(Lint),0.8,0.247,5.99,0.0,0.0,1.18,,,,
+Uttar Pradesh,Sitapur,Rice,1.072076,0.269,607784.68,697614.0,167730.0,175278.08,201183.82,4.5,19.95,False
+Uttar Pradesh,Sitapur,Sugarcane,0.178115,0.362,16816470.3,17456000.0,930620.0,1084286.15,1125521.51,16.51,20.94,False
+Uttar Pradesh,Sitapur,Wheat,1.098466,0.139,742027.32,793305.0,88180.0,113297.76,121127.18,28.48,37.36,False
+Uttar Pradesh,Sonbhadra,Cotton(Lint),0.8,0.247,44.96,0.0,0.0,8.88,,,,
+Uttar Pradesh,Sonbhadra,Rice,1.072076,0.269,292732.03,86595.0,52600.0,84420.53,24973.0,60.5,-52.52,False
+Uttar Pradesh,Sonbhadra,Wheat,1.098466,0.139,200804.59,231058.0,38560.0,30660.21,35279.5,-20.49,-8.51,False
+Uttar Pradesh,Sultanpur,Cotton(Lint),0.8,0.247,32.97,0.0,0.0,6.51,,,,
+Uttar Pradesh,Sultanpur,Rice,1.072076,0.269,459519.15,262874.0,154080.0,132520.01,75809.82,-13.99,-50.8,False
+Uttar Pradesh,Sultanpur,Sugarcane,0.178115,0.362,609904.06,603000.0,0.0,39325.17,38880.01,,,
+Uttar Pradesh,Sultanpur,Wheat,1.098466,0.139,471921.09,449568.0,61290.0,72056.11,68643.09,17.57,12.0,False
+Uttar Pradesh,Unnao,Cotton(Lint),0.8,0.247,20.98,0.0,0.0,4.15,,,,
+Uttar Pradesh,Unnao,Rice,1.072076,0.269,297020.26,227644.0,79070.0,85657.21,65649.9,8.33,-16.97,False
+Uttar Pradesh,Unnao,Sugarcane,0.178115,0.362,0.0,0.0,7900.0,,,,,
+Uttar Pradesh,Unnao,Wheat,1.098466,0.139,689289.13,846794.0,86860.0,105245.33,129294.24,21.17,48.85,False
+Uttar Pradesh,Varanasi,Cotton(Lint),0.8,0.247,4.0,0.0,0.0,0.79,,,,
+Uttar Pradesh,Varanasi,Rice,1.072076,0.269,235210.95,135558.0,28840.0,67832.12,39093.36,135.2,35.55,False
+Uttar Pradesh,Varanasi,Sugarcane,0.178115,0.362,168973.6,165000.0,0.0,10895.02,10638.81,,,
+Uttar Pradesh,Varanasi,Wheat,1.098466,0.139,223012.92,173726.0,30160.0,34051.12,26525.66,12.9,-12.05,True

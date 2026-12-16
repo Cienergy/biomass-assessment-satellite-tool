@@ -1,0 +1,1009 @@
+state,crop,unit,area_based,rcr_old,rcr_new,sf_used,des_base,bhuvan_surplus_t,r_star_bhuvan,residue_t_des,decision
+Maharashtra,Arhar/Tur,t residue / t crop,False,2.5,2.5,0.3,859114.0,,,644335.5,kept_existing
+Gujarat,Arhar/Tur,t residue / t crop,False,2.68,2.68,0.5,283497.0,,,379885.98,kept_existing
+Madhya Pradesh,Arhar/Tur,t residue / t crop,False,2.8,2.8,0.71,146159.0,,,290564.09,kept_existing
+Andaman & Nicobar,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.091,0.3,,,0.09,kept_existing
+Andhra Pradesh,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.275,73342.0,,,62927.44,kept_existing
+Arunachal Pradesh,Arhar/Tur,t residue / t crop,False,,3.12,0.275,786.0,,,674.39,filled_median
+Assam,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.465,5244.0,,,7608.0,kept_existing
+Bihar,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.255,24321.0,,,19349.79,kept_existing
+Chandigarh,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Chhattisgarh,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.594,25649.0,,,47534.78,kept_existing
+Dadar & Nagar Haveli,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.098,0.0,,,,kept_existing
+Daman & Diu,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Delhi,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Goa,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Haryana,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.148,0.0,,,,kept_existing
+Himachal Pradesh,Arhar/Tur,t residue / t crop,False,,3.12,0.275,11.0,,,9.44,filled_median
+Jammu & Kashmir,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Jharkhand,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.099,210524.0,,,65026.65,kept_existing
+Karnataka,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.099,936603.0,,,289297.93,kept_existing
+Kerala,Arhar/Tur,t residue / t crop,False,,3.12,0.275,215.0,,,184.47,filled_median
+Lakshadweep,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Manipur,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Meghalaya,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.495,1583.0,,,2444.79,kept_existing
+Mizoram,Arhar/Tur,t residue / t crop,False,,3.12,0.275,98.0,,,84.08,filled_median
+Nagaland,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.347,630.0,,,682.06,kept_existing
+Odisha,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.297,0.0,,,,kept_existing
+Puducherry,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Punjab,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.296,1300.0,,,1200.58,kept_existing
+Rajasthan,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.228,5680.0,,,4040.52,kept_existing
+Sikkim,Arhar/Tur,t residue / t crop,False,,3.12,0.275,0.0,,,,filled_median
+Tamil Nadu,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.297,22777.0,,,21106.08,kept_existing
+Telangana,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.275,196135.0,,,168283.83,kept_existing
+Tripura,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.248,3420.0,,,2646.26,kept_existing
+Uttar Pradesh,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.147,427858.0,,,196232.79,kept_existing
+Uttarakhand,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.166,2990.0,,,1548.58,kept_existing
+West Bengal,Arhar/Tur,t residue / t crop,False,3.12,3.12,0.099,4201.0,,,1297.6,kept_existing
+Maharashtra,Bajra,t residue / t crop,False,2.0,2.0,0.1,526860.937,,,105372.19,kept_existing
+Gujarat,Bajra,t residue / t crop,False,,2.0,0.1,1249181.0,,,249836.2,filled_median
+Madhya Pradesh,Bajra,t residue / t crop,False,,2.0,0.1,1000041.0,,,200008.2,filled_median
+Andaman & Nicobar,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Andhra Pradesh,Bajra,t residue / t crop,False,,2.0,0.1,41038.0,,,8207.6,filled_median
+Arunachal Pradesh,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Assam,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Bihar,Bajra,t residue / t crop,False,,2.0,0.1,2681.0,,,536.2,filled_median
+Chandigarh,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Chhattisgarh,Bajra,t residue / t crop,False,,2.0,0.1,62.0,,,12.4,filled_median
+Dadar & Nagar Haveli,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Daman & Diu,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Delhi,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Goa,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Haryana,Bajra,t residue / t crop,False,,2.0,0.1,1323360.0,,,264672.0,filled_median
+Himachal Pradesh,Bajra,t residue / t crop,False,,2.0,0.1,274.0,,,54.8,filled_median
+Jammu & Kashmir,Bajra,t residue / t crop,False,,2.0,0.1,44.667,,,8.93,filled_median
+Jharkhand,Bajra,t residue / t crop,False,,2.0,0.1,135.0,,,27.0,filled_median
+Karnataka,Bajra,t residue / t crop,False,,2.0,0.1,160178.0,,,32035.6,filled_median
+Kerala,Bajra,t residue / t crop,False,,2.0,0.1,12.0,,,2.4,filled_median
+Lakshadweep,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Manipur,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Meghalaya,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Mizoram,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Nagaland,Bajra,t residue / t crop,False,,2.0,0.1,880.0,,,176.0,filled_median
+Odisha,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Puducherry,Bajra,t residue / t crop,False,,2.0,0.1,78.0,,,15.6,filled_median
+Punjab,Bajra,t residue / t crop,False,,2.0,0.1,400.0,,,80.0,filled_median
+Rajasthan,Bajra,t residue / t crop,False,,2.0,0.1,5918718.0,,,1183743.6,filled_median
+Sikkim,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Tamil Nadu,Bajra,t residue / t crop,False,,2.0,0.1,105057.0,,,21011.4,filled_median
+Telangana,Bajra,t residue / t crop,False,,2.0,0.1,8282.0,,,1656.4,filled_median
+Tripura,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Uttar Pradesh,Bajra,t residue / t crop,False,,2.0,0.1,2045552.0,,,409110.4,filled_median
+Uttarakhand,Bajra,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+West Bengal,Bajra,t residue / t crop,False,,2.0,0.1,30.0,,,6.0,filled_median
+Maharashtra,Cotton(Lint),t residue / ha,True,3.8,1.6158,0.687,4240007.3,4706660.0,1.6158,4706639.61,bhuvan_derived
+Gujarat,Cotton(Lint),t residue / ha,True,8.885,2.5464,0.6,2549241.0,3894870.0,2.5464,3894832.37,bhuvan_derived
+Madhya Pradesh,Cotton(Lint),t residue / ha,True,8.885,0.4332,0.85,595034.0,219100.0,0.4332,219103.42,bhuvan_derived
+Andaman & Nicobar,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Andhra Pradesh,Cotton(Lint),t residue / ha,True,0.8,21.1174,0.643,385920.0,5240200.0,21.1174,5240210.17,bhuvan_derived
+Arunachal Pradesh,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Assam,Cotton(Lint),t residue / ha,True,0.8,0.8,0.047,616.0,0.0,,23.16,bhuvan_zero_used_existing
+Bihar,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Chandigarh,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Chhattisgarh,Cotton(Lint),t residue / ha,True,0.8,0.2645,0.3415,10073.0,910.0,0.2645,909.86,bhuvan_derived
+Dadar & Nagar Haveli,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Daman & Diu,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,5170.0,,,filled_median
+Delhi,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Goa,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Haryana,Cotton(Lint),t residue / ha,True,0.8,8.4557,0.891,574610.0,4329150.0,8.4557,4329128.23,bhuvan_derived
+Himachal Pradesh,Cotton(Lint),t residue / ha,True,0.8,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_existing
+Jammu & Kashmir,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Jharkhand,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Karnataka,Cotton(Lint),t residue / ha,True,0.8,2.5354,0.396,945324.0,949130.0,2.5354,949122.69,bhuvan_derived
+Kerala,Cotton(Lint),t residue / ha,True,,0.8,0.3415,5.2,0.0,,1.42,bhuvan_zero_used_median
+Lakshadweep,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Manipur,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Meghalaya,Cotton(Lint),t residue / ha,True,0.8,0.8,0.049,2142.0,0.0,,83.97,bhuvan_zero_used_existing
+Mizoram,Cotton(Lint),t residue / ha,True,,0.8,0.3415,9.0,0.0,,2.46,bhuvan_zero_used_median
+Nagaland,Cotton(Lint),t residue / ha,True,0.8,0.8,0.038,5.0,0.0,,0.15,bhuvan_zero_used_existing
+Odisha,Cotton(Lint),t residue / ha,True,0.8,0.8,0.099,0.0,200.0,,,kept_existing
+Puducherry,Cotton(Lint),t residue / ha,True,0.8,0.8,0.103,398.0,0.0,,32.8,bhuvan_zero_used_existing
+Punjab,Cotton(Lint),t residue / ha,True,0.8,14.9299,0.842,248900.0,3128910.0,14.9299,3128915.88,bhuvan_derived
+Rajasthan,Cotton(Lint),t residue / ha,True,0.8,0.3232,0.415,814614.0,109260.0,0.3232,109262.55,bhuvan_derived
+Sikkim,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+Tamil Nadu,Cotton(Lint),t residue / ha,True,0.8,0.8,0.287,166376.0,0.0,,38199.93,bhuvan_zero_used_existing
+Telangana,Cotton(Lint),t residue / ha,True,0.8,0.8,0.643,2024711.0,0.0,,1041511.34,bhuvan_zero_used_existing
+Tripura,Cotton(Lint),t residue / ha,True,0.8,0.8,0.049,390.0,0.0,,15.29,bhuvan_zero_used_existing
+Uttar Pradesh,Cotton(Lint),t residue / ha,True,0.8,0.8,0.247,3218.0,0.0,,635.88,bhuvan_zero_used_existing
+Uttarakhand,Cotton(Lint),t residue / ha,True,,0.8,0.3415,0.0,0.0,,,bhuvan_zero_used_median
+West Bengal,Cotton(Lint),t residue / ha,True,0.8,0.8,0.049,80.0,0.0,,3.14,bhuvan_zero_used_existing
+Maharashtra,Gram,t residue / t crop,False,1.12,1.12,0.9,2974148.517,,,2997941.71,kept_existing
+Gujarat,Gram,t residue / t crop,False,,3.48,0.32,1298167.0,,,1445638.77,filled_median
+Madhya Pradesh,Gram,t residue / t crop,False,1.1,1.1,0.2,3562770.0,,,783809.4,kept_existing
+Andaman & Nicobar,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Andhra Pradesh,Gram,t residue / t crop,False,3.48,3.48,0.275,71038.0,,,67983.37,kept_existing
+Arunachal Pradesh,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Assam,Gram,t residue / t crop,False,3.48,3.48,0.465,1964.0,,,3178.14,kept_existing
+Bihar,Gram,t residue / t crop,False,3.48,3.48,0.228,57228.0,,,45406.98,kept_existing
+Chandigarh,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Chhattisgarh,Gram,t residue / t crop,False,3.48,3.48,0.297,272655.0,,,281805.3,kept_existing
+Dadar & Nagar Haveli,Gram,t residue / t crop,False,3.48,3.48,0.32,0.0,,,,kept_existing
+Daman & Diu,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Delhi,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Goa,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Haryana,Gram,t residue / t crop,False,3.48,3.48,0.347,26320.0,,,31782.98,kept_existing
+Himachal Pradesh,Gram,t residue / t crop,False,3.48,3.48,0.343,195.0,,,232.76,kept_existing
+Jammu & Kashmir,Gram,t residue / t crop,False,3.48,3.48,0.32,1.2,,,1.34,kept_existing
+Jharkhand,Gram,t residue / t crop,False,3.48,3.48,0.782,291636.0,,,793646.54,kept_existing
+Karnataka,Gram,t residue / t crop,False,3.48,3.48,0.79,559169.0,,,1537267.41,kept_existing
+Kerala,Gram,t residue / t crop,False,,3.48,0.32,439.702,,,489.65,filled_median
+Lakshadweep,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Manipur,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Meghalaya,Gram,t residue / t crop,False,3.48,3.48,0.891,2038.0,,,6319.19,kept_existing
+Mizoram,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Nagaland,Gram,t residue / t crop,False,3.48,3.48,0.893,488.0,,,1516.53,kept_existing
+Odisha,Gram,t residue / t crop,False,3.48,3.48,0.099,0.0,,,,kept_existing
+Puducherry,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Punjab,Gram,t residue / t crop,False,3.48,3.48,0.886,1800.0,,,5549.9,kept_existing
+Rajasthan,Gram,t residue / t crop,False,3.48,3.48,0.247,1808708.0,,,1554693.05,kept_existing
+Sikkim,Gram,t residue / t crop,False,,3.48,0.32,0.0,,,,filled_median
+Tamil Nadu,Gram,t residue / t crop,False,3.48,3.48,0.297,3552.0,,,3671.21,kept_existing
+Telangana,Gram,t residue / t crop,False,3.48,3.48,0.275,131196.0,,,125554.57,kept_existing
+Tripura,Gram,t residue / t crop,False,3.48,3.48,0.32,62.0,,,69.04,kept_existing
+Uttar Pradesh,Gram,t residue / t crop,False,3.48,3.48,0.279,917071.0,,,890402.58,kept_existing
+Uttarakhand,Gram,t residue / t crop,False,3.48,3.48,0.167,666.0,,,387.05,kept_existing
+West Bengal,Gram,t residue / t crop,False,3.48,3.48,0.347,50640.0,,,61150.84,kept_existing
+Maharashtra,Groundnut,t residue / t crop,False,2.0,2.0,0.2,310564.461,,,124225.78,kept_existing
+Gujarat,Groundnut,t residue / t crop,False,2.3,2.3,0.2,4530824.0,,,2084179.04,kept_existing
+Madhya Pradesh,Groundnut,t residue / t crop,False,2.3,2.3,0.05,397383.0,,,45699.04,kept_existing
+Andaman & Nicobar,Groundnut,t residue / t crop,False,1.806,1.806,0.199,2.7,,,0.97,kept_existing
+Andhra Pradesh,Groundnut,t residue / t crop,False,1.806,1.806,0.307,600143.0,,,332744.49,kept_existing
+Arunachal Pradesh,Groundnut,t residue / t crop,False,,1.806,0.199,1143.0,,,410.79,filled_median
+Assam,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Bihar,Groundnut,t residue / t crop,False,1.806,1.806,0.199,678.0,,,243.67,kept_existing
+Chandigarh,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Chhattisgarh,Groundnut,t residue / t crop,False,1.806,1.806,0.099,38000.0,,,6794.17,kept_existing
+Dadar & Nagar Haveli,Groundnut,t residue / t crop,False,1.806,1.806,0.199,0.0,,,,kept_existing
+Daman & Diu,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Delhi,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Goa,Groundnut,t residue / t crop,False,1.806,1.806,0.099,105.0,,,18.77,kept_existing
+Haryana,Groundnut,t residue / t crop,False,1.806,1.806,0.197,0.0,,,,kept_existing
+Himachal Pradesh,Groundnut,t residue / t crop,False,1.806,1.806,0.199,35.0,,,12.58,kept_existing
+Jammu & Kashmir,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Jharkhand,Groundnut,t residue / t crop,False,,1.806,0.199,26066.0,,,9367.96,filled_median
+Karnataka,Groundnut,t residue / t crop,False,1.806,1.806,0.297,579993.0,,,311097.81,kept_existing
+Kerala,Groundnut,t residue / t crop,False,,1.806,0.199,193.92,,,69.69,filled_median
+Lakshadweep,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Manipur,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Meghalaya,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Mizoram,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Nagaland,Groundnut,t residue / t crop,False,1.806,1.806,0.151,2059.0,,,561.5,kept_existing
+Odisha,Groundnut,t residue / t crop,False,1.806,1.806,0.099,59411.0,,,10622.33,kept_existing
+Puducherry,Groundnut,t residue / t crop,False,1.806,1.806,0.09,893.0,,,145.15,kept_existing
+Punjab,Groundnut,t residue / t crop,False,1.806,1.806,0.198,2900.0,,,1037.01,kept_existing
+Rajasthan,Groundnut,t residue / t crop,False,1.806,1.806,0.272,1934188.0,,,950135.04,kept_existing
+Sikkim,Groundnut,t residue / t crop,False,,1.806,0.199,0.0,,,,filled_median
+Tamil Nadu,Groundnut,t residue / t crop,False,1.806,1.806,0.693,906944.0,,,1135093.02,kept_existing
+Telangana,Groundnut,t residue / t crop,False,1.806,1.806,0.307,250163.0,,,138700.87,kept_existing
+Tripura,Groundnut,t residue / t crop,False,1.806,1.806,0.199,1806.0,,,649.07,kept_existing
+Uttar Pradesh,Groundnut,t residue / t crop,False,1.806,1.806,0.24,114903.0,,,49803.56,kept_existing
+Uttarakhand,Groundnut,t residue / t crop,False,1.806,1.806,0.227,694.0,,,284.51,kept_existing
+West Bengal,Groundnut,t residue / t crop,False,1.806,1.806,0.198,158004.0,,,56500.33,kept_existing
+Maharashtra,Jowar,t residue / t crop,False,2.0,2.0,0.2,1550404.257,,,620161.7,kept_existing
+Gujarat,Jowar,t residue / t crop,False,,2.2,0.21,29925.0,,,13825.35,filled_median
+Madhya Pradesh,Jowar,t residue / t crop,False,2.4,2.4,0.22,197365.0,,,104208.72,kept_existing
+Andaman & Nicobar,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Andhra Pradesh,Jowar,t residue / t crop,False,,2.2,0.21,277823.0,,,128354.23,filled_median
+Arunachal Pradesh,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Assam,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Bihar,Jowar,t residue / t crop,False,,2.2,0.21,979.0,,,452.3,filled_median
+Chandigarh,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Chhattisgarh,Jowar,t residue / t crop,False,,2.2,0.21,1156.0,,,534.07,filled_median
+Dadar & Nagar Haveli,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Daman & Diu,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Delhi,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Goa,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Haryana,Jowar,t residue / t crop,False,,2.2,0.21,14130.0,,,6528.06,filled_median
+Himachal Pradesh,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Jammu & Kashmir,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Jharkhand,Jowar,t residue / t crop,False,,2.2,0.21,759.0,,,350.66,filled_median
+Karnataka,Jowar,t residue / t crop,False,,2.2,0.21,694128.0,,,320687.14,filled_median
+Kerala,Jowar,t residue / t crop,False,,2.2,0.21,1.0,,,0.46,filled_median
+Lakshadweep,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Manipur,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Meghalaya,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Mizoram,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Nagaland,Jowar,t residue / t crop,False,,2.2,0.21,299.0,,,138.14,filled_median
+Odisha,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Puducherry,Jowar,t residue / t crop,False,,2.2,0.21,10.0,,,4.62,filled_median
+Punjab,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Rajasthan,Jowar,t residue / t crop,False,,2.2,0.21,567444.0,,,262159.13,filled_median
+Sikkim,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Tamil Nadu,Jowar,t residue / t crop,False,,2.2,0.21,278313.0,,,128580.61,filled_median
+Telangana,Jowar,t residue / t crop,False,,2.2,0.21,118298.0,,,54653.68,filled_median
+Tripura,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+Uttar Pradesh,Jowar,t residue / t crop,False,,2.2,0.21,315351.0,,,145692.16,filled_median
+Uttarakhand,Jowar,t residue / t crop,False,,2.2,0.21,0.0,,,,filled_median
+West Bengal,Jowar,t residue / t crop,False,,2.2,0.21,93.0,,,42.97,filled_median
+Maharashtra,Linseed,t residue / t crop,False,0.0,0.0,0.2,1890.112,,,0.0,no_factor_zero
+Gujarat,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Madhya Pradesh,Linseed,t residue / t crop,False,,0.0,0.2,57361.0,,,0.0,no_factor_zero
+Andaman & Nicobar,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andhra Pradesh,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Arunachal Pradesh,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Assam,Linseed,t residue / t crop,False,,0.0,0.2,2695.0,,,0.0,no_factor_zero
+Bihar,Linseed,t residue / t crop,False,,0.0,0.2,4447.0,,,0.0,no_factor_zero
+Chandigarh,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chhattisgarh,Linseed,t residue / t crop,False,,0.0,0.2,2647.0,,,0.0,no_factor_zero
+Dadar & Nagar Haveli,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Daman & Diu,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Delhi,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Goa,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Haryana,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Himachal Pradesh,Linseed,t residue / t crop,False,,0.0,0.2,37.0,,,0.0,no_factor_zero
+Jammu & Kashmir,Linseed,t residue / t crop,False,,0.0,0.2,99.127,,,0.0,no_factor_zero
+Jharkhand,Linseed,t residue / t crop,False,,0.0,0.2,27855.0,,,0.0,no_factor_zero
+Karnataka,Linseed,t residue / t crop,False,,0.0,0.2,393.31,,,0.0,no_factor_zero
+Kerala,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Lakshadweep,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Manipur,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Meghalaya,Linseed,t residue / t crop,False,,0.0,0.2,57.0,,,0.0,no_factor_zero
+Mizoram,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Nagaland,Linseed,t residue / t crop,False,,0.0,0.2,3030.0,,,0.0,no_factor_zero
+Odisha,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Puducherry,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Punjab,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Rajasthan,Linseed,t residue / t crop,False,,0.0,0.2,24172.0,,,0.0,no_factor_zero
+Sikkim,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tamil Nadu,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Telangana,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tripura,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttar Pradesh,Linseed,t residue / t crop,False,,0.0,0.2,35311.0,,,0.0,no_factor_zero
+Uttarakhand,Linseed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+West Bengal,Linseed,t residue / t crop,False,,0.0,0.2,1328.0,,,0.0,no_factor_zero
+Maharashtra,Maize,t residue / t crop,False,2.0,2.0,0.75,3888033.429,,,5832050.14,kept_existing
+Gujarat,Maize,t residue / t crop,False,,1.2,0.1445,856618.0,,,148537.56,filled_median
+Madhya Pradesh,Maize,t residue / t crop,False,2.3,2.3,0.07,4621042.0,,,743987.76,kept_existing
+Andaman & Nicobar,Maize,t residue / t crop,False,1.2,1.2,0.045,34.22,,,1.85,kept_existing
+Andhra Pradesh,Maize,t residue / t crop,False,1.2,1.2,0.061,2748470.0,,,201188.0,kept_existing
+Arunachal Pradesh,Maize,t residue / t crop,False,1.2,1.2,0.099,86281.0,,,10250.18,kept_existing
+Assam,Maize,t residue / t crop,False,1.2,1.2,0.247,416682.0,,,123504.54,kept_existing
+Bihar,Maize,t residue / t crop,False,1.2,1.2,0.19,3842035.0,,,875983.98,kept_existing
+Chandigarh,Maize,t residue / t crop,False,1.2,1.2,0.1445,30.0,,,5.2,kept_existing
+Chhattisgarh,Maize,t residue / t crop,False,1.2,1.2,0.099,473959.0,,,56306.33,kept_existing
+Dadar & Nagar Haveli,Maize,t residue / t crop,False,1.2,1.2,0.1445,0.0,,,,kept_existing
+Daman & Diu,Maize,t residue / t crop,False,,1.2,0.1445,0.0,,,,filled_median
+Delhi,Maize,t residue / t crop,False,,1.2,0.1445,0.0,,,,filled_median
+Goa,Maize,t residue / t crop,False,,1.2,0.1445,0.0,,,,filled_median
+Haryana,Maize,t residue / t crop,False,1.2,1.2,0.099,16010.0,,,1901.99,kept_existing
+Himachal Pradesh,Maize,t residue / t crop,False,1.2,1.2,0.346,708415.0,,,294133.91,kept_existing
+Jammu & Kashmir,Maize,t residue / t crop,False,1.2,1.2,0.099,0.0,,,,kept_existing
+Jharkhand,Maize,t residue / t crop,False,1.2,1.2,0.099,429897.0,,,51071.76,kept_existing
+Karnataka,Maize,t residue / t crop,False,1.2,1.2,0.396,5904209.0,,,2805680.12,kept_existing
+Kerala,Maize,t residue / t crop,False,,1.2,0.1445,258.67,,,44.85,filled_median
+Lakshadweep,Maize,t residue / t crop,False,,1.2,0.1445,0.0,,,,filled_median
+Manipur,Maize,t residue / t crop,False,1.2,1.2,0.693,56560.0,,,47035.3,kept_existing
+Meghalaya,Maize,t residue / t crop,False,1.2,1.2,0.693,44131.0,,,36699.34,kept_existing
+Mizoram,Maize,t residue / t crop,False,1.2,1.2,0.693,9997.0,,,8313.51,kept_existing
+Nagaland,Maize,t residue / t crop,False,1.2,1.2,0.099,50920.0,,,6049.3,kept_existing
+Odisha,Maize,t residue / t crop,False,1.2,1.2,0.198,239814.7,,,56979.97,kept_existing
+Puducherry,Maize,t residue / t crop,False,,1.2,0.1445,0.0,,,,filled_median
+Punjab,Maize,t residue / t crop,False,1.2,1.2,0.498,409900.0,,,244956.24,kept_existing
+Rajasthan,Maize,t residue / t crop,False,1.2,1.2,0.1445,2122619.0,,,368062.13,kept_existing
+Sikkim,Maize,t residue / t crop,False,1.2,1.2,0.099,67046.0,,,7965.06,kept_existing
+Tamil Nadu,Maize,t residue / t crop,False,1.2,1.2,0.248,2989791.0,,,889761.8,kept_existing
+Telangana,Maize,t residue / t crop,False,1.2,1.2,0.084,2864595.0,,,288751.18,kept_existing
+Tripura,Maize,t residue / t crop,False,1.2,1.2,0.05,34409.0,,,2064.54,kept_existing
+Uttar Pradesh,Maize,t residue / t crop,False,1.2,1.2,0.369,1907897.0,,,844816.79,kept_existing
+Uttarakhand,Maize,t residue / t crop,False,1.2,1.2,0.396,9386.0,,,4460.23,kept_existing
+West Bengal,Maize,t residue / t crop,False,1.2,1.2,0.099,2278362.0,,,270669.41,kept_existing
+Maharashtra,Moong(Green Gram),t residue / t crop,False,1.1,1.1,0.1,165395.331,,,18193.49,kept_existing
+Gujarat,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,95655.0,,,10522.05,filled_median
+Madhya Pradesh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,1693911.0,,,186330.21,filled_median
+Andaman & Nicobar,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,76.49,,,8.41,filled_median
+Andhra Pradesh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,66505.0,,,7315.55,filled_median
+Arunachal Pradesh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,1451.0,,,159.61,filled_median
+Assam,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,10344.0,,,1137.84,filled_median
+Bihar,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,92625.0,,,10188.75,filled_median
+Chandigarh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Chhattisgarh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,1607.0,,,176.77,filled_median
+Dadar & Nagar Haveli,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Daman & Diu,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Delhi,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Goa,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Haryana,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,15090.0,,,1659.9,filled_median
+Himachal Pradesh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,77.0,,,8.47,filled_median
+Jammu & Kashmir,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Jharkhand,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,17431.0,,,1917.41,filled_median
+Karnataka,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,177840.0,,,19562.4,filled_median
+Kerala,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Lakshadweep,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Manipur,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Meghalaya,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Mizoram,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Nagaland,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,740.0,,,81.4,filled_median
+Odisha,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,54518.0,,,5996.98,filled_median
+Puducherry,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,339.0,,,37.29,filled_median
+Punjab,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,3000.0,,,330.0,filled_median
+Rajasthan,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,1175128.0,,,129264.08,filled_median
+Sikkim,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Tamil Nadu,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,40317.0,,,4434.87,filled_median
+Telangana,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,22956.0,,,2525.16,filled_median
+Tripura,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,1148.0,,,126.28,filled_median
+Uttar Pradesh,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,72892.0,,,8018.12,filled_median
+Uttarakhand,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,2.0,,,0.22,filled_median
+West Bengal,Moong(Green Gram),t residue / t crop,False,,1.1,0.1,16551.0,,,1820.61,filled_median
+Maharashtra,Niger Seed,t residue / t crop,False,0.0,0.0,0.2,2131.444,,,0.0,no_factor_zero
+Gujarat,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Madhya Pradesh,Niger Seed,t residue / t crop,False,,0.0,0.2,3058.0,,,0.0,no_factor_zero
+Andaman & Nicobar,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andhra Pradesh,Niger Seed,t residue / t crop,False,,0.0,0.2,965.0,,,0.0,no_factor_zero
+Arunachal Pradesh,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Assam,Niger Seed,t residue / t crop,False,,0.0,0.2,3080.0,,,0.0,no_factor_zero
+Bihar,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chandigarh,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chhattisgarh,Niger Seed,t residue / t crop,False,,0.0,0.2,4184.0,,,0.0,no_factor_zero
+Dadar & Nagar Haveli,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Daman & Diu,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Delhi,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Goa,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Haryana,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Himachal Pradesh,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jammu & Kashmir,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jharkhand,Niger Seed,t residue / t crop,False,,0.0,0.2,670.0,,,0.0,no_factor_zero
+Karnataka,Niger Seed,t residue / t crop,False,,0.0,0.2,37.25,,,0.0,no_factor_zero
+Kerala,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Lakshadweep,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Manipur,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Meghalaya,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Mizoram,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Nagaland,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Odisha,Niger Seed,t residue / t crop,False,,0.0,0.2,3572.4,,,0.0,no_factor_zero
+Puducherry,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Punjab,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Rajasthan,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Sikkim,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tamil Nadu,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Telangana,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tripura,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttar Pradesh,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttarakhand,Niger Seed,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+West Bengal,Niger Seed,t residue / t crop,False,,0.0,0.2,603.0,,,0.0,no_factor_zero
+Maharashtra,Other Cereals,t residue / t crop,False,0.0,0.0,0.2,26523.741,,,0.0,no_factor_zero
+Gujarat,Other Cereals,t residue / t crop,False,,0.0,0.2,1310.0,,,0.0,no_factor_zero
+Madhya Pradesh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andaman & Nicobar,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andhra Pradesh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Arunachal Pradesh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Assam,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Bihar,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chandigarh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chhattisgarh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Dadar & Nagar Haveli,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Daman & Diu,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Delhi,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Goa,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Haryana,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Himachal Pradesh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jammu & Kashmir,Other Cereals,t residue / t crop,False,,0.0,0.2,12.44,,,0.0,no_factor_zero
+Jharkhand,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Karnataka,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Kerala,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Lakshadweep,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Manipur,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Meghalaya,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Mizoram,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Nagaland,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Odisha,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Puducherry,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Punjab,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Rajasthan,Other Cereals,t residue / t crop,False,,0.0,0.2,5680.0,,,0.0,no_factor_zero
+Sikkim,Other Cereals,t residue / t crop,False,,0.0,0.2,2607.0,,,0.0,no_factor_zero
+Tamil Nadu,Other Cereals,t residue / t crop,False,,0.0,0.2,6213.0,,,0.0,no_factor_zero
+Telangana,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tripura,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttar Pradesh,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttarakhand,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+West Bengal,Other Cereals,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Maharashtra,Other Kharif Pulses,t residue / t crop,False,1.1,1.1,0.1,75145.332,,,8265.99,kept_existing
+Gujarat,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,958.0,,,105.38,filled_median
+Madhya Pradesh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Andaman & Nicobar,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Andhra Pradesh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,13666.0,,,1503.26,filled_median
+Arunachal Pradesh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,2156.0,,,237.16,filled_median
+Assam,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Bihar,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,1906.0,,,209.66,filled_median
+Chandigarh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Chhattisgarh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,793.0,,,87.23,filled_median
+Dadar & Nagar Haveli,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Daman & Diu,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Delhi,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Goa,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Haryana,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Himachal Pradesh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,5260.0,,,578.6,filled_median
+Jammu & Kashmir,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,1.2,,,0.13,filled_median
+Jharkhand,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,11885.0,,,1307.35,filled_median
+Karnataka,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,8943.0,,,983.73,filled_median
+Kerala,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,5.14,,,0.57,filled_median
+Lakshadweep,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Manipur,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,4540.0,,,499.4,filled_median
+Meghalaya,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Mizoram,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,2054.0,,,225.94,filled_median
+Nagaland,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,19250.0,,,2117.5,filled_median
+Odisha,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Puducherry,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,56.0,,,6.16,filled_median
+Punjab,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Rajasthan,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,27101.0,,,2981.11,filled_median
+Sikkim,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,2420.0,,,266.2,filled_median
+Tamil Nadu,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,16933.0,,,1862.63,filled_median
+Telangana,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Tripura,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Uttar Pradesh,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Uttarakhand,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,16220.0,,,1784.2,filled_median
+West Bengal,Other Kharif Pulses,t residue / t crop,False,,1.1,0.1,474.0,,,52.14,filled_median
+Maharashtra,Other Oilseeds,t residue / t crop,False,0.0,0.0,0.2,10176.525,,,0.0,no_factor_zero
+Gujarat,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Madhya Pradesh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andaman & Nicobar,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andhra Pradesh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,2230781.0,,,0.0,no_factor_zero
+Arunachal Pradesh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Assam,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Bihar,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chandigarh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chhattisgarh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Dadar & Nagar Haveli,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Daman & Diu,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Delhi,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Goa,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Haryana,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Himachal Pradesh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jammu & Kashmir,Other Oilseeds,t residue / t crop,False,,0.0,0.2,15.4,,,0.0,no_factor_zero
+Jharkhand,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Karnataka,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Kerala,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Lakshadweep,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Manipur,Other Oilseeds,t residue / t crop,False,,0.0,0.2,29850.0,,,0.0,no_factor_zero
+Meghalaya,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Mizoram,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Nagaland,Other Oilseeds,t residue / t crop,False,,0.0,0.2,1926.0,,,0.0,no_factor_zero
+Odisha,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Puducherry,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Punjab,Other Oilseeds,t residue / t crop,False,,0.0,0.2,2300.0,,,0.0,no_factor_zero
+Rajasthan,Other Oilseeds,t residue / t crop,False,,0.0,0.2,66403.0,,,0.0,no_factor_zero
+Sikkim,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tamil Nadu,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Telangana,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tripura,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttar Pradesh,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttarakhand,Other Oilseeds,t residue / t crop,False,,0.0,0.2,23.0,,,0.0,no_factor_zero
+West Bengal,Other Oilseeds,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Maharashtra,Other Rabi Pulses,t residue / t crop,False,1.1,1.1,0.1,73727.208,,,8109.99,kept_existing
+Gujarat,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,33915.0,,,3730.65,filled_median
+Madhya Pradesh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Andaman & Nicobar,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Andhra Pradesh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Arunachal Pradesh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,858.0,,,94.38,filled_median
+Assam,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,14126.0,,,1553.86,filled_median
+Bihar,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,1072.0,,,117.92,filled_median
+Chandigarh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Chhattisgarh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,241.0,,,26.51,filled_median
+Dadar & Nagar Haveli,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Daman & Diu,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Delhi,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Goa,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,3186.0,,,350.46,filled_median
+Haryana,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Himachal Pradesh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,155.0,,,17.05,filled_median
+Jammu & Kashmir,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,33.13,,,3.64,filled_median
+Jharkhand,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,11063.0,,,1216.93,filled_median
+Karnataka,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,9079.0,,,998.69,filled_median
+Kerala,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,947.28,,,104.2,filled_median
+Lakshadweep,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Manipur,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,27140.0,,,2985.4,filled_median
+Meghalaya,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Mizoram,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,2459.0,,,270.49,filled_median
+Nagaland,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,9383.0,,,1032.13,filled_median
+Odisha,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Puducherry,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,240.0,,,26.4,filled_median
+Punjab,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Rajasthan,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,3277.0,,,360.47,filled_median
+Sikkim,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Tamil Nadu,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,13574.001,,,1493.14,filled_median
+Telangana,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Tripura,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,1001.0,,,110.11,filled_median
+Uttar Pradesh,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,0.0,,,,filled_median
+Uttarakhand,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,21.0,,,2.31,filled_median
+West Bengal,Other Rabi Pulses,t residue / t crop,False,,1.1,0.1,818.0,,,89.98,filled_median
+Maharashtra,Other Summer Pulses,t residue / t crop,False,0.0,0.0,0.15,895.507,,,0.0,no_factor_zero
+Gujarat,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Madhya Pradesh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Andaman & Nicobar,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Andhra Pradesh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Arunachal Pradesh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Assam,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Bihar,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Chandigarh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Chhattisgarh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Dadar & Nagar Haveli,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Daman & Diu,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Delhi,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Goa,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Haryana,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Himachal Pradesh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Jammu & Kashmir,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Jharkhand,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Karnataka,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Kerala,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Lakshadweep,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Manipur,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Meghalaya,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Mizoram,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Nagaland,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Odisha,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Puducherry,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,2.0,,,0.0,no_factor_zero
+Punjab,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Rajasthan,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Sikkim,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Tamil Nadu,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Telangana,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Tripura,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Uttar Pradesh,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Uttarakhand,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+West Bengal,Other Summer Pulses,t residue / t crop,False,,0.0,0.15,0.0,,,,no_factor_zero
+Maharashtra,Ragi,t residue / t crop,False,2.0,2.0,0.1,109505.0,,,21901.0,kept_existing
+Gujarat,Ragi,t residue / t crop,False,,2.0,0.1,8299.0,,,1659.8,filled_median
+Madhya Pradesh,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Andaman & Nicobar,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Andhra Pradesh,Ragi,t residue / t crop,False,,2.0,0.1,16930.0,,,3386.0,filled_median
+Arunachal Pradesh,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Assam,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Bihar,Ragi,t residue / t crop,False,,2.0,0.1,2358.0,,,471.6,filled_median
+Chandigarh,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Chhattisgarh,Ragi,t residue / t crop,False,,2.0,0.1,1040.0,,,208.0,filled_median
+Dadar & Nagar Haveli,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Daman & Diu,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Delhi,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Goa,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Haryana,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Himachal Pradesh,Ragi,t residue / t crop,False,,2.0,0.1,1072.0,,,214.4,filled_median
+Jammu & Kashmir,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Jharkhand,Ragi,t residue / t crop,False,,2.0,0.1,12720.0,,,2544.0,filled_median
+Karnataka,Ragi,t residue / t crop,False,,2.0,0.1,1147984.0,,,229596.8,filled_median
+Kerala,Ragi,t residue / t crop,False,,2.0,0.1,211.78,,,42.36,filled_median
+Lakshadweep,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Manipur,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Meghalaya,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Mizoram,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Nagaland,Ragi,t residue / t crop,False,,2.0,0.1,374.0,,,74.8,filled_median
+Odisha,Ragi,t residue / t crop,False,,2.0,0.1,36211.9,,,7242.38,filled_median
+Puducherry,Ragi,t residue / t crop,False,,2.0,0.1,173.0,,,34.6,filled_median
+Punjab,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Rajasthan,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Sikkim,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Tamil Nadu,Ragi,t residue / t crop,False,,2.0,0.1,205716.0,,,41143.2,filled_median
+Telangana,Ragi,t residue / t crop,False,,2.0,0.1,377.0,,,75.4,filled_median
+Tripura,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Uttar Pradesh,Ragi,t residue / t crop,False,,2.0,0.1,0.0,,,,filled_median
+Uttarakhand,Ragi,t residue / t crop,False,,2.0,0.1,113549.0,,,22709.8,filled_median
+West Bengal,Ragi,t residue / t crop,False,,2.0,0.1,5783.0,,,1156.6,filled_median
+Maharashtra,Rice,t residue / t crop,False,1.5,0.0206,0.85,3584451.853,62800.0,0.0206,62763.75,bhuvan_derived
+Gujarat,Rice,t residue / t crop,False,,1.376,0.099,2301508.0,0.0,,313520.63,bhuvan_zero_used_median
+Madhya Pradesh,Rice,t residue / t crop,False,1.5,0.772,0.04,13126081.0,405330.0,0.772,405333.38,bhuvan_derived
+Andaman & Nicobar,Rice,t residue / t crop,False,1.376,1.376,0.05,10523.36,0.0,,724.01,bhuvan_zero_used_existing
+Andhra Pradesh,Rice,t residue / t crop,False,1.376,2.1824,0.079,8419934.0,1451670.0,2.1824,1451677.45,bhuvan_derived
+Arunachal Pradesh,Rice,t residue / t crop,False,1.376,0.4657,0.099,254396.4,11730.0,0.4657,11728.77,bhuvan_derived
+Assam,Rice,t residue / t crop,False,1.376,0.792,0.108,6044899.0,517040.0,0.792,517056.48,bhuvan_derived
+Bihar,Rice,t residue / t crop,False,1.376,0.5022,0.202,4716455.0,478480.0,0.5022,478457.95,bhuvan_derived
+Chandigarh,Rice,t residue / t crop,False,1.376,7.4336,0.099,462.0,340.0,7.4336,340.0,bhuvan_derived
+Chhattisgarh,Rice,t residue / t crop,False,1.376,1.1598,0.099,11224482.0,1288770.0,1.1598,1288797.27,bhuvan_derived
+Dadar & Nagar Haveli,Rice,t residue / t crop,False,1.376,1.376,0.049,0.0,0.0,,,bhuvan_zero_used_existing
+Daman & Diu,Rice,t residue / t crop,False,1.376,1.376,0.049,0.0,0.0,,,bhuvan_zero_used_existing
+Delhi,Rice,t residue / t crop,False,,1.376,0.099,0.0,190.0,,,filled_median
+Goa,Rice,t residue / t crop,False,1.376,1.4506,0.257,119874.0,44690.0,1.4506,44689.53,bhuvan_derived
+Haryana,Rice,t residue / t crop,False,1.376,1.2774,0.236,5921470.0,1785170.0,1.2774,1785124.24,bhuvan_derived
+Himachal Pradesh,Rice,t residue / t crop,False,1.376,0.5237,0.594,130054.0,40460.0,0.5237,40456.91,bhuvan_derived
+Jammu & Kashmir,Rice,t residue / t crop,False,1.376,1.376,0.099,0.0,1400.0,,,kept_existing
+Jharkhand,Rice,t residue / t crop,False,1.376,1.4648,0.198,4484675.0,1300730.0,1.4648,1300692.08,bhuvan_derived
+Karnataka,Rice,t residue / t crop,False,1.376,1.2106,0.05,4353837.0,263540.0,1.2106,263537.75,bhuvan_derived
+Kerala,Rice,t residue / t crop,False,1.376,0.085,0.085,592684.492,4280.0,0.085,4282.15,bhuvan_derived
+Lakshadweep,Rice,t residue / t crop,False,,1.376,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Manipur,Rice,t residue / t crop,False,1.376,0.0042,0.64,232820.0,630.0,0.0042,625.82,bhuvan_derived
+Meghalaya,Rice,t residue / t crop,False,1.376,0.2027,0.297,169303.0,10190.0,0.2027,10192.36,bhuvan_derived
+Mizoram,Rice,t residue / t crop,False,1.376,0.0181,0.489,58836.0,520.0,0.0181,520.75,bhuvan_derived
+Nagaland,Rice,t residue / t crop,False,1.376,0.1481,0.099,554669.0,8130.0,0.1481,8132.5,bhuvan_derived
+Odisha,Rice,t residue / t crop,False,1.376,0.4474,0.127,11932550.0,678010.0,0.4474,678005.1,bhuvan_derived
+Puducherry,Rice,t residue / t crop,False,1.376,0.3339,0.049,60515.0,990.0,0.3339,990.09,bhuvan_derived
+Punjab,Rice,t residue / t crop,False,1.376,1.5295,0.728,13751000.0,15311430.0,1.5295,15311408.48,bhuvan_derived
+Rajasthan,Rice,t residue / t crop,False,1.376,0.0862,0.099,577457.0,4930.0,0.0862,4927.9,bhuvan_derived
+Sikkim,Rice,t residue / t crop,False,1.376,0.5615,0.099,15290.0,850.0,0.5615,849.95,bhuvan_derived
+Tamil Nadu,Rice,t residue / t crop,False,1.376,1.1845,0.099,7438496.0,872290.0,1.1845,872278.95,bhuvan_derived
+Telangana,Rice,t residue / t crop,False,1.376,1.376,0.079,17211646.0,0.0,,1870974.77,bhuvan_zero_used_existing
+Tripura,Rice,t residue / t crop,False,1.376,0.0305,0.079,788822.0,1900.0,0.0305,1900.67,bhuvan_derived
+Uttar Pradesh,Rice,t residue / t crop,False,1.376,2.5288,0.269,9736542.0,6623210.0,2.5288,6623255.43,bhuvan_derived
+Uttarakhand,Rice,t residue / t crop,False,1.376,0.4761,0.148,493987.0,34810.0,0.4761,34807.71,bhuvan_derived
+West Bengal,Rice,t residue / t crop,False,1.376,1.3165,0.035,15833365.0,729580.0,1.3165,729561.88,bhuvan_derived
+Maharashtra,Safflower,t residue / t crop,False,0.0,0.0,0.3,23977.258,,,0.0,no_factor_zero
+Gujarat,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Madhya Pradesh,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Andaman & Nicobar,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Andhra Pradesh,Safflower,t residue / t crop,False,,0.0,0.3,2558.0,,,0.0,no_factor_zero
+Arunachal Pradesh,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Assam,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Bihar,Safflower,t residue / t crop,False,,0.0,0.3,69.0,,,0.0,no_factor_zero
+Chandigarh,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Chhattisgarh,Safflower,t residue / t crop,False,,0.0,0.3,35.0,,,0.0,no_factor_zero
+Dadar & Nagar Haveli,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Daman & Diu,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Delhi,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Goa,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Haryana,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Himachal Pradesh,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Jammu & Kashmir,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Jharkhand,Safflower,t residue / t crop,False,,0.0,0.3,36.0,,,0.0,no_factor_zero
+Karnataka,Safflower,t residue / t crop,False,,0.0,0.3,55864.0,,,0.0,no_factor_zero
+Kerala,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Lakshadweep,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Manipur,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Meghalaya,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Mizoram,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Nagaland,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Odisha,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Puducherry,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Punjab,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Rajasthan,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Sikkim,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Tamil Nadu,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Telangana,Safflower,t residue / t crop,False,,0.0,0.3,4342.0,,,0.0,no_factor_zero
+Tripura,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Uttar Pradesh,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Uttarakhand,Safflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+West Bengal,Safflower,t residue / t crop,False,,0.0,0.3,6.0,,,0.0,no_factor_zero
+Maharashtra,Sesamum,t residue / t crop,False,1.2,1.2,0.8,4044.442,,,3882.66,kept_existing
+Gujarat,Sesamum,t residue / t crop,False,,1.2,0.8,138851.0,,,133296.96,filled_median
+Madhya Pradesh,Sesamum,t residue / t crop,False,,1.2,0.8,145818.0,,,139985.28,filled_median
+Andaman & Nicobar,Sesamum,t residue / t crop,False,,1.2,0.8,0.45,,,0.43,filled_median
+Andhra Pradesh,Sesamum,t residue / t crop,False,,1.2,0.8,7926.566,,,7609.5,filled_median
+Arunachal Pradesh,Sesamum,t residue / t crop,False,,1.2,0.8,2196.0,,,2108.16,filled_median
+Assam,Sesamum,t residue / t crop,False,,1.2,0.8,8606.0,,,8261.76,filled_median
+Bihar,Sesamum,t residue / t crop,False,,1.2,0.8,1157.0,,,1110.72,filled_median
+Chandigarh,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Chhattisgarh,Sesamum,t residue / t crop,False,,1.2,0.8,6886.0,,,6610.56,filled_median
+Dadar & Nagar Haveli,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Daman & Diu,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Delhi,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Goa,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Haryana,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Himachal Pradesh,Sesamum,t residue / t crop,False,,1.2,0.8,470.0,,,451.2,filled_median
+Jammu & Kashmir,Sesamum,t residue / t crop,False,,1.2,0.8,9.513,,,9.13,filled_median
+Jharkhand,Sesamum,t residue / t crop,False,,1.2,0.8,1648.0,,,1582.08,filled_median
+Karnataka,Sesamum,t residue / t crop,False,,1.2,0.8,12889.0,,,12373.44,filled_median
+Kerala,Sesamum,t residue / t crop,False,,1.2,0.8,163.09,,,156.57,filled_median
+Lakshadweep,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Manipur,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Meghalaya,Sesamum,t residue / t crop,False,,1.2,0.8,2260.0,,,2169.6,filled_median
+Mizoram,Sesamum,t residue / t crop,False,,1.2,0.8,536.0,,,514.56,filled_median
+Nagaland,Sesamum,t residue / t crop,False,,1.2,0.8,886.0,,,850.56,filled_median
+Odisha,Sesamum,t residue / t crop,False,,1.2,0.8,2853.2,,,2739.07,filled_median
+Puducherry,Sesamum,t residue / t crop,False,,1.2,0.8,640.0,,,614.4,filled_median
+Punjab,Sesamum,t residue / t crop,False,,1.2,0.8,700.0,,,672.0,filled_median
+Rajasthan,Sesamum,t residue / t crop,False,,1.2,0.8,78567.0,,,75424.32,filled_median
+Sikkim,Sesamum,t residue / t crop,False,,1.2,0.8,0.0,,,,filled_median
+Tamil Nadu,Sesamum,t residue / t crop,False,,1.2,0.8,22115.0,,,21230.4,filled_median
+Telangana,Sesamum,t residue / t crop,False,,1.2,0.8,473.0,,,454.08,filled_median
+Tripura,Sesamum,t residue / t crop,False,,1.2,0.8,3462.0,,,3323.52,filled_median
+Uttar Pradesh,Sesamum,t residue / t crop,False,,1.2,0.8,84107.0,,,80742.72,filled_median
+Uttarakhand,Sesamum,t residue / t crop,False,,1.2,0.8,507.0,,,486.72,filled_median
+West Bengal,Sesamum,t residue / t crop,False,,1.2,0.8,55244.0,,,53034.24,filled_median
+Maharashtra,Soyabean,t residue / t crop,False,1.7,1.7,0.2,6698717.279,,,2277563.87,kept_existing
+Gujarat,Soyabean,t residue / t crop,False,1.7,1.7,0.17,372535.0,,,107662.62,kept_existing
+Madhya Pradesh,Soyabean,t residue / t crop,False,1.7,1.7,0.17,6332061.0,,,1829965.63,kept_existing
+Andaman & Nicobar,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Andhra Pradesh,Soyabean,t residue / t crop,False,2.297,2.297,0.307,26779.0,,,18883.99,kept_existing
+Arunachal Pradesh,Soyabean,t residue / t crop,False,,2.297,0.2915,5231.0,,,3502.55,filled_median
+Assam,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Bihar,Soyabean,t residue / t crop,False,,2.297,0.2915,17355.0,,,11620.48,filled_median
+Chandigarh,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Chhattisgarh,Soyabean,t residue / t crop,False,2.297,2.297,0.297,27107.0,,,18492.64,kept_existing
+Dadar & Nagar Haveli,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Daman & Diu,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Delhi,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Goa,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Haryana,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Himachal Pradesh,Soyabean,t residue / t crop,False,2.297,2.297,0.167,341.0,,,130.81,kept_existing
+Jammu & Kashmir,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Jharkhand,Soyabean,t residue / t crop,False,2.297,2.297,0.327,922.0,,,692.53,kept_existing
+Karnataka,Soyabean,t residue / t crop,False,2.297,2.297,0.286,544687.0,,,357827.77,kept_existing
+Kerala,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Lakshadweep,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Manipur,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Meghalaya,Soyabean,t residue / t crop,False,2.297,2.297,0.593,3665.94,,,4993.45,kept_existing
+Mizoram,Soyabean,t residue / t crop,False,2.297,2.297,0.595,3753.0,,,5129.28,kept_existing
+Nagaland,Soyabean,t residue / t crop,False,2.297,2.297,0.158,17010.0,,,6173.37,kept_existing
+Odisha,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Puducherry,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Punjab,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Rajasthan,Soyabean,t residue / t crop,False,2.297,2.297,0.331,1207078.0,,,917749.85,kept_existing
+Sikkim,Soyabean,t residue / t crop,False,2.297,2.297,0.218,2794.0,,,1399.08,kept_existing
+Tamil Nadu,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Telangana,Soyabean,t residue / t crop,False,2.297,2.297,0.307,324780.0,,,229028.04,kept_existing
+Tripura,Soyabean,t residue / t crop,False,,2.297,0.2915,0.0,,,,filled_median
+Uttar Pradesh,Soyabean,t residue / t crop,False,2.297,2.297,0.228,11443.0,,,5992.88,kept_existing
+Uttarakhand,Soyabean,t residue / t crop,False,2.297,2.297,0.525,9581.0,,,11553.97,kept_existing
+West Bengal,Soyabean,t residue / t crop,False,2.297,2.297,0.2915,192.0,,,128.56,kept_existing
+Maharashtra,Sugarcane,t residue / t crop,False,0.27,0.1422,0.4,135754255.603,7719220.0,0.1422,7721702.06,bhuvan_derived
+Gujarat,Sugarcane,t residue / t crop,False,0.33,0.0496,0.28,13461256.0,186930.0,0.0496,186949.92,bhuvan_derived
+Madhya Pradesh,Sugarcane,t residue / t crop,False,0.05,0.0021,0.28,784509.0,460.0,0.0021,461.29,bhuvan_derived
+Andaman & Nicobar,Sugarcane,t residue / t crop,False,0.357,0.357,0.376,2986.78,0.0,,400.92,bhuvan_zero_used_existing
+Andhra Pradesh,Sugarcane,t residue / t crop,False,0.357,0.0245,0.792,3078865.0,59660.0,0.0245,59742.3,bhuvan_derived
+Arunachal Pradesh,Sugarcane,t residue / t crop,False,0.357,0.357,0.327,46569.0,0.0,,5436.42,bhuvan_zero_used_existing
+Assam,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,1299006.0,0.0,,183643.08,bhuvan_zero_used_existing
+Bihar,Sugarcane,t residue / t crop,False,0.357,0.0036,0.248,14452034.0,12770.0,0.0036,12902.78,bhuvan_derived
+Chandigarh,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Chhattisgarh,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,161903.0,0.0,,22888.55,bhuvan_zero_used_existing
+Dadar & Nagar Haveli,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Daman & Diu,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Delhi,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Goa,Sugarcane,t residue / t crop,False,0.357,0.0078,0.376,30501.0,90.0,0.0078,89.45,bhuvan_derived
+Haryana,Sugarcane,t residue / t crop,False,0.357,0.357,0.337,0.0,242590.0,,,kept_existing
+Himachal Pradesh,Sugarcane,t residue / t crop,False,0.357,0.303,0.376,21943.0,2500.0,0.303,2499.92,bhuvan_derived
+Jammu & Kashmir,Sugarcane,t residue / t crop,False,0.357,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_existing
+Jharkhand,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,0.0,0.0,,,bhuvan_zero_used_existing
+Karnataka,Sugarcane,t residue / t crop,False,0.357,0.1431,0.202,62141822.0,1795870.0,0.1431,1796283.94,bhuvan_derived
+Kerala,Sugarcane,t residue / t crop,False,0.357,0.357,0.673,10123.87,0.0,,2432.37,bhuvan_zero_used_existing
+Lakshadweep,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Manipur,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,289510.0,0.0,,40928.61,bhuvan_zero_used_existing
+Meghalaya,Sugarcane,t residue / t crop,False,0.357,0.357,0.286,365.0,0.0,,37.27,bhuvan_zero_used_existing
+Mizoram,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,41371.0,0.0,,5848.7,bhuvan_zero_used_existing
+Nagaland,Sugarcane,t residue / t crop,False,0.357,0.357,0.297,108489.0,0.0,,11502.98,bhuvan_zero_used_existing
+Odisha,Sugarcane,t residue / t crop,False,0.357,0.357,0.198,394375.5,0.0,,27876.83,bhuvan_zero_used_existing
+Puducherry,Sugarcane,t residue / t crop,False,0.357,0.357,0.198,153360.0,0.0,,10840.4,bhuvan_zero_used_existing
+Punjab,Sugarcane,t residue / t crop,False,0.357,0.0035,0.389,7506000.0,10310.0,0.0035,10219.42,bhuvan_derived
+Rajasthan,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,314986.0,0.0,,44530.2,bhuvan_zero_used_existing
+Sikkim,Sugarcane,t residue / t crop,False,,0.357,0.376,0.0,0.0,,,bhuvan_zero_used_median
+Tamil Nadu,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,17658090.0,0.0,,2496359.5,bhuvan_zero_used_existing
+Telangana,Sugarcane,t residue / t crop,False,0.357,0.357,0.792,2928516.0,0.0,,828020.33,bhuvan_zero_used_existing
+Tripura,Sugarcane,t residue / t crop,False,0.357,0.357,0.396,37888.0,0.0,,5356.3,bhuvan_zero_used_existing
+Uttar Pradesh,Sugarcane,t residue / t crop,False,0.357,0.1643,0.362,239436000.0,14236750.0,0.1643,14240839.2,bhuvan_derived
+Uttarakhand,Sugarcane,t residue / t crop,False,0.357,0.2412,0.148,9001961.0,321330.0,0.2412,321348.4,bhuvan_derived
+West Bengal,Sugarcane,t residue / t crop,False,,0.357,0.376,1442882.0,0.0,,193680.94,bhuvan_zero_used_median
+Maharashtra,Sunflower,t residue / t crop,False,0.0,0.0,0.3,14037.276,,,0.0,no_factor_zero
+Gujarat,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Madhya Pradesh,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Andaman & Nicobar,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Andhra Pradesh,Sunflower,t residue / t crop,False,,0.0,0.3,16574.0,,,0.0,no_factor_zero
+Arunachal Pradesh,Sunflower,t residue / t crop,False,,0.0,0.3,571.0,,,0.0,no_factor_zero
+Assam,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Bihar,Sunflower,t residue / t crop,False,,0.0,0.3,8997.0,,,0.0,no_factor_zero
+Chandigarh,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Chhattisgarh,Sunflower,t residue / t crop,False,,0.0,0.3,530.0,,,0.0,no_factor_zero
+Dadar & Nagar Haveli,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Daman & Diu,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Delhi,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Goa,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Haryana,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Himachal Pradesh,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Jammu & Kashmir,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Jharkhand,Sunflower,t residue / t crop,False,,0.0,0.3,164.0,,,0.0,no_factor_zero
+Karnataka,Sunflower,t residue / t crop,False,,0.0,0.3,231362.0,,,0.0,no_factor_zero
+Kerala,Sunflower,t residue / t crop,False,,0.0,0.3,9.48,,,0.0,no_factor_zero
+Lakshadweep,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Manipur,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Meghalaya,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Mizoram,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Nagaland,Sunflower,t residue / t crop,False,,0.0,0.3,190.0,,,0.0,no_factor_zero
+Odisha,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Puducherry,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Punjab,Sunflower,t residue / t crop,False,,0.0,0.3,2900.0,,,0.0,no_factor_zero
+Rajasthan,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Sikkim,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Tamil Nadu,Sunflower,t residue / t crop,False,,0.0,0.3,7927.0,,,0.0,no_factor_zero
+Telangana,Sunflower,t residue / t crop,False,,0.0,0.3,7434.0,,,0.0,no_factor_zero
+Tripura,Sunflower,t residue / t crop,False,,0.0,0.3,0.0,,,,no_factor_zero
+Uttar Pradesh,Sunflower,t residue / t crop,False,,0.0,0.3,1847.0,,,0.0,no_factor_zero
+Uttarakhand,Sunflower,t residue / t crop,False,,0.0,0.3,4.0,,,0.0,no_factor_zero
+West Bengal,Sunflower,t residue / t crop,False,,0.0,0.3,5827.0,,,0.0,no_factor_zero
+Maharashtra,Tobacco,t residue / t crop,False,0.0,0.0,0.2,2236.0,,,0.0,no_factor_zero
+Gujarat,Tobacco,t residue / t crop,False,,0.0,0.2,337083.0,,,0.0,no_factor_zero
+Madhya Pradesh,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andaman & Nicobar,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Andhra Pradesh,Tobacco,t residue / t crop,False,,0.0,0.2,67727.0,,,0.0,no_factor_zero
+Arunachal Pradesh,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Assam,Tobacco,t residue / t crop,False,,0.0,0.2,45.0,,,0.0,no_factor_zero
+Bihar,Tobacco,t residue / t crop,False,,0.0,0.2,18136.0,,,0.0,no_factor_zero
+Chandigarh,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Chhattisgarh,Tobacco,t residue / t crop,False,,0.0,0.2,26.0,,,0.0,no_factor_zero
+Dadar & Nagar Haveli,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Daman & Diu,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Delhi,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Goa,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Haryana,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Himachal Pradesh,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jammu & Kashmir,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Jharkhand,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Karnataka,Tobacco,t residue / t crop,False,,0.0,0.2,56715.0,,,0.0,no_factor_zero
+Kerala,Tobacco,t residue / t crop,False,,0.0,0.2,10.0,,,0.0,no_factor_zero
+Lakshadweep,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Manipur,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Meghalaya,Tobacco,t residue / t crop,False,,0.0,0.2,755.0,,,0.0,no_factor_zero
+Mizoram,Tobacco,t residue / t crop,False,,0.0,0.2,271.0,,,0.0,no_factor_zero
+Nagaland,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Odisha,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Puducherry,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Punjab,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Rajasthan,Tobacco,t residue / t crop,False,,0.0,0.2,314.0,,,0.0,no_factor_zero
+Sikkim,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Tamil Nadu,Tobacco,t residue / t crop,False,,0.0,0.2,3194.0,,,0.0,no_factor_zero
+Telangana,Tobacco,t residue / t crop,False,,0.0,0.2,7683.0,,,0.0,no_factor_zero
+Tripura,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Uttar Pradesh,Tobacco,t residue / t crop,False,,0.0,0.2,52017.0,,,0.0,no_factor_zero
+Uttarakhand,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+West Bengal,Tobacco,t residue / t crop,False,,0.0,0.2,0.0,,,,no_factor_zero
+Maharashtra,Urad,t residue / t crop,False,1.0,1.0,0.1,167945.116,,,16794.51,kept_existing
+Gujarat,Urad,t residue / t crop,False,,1.15,0.3,58249.0,,,20095.9,filled_median
+Madhya Pradesh,Urad,t residue / t crop,False,1.3,1.3,0.5,825359.0,,,536483.35,kept_existing
+Andaman & Nicobar,Urad,t residue / t crop,False,,1.15,0.3,118.67,,,40.94,filled_median
+Andhra Pradesh,Urad,t residue / t crop,False,,1.15,0.3,431142.0,,,148743.99,filled_median
+Arunachal Pradesh,Urad,t residue / t crop,False,,1.15,0.3,2591.0,,,893.89,filled_median
+Assam,Urad,t residue / t crop,False,,1.15,0.3,39545.0,,,13643.02,filled_median
+Bihar,Urad,t residue / t crop,False,,1.15,0.3,5569.0,,,1921.3,filled_median
+Chandigarh,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Chhattisgarh,Urad,t residue / t crop,False,,1.15,0.3,18927.0,,,6529.81,filled_median
+Dadar & Nagar Haveli,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Daman & Diu,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Delhi,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Goa,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Haryana,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Himachal Pradesh,Urad,t residue / t crop,False,,1.15,0.3,4222.0,,,1456.59,filled_median
+Jammu & Kashmir,Urad,t residue / t crop,False,,1.15,0.3,45.74,,,15.78,filled_median
+Jharkhand,Urad,t residue / t crop,False,,1.15,0.3,99877.0,,,34457.56,filled_median
+Karnataka,Urad,t residue / t crop,False,,1.15,0.3,30883.0,,,10654.63,filled_median
+Kerala,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Lakshadweep,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Manipur,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Meghalaya,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Mizoram,Urad,t residue / t crop,False,,1.15,0.3,0.0,,,,filled_median
+Nagaland,Urad,t residue / t crop,False,,1.15,0.3,255.0,,,87.97,filled_median
+Odisha,Urad,t residue / t crop,False,,1.15,0.3,25911.6,,,8939.5,filled_median
+Puducherry,Urad,t residue / t crop,False,,1.15,0.3,292.0,,,100.74,filled_median
+Punjab,Urad,t residue / t crop,False,,1.15,0.3,600.0,,,207.0,filled_median
+Rajasthan,Urad,t residue / t crop,False,,1.15,0.3,135199.0,,,46643.65,filled_median
+Sikkim,Urad,t residue / t crop,False,,1.15,0.3,2590.0,,,893.55,filled_median
+Tamil Nadu,Urad,t residue / t crop,False,,1.15,0.3,267205.0,,,92185.72,filled_median
+Telangana,Urad,t residue / t crop,False,,1.15,0.3,36732.0,,,12672.54,filled_median
+Tripura,Urad,t residue / t crop,False,,1.15,0.3,4670.0,,,1611.15,filled_median
+Uttar Pradesh,Urad,t residue / t crop,False,,1.15,0.3,221821.0,,,76528.24,filled_median
+Uttarakhand,Urad,t residue / t crop,False,,1.15,0.3,523.0,,,180.44,filled_median
+West Bengal,Urad,t residue / t crop,False,,1.15,0.3,24956.0,,,8609.82,filled_median
+Maharashtra,Wheat,t residue / t crop,False,1.5,0.0,0.2,2301022.597,10.0,0.0,0.0,bhuvan_derived
+Gujarat,Wheat,t residue / t crop,False,,0.1688,0.099,4103948.0,68600.0,0.1688,68581.9,bhuvan_derived
+Madhya Pradesh,Wheat,t residue / t crop,False,1.8,0.5674,0.2,34977038.0,3969010.0,0.5674,3969194.27,bhuvan_derived
+Andaman & Nicobar,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Andhra Pradesh,Wheat,t residue / t crop,False,1.496,1.496,0.099,72.0,0.0,,10.66,bhuvan_zero_used_existing
+Arunachal Pradesh,Wheat,t residue / t crop,False,1.496,1.496,0.099,7945.0,0.0,,1176.69,bhuvan_zero_used_existing
+Assam,Wheat,t residue / t crop,False,1.496,1.496,0.05,12614.0,0.0,,943.53,bhuvan_zero_used_existing
+Bihar,Wheat,t residue / t crop,False,1.496,1.0772,0.103,6600113.0,732300.0,1.0772,732293.1,bhuvan_derived
+Chandigarh,Wheat,t residue / t crop,False,1.496,1.8097,0.099,2735.0,490.0,1.8097,490.0,bhuvan_derived
+Chhattisgarh,Wheat,t residue / t crop,False,1.496,0.051,0.198,206899.0,2090.0,0.051,2089.27,bhuvan_derived
+Dadar & Nagar Haveli,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Daman & Diu,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Delhi,Wheat,t residue / t crop,False,,1.496,0.099,0.0,740.0,,,filled_median
+Goa,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Haryana,Wheat,t residue / t crop,False,1.496,1.5163,0.083,11064250.0,1392440.0,1.5163,1392467.95,bhuvan_derived
+Himachal Pradesh,Wheat,t residue / t crop,False,1.496,0.2436,0.198,609314.0,29390.0,0.2436,29388.92,bhuvan_derived
+Jammu & Kashmir,Wheat,t residue / t crop,False,1.496,0.0115,0.099,586712.155,670.0,0.0115,667.97,bhuvan_derived
+Jharkhand,Wheat,t residue / t crop,False,1.496,0.4798,0.049,438543.0,10310.0,0.4798,10310.23,bhuvan_derived
+Karnataka,Wheat,t residue / t crop,False,1.496,1.496,0.079,199919.0,0.0,,23627.23,bhuvan_zero_used_existing
+Kerala,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Lakshadweep,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Manipur,Wheat,t residue / t crop,False,1.496,1.496,0.049,5880.0,0.0,,431.03,bhuvan_zero_used_existing
+Meghalaya,Wheat,t residue / t crop,False,1.496,1.496,0.048,469.0,0.0,,33.68,bhuvan_zero_used_existing
+Mizoram,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Nagaland,Wheat,t residue / t crop,False,1.496,1.496,0.099,2570.0,0.0,,380.63,bhuvan_zero_used_existing
+Odisha,Wheat,t residue / t crop,False,,1.496,0.099,345.2,0.0,,51.13,bhuvan_zero_used_median
+Puducherry,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Punjab,Wheat,t residue / t crop,False,1.496,1.409,0.368,16567400.0,8590470.0,1.409,8590395.71,bhuvan_derived
+Rajasthan,Wheat,t residue / t crop,False,1.496,0.0305,0.099,11321021.0,34190.0,0.0305,34183.82,bhuvan_derived
+Sikkim,Wheat,t residue / t crop,False,1.496,1.496,0.098,486.0,0.0,,71.25,bhuvan_zero_used_existing
+Tamil Nadu,Wheat,t residue / t crop,False,,1.496,0.099,0.0,0.0,,,bhuvan_zero_used_median
+Telangana,Wheat,t residue / t crop,False,1.496,1.496,0.099,3022.0,0.0,,447.57,bhuvan_zero_used_existing
+Tripura,Wheat,t residue / t crop,False,1.496,1.496,0.033,43.0,0.0,,2.12,bhuvan_zero_used_existing
+Uttar Pradesh,Wheat,t residue / t crop,False,1.496,1.0287,0.139,38070490.0,5443720.0,1.0287,5443672.72,bhuvan_derived
+Uttarakhand,Wheat,t residue / t crop,False,1.496,0.5101,0.099,830504.0,41940.0,0.5101,41940.37,bhuvan_derived
+West Bengal,Wheat,t residue / t crop,False,1.496,1.496,0.05,556901.0,0.0,,41656.19,bhuvan_zero_used_existing
+Maharashtra,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Gujarat,Castor seed,t residue / t crop,False,2.0,2.0,0.68,1603177.0,,,2180320.72,kept_existing
+Madhya Pradesh,Castor seed,t residue / t crop,False,,2.36,0.347,469.0,,,384.07,filled_median
+Andaman & Nicobar,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Andhra Pradesh,Castor seed,t residue / t crop,False,2.36,2.36,0.347,14165.0,,,11600.0,kept_existing
+Arunachal Pradesh,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Assam,Castor seed,t residue / t crop,False,2.36,2.36,0.479,371.0,,,419.39,kept_existing
+Bihar,Castor seed,t residue / t crop,False,2.36,2.36,0.053,117.0,,,14.63,kept_existing
+Chandigarh,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Chhattisgarh,Castor seed,t residue / t crop,False,2.36,2.36,0.214,0.0,,,,kept_existing
+Dadar & Nagar Haveli,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Daman & Diu,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Delhi,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Goa,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Haryana,Castor seed,t residue / t crop,False,2.36,2.36,0.742,0.0,,,,kept_existing
+Himachal Pradesh,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Jammu & Kashmir,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Jharkhand,Castor seed,t residue / t crop,False,,2.36,0.347,140.0,,,114.65,filled_median
+Karnataka,Castor seed,t residue / t crop,False,2.36,2.36,0.248,2193.0,,,1283.52,kept_existing
+Kerala,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Lakshadweep,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Manipur,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Meghalaya,Castor seed,t residue / t crop,False,2.36,2.36,0.25,65.0,,,38.35,kept_existing
+Mizoram,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Nagaland,Castor seed,t residue / t crop,False,2.36,2.36,0.604,1.0,,,1.43,kept_existing
+Odisha,Castor seed,t residue / t crop,False,2.36,2.36,0.247,0.0,,,,kept_existing
+Puducherry,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Punjab,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Rajasthan,Castor seed,t residue / t crop,False,2.36,2.36,0.367,346853.0,,,300416.32,kept_existing
+Sikkim,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Tamil Nadu,Castor seed,t residue / t crop,False,2.36,2.36,0.445,1813.0,,,1904.01,kept_existing
+Telangana,Castor seed,t residue / t crop,False,2.36,2.36,0.346,4406.0,,,3597.76,kept_existing
+Tripura,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Uttar Pradesh,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+Uttarakhand,Castor seed,t residue / t crop,False,,2.36,0.347,0.0,,,,filled_median
+West Bengal,Castor seed,t residue / t crop,False,2.36,2.36,0.347,0.0,,,,kept_existing
+Maharashtra,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Gujarat,Potato,t residue / t crop,False,0.81,0.81,0.66,4176113.0,,,2232550.01,kept_existing
+Madhya Pradesh,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Andaman & Nicobar,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Andhra Pradesh,Potato,t residue / t crop,False,,0.81,0.66,20358.0,,,10883.39,filled_median
+Arunachal Pradesh,Potato,t residue / t crop,False,,0.81,0.66,48146.0,,,25738.85,filled_median
+Assam,Potato,t residue / t crop,False,,0.81,0.66,965654.0,,,516238.63,filled_median
+Bihar,Potato,t residue / t crop,False,,0.81,0.66,1980171.0,,,1058599.42,filled_median
+Chandigarh,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Chhattisgarh,Potato,t residue / t crop,False,,0.81,0.66,42207.0,,,22563.86,filled_median
+Dadar & Nagar Haveli,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Daman & Diu,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Delhi,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Goa,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Haryana,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Himachal Pradesh,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Jammu & Kashmir,Potato,t residue / t crop,False,,0.81,0.66,13125.219,,,7016.74,filled_median
+Jharkhand,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Karnataka,Potato,t residue / t crop,False,,0.81,0.66,223898.0,,,119695.87,filled_median
+Kerala,Potato,t residue / t crop,False,,0.81,0.66,5949.0,,,3180.34,filled_median
+Lakshadweep,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Manipur,Potato,t residue / t crop,False,,0.81,0.66,122810.0,,,65654.23,filled_median
+Meghalaya,Potato,t residue / t crop,False,,0.81,0.66,154474.0,,,82581.8,filled_median
+Mizoram,Potato,t residue / t crop,False,,0.81,0.66,850.0,,,454.41,filled_median
+Nagaland,Potato,t residue / t crop,False,,0.81,0.66,58912.0,,,31494.36,filled_median
+Odisha,Potato,t residue / t crop,False,,0.81,0.66,114661.4,,,61297.98,filled_median
+Puducherry,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Punjab,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Rajasthan,Potato,t residue / t crop,False,,0.81,0.66,197380.0,,,105519.35,filled_median
+Sikkim,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Tamil Nadu,Potato,t residue / t crop,False,,0.81,0.66,102819.0,,,54967.04,filled_median
+Telangana,Potato,t residue / t crop,False,,0.81,0.66,25576.0,,,13672.93,filled_median
+Tripura,Potato,t residue / t crop,False,,0.81,0.66,0.0,,,,filled_median
+Uttar Pradesh,Potato,t residue / t crop,False,,0.81,0.66,24293501.0,,,12987305.63,filled_median
+Uttarakhand,Potato,t residue / t crop,False,,0.81,0.66,144485.0,,,77241.68,filled_median
+West Bengal,Potato,t residue / t crop,False,,0.81,0.66,80287.0,,,42921.43,filled_median
+Maharashtra,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Gujarat,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,603773.0,,,415878.84,filled_median
+Madhya Pradesh,Rapeseed & Mustard,t residue / t crop,False,1.8,1.8,0.53,1960934.0,,,1870731.04,kept_existing
+Andaman & Nicobar,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,0.46,,,0.32,kept_existing
+Andhra Pradesh,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.307,1341.0,,,988.05,kept_existing
+Arunachal Pradesh,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,29778.0,,,20511.09,filled_median
+Assam,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.396,250815.0,,,238374.58,kept_existing
+Bihar,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.346,106777.0,,,88667.62,kept_existing
+Chandigarh,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Chhattisgarh,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.941,17267.0,,,38995.79,kept_existing
+Dadar & Nagar Haveli,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Daman & Diu,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Delhi,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Goa,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Haryana,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.738,1414710.0,,,2505734.35,kept_existing
+Himachal Pradesh,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.168,7247.0,,,2921.99,kept_existing
+Jammu & Kashmir,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.148,36270.32,,,12883.22,kept_existing
+Jharkhand,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.247,320138.0,,,189777.81,kept_existing
+Karnataka,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,60.07,,,41.38,kept_existing
+Kerala,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,2.1,,,1.45,filled_median
+Lakshadweep,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Manipur,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Meghalaya,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,9291.0,,,6399.64,kept_existing
+Mizoram,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.099,151.0,,,35.88,kept_existing
+Nagaland,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,15978.0,,,11005.65,kept_existing
+Odisha,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.198,5124.0,,,2434.92,kept_existing
+Puducherry,Rapeseed & Mustard,t residue / t crop,False,,2.4,0.287,0.0,,,,filled_median
+Punjab,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.842,70500.0,,,142466.4,kept_existing
+Rajasthan,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.299,6684158.0,,,4796551.78,kept_existing
+Sikkim,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,2399.0,,,1652.43,kept_existing
+Tamil Nadu,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.037,86.0,,,7.64,kept_existing
+Telangana,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.306,0.0,,,,kept_existing
+Tripura,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.287,5736.0,,,3950.96,kept_existing
+Uttar Pradesh,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.146,1908905.0,,,668880.31,kept_existing
+Uttarakhand,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.148,19089.0,,,6780.41,kept_existing
+West Bengal,Rapeseed & Mustard,t residue / t crop,False,2.4,2.4,0.05,816597.0,,,97991.64,kept_existing

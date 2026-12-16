@@ -1,0 +1,645 @@
+state,district,crop,sheet_base,des_base,bhuvan_surplus_t,sheet_residue_old_t,pct_old_vs_bhuvan,old_within_10pct_bhuvan,sf,rcr_old,rcr_star_sheet,rcr_star_des,rcr_band_lo,rcr_band_hi,rcr_district,district_decision,pct_sheet_vs_bhuvan,pct_des_vs_bhuvan,both_within_10pct,rcr_state,pct_sheet_with_state_rcr,pct_des_with_state_rcr
+Gujarat,Ahmadabad,Cotton(Lint),89065.33,0.0,294290.0,146948.06,-50.07,False,0.6,8.885,5.507006,,4.956306,6.057707,5.507006,sheet_bhuvan_exact,-0.0,,,2.640835,-52.05,
+Gujarat,Ahmadabad,Sugarcane,350.0,0.0,0.0,32.34,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Amreli,Cotton(Lint),328316.0,351764.0,532880.0,918690.91,72.4,False,0.6,8.885,2.705117,2.524799,2.434606,2.777279,2.605942,dual_band_midpoint,-3.67,3.21,True,2.640835,-2.38,4.6
+Gujarat,Amreli,Sugarcane,1372.66,0.0,0.0,126.83,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Amreli,Wheat,0.0,105819.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Anand,Cotton(Lint),1575.34,1122.0,4470.0,4723.85,5.68,True,0.6,8.885,4.729138,6.639929,4.256224,7.303922,5.523961,minimax_no_intersection,16.81,-16.81,False,2.640835,-44.16,-60.23
+Gujarat,Anand,Rice,0.0,687666.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Anand,Wheat,0.0,168691.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Aravalli,Cotton(Lint),19537.66,0.0,0.0,65705.05,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Banas Kantha,Cotton(Lint),38655.02,34430.0,5760.0,117467.15,1939.36,False,0.6,8.885,0.248351,0.278827,0.250944,0.273186,0.262065,dual_band_midpoint,5.52,-6.01,True,2.640835,963.35,847.12
+Gujarat,Banas Kantha,Wheat,0.0,199160.0,28860.0,0.0,,False,0.099,,,1.463723,1.317351,1.610096,1.463723,des_bhuvan_exact,,-0.0,,0.168845,,-88.46
+Gujarat,Bharuch,Cotton(Lint),88203.99,91694.0,0.0,248295.38,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Bharuch,Rice,0.0,52810.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Bharuch,Sugarcane,4818109.34,2664191.0,0.0,445193.3,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Bharuch,Wheat,0.0,38764.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Bhavnagar,Cotton(Lint),228631.0,238908.0,424280.0,669103.25,57.7,False,0.6,8.885,3.092902,2.959856,2.783612,3.255842,3.019727,dual_band_midpoint,-2.37,2.02,True,2.640835,-14.62,-10.78
+Gujarat,Bhavnagar,Sugarcane,2266.99,980.0,0.0,209.47,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Bhavnagar,Wheat,0.0,69916.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Botad,Cotton(Lint),145609.33,150451.0,0.0,566572.39,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Botad,Wheat,0.0,43898.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Chhota Udepur,Cotton(Lint),94200.32,0.0,0.0,337874.2,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Dang,Sugarcane,15451.33,0.0,0.0,1427.7,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Devbhumi Dwarka,Cotton(Lint),6428.67,10219.0,0.0,25657.84,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Devbhumi Dwarka,Wheat,0.0,32326.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Dohad,Cotton(Lint),298.99,0.0,0.0,733.17,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Gandhinagar,Cotton(Lint),19500.33,20568.0,54640.0,65451.3,19.79,False,0.6,8.885,4.670006,4.42759,4.203006,4.870349,4.536677,dual_band_midpoint,-2.86,2.46,True,2.640835,-43.45,-40.36
+Gujarat,Gandhinagar,Rice,0.0,63598.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Gandhinagar,Wheat,0.0,118629.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Gir Somnath,Cotton(Lint),57281.33,18940.0,0.0,310733.27,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Gir Somnath,Rice,0.0,19.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Gir Somnath,Sugarcane,297967.33,468387.0,0.0,27532.18,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Gir Somnath,Wheat,0.0,186995.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Jamnagar,Cotton(Lint),127521.67,159183.0,316810.0,581975.35,83.7,False,0.6,8.885,4.140603,3.317042,2.985338,4.554664,3.683349,minimax_no_intersection,-11.04,11.04,False,2.640835,-36.22,-20.39
+Gujarat,Jamnagar,Wheat,0.0,138550.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Junagadh,Cotton(Lint),39970.02,50840.0,89960.0,128359.07,42.68,False,0.6,8.885,3.751145,2.949121,2.654209,4.126259,3.302132,minimax_no_intersection,-11.97,11.97,False,2.640835,-29.6,-10.45
+Gujarat,Junagadh,Sugarcane,7301.65,7575.0,0.0,674.67,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Junagadh,Wheat,0.0,373044.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Kachchh,Cotton(Lint),62150.66,67547.0,9030.0,225353.1,2395.6,False,0.6,8.885,0.242154,0.222808,0.217938,0.245089,0.231513,dual_band_midpoint,-4.39,3.91,True,2.640835,990.56,1085.25
+Gujarat,Kachchh,Wheat,0.0,86195.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Kheda,Cotton(Lint),15196.67,15617.0,8470.0,48253.81,469.7,False,0.6,8.885,0.928932,0.903929,0.836038,0.994322,0.91518,dual_band_midpoint,-1.48,1.24,True,2.640835,184.29,192.15
+Gujarat,Kheda,Rice,0.0,735848.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Kheda,Wheat,0.0,228138.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Mahesana,Cotton(Lint),35326.34,38131.0,45450.0,132917.61,192.45,False,0.6,8.885,2.144292,1.986573,1.929863,2.18523,2.057546,dual_band_midpoint,-4.05,3.57,True,2.640835,23.16,32.93
+Gujarat,Mahesana,Rice,0.0,26138.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Mahesana,Wheat,0.0,211959.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Mahisagar,Cotton(Lint),7525.34,10105.0,0.0,25456.7,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Mahisagar,Rice,0.0,202972.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Mahisagar,Wheat,0.0,82690.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Morbi,Cotton(Lint),127222.33,196231.0,0.0,359005.27,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Morbi,Sugarcane,123857.0,0.0,0.0,11444.39,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Morbi,Wheat,0.0,155796.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Narmada,Cotton(Lint),51583.0,52477.0,20830.0,154524.47,641.84,False,0.6,8.885,0.673025,0.66156,0.605723,0.727716,0.666719,dual_band_midpoint,-0.94,0.78,True,2.640835,292.38,299.18
+Gujarat,Narmada,Rice,0.0,12001.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Narmada,Sugarcane,445074.34,353691.0,30640.0,41124.87,34.22,False,0.28,0.33,0.245866,0.30939,0.221279,0.340329,0.273994,minimax_no_intersection,11.44,-11.44,False,0.045415,-81.53,-85.32
+Gujarat,Narmada,Wheat,0.0,4750.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Navsari,Rice,0.0,296568.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Navsari,Sugarcane,1085841.34,1116107.0,119210.0,100331.74,-15.84,False,0.28,0.33,0.392092,0.38146,0.352883,0.419606,0.386244,dual_band_midpoint,-1.49,1.25,True,0.045415,-88.42,-88.09
+Gujarat,Navsari,Wheat,0.0,106.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Panch Mahals,Cotton(Lint),12940.0,12214.0,7740.0,44254.02,471.76,False,0.6,8.885,0.996909,1.056165,0.950549,1.0966,1.023574,dual_band_midpoint,2.67,-3.09,True,2.640835,164.9,150.04
+Gujarat,Panch Mahals,Rice,0.0,155510.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Panch Mahals,Sugarcane,3222.67,4420.0,0.0,297.77,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Panch Mahals,Wheat,0.0,26962.0,2300.0,0.0,,False,0.099,,,0.861669,0.775502,0.947836,0.861669,des_bhuvan_exact,,-0.0,,0.168845,,-80.4
+Gujarat,Patan,Cotton(Lint),46714.66,46981.0,33270.0,123568.1,271.41,False,0.6,8.885,1.186994,1.180264,1.068294,1.298291,1.183292,dual_band_midpoint,-0.31,0.26,True,2.640835,122.48,123.75
+Gujarat,Patan,Wheat,0.0,125776.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Porbandar,Cotton(Lint),6090.0,9835.0,15530.0,15340.91,-1.22,True,0.6,8.885,4.250137,2.631757,2.368582,4.675151,3.250654,minimax_no_intersection,-23.52,23.52,False,2.640835,-37.86,0.34
+Gujarat,Porbandar,Wheat,0.0,89210.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Rajkot,Cotton(Lint),210652.01,233606.0,678900.0,848895.81,25.04,False,0.6,8.885,5.371418,4.843626,4.834276,5.327988,5.081132,dual_band_midpoint,-5.4,4.9,True,2.640835,-50.84,-45.48
+Gujarat,Rajkot,Sugarcane,4443.99,630.0,0.0,410.62,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Rajkot,Wheat,0.0,347187.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Sabar Kantha,Cotton(Lint),44565.34,48862.0,318500.0,153295.94,-51.87,False,0.6,8.885,11.911349,10.86393,10.720214,11.950323,11.335269,dual_band_midpoint,-4.84,4.34,True,2.640835,-77.83,-75.69
+Gujarat,Sabar Kantha,Rice,0.0,24403.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Sabar Kantha,Wheat,0.0,278521.0,34640.0,0.0,,False,0.099,,,1.256275,1.130648,1.381903,1.256275,des_bhuvan_exact,,-0.0,,0.168845,,-86.56
+Gujarat,Surat,Cotton(Lint),4450.33,4301.0,0.0,11736.73,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Surat,Rice,0.0,259556.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Surat,Sugarcane,6590971.0,6271510.0,0.0,609005.72,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Surat,Wheat,0.0,10873.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Surendranagar,Cotton(Lint),356823.0,405612.0,661440.0,1062598.38,60.65,False,0.6,8.885,3.089487,2.717868,2.780538,2.989655,2.885097,dual_band_midpoint,-6.62,6.15,True,2.640835,-14.52,-2.83
+Gujarat,Surendranagar,Rice,0.0,11168.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Surendranagar,Sugarcane,233.34,0.0,0.0,21.56,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Surendranagar,Wheat,0.0,139354.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Tapi,Cotton(Lint),10525.01,11543.0,0.0,32886.67,,False,0.6,8.885,,,,,2.640835,fallback_state_rcr,,,,2.640835,,
+Gujarat,Tapi,Rice,0.0,395188.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Tapi,Sugarcane,2058575.33,2135403.0,0.0,190212.36,,False,0.28,0.33,,,,,0.045415,fallback_state_rcr,,,,0.045415,,
+Gujarat,Tapi,Wheat,0.0,12104.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Vadodara,Cotton(Lint),78635.66,81686.0,372090.0,375593.69,0.94,True,0.6,8.885,7.886371,7.591876,7.097734,8.351064,7.724399,dual_band_midpoint,-2.05,1.75,True,2.640835,-66.51,-65.21
+Gujarat,Vadodara,Rice,0.0,141682.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Vadodara,Sugarcane,51126.33,12622.0,11010.0,4724.07,-57.09,False,0.28,0.33,0.769103,3.115309,0.692193,3.42684,1.233646,minimax_no_intersection,60.4,-60.4,False,0.045415,-94.1,-98.54
+Gujarat,Vadodara,Wheat,0.0,78447.0,0.0,0.0,,False,0.099,,,,,,0.168845,fallback_state_rcr,,,,0.168845,,
+Gujarat,Valsad,Rice,0.0,396110.0,0.0,0.0,,False,0.099,,,,,,1.376,fallback_state_rcr,,,,1.376,,
+Gujarat,Valsad,Sugarcane,390863.33,400812.0,25860.0,36115.77,39.66,False,0.28,0.33,0.23629,0.230425,0.212661,0.253468,0.233064,dual_band_midpoint,-1.37,1.15,True,0.045415,-80.78,-80.29
+Madhya Pradesh,Agar-Malwa,Rice,7.0,14.0,0.0,0.42,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Agar-Malwa,Wheat,517471.0,328316.0,0.0,186289.56,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Alirajpur,Cotton(Lint),0.0,22403.0,0.0,116191.29,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Alirajpur,Rice,10895.0,9876.0,0.0,653.7,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Alirajpur,Sugarcane,87.68,6.0,0.0,1.23,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Alirajpur,Wheat,127954.0,93960.0,0.0,46063.44,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Anuppur,Rice,402283.0,320000.0,17480.0,24136.98,38.08,False,0.04,1.5,1.0863,1.365625,0.97767,1.502188,1.210052,minimax_no_intersection,11.39,-11.39,False,0.715209,-34.16,-47.63
+Madhya Pradesh,Anuppur,Sugarcane,0.0,31.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Anuppur,Wheat,40866.0,39453.0,3800.0,14711.76,287.15,False,0.2,1.8,0.464934,0.481586,0.433427,0.511428,0.472427,dual_band_midpoint,1.61,-1.9,True,0.525514,13.03,9.12
+Madhya Pradesh,Ashoknagar,Rice,117320.0,74908.0,0.0,7039.2,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Ashoknagar,Sugarcane,1082.83,478.0,0.0,15.16,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Ashoknagar,Wheat,508969.0,424426.0,80770.0,183228.84,126.85,False,0.2,1.8,0.793467,0.95152,0.856368,0.872813,0.864591,dual_band_midpoint,8.96,-9.14,True,0.525514,-33.77,-44.77
+Madhya Pradesh,Balaghat,Rice,1154819.0,897617.0,78260.0,69289.14,-11.46,False,0.04,1.5,1.694205,2.17966,1.524784,2.397626,1.906515,minimax_no_intersection,12.53,-12.53,False,0.715209,-57.78,-67.19
+Madhya Pradesh,Balaghat,Sugarcane,52122.0,15557.0,0.0,729.71,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Balaghat,Wheat,103622.0,108624.0,7690.0,37303.92,385.1,False,0.2,1.8,0.37106,0.353973,0.333954,0.389371,0.361662,dual_band_midpoint,-2.53,2.17,True,0.525514,41.62,48.46
+Madhya Pradesh,Barwani,Cotton(Lint),0.0,90095.0,37220.0,426798.57,1046.69,False,0.85,8.885,,0.486023,0.437421,0.534625,0.486023,des_bhuvan_exact,,0.0,,0.433193,,-10.87
+Madhya Pradesh,Barwani,Rice,288.0,507.0,0.0,17.28,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Barwani,Sugarcane,86292.0,35743.0,100.0,1208.09,1108.09,False,0.28,0.05,0.004139,0.009992,0.003725,0.010991,0.005853,minimax_no_intersection,41.42,-41.42,False,0.00046,-88.89,-95.4
+Madhya Pradesh,Barwani,Wheat,500566.0,426174.0,44530.0,180203.76,304.68,False,0.2,1.8,0.444796,0.522439,0.470195,0.489276,0.479736,dual_band_midpoint,7.86,-8.17,True,0.525514,18.15,0.59
+Madhya Pradesh,Betul,Cotton(Lint),0.0,1575.0,1930.0,1014.27,-47.45,False,0.85,8.885,,1.441643,1.297479,1.585808,1.441643,des_bhuvan_exact,,-0.0,,0.433193,,-69.95
+Madhya Pradesh,Betul,Rice,166426.0,96349.0,0.0,9985.56,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Betul,Sugarcane,1388406.87,167912.0,0.0,19437.7,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Betul,Wheat,967602.0,807394.0,69220.0,348336.72,403.23,False,0.2,1.8,0.357688,0.428663,0.385797,0.393457,0.389627,dual_band_midpoint,8.93,-9.11,True,0.525514,46.92,22.59
+Madhya Pradesh,Bhind,Rice,224306.0,109708.0,0.0,13458.36,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Bhind,Sugarcane,370.56,49.0,0.0,5.19,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Bhind,Wheat,660592.0,439347.0,93550.0,237813.12,154.21,False,0.2,1.8,0.708077,1.064648,0.637269,1.171113,0.850502,minimax_no_intersection,20.11,-20.11,False,0.525514,-25.78,-50.64
+Madhya Pradesh,Bhopal,Rice,128258.0,84872.0,0.0,7695.48,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Bhopal,Sugarcane,0.0,72.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Bhopal,Wheat,566627.0,501398.0,106140.0,203985.72,92.19,False,0.2,1.8,0.936595,1.058441,0.952597,1.030254,0.991426,dual_band_midpoint,5.85,-6.33,True,0.525514,-43.89,-50.35
+Madhya Pradesh,Burhanpur,Cotton(Lint),0.0,26342.0,17490.0,65287.99,273.29,False,0.85,8.885,,0.781128,0.703015,0.859241,0.781128,des_bhuvan_exact,,0.0,,0.433193,,-44.54
+Madhya Pradesh,Burhanpur,Rice,709.0,1054.0,0.0,42.54,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Burhanpur,Sugarcane,147125.27,35168.0,360.0,2059.75,472.15,False,0.28,0.05,0.008739,0.036559,0.007865,0.040215,0.014106,minimax_no_intersection,61.42,-61.42,False,0.00046,-94.74,-98.74
+Madhya Pradesh,Burhanpur,Wheat,53269.0,72348.0,8700.0,19176.84,120.42,False,0.2,1.8,0.81661,0.601261,0.541135,0.898271,0.692581,minimax_no_intersection,-15.19,15.19,False,0.525514,-35.65,-12.6
+Madhya Pradesh,Chhatarpur,Rice,4362.0,3576.0,890.0,261.72,-70.59,False,0.04,1.5,5.100871,6.222036,5.599832,5.610958,5.605395,dual_band_midpoint,9.89,-9.91,True,0.715209,-85.98,-88.51
+Madhya Pradesh,Chhatarpur,Sugarcane,436.26,61.0,0.0,6.11,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Chhatarpur,Wheat,1101775.0,852926.0,90180.0,396639.0,339.83,False,0.2,1.8,0.409249,0.528651,0.368324,0.581516,0.461349,minimax_no_intersection,12.73,-12.73,False,0.525514,28.41,-0.59
+Madhya Pradesh,Chhindwara,Cotton(Lint),0.0,59386.0,12960.0,11821.91,-8.78,True,0.85,8.885,,0.256745,0.231071,0.28242,0.256745,des_bhuvan_exact,,-0.0,,0.433193,,68.72
+Madhya Pradesh,Chhindwara,Rice,104204.0,104852.0,3810.0,6252.24,64.1,False,0.04,1.5,0.914072,0.908423,0.822665,0.999266,0.910965,dual_band_midpoint,-0.34,0.28,True,0.715209,-21.76,-21.27
+Madhya Pradesh,Chhindwara,Sugarcane,369166.48,36153.0,0.0,5168.33,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Chhindwara,Wheat,1045602.0,1385078.0,96590.0,376416.72,289.71,False,0.2,1.8,0.461887,0.348681,0.313813,0.508076,0.397379,minimax_no_intersection,-13.97,13.97,False,0.525514,13.78,50.71
+Madhya Pradesh,Damoh,Rice,360540.0,345067.0,10980.0,21632.4,97.02,False,0.04,1.5,0.761358,0.795498,0.715948,0.837494,0.776721,dual_band_midpoint,2.02,-2.36,True,0.715209,-6.06,-10.09
+Madhya Pradesh,Damoh,Sugarcane,1168.4,198.0,0.0,16.36,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Damoh,Wheat,571297.0,517255.0,45290.0,205666.92,354.11,False,0.2,1.8,0.396379,0.437792,0.394013,0.436017,0.415015,dual_band_midpoint,4.7,-5.2,True,0.525514,32.58,20.04
+Madhya Pradesh,Datia,Rice,366258.0,213549.0,0.0,21975.48,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Datia,Sugarcane,220393.25,41444.0,0.0,3085.51,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Datia,Wheat,665848.0,534232.0,126070.0,239705.28,90.14,False,0.2,1.8,0.946688,1.179918,0.852019,1.29791,1.050513,minimax_no_intersection,10.97,-10.97,False,0.525514,-44.49,-55.46
+Madhya Pradesh,Dewas,Cotton(Lint),0.0,561.0,1090.0,1070.68,-1.77,True,0.85,8.885,,2.285834,2.057251,2.514418,2.285834,des_bhuvan_exact,,-0.0,,0.433193,,-81.05
+Madhya Pradesh,Dewas,Rice,2042.0,171.0,0.0,122.52,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Dewas,Sugarcane,763.4,237.0,0.0,10.69,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Dewas,Wheat,1256822.0,1164551.0,111130.0,452455.92,307.14,False,0.2,1.8,0.442107,0.477137,0.429423,0.486318,0.45787,dual_band_midpoint,3.57,-4.04,True,0.525514,18.87,10.14
+Madhya Pradesh,Dhar,Cotton(Lint),0.0,117816.0,42850.0,504352.7,1077.02,False,0.85,8.885,,0.427886,0.385097,0.470674,0.427886,des_bhuvan_exact,,0.0,,0.433193,,1.24
+Madhya Pradesh,Dhar,Rice,34.0,29.0,0.0,2.04,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Dhar,Sugarcane,22437.66,20362.0,0.0,314.13,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Dhar,Wheat,1605411.0,1773206.0,140540.0,577947.96,311.23,False,0.2,1.8,0.437707,0.396288,0.393937,0.435917,0.414927,dual_band_midpoint,-5.2,4.7,True,0.525514,20.06,32.61
+Madhya Pradesh,Dindori,Rice,389418.0,352672.0,18900.0,23365.08,23.62,False,0.04,1.5,1.213349,1.339772,1.205795,1.334684,1.270239,dual_band_midpoint,4.69,-5.19,True,0.715209,-41.05,-46.62
+Madhya Pradesh,Dindori,Sugarcane,573.6,45.0,0.0,8.03,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Dindori,Wheat,101968.0,155664.0,13560.0,36708.48,170.71,False,0.2,1.8,0.664914,0.435553,0.391998,0.731406,0.526332,minimax_no_intersection,-20.84,20.84,False,0.525514,-20.97,20.65
+Madhya Pradesh,Guna,Cotton(Lint),0.0,23.0,0.0,0.0,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Guna,Rice,15470.0,32008.0,0.0,928.2,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Guna,Sugarcane,250.92,178.0,0.0,3.51,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Guna,Wheat,986645.0,810724.0,94230.0,355192.2,276.94,False,0.2,1.8,0.477527,0.581147,0.523032,0.52528,0.524156,dual_band_midpoint,9.76,-9.81,True,0.525514,10.05,-9.57
+Madhya Pradesh,Gwalior,Rice,534456.0,479848.0,0.0,32067.36,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Gwalior,Sugarcane,23626.72,2773.0,0.0,330.77,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Gwalior,Wheat,712619.0,502472.0,61520.0,256542.84,317.01,False,0.2,1.8,0.431647,0.612173,0.388482,0.673391,0.5063,minimax_no_intersection,17.29,-17.29,False,0.525514,21.75,-14.16
+Madhya Pradesh,Harda,Cotton(Lint),0.0,0.0,120.0,0.0,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Harda,Rice,8240.0,23155.0,0.0,494.4,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Harda,Sugarcane,0.0,30.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Harda,Wheat,645871.0,512931.0,162630.0,232513.56,42.97,False,0.2,1.8,1.258998,1.585301,1.133098,1.743831,1.403432,minimax_no_intersection,11.47,-11.47,False,0.525514,-58.26,-66.85
+Madhya Pradesh,Indore,Cotton(Lint),0.0,67.0,550.0,123.25,-77.59,False,0.85,8.885,,9.657594,8.691835,10.623354,8.885,des_bhuvan_kept_existing,,-8.0,,0.433193,,-95.51
+Madhya Pradesh,Indore,Rice,3.0,38.0,0.0,0.18,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Indore,Sugarcane,62.91,13.0,0.0,0.88,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Indore,Wheat,1002858.0,1009701.0,97260.0,361028.88,271.2,False,0.2,1.8,0.484914,0.481628,0.436423,0.529791,0.483107,dual_band_midpoint,-0.37,0.31,True,0.525514,8.37,9.11
+Madhya Pradesh,Jabalpur,Rice,614827.0,673606.0,16880.0,36889.62,118.54,False,0.04,1.5,0.686372,0.626479,0.617735,0.689127,0.653431,dual_band_midpoint,-4.8,4.3,True,0.715209,4.2,14.16
+Madhya Pradesh,Jabalpur,Sugarcane,58713.6,10679.0,0.0,821.99,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Jabalpur,Wheat,839752.0,767426.0,60680.0,302310.72,398.2,False,0.2,1.8,0.361297,0.395348,0.355813,0.397427,0.37662,dual_band_midpoint,4.24,-4.74,True,0.525514,45.45,32.92
+Madhya Pradesh,Jhabua,Cotton(Lint),0.0,23997.0,6690.0,84821.06,1167.88,False,0.85,8.885,,0.327982,0.295184,0.36078,0.327982,des_bhuvan_exact,,-0.0,,0.433193,,32.08
+Madhya Pradesh,Jhabua,Rice,7868.0,7927.0,0.0,472.08,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Jhabua,Sugarcane,113.91,12.0,0.0,1.59,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Jhabua,Wheat,289118.0,283207.0,40730.0,104082.48,155.54,False,0.2,1.8,0.704384,0.719085,0.647177,0.774822,0.710999,dual_band_midpoint,0.94,-1.12,True,0.525514,-25.39,-26.92
+Madhya Pradesh,Katni,Cotton(Lint),0.0,39.0,0.0,28.32,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Katni,Rice,904598.0,484447.0,30260.0,54275.88,79.37,False,0.04,1.5,0.836283,1.561574,0.752655,1.717732,1.089238,minimax_no_intersection,30.25,-30.25,False,0.715209,-14.48,-54.2
+Madhya Pradesh,Katni,Sugarcane,1387.94,485.0,0.0,19.43,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Katni,Wheat,770803.0,746119.0,69760.0,277489.08,297.78,False,0.2,1.8,0.452515,0.467486,0.420737,0.497767,0.459252,dual_band_midpoint,1.49,-1.76,True,0.525514,16.13,12.41
+Madhya Pradesh,Khandwa (East Nimar),Cotton(Lint),0.0,45901.0,0.0,214816.73,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Khandwa (East Nimar),Rice,2075.0,3928.0,0.0,124.5,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Khandwa (East Nimar),Sugarcane,7127.76,1116.0,0.0,99.79,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Khandwa (East Nimar),Wheat,637169.0,531108.0,0.0,229380.84,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Khargone (West Nimar),Cotton(Lint),0.0,191341.0,0.0,1303258.85,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Khargone (West Nimar),Rice,40.0,73.0,0.0,2.4,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Khargone (West Nimar),Sugarcane,50628.23,27971.0,0.0,708.8,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Khargone (West Nimar),Wheat,1003521.0,947569.0,0.0,361267.56,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Maihar,Rice,403464.0,0.0,0.0,24207.84,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Maihar,Wheat,349228.0,0.0,0.0,125722.08,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Mandla,Rice,667000.0,603845.0,20670.0,40020.0,93.61,False,0.04,1.5,0.774738,0.855766,0.770189,0.852211,0.8112,dual_band_midpoint,4.71,-5.21,True,0.715209,-7.68,-16.42
+Madhya Pradesh,Mandla,Sugarcane,26839.71,2986.0,0.0,375.76,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Mandla,Wheat,213253.0,182391.0,16710.0,76771.08,359.43,False,0.2,1.8,0.391788,0.458082,0.412274,0.430967,0.42162,dual_band_midpoint,7.61,-7.96,True,0.525514,34.13,14.72
+Madhya Pradesh,Mandsaur,Rice,49.0,15.0,0.0,2.94,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Mandsaur,Sugarcane,586.68,48.0,0.0,8.21,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Mandsaur,Wheat,1088777.0,774116.0,86850.0,391959.72,351.31,False,0.2,1.8,0.398842,0.560962,0.358958,0.617059,0.46621,minimax_no_intersection,16.89,-16.89,False,0.525514,31.76,-6.32
+Madhya Pradesh,Mauganj,Rice,412808.0,0.0,0.0,24768.48,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Mauganj,Wheat,244872.0,0.0,0.0,88153.92,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Morena,Rice,56447.0,17505.0,220.0,3386.82,1439.46,False,0.04,1.5,0.097437,0.314196,0.087693,0.345616,0.148745,minimax_no_intersection,52.66,-52.66,False,0.715209,634.03,127.63
+Madhya Pradesh,Morena,Sugarcane,624.68,84.0,0.0,8.75,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Morena,Wheat,604025.0,431436.0,93160.0,217449.0,133.41,False,0.2,1.8,0.77116,1.07965,0.694044,1.187615,0.899696,minimax_no_intersection,16.67,-16.67,False,0.525514,-31.85,-51.33
+Madhya Pradesh,Narmadapuram,Rice,833594.0,1019470.0,0.0,50015.64,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Narmadapuram,Sugarcane,94730.61,17723.0,0.0,1326.23,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Narmadapuram,Wheat,1334113.0,1388453.0,0.0,480280.68,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Narsimhapur,Cotton(Lint),0.0,24.0,0.0,0.0,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Narsimhapur,Rice,335497.0,340011.0,0.0,20129.82,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Narsimhapur,Sugarcane,3700410.0,353442.0,0.0,51805.74,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Narsimhapur,Wheat,806100.0,639060.0,0.0,290196.0,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Neemuch,Rice,122.0,213.0,0.0,7.32,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Neemuch,Wheat,383725.0,367688.0,40240.0,138141.0,243.29,False,0.2,1.8,0.524334,0.547203,0.492483,0.576767,0.534625,dual_band_midpoint,1.96,-2.3,True,0.525514,0.23,-3.96
+Madhya Pradesh,Niwari,Rice,792.0,435.0,0.0,47.52,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Niwari,Wheat,227784.0,209127.0,0.0,82002.24,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Pandhurna,Rice,1364.0,0.0,0.0,81.84,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Pandhurna,Sugarcane,162.42,0.0,0.0,2.27,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Pandhurna,Wheat,70704.0,0.0,0.0,25453.44,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Panna,Rice,514721.0,384457.0,13450.0,30883.26,129.62,False,0.04,1.5,0.653267,0.87461,0.58794,0.962071,0.747905,minimax_no_intersection,14.49,-14.49,False,0.715209,9.48,-18.23
+Madhya Pradesh,Panna,Sugarcane,2080.81,430.0,0.0,29.13,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Panna,Wheat,556472.0,387688.0,34680.0,200329.92,477.65,False,0.2,1.8,0.311606,0.447267,0.280445,0.491994,0.367311,minimax_no_intersection,17.88,-17.88,False,0.525514,68.65,17.49
+Madhya Pradesh,Raisen,Rice,991647.0,1016498.0,0.0,59498.82,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Raisen,Sugarcane,66672.58,7506.0,0.0,933.42,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Raisen,Wheat,1226603.0,967586.0,165530.0,441577.08,166.77,False,0.2,1.8,0.67475,0.855376,0.607275,0.940914,0.754402,minimax_no_intersection,11.8,-11.8,False,0.525514,-22.12,-38.56
+Madhya Pradesh,Rajgarh,Rice,67.0,598.0,0.0,4.02,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Rajgarh,Wheat,1756588.0,1217446.0,94260.0,632371.68,570.88,False,0.2,1.8,0.268304,0.387122,0.241474,0.425834,0.316943,minimax_no_intersection,18.13,-18.13,False,0.525514,95.86,35.75
+Madhya Pradesh,Ratlam,Cotton(Lint),0.0,15334.0,190.0,30674.67,16044.56,False,0.85,8.885,,0.014577,0.01312,0.016035,0.014577,des_bhuvan_exact,,-0.0,,0.433193,,2871.68
+Madhya Pradesh,Ratlam,Rice,159.0,77.0,0.0,9.54,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Ratlam,Sugarcane,128.61,13.0,0.0,1.8,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Ratlam,Wheat,1108815.0,1153133.0,68920.0,399173.4,479.18,False,0.2,1.8,0.310782,0.298838,0.279704,0.328722,0.304213,dual_band_midpoint,-2.11,1.8,True,0.525514,69.09,75.85
+Madhya Pradesh,Rewa,Rice,1015272.0,1117807.0,33560.0,60916.32,81.51,False,0.04,1.5,0.82638,0.750577,0.743742,0.825634,0.784688,dual_band_midpoint,-5.05,4.54,True,0.715209,-13.45,-4.71
+Madhya Pradesh,Rewa,Sugarcane,75.84,45.0,0.0,1.06,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Rewa,Wheat,848087.0,991436.0,95400.0,305311.32,220.03,False,0.2,1.8,0.562442,0.48112,0.506198,0.529232,0.517715,dual_band_midpoint,-7.95,7.61,True,0.525514,-6.57,9.23
+Madhya Pradesh,Sagar,Rice,59759.0,142669.0,470.0,3585.54,662.88,False,0.04,1.5,0.196623,0.082358,0.074123,0.216285,0.116091,minimax_no_intersection,-40.96,40.96,False,0.715209,263.75,768.41
+Madhya Pradesh,Sagar,Sugarcane,112.06,151.0,0.0,1.57,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Sagar,Wheat,1082090.0,979482.0,97630.0,389552.4,299.01,False,0.2,1.8,0.451118,0.498376,0.448538,0.49623,0.472384,dual_band_midpoint,4.71,-5.22,True,0.525514,16.49,5.45
+Madhya Pradesh,Satna,Rice,859433.0,1102983.0,28260.0,51565.98,82.47,False,0.04,1.5,0.822054,0.640536,0.576482,0.904259,0.720031,minimax_no_intersection,-12.41,12.41,False,0.715209,-13.0,11.66
+Madhya Pradesh,Satna,Sugarcane,0.0,126.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Satna,Wheat,908154.0,882788.0,103550.0,326935.44,215.73,False,0.2,1.8,0.570113,0.586494,0.527845,0.627124,0.577484,dual_band_midpoint,1.29,-1.54,True,0.525514,-7.82,-10.4
+Madhya Pradesh,Sehore,Rice,206646.0,243659.0,0.0,12398.76,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Sehore,Sugarcane,1281.23,149.0,0.0,17.94,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Sehore,Wheat,1579046.0,1177873.0,151130.0,568456.56,276.14,False,0.2,1.8,0.478548,0.641538,0.430694,0.705692,0.548184,minimax_no_intersection,14.55,-14.55,False,0.525514,9.81,-18.09
+Madhya Pradesh,Seoni,Cotton(Lint),0.0,112.0,0.0,243.86,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Seoni,Rice,601715.0,805376.0,47510.0,36102.9,-24.01,False,0.04,1.5,1.973941,1.474777,1.327299,2.171335,1.688235,minimax_no_intersection,-14.47,14.47,False,0.715209,-63.77,-51.5
+Madhya Pradesh,Seoni,Sugarcane,18092.74,2822.0,0.0,253.3,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Seoni,Wheat,1057116.0,1114789.0,70240.0,380561.76,441.8,False,0.2,1.8,0.332225,0.315037,0.299002,0.346541,0.322772,dual_band_midpoint,-2.85,2.46,True,0.525514,58.18,66.81
+Madhya Pradesh,Shahdol,Rice,518804.0,467923.0,44220.0,31128.24,-29.61,False,0.04,1.5,2.130863,2.362568,2.126311,2.343949,2.23513,dual_band_midpoint,4.89,-5.39,True,0.715209,-66.44,-69.73
+Madhya Pradesh,Shahdol,Sugarcane,0.0,13.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Shahdol,Wheat,170808.0,155612.0,22680.0,61490.88,171.12,False,0.2,1.8,0.663903,0.728736,0.655862,0.730294,0.693078,dual_band_midpoint,4.39,-4.89,True,0.525514,-20.84,-27.89
+Madhya Pradesh,Shajapur,Rice,79.0,111.0,0.0,4.74,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Shajapur,Wheat,938107.0,764578.0,94360.0,337718.52,257.9,False,0.2,1.8,0.502928,0.617072,0.452635,0.67878,0.554184,minimax_no_intersection,10.19,-10.19,False,0.525514,4.49,-14.84
+Madhya Pradesh,Sheopur,Cotton(Lint),0.0,18.0,0.0,249.07,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Sheopur,Rice,450448.0,286847.0,0.0,27026.88,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Sheopur,Wheat,621303.0,421361.0,82910.0,223669.08,169.77,False,0.2,1.8,0.667227,0.983836,0.600504,1.082219,0.795175,minimax_no_intersection,19.18,-19.18,False,0.525514,-21.24,-46.59
+Madhya Pradesh,Shivpuri,Rice,266199.0,216257.0,0.0,15971.94,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Shivpuri,Sugarcane,12451.53,1949.0,0.0,174.32,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Shivpuri,Wheat,1185602.0,833213.0,129540.0,426816.72,229.49,False,0.2,1.8,0.546305,0.777352,0.491674,0.855087,0.641664,minimax_no_intersection,17.46,-17.46,False,0.525514,-3.81,-32.4
+Madhya Pradesh,Sidhi,Rice,445053.0,391862.0,26710.0,26703.18,-0.03,True,0.04,1.5,1.500383,1.704044,1.533639,1.650421,1.59203,dual_band_midpoint,6.11,-6.57,True,0.715209,-52.33,-58.03
+Madhya Pradesh,Sidhi,Wheat,310236.0,316855.0,48880.0,111684.96,128.49,False,0.2,1.8,0.787787,0.771331,0.709009,0.848464,0.778736,dual_band_midpoint,-1.15,0.96,True,0.525514,-33.29,-31.87
+Madhya Pradesh,Singrauli,Rice,456526.0,278633.0,0.0,27391.56,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Singrauli,Sugarcane,0.0,112.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Singrauli,Wheat,232638.0,349579.0,0.0,83749.68,,False,0.2,1.8,,,,,0.525514,fallback_state_rcr,,,,0.525514,,
+Madhya Pradesh,Tikamgarh,Rice,3485.0,1561.0,3580.0,209.1,-94.16,False,0.04,1.5,25.681492,57.335042,23.113343,63.068546,35.473642,minimax_no_intersection,38.13,-38.13,False,0.715209,-97.22,-98.75
+Madhya Pradesh,Tikamgarh,Sugarcane,115.84,19.0,0.0,1.62,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Tikamgarh,Wheat,721086.0,628632.0,111300.0,259590.96,133.24,False,0.2,1.8,0.771753,0.885256,0.79673,0.848928,0.822829,dual_band_midpoint,6.62,-7.05,True,0.525514,-31.91,-40.64
+Madhya Pradesh,Ujjain,Cotton(Lint),0.0,0.0,10.0,0.0,,False,0.85,8.885,,,,,0.433193,fallback_state_rcr,,,,0.433193,,
+Madhya Pradesh,Ujjain,Rice,12.0,75.0,0.0,0.72,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Ujjain,Sugarcane,162.55,35.0,0.0,2.28,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Ujjain,Wheat,1936983.0,1624927.0,141660.0,697313.88,392.24,False,0.2,1.8,0.365672,0.435897,0.392307,0.402239,0.397273,dual_band_midpoint,8.64,-8.86,True,0.525514,43.71,20.56
+Madhya Pradesh,Umaria,Rice,347435.0,188650.0,7760.0,20846.1,168.64,False,0.04,1.5,0.558378,1.028359,0.50254,1.131195,0.723766,minimax_no_intersection,29.62,-29.62,False,0.715209,28.09,-30.45
+Madhya Pradesh,Umaria,Sugarcane,0.0,2.0,0.0,0.0,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Umaria,Wheat,234128.0,168542.0,12480.0,84286.08,575.37,False,0.2,1.8,0.266521,0.370234,0.239869,0.407258,0.309931,minimax_no_intersection,16.29,-16.29,False,0.525514,97.18,41.94
+Madhya Pradesh,Vidisha,Rice,184208.0,178693.0,0.0,11052.48,,False,0.04,1.5,,,,,0.715209,fallback_state_rcr,,,,0.715209,,
+Madhya Pradesh,Vidisha,Sugarcane,190.05,81.0,0.0,2.66,,False,0.28,0.05,,,,,0.00046,fallback_state_rcr,,,,0.00046,,
+Madhya Pradesh,Vidisha,Wheat,1314811.0,1113638.0,136260.0,473331.96,247.37,False,0.2,1.8,0.518173,0.611779,0.550601,0.569991,0.560296,dual_band_midpoint,8.13,-8.42,True,0.525514,1.42,-14.1
+Maharashtra,Ahilyanagar,Cotton(Lint),149799.0,0.0,0.0,391065.27,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Ahilyanagar,Rice,10056.0,0.0,0.0,12821.4,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Ahilyanagar,Sugarcane,11987943.0,0.0,0.0,1294697.84,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Ahilyanagar,Wheat,429886.0,0.0,0.0,128965.8,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Akola,Cotton(Lint),136858.0,149868.87,214180.0,357281.49,66.81,False,0.687,3.8,2.277991,2.080227,2.050192,2.28825,2.169221,dual_band_midpoint,-4.77,4.28,True,1.688483,-25.88,-18.83
+Maharashtra,Akola,Sugarcane,0.0,8307.0,0.0,0.0,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Akola,Wheat,76819.0,56821.74,0.0,23045.7,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Amravati,Cotton(Lint),243729.0,272890.17,333470.0,636278.93,90.81,False,0.687,3.8,1.991557,1.778739,1.792402,1.956613,1.874507,dual_band_midpoint,-5.88,5.38,True,1.688483,-15.22,-5.07
+Maharashtra,Amravati,Rice,4249.0,2626.44,0.0,5417.48,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Amravati,Sugarcane,24135.0,14071.5,0.0,2606.58,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Amravati,Wheat,124638.0,71245.32,10.0,37391.4,373814.0,False,0.2,1.5,0.000401,0.000702,0.000361,0.000772,0.000511,minimax_no_intersection,27.38,-27.19,False,1.7e-05,-95.76,-97.58
+Maharashtra,Beed,Cotton(Lint),254360.0,0.0,0.0,664032.22,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Beed,Sugarcane,4899474.0,0.0,0.0,529143.19,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Beed,Wheat,187380.0,0.0,0.0,56214.0,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Bhandara,Cotton(Lint),944.0,439.06,0.0,2464.41,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Bhandara,Rice,610124.0,1080778.48,7640.0,777908.1,10082.04,False,0.85,1.5,0.014732,0.008316,0.007485,0.016205,0.010631,minimax_no_intersection,-27.84,27.83,False,0.01344,-8.77,61.61
+Maharashtra,Bhandara,Sugarcane,145121.0,121458.0,0.0,15673.07,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Bhandara,Wheat,23267.0,14478.45,0.0,6980.1,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Buldhana,Cotton(Lint),129810.0,0.0,0.0,338881.99,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Buldhana,Sugarcane,48467.0,0.0,0.0,5234.44,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Buldhana,Wheat,231343.0,0.0,0.0,69402.9,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Chandrapur,Cotton(Lint),191437.0,152447.55,93520.0,499765.43,434.39,False,0.687,3.8,0.711086,0.89295,0.639977,0.982245,0.791708,minimax_no_intersection,11.34,-11.34,False,1.688483,137.45,89.09
+Maharashtra,Chandrapur,Rice,307013.0,541539.01,0.0,391441.58,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Chandrapur,Sugarcane,2613.0,1080.0,0.0,282.2,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Chandrapur,Wheat,32954.0,29963.81,0.0,9886.2,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Chhatrapati Sambhajinagar,Cotton(Lint),282985.0,0.0,0.0,738760.64,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Chhatrapati Sambhajinagar,Sugarcane,2139543.0,0.0,0.0,231070.64,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Chhatrapati Sambhajinagar,Wheat,317760.0,0.0,0.0,95328.0,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Dharashiv,Cotton(Lint),179.0,0.0,0.0,467.3,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Dharashiv,Rice,12.0,0.0,0.0,15.3,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Dharashiv,Sugarcane,2953246.0,0.0,0.0,318950.57,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Dharashiv,Wheat,48362.0,0.0,0.0,14508.6,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Dhule,Cotton(Lint),181532.0,258513.52,285200.0,473907.44,66.17,False,0.687,3.8,2.28686,1.605867,1.44528,2.515546,1.886797,minimax_no_intersection,-17.49,17.49,False,1.688483,-26.17,5.14
+Maharashtra,Dhule,Rice,7076.0,12358.44,0.0,9021.9,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Dhule,Sugarcane,259431.0,394290.0,18250.0,28018.55,53.53,False,0.4,0.27,0.175866,0.115714,0.104143,0.193452,0.139586,minimax_no_intersection,-20.63,20.63,False,0.144149,-18.03,24.57
+Maharashtra,Dhule,Wheat,140064.0,96294.66,0.0,42019.2,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Gadchiroli,Cotton(Lint),16201.0,7106.81,6690.0,42294.33,532.2,False,0.687,3.8,0.601073,1.370234,0.540966,1.507257,0.835599,minimax_no_intersection,39.02,-39.02,False,1.688483,180.91,23.23
+Maharashtra,Gadchiroli,Rice,319640.0,691848.63,13290.0,407541.0,2966.52,False,0.85,1.5,0.048915,0.022599,0.020339,0.053807,0.030915,minimax_no_intersection,-36.8,36.8,False,0.01344,-72.52,-40.53
+Maharashtra,Gadchiroli,Wheat,154.0,579.62,0.0,46.2,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Gondia,Cotton(Lint),2.0,0.0,0.0,5.22,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Gondia,Rice,559500.0,0.0,0.0,713362.5,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Gondia,Sugarcane,80853.0,0.0,0.0,8732.12,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Gondia,Wheat,1189.0,0.0,0.0,356.7,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Hingoli,Cotton(Lint),37259.0,32475.94,125660.0,97268.35,-22.59,False,0.687,3.8,4.909182,5.632207,5.068986,5.4001,5.234543,dual_band_midpoint,6.63,-7.06,True,1.688483,-65.61,-70.02
+Maharashtra,Hingoli,Sugarcane,1350526.0,1203448.8,37580.0,145856.81,288.12,False,0.4,0.27,0.069565,0.078067,0.070261,0.076522,0.073391,dual_band_midpoint,5.5,-5.99,True,0.144149,107.21,84.65
+Maharashtra,Hingoli,Wheat,82348.0,51312.43,0.0,24704.4,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Jalgaon,Cotton(Lint),435787.0,531076.79,138970.0,1137665.54,718.64,False,0.687,3.8,0.464184,0.380897,0.417765,0.418986,0.418376,dual_band_midpoint,-9.87,9.84,True,1.688483,263.75,343.29
+Maharashtra,Jalgaon,Sugarcane,169563.0,1120000.0,93310.0,18312.8,-80.37,False,0.4,0.27,1.375742,0.208281,0.187453,1.513317,0.361789,minimax_no_intersection,-73.7,73.7,False,0.144149,-89.52,-30.79
+Maharashtra,Jalgaon,Wheat,166994.0,166773.46,0.0,50098.2,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Jalna,Cotton(Lint),278924.0,303128.95,371890.0,728158.99,95.8,False,0.687,3.8,1.94076,1.78579,1.746684,1.964369,1.855527,dual_band_midpoint,-4.39,3.91,True,1.688483,-13.0,-5.45
+Maharashtra,Jalna,Sugarcane,4984870.0,3778160.0,97100.0,538365.96,454.44,False,0.4,0.27,0.048697,0.064251,0.043828,0.070676,0.055403,minimax_no_intersection,13.77,-13.77,False,0.144149,196.01,124.35
+Maharashtra,Jalna,Wheat,169099.0,54469.06,0.0,50729.7,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Kolhapur,Cotton(Lint),5.0,0.0,1650.0,13.05,-99.21,False,0.687,3.8,480.349345,,432.31441,528.384279,480.349345,sheet_bhuvan_exact,0.0,,,1.688483,-99.65,
+Maharashtra,Kolhapur,Rice,316428.0,583439.75,26320.0,403445.7,1432.85,False,0.85,1.5,0.097857,0.053073,0.047765,0.107643,0.068821,minimax_no_intersection,-29.67,29.67,False,0.01344,-86.27,-74.68
+Maharashtra,Kolhapur,Sugarcane,18288500.0,15817956.0,1209770.0,1975158.0,63.27,False,0.4,0.27,0.165373,0.191202,0.172082,0.18191,0.176996,dual_band_midpoint,7.03,-7.43,True,0.144149,-12.83,-24.61
+Maharashtra,Kolhapur,Wheat,3256.0,5249.36,0.0,976.8,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Latur,Cotton(Lint),14144.0,7283.88,17660.0,36924.33,109.08,False,0.687,3.8,1.817447,3.529159,1.635702,3.882074,2.399301,minimax_no_intersection,32.01,-32.01,False,1.688483,-7.1,-52.16
+Maharashtra,Latur,Rice,43.0,136.7,0.0,54.82,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Latur,Sugarcane,4876691.0,5585798.78,257380.0,526682.63,104.63,False,0.4,0.27,0.131944,0.115194,0.11875,0.126713,0.122731,dual_band_midpoint,-6.98,6.54,True,0.144149,9.25,25.14
+Maharashtra,Latur,Wheat,30838.0,21695.98,0.0,9251.4,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Nagpur,Cotton(Lint),221570.0,214085.24,48640.0,578430.64,1089.21,False,0.687,3.8,0.31954,0.330712,0.297641,0.351495,0.324568,dual_band_midpoint,1.57,-1.86,True,1.688483,428.41,410.56
+Maharashtra,Nagpur,Rice,193466.0,401108.53,350.0,246669.15,70376.9,False,0.85,1.5,0.002128,0.001027,0.000924,0.002341,0.001385,minimax_no_intersection,-34.93,34.92,False,0.01344,531.47,1209.22
+Maharashtra,Nagpur,Sugarcane,95451.0,171210.02,0.0,10308.71,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Nagpur,Wheat,192015.0,224306.49,0.0,57604.5,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Nanded,Cotton(Lint),197644.0,197291.42,347830.0,515969.43,48.34,False,0.687,3.8,2.561691,2.566269,2.309642,2.81786,2.563751,dual_band_midpoint,0.08,-0.1,True,1.688483,-34.09,-34.2
+Maharashtra,Nanded,Rice,2343.0,6588.73,2510.0,2987.32,19.02,False,0.85,1.5,1.260325,0.448181,0.403363,1.386357,0.661225,minimax_no_intersection,-47.54,47.54,False,0.01344,-98.93,-97.0
+Maharashtra,Nanded,Sugarcane,2879960.0,1797150.0,166650.0,311035.68,86.64,False,0.4,0.27,0.144663,0.231825,0.130197,0.255008,0.178155,minimax_no_intersection,23.15,-23.15,False,0.144149,-0.36,-37.82
+Maharashtra,Nanded,Wheat,116102.0,37862.16,0.0,34830.6,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Nandurbar,Cotton(Lint),107192.0,129061.0,37540.0,279835.44,645.43,False,0.687,3.8,0.509771,0.423392,0.458794,0.465731,0.462262,dual_band_midpoint,-9.32,9.18,True,1.688483,231.22,298.8
+Maharashtra,Nandurbar,Rice,29555.0,45479.79,0.0,37682.62,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Nandurbar,Sugarcane,2114966.0,2056071.84,65270.0,228416.33,249.96,False,0.4,0.27,0.077153,0.079362,0.071426,0.084868,0.078147,dual_band_midpoint,1.29,-1.53,True,0.144149,86.84,81.63
+Maharashtra,Nandurbar,Wheat,85418.0,70212.03,0.0,25625.4,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Nashik,Cotton(Lint),30224.0,40082.15,17590.0,78902.77,348.57,False,0.687,3.8,0.847144,0.63879,0.574911,0.931858,0.728359,minimax_no_intersection,-14.02,14.02,False,1.688483,99.31,164.33
+Maharashtra,Nashik,Rice,211788.0,460351.69,0.0,270029.7,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Nashik,Sugarcane,1437138.0,2836084.35,175720.0,155210.9,-11.67,False,0.4,0.27,0.305677,0.154897,0.139407,0.336245,0.205606,minimax_no_intersection,-32.74,32.74,False,0.144149,-52.84,-6.94
+Maharashtra,Nashik,Wheat,242785.0,193456.54,0.0,72835.5,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Palghar,Rice,131264.0,380626.91,0.0,167361.6,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Palghar,Wheat,10.0,24.16,0.0,3.0,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Parbhani,Cotton(Lint),194786.0,182292.98,335700.0,508508.33,51.48,False,0.687,3.8,2.508631,2.680555,2.412499,2.759495,2.585997,dual_band_midpoint,3.08,-3.53,True,1.688483,-32.69,-37.01
+Maharashtra,Parbhani,Sugarcane,3294447.0,4235220.0,154990.0,355800.28,129.56,False,0.4,0.27,0.117615,0.091489,0.08234,0.129376,0.10292,minimax_no_intersection,-12.49,12.49,False,0.144149,22.56,57.56
+Maharashtra,Parbhani,Wheat,55813.0,61041.28,0.0,16743.9,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Pune,Cotton(Lint),1959.0,423.1,0.0,5114.17,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Pune,Rice,156618.0,151843.76,0.0,199687.95,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Pune,Sugarcane,14743512.0,16859990.0,1249240.0,1592299.3,27.46,False,0.4,0.27,0.211829,0.185237,0.190646,0.203761,0.197203,dual_band_midpoint,-6.9,6.46,True,0.144149,-31.95,-22.18
+Maharashtra,Pune,Wheat,135193.0,116262.32,0.0,40557.9,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Raigad,Rice,151930.0,515575.09,0.0,193710.75,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Ratnagiri,Rice,105458.0,412955.01,0.0,134458.95,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Ratnagiri,Sugarcane,0.0,1523.8,12310.0,0.0,,False,0.4,0.27,,20.19622,18.176598,22.215842,20.19622,des_bhuvan_exact,,0.0,,0.144149,,-99.29
+Maharashtra,Sangli,Cotton(Lint),47.0,125.0,4440.0,122.7,-97.24,False,0.687,3.8,137.50813,51.703057,46.532751,151.258943,75.149792,minimax_no_intersection,-45.35,45.35,False,1.688483,-98.77,-96.73
+Maharashtra,Sangli,Rice,30670.0,38937.54,0.0,39104.25,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Sangli,Sugarcane,15489208.0,14226289.0,678250.0,1672834.46,146.64,False,0.4,0.27,0.109471,0.11919,0.107271,0.120419,0.113845,dual_band_midpoint,4.0,-4.48,True,0.144149,31.68,20.94
+Maharashtra,Sangli,Wheat,64633.0,45490.78,0.0,19389.9,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Satara,Cotton(Lint),585.0,503.36,0.0,1527.2,,False,0.687,3.8,,,,,1.688483,fallback_state_rcr,,,,1.688483,,
+Maharashtra,Satara,Rice,83059.0,93200.74,0.0,105900.22,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Satara,Sugarcane,11783489.0,12747112.5,597730.0,1272616.81,112.91,False,0.4,0.27,0.126815,0.117229,0.114134,0.128951,0.121543,dual_band_midpoint,-4.16,3.68,True,0.144149,13.67,22.96
+Maharashtra,Satara,Wheat,101491.0,104153.63,0.0,30447.3,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Sindhudurg,Rice,134276.0,344748.44,12440.0,171201.9,1276.22,False,0.85,1.5,0.108994,0.042452,0.038207,0.119894,0.061105,minimax_no_intersection,-43.94,43.94,False,0.01344,-87.67,-68.34
+Maharashtra,Sindhudurg,Sugarcane,0.0,99127.2,10570.0,0.0,,False,0.4,0.27,,0.266577,0.239919,0.293234,0.27,des_bhuvan_kept_existing,,1.28,,0.144149,,-45.93
+Maharashtra,Solapur,Cotton(Lint),827.0,413.96,390.0,2158.97,453.58,False,0.687,3.8,0.68644,1.371354,0.617796,1.508489,0.914914,minimax_no_intersection,33.28,-33.28,False,1.688483,145.98,23.13
+Maharashtra,Solapur,Rice,0.0,34.61,0.0,0.0,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Solapur,Sugarcane,26330550.0,20058059.5,1279720.0,2843699.4,122.21,False,0.4,0.27,0.121505,0.159502,0.109355,0.175452,0.137935,minimax_no_intersection,13.52,-13.52,False,0.144149,18.64,-9.63
+Maharashtra,Solapur,Wheat,154954.0,132188.53,0.0,46486.2,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Thane,Rice,81696.0,293963.65,0.0,104162.4,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Thane,Sugarcane,0.0,882.2,0.0,0.0,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Thane,Wheat,0.5,0.0,0.0,0.15,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Wardha,Cotton(Lint),216823.0,254370.99,253210.0,566038.12,123.54,False,0.687,3.8,1.699882,1.44896,1.529894,1.593857,1.561875,dual_band_midpoint,-8.12,7.79,True,1.688483,-0.67,16.53
+Maharashtra,Wardha,Rice,107.0,0.0,0.0,136.43,,False,0.85,1.5,,,,,0.01344,fallback_state_rcr,,,,0.01344,,
+Maharashtra,Wardha,Sugarcane,40951.0,89200.0,0.0,4422.71,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Wardha,Wheat,81068.0,27082.55,0.0,24320.4,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Washim,Cotton(Lint),32195.0,19518.47,66860.0,84048.27,25.71,False,0.687,3.8,3.022882,4.986133,2.720594,5.484746,3.763882,minimax_no_intersection,24.51,-24.51,False,1.688483,-44.14,-66.14
+Maharashtra,Washim,Sugarcane,0.0,5850.0,0.0,0.0,,False,0.4,0.27,,,,,0.144149,fallback_state_rcr,,,,0.144149,,
+Maharashtra,Washim,Wheat,91997.0,90782.83,0.0,27599.1,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Maharashtra,Yavatmal,Cotton(Lint),496916.0,467608.19,582020.0,1297248.91,122.89,False,0.687,3.8,1.704897,1.811753,1.630578,1.875387,1.752982,dual_band_midpoint,2.82,-3.24,True,1.688483,-0.96,-6.8
+Maharashtra,Yavatmal,Sugarcane,1228178.0,763560.0,22260.0,132643.22,495.88,False,0.4,0.27,0.045311,0.072882,0.04078,0.080171,0.055881,minimax_no_intersection,23.33,-23.33,False,0.144149,218.13,97.78
+Maharashtra,Yavatmal,Wheat,107739.0,55339.67,0.0,32321.7,,False,0.2,1.5,,,,,1.7e-05,fallback_state_rcr,,,,1.7e-05,,
+Uttar Pradesh,Agra,Cotton(Lint),3741.26,390.0,0.0,281.44,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Agra,Rice,47435.33,18391.0,6840.0,17557.9,156.69,False,0.269,1.376,0.536046,1.382606,0.482441,1.520867,0.772563,minimax_no_intersection,44.12,-44.12,False,1.046456,95.22,-24.31
+Uttar Pradesh,Agra,Wheat,521625.05,552753.0,53290.0,108468.8,103.54,False,0.139,1.496,0.734975,0.693585,0.661477,0.762944,0.712211,dual_band_midpoint,-3.1,2.69,True,1.0601,44.24,52.84
+Uttar Pradesh,Aligarh,Cotton(Lint),1873.13,482.0,0.0,71.2,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Aligarh,Rice,491087.65,445180.0,90200.0,181773.15,101.52,False,0.269,1.376,0.682803,0.753214,0.677893,0.751083,0.714488,dual_band_midpoint,4.64,-5.14,True,1.046456,53.26,38.93
+Uttar Pradesh,Aligarh,Sugarcane,438267.15,370000.0,41380.0,56639.02,36.88,False,0.362,0.357,0.260821,0.308944,0.27805,0.286903,0.282477,dual_band_midpoint,8.3,-8.57,True,0.170491,-34.63,-44.81
+Uttar Pradesh,Aligarh,Wheat,694113.44,764238.0,103750.0,144336.73,39.12,False,0.139,1.496,1.075333,0.976663,0.967799,1.074329,1.021064,dual_band_midpoint,-5.05,4.55,True,1.0601,-1.42,8.54
+Uttar Pradesh,Ambedkar Nagar,Cotton(Lint),5.0,0.0,0.0,0.33,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Ambedkar Nagar,Rice,475598.11,317116.0,136520.0,176039.79,28.95,False,0.269,1.376,1.067097,1.60039,0.960387,1.760429,1.280435,minimax_no_intersection,19.99,-19.99,False,1.046456,-1.93,-34.61
+Uttar Pradesh,Ambedkar Nagar,Sugarcane,1461863.63,1889000.0,5140.0,188922.48,3575.53,False,0.362,0.357,0.009713,0.007517,0.006765,0.010684,0.008475,minimax_no_intersection,-12.74,12.75,False,0.170491,1655.31,2168.19
+Uttar Pradesh,Ambedkar Nagar,Wheat,425966.07,402367.0,51590.0,88577.09,71.69,False,0.139,1.496,0.871316,0.922419,0.830177,0.958448,0.894313,dual_band_midpoint,2.64,-3.05,True,1.0601,21.67,14.93
+Uttar Pradesh,Amethi,Cotton(Lint),8.99,0.0,0.0,0.6,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Amethi,Rice,272606.92,322531.0,0.0,100903.82,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Amethi,Wheat,372788.3,381460.0,0.0,77519.09,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Amroha,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Amroha,Rice,81344.32,71182.0,0.0,30109.11,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Amroha,Sugarcane,7394645.96,8187000.0,0.0,955639.68,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Amroha,Wheat,318964.7,381508.0,0.0,66326.8,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Auraiya,Cotton(Lint),5.99,0.0,0.0,0.4,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Auraiya,Rice,261545.71,430204.0,71450.0,96809.58,35.49,False,0.269,1.376,1.015552,0.617413,0.555671,1.117108,0.767946,minimax_no_intersection,-24.38,24.38,False,1.046456,3.04,69.49
+Uttar Pradesh,Auraiya,Wheat,317021.03,429543.0,47880.0,65922.62,37.68,False,0.139,1.496,1.086554,0.801923,0.721731,1.195209,0.922789,minimax_no_intersection,-15.07,15.07,False,1.0601,-2.43,32.19
+Uttar Pradesh,Ayodhya,Cotton(Lint),3.0,0.0,0.0,0.2,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Ayodhya,Rice,280636.46,255157.0,0.0,103875.9,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Ayodhya,Sugarcane,3413518.98,3776000.0,0.0,441142.71,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Ayodhya,Wheat,367433.03,339077.0,0.0,76405.49,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Azamgarh,Cotton(Lint),3.0,0.0,0.0,0.2,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Azamgarh,Rice,402338.05,1039976.0,186450.0,148923.02,-20.13,False,0.269,1.376,1.722737,0.666479,0.599832,1.895011,0.961126,minimax_no_intersection,-44.21,44.21,False,1.046456,-39.26,57.01
+Uttar Pradesh,Azamgarh,Sugarcane,937807.63,586000.0,0.0,121196.63,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Azamgarh,Wheat,819831.24,840759.0,186470.0,170478.99,-8.58,True,0.139,1.496,1.636326,1.595595,1.472693,1.755154,1.496,dual_band_kept_existing,-8.58,-6.24,True,1.0601,-35.21,-33.56
+Uttar Pradesh,Baghpat,Cotton(Lint),3.0,30.0,0.0,0.2,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Baghpat,Rice,34818.15,13416.0,6820.0,12887.73,88.97,False,0.269,1.376,0.728159,1.88977,0.655343,2.078747,1.051254,minimax_no_intersection,44.37,-44.37,False,1.046456,43.71,-44.63
+Uttar Pradesh,Baghpat,Sugarcane,7074710.66,7643000.0,630500.0,914293.16,45.01,False,0.362,0.357,0.246189,0.227883,0.22157,0.250672,0.236121,dual_band_midpoint,-4.09,3.61,True,0.170491,-30.75,-25.18
+Uttar Pradesh,Baghpat,Wheat,209264.83,248696.0,29900.0,43515.37,45.54,False,0.139,1.496,1.027922,0.864943,0.92513,0.951438,0.938284,dual_band_midpoint,-8.72,8.48,True,1.0601,3.13,22.56
+Uttar Pradesh,Bahraich,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bahraich,Rice,508507.92,397988.0,119460.0,188221.16,57.56,False,0.269,1.376,0.873318,1.115836,0.785986,1.227419,0.979793,minimax_no_intersection,12.19,-12.19,False,1.046456,19.83,-6.22
+Uttar Pradesh,Bahraich,Sugarcane,6447008.21,5815000.0,181770.0,833172.66,358.37,False,0.362,0.357,0.077885,0.08635,0.077715,0.085674,0.081695,dual_band_midpoint,4.89,-5.39,True,0.170491,118.9,97.44
+Uttar Pradesh,Bahraich,Wheat,668693.8,608400.0,54080.0,139050.86,157.12,False,0.139,1.496,0.581828,0.639488,0.57554,0.640011,0.607775,dual_band_midpoint,4.46,-4.96,True,1.0601,82.2,65.77
+Uttar Pradesh,Ballia,Rice,175433.92,569298.0,36250.0,64935.81,79.13,False,0.269,1.376,0.768143,0.23671,0.213039,0.844957,0.361898,minimax_no_intersection,-52.89,52.89,False,1.046456,36.23,342.08
+Uttar Pradesh,Ballia,Sugarcane,80056.18,71000.0,0.0,10345.98,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Ballia,Wheat,514672.68,514646.0,107070.0,107023.1,-0.04,True,0.139,1.496,1.496656,1.496733,1.34706,1.646321,1.496,dual_band_kept_existing,-0.04,-0.05,True,1.0601,-29.17,-29.17
+Uttar Pradesh,Balrampur,Cotton(Lint),9.99,0.0,0.0,0.66,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Balrampur,Rice,331725.12,287313.0,0.0,122786.06,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Balrampur,Sugarcane,5940930.82,6338000.0,0.0,767770.25,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Balrampur,Wheat,320717.06,320828.0,0.0,66691.19,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Banda,Cotton(Lint),5.99,0.0,0.0,0.4,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Banda,Rice,295682.08,127801.0,35400.0,109444.95,209.17,False,0.269,1.376,0.445068,1.029714,0.400561,1.132686,0.621505,minimax_no_intersection,39.64,-39.64,False,1.046456,135.12,1.63
+Uttar Pradesh,Banda,Wheat,506473.54,635086.0,31030.0,105318.13,239.41,False,0.139,1.496,0.440768,0.351507,0.316357,0.484845,0.39111,minimax_no_intersection,-11.27,11.27,False,1.0601,140.51,201.59
+Uttar Pradesh,Bara Banki,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bara Banki,Rice,596533.44,921904.0,226360.0,220803.27,-2.45,True,0.269,1.376,1.410628,0.912771,0.821494,1.551691,1.108359,minimax_no_intersection,-21.43,21.43,False,1.046456,-25.82,14.65
+Uttar Pradesh,Bara Banki,Sugarcane,824191.66,783000.0,53660.0,106513.58,98.5,False,0.362,0.357,0.179851,0.189313,0.170382,0.197837,0.184109,dual_band_midpoint,2.37,-2.75,True,0.170491,-5.2,-9.94
+Uttar Pradesh,Bara Banki,Wheat,631395.55,629698.0,72470.0,131294.92,81.17,False,0.139,1.496,0.825737,0.827963,0.745167,0.908311,0.826739,dual_band_midpoint,0.12,-0.15,True,1.0601,28.38,28.04
+Uttar Pradesh,Bareilly,Cotton(Lint),7.99,0.0,0.0,0.53,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bareilly,Rice,445693.86,979698.0,162300.0,164970.91,1.65,True,0.269,1.376,1.353722,0.615849,0.554264,1.489095,0.846568,minimax_no_intersection,-37.46,37.46,False,1.046456,-22.7,69.92
+Uttar Pradesh,Bareilly,Sugarcane,7041481.63,9530000.0,634840.0,909998.84,43.34,False,0.362,0.357,0.249053,0.184019,0.165617,0.273958,0.211653,minimax_no_intersection,-15.02,15.02,False,0.170491,-31.54,-7.35
+Uttar Pradesh,Bareilly,Wheat,673677.13,844527.0,227260.0,140087.12,-38.36,False,0.139,1.496,2.426925,1.935952,1.742357,2.669618,2.153813,minimax_no_intersection,-11.25,11.25,False,1.0601,-56.32,-45.24
+Uttar Pradesh,Basti,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Basti,Rice,370564.01,715154.0,87090.0,137162.04,57.49,False,0.269,1.376,0.873681,0.452706,0.407436,0.961049,0.596388,minimax_no_intersection,-31.74,31.74,False,1.046456,19.78,131.16
+Uttar Pradesh,Basti,Sugarcane,4257763.3,3789000.0,231760.0,550247.78,137.42,False,0.362,0.357,0.150366,0.168968,0.152071,0.165402,0.158737,dual_band_midpoint,5.57,-6.06,True,0.170491,13.38,0.9
+Uttar Pradesh,Basti,Wheat,446047.53,482549.0,34930.0,92752.91,165.54,False,0.139,1.496,0.563382,0.520766,0.507043,0.572842,0.539943,dual_band_midpoint,-4.16,3.68,True,1.0601,88.17,103.57
+Uttar Pradesh,Bhadohi,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bhadohi,Rice,189933.59,89189.0,0.0,70302.78,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Bhadohi,Wheat,166443.72,136621.0,0.0,34610.97,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Bijnor,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bijnor,Rice,75801.92,143395.0,62850.0,28057.63,-55.36,False,0.269,1.376,3.082285,1.629367,1.466431,3.390514,2.13181,minimax_no_intersection,-30.84,30.84,False,1.046456,-66.05,-35.78
+Uttar Pradesh,Bijnor,Sugarcane,20578538.86,23022000.0,1494480.0,2659446.89,77.95,False,0.362,0.357,0.200617,0.179324,0.180555,0.197256,0.188906,dual_band_midpoint,-5.84,5.34,True,0.170491,-15.02,-4.93
+Uttar Pradesh,Bijnor,Wheat,461145.76,577887.0,49270.0,95892.49,94.63,False,0.139,1.496,0.768652,0.613373,0.552036,0.845517,0.682289,minimax_no_intersection,-11.24,11.24,False,1.0601,37.92,72.83
+Uttar Pradesh,Budaun,Cotton(Lint),10.99,0.0,0.0,0.73,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Budaun,Rice,441494.79,210031.0,0.0,163416.65,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Budaun,Sugarcane,1321030.44,1721000.0,0.0,170722.05,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Budaun,Wheat,772684.66,912619.0,0.0,160675.14,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Bulandshahr,Cotton(Lint),30.97,160.0,0.0,2.06,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Bulandshahr,Rice,386287.38,478264.0,108730.0,142981.96,31.5,False,0.269,1.376,1.046373,0.845141,0.760627,1.15101,0.935053,minimax_no_intersection,-10.64,10.64,False,1.046456,0.01,23.82
+Uttar Pradesh,Bulandshahr,Sugarcane,6357862.83,6767000.0,379050.0,821652.04,116.77,False,0.362,0.357,0.164694,0.154736,0.148224,0.17021,0.159217,dual_band_midpoint,-3.33,2.9,True,0.170491,3.52,10.18
+Uttar Pradesh,Bulandshahr,Wheat,703803.74,837712.0,101850.0,146351.76,43.69,False,0.139,1.496,1.041105,0.874685,0.936995,0.962153,0.949574,dual_band_midpoint,-8.79,8.56,True,1.0601,1.82,21.2
+Uttar Pradesh,Chandauli,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Chandauli,Rice,416578.02,380826.0,281580.0,154193.85,-45.24,False,0.269,1.376,2.512773,2.748672,2.473805,2.76405,2.618927,dual_band_midpoint,4.22,-4.72,True,1.046456,-58.35,-61.93
+Uttar Pradesh,Chandauli,Wheat,383577.55,365340.0,150940.0,79762.65,-47.16,False,0.139,1.496,2.830977,2.972298,2.675068,3.114075,2.894571,dual_band_midpoint,2.25,-2.62,True,1.0601,-62.55,-64.33
+Uttar Pradesh,Chitrakoot,Rice,82759.67,23594.0,5770.0,30633.0,430.9,False,0.269,1.376,0.259182,0.909122,0.233264,1.000034,0.403368,minimax_no_intersection,55.63,-55.63,False,1.046456,303.75,15.11
+Uttar Pradesh,Chitrakoot,Wheat,174526.46,251175.0,12730.0,36291.73,185.09,False,0.139,1.496,0.52475,0.364617,0.328156,0.577225,0.430267,minimax_no_intersection,-18.01,18.01,False,1.0601,102.02,190.74
+Uttar Pradesh,Deoria,Rice,367247.99,718176.0,119200.0,135934.64,14.04,False,0.269,1.376,1.206603,0.617011,0.55531,1.327264,0.816497,minimax_no_intersection,-32.33,32.33,False,1.046456,-13.27,69.6
+Uttar Pradesh,Deoria,Sugarcane,884414.97,664000.0,40200.0,114296.48,184.32,False,0.362,0.357,0.125563,0.167244,0.113007,0.183968,0.143437,minimax_no_intersection,14.24,-14.23,False,0.170491,35.78,1.94
+Uttar Pradesh,Deoria,Wheat,515565.37,636049.0,56700.0,107208.73,89.08,False,0.139,1.496,0.791197,0.641324,0.577192,0.870316,0.708421,minimax_no_intersection,-10.46,10.46,False,1.0601,33.99,65.3
+Uttar Pradesh,Etah,Cotton(Lint),25.97,4.0,0.0,0.94,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Etah,Rice,228525.69,98682.0,42570.0,84587.41,98.7,False,0.269,1.376,0.692495,1.603664,0.623245,1.764031,0.967293,minimax_no_intersection,39.68,-39.68,False,1.046456,51.11,-34.75
+Uttar Pradesh,Etah,Sugarcane,0.0,0.0,5900.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Etah,Wheat,415454.15,562279.0,98450.0,86391.2,-12.25,False,0.139,1.496,1.704817,1.259648,1.133683,1.875299,1.448807,minimax_no_intersection,-15.02,15.02,False,1.0601,-37.82,-15.84
+Uttar Pradesh,Etawah,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Etawah,Rice,232449.54,153149.0,64160.0,86039.8,34.1,False,0.269,1.376,1.026085,1.557392,0.923477,1.713131,1.237105,minimax_no_intersection,20.57,-20.57,False,1.046456,1.99,-32.81
+Uttar Pradesh,Etawah,Wheat,373000.21,405625.0,42990.0,77563.16,80.42,False,0.139,1.496,0.82917,0.762479,0.746253,0.838727,0.79249,dual_band_midpoint,-4.42,3.94,True,1.0601,27.85,39.03
+Uttar Pradesh,Farrukhabad,Cotton(Lint),14.99,0.0,0.0,1.0,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Farrukhabad,Rice,327293.07,86246.0,15690.0,121145.57,672.12,False,0.269,1.376,0.178211,0.676288,0.16039,0.743917,0.282088,minimax_no_intersection,58.29,-58.29,False,1.046456,487.2,54.74
+Uttar Pradesh,Farrukhabad,Sugarcane,562591.81,672000.0,29450.0,72705.99,146.88,False,0.362,0.357,0.144605,0.121062,0.130145,0.133168,0.131656,dual_band_midpoint,-8.95,8.75,True,0.170491,17.9,40.83
+Uttar Pradesh,Farrukhabad,Wheat,315241.49,311055.0,33020.0,65552.58,98.52,False,0.139,1.496,0.753562,0.763704,0.687334,0.828918,0.758126,dual_band_midpoint,0.61,-0.73,True,1.0601,40.68,38.81
+Uttar Pradesh,Fatehpur,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Fatehpur,Rice,479341.04,261914.0,80090.0,177425.21,121.53,False,0.269,1.376,0.621128,1.136756,0.559016,1.250432,0.80332,minimax_no_intersection,29.33,-29.33,False,1.046456,68.48,-7.94
+Uttar Pradesh,Fatehpur,Wheat,574898.45,645950.0,68380.0,119546.68,74.83,False,0.139,1.496,0.855703,0.76158,0.770133,0.837738,0.803935,dual_band_midpoint,-6.05,5.56,True,1.0601,23.89,39.2
+Uttar Pradesh,Firozabad,Cotton(Lint),23.98,0.0,0.0,1.8,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Firozabad,Rice,164750.88,135822.0,28320.0,60981.55,115.33,False,0.269,1.376,0.639018,0.775123,0.697611,0.70292,0.700266,dual_band_midpoint,9.58,-9.66,True,1.046456,63.76,35.01
+Uttar Pradesh,Firozabad,Wheat,350505.47,427515.0,51870.0,72885.51,40.52,False,0.139,1.496,1.064649,0.872871,0.958185,0.960158,0.959171,dual_band_midpoint,-9.91,9.89,True,1.0601,-0.43,21.45
+Uttar Pradesh,Gautam Buddha Nagar,Cotton(Lint),22.98,0.0,0.0,1.53,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Gautam Buddha Nagar,Rice,77674.02,44791.0,22620.0,28750.57,27.1,False,0.269,1.376,1.082591,1.877369,0.974332,2.065106,1.373277,minimax_no_intersection,26.85,-26.85,False,1.046456,-3.34,-44.26
+Uttar Pradesh,Gautam Buddha Nagar,Sugarcane,0.0,0.0,2280.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Gautam Buddha Nagar,Wheat,201319.93,180792.0,20750.0,41863.27,101.75,False,0.139,1.496,0.741509,0.825703,0.743133,0.81566,0.779397,dual_band_midpoint,5.11,-5.61,True,1.0601,42.97,28.39
+Uttar Pradesh,Ghaziabad,Rice,13989.21,24268.0,46280.0,5178.02,-88.81,False,0.269,1.376,12.298379,7.089361,6.380425,13.528217,8.994101,minimax_no_intersection,-26.87,26.87,False,1.046456,-91.49,-85.24
+Uttar Pradesh,Ghaziabad,Sugarcane,1942119.08,2147000.0,482720.0,250987.82,-48.01,False,0.362,0.357,0.686611,0.62109,0.61795,0.683199,0.650575,dual_band_midpoint,-5.25,4.75,True,0.170491,-75.17,-72.55
+Uttar Pradesh,Ghaziabad,Wheat,102413.22,112783.0,46780.0,21296.21,-54.48,False,0.139,1.496,3.286165,2.98402,2.957549,3.282422,3.119986,dual_band_midpoint,-5.06,4.56,True,1.0601,-67.74,-64.47
+Uttar Pradesh,Ghazipur,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Ghazipur,Rice,535415.18,1007294.0,149220.0,198180.72,32.81,False,0.269,1.376,1.036058,0.550704,0.495634,1.139664,0.719152,minimax_no_intersection,-30.59,30.59,False,1.046456,1.0,90.02
+Uttar Pradesh,Ghazipur,Sugarcane,242418.21,246000.0,0.0,31328.67,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Ghazipur,Wheat,649636.95,675607.0,62910.0,135088.11,114.73,False,0.139,1.496,0.696681,0.669901,0.627013,0.736891,0.681952,dual_band_midpoint,-2.11,1.8,True,1.0601,52.16,58.25
+Uttar Pradesh,Gonda,Cotton(Lint),22.98,0.0,0.0,1.53,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Gonda,Rice,353770.05,311366.0,136470.0,130945.86,-4.05,True,0.269,1.376,1.434049,1.629348,1.466413,1.577453,1.521933,dual_band_midpoint,6.13,-6.59,True,1.046456,-27.03,-35.77
+Uttar Pradesh,Gonda,Sugarcane,7676213.65,7518000.0,491090.0,992027.79,102.01,False,0.362,0.357,0.176728,0.180447,0.162402,0.194401,0.178402,dual_band_midpoint,0.95,-1.13,True,0.170491,-3.53,-5.52
+Uttar Pradesh,Gonda,Wheat,525322.48,489119.0,63880.0,109237.66,71.0,False,0.139,1.496,0.874831,0.939584,0.845626,0.962314,0.90397,dual_band_midpoint,3.33,-3.79,True,1.0601,21.18,12.83
+Uttar Pradesh,Gorakhpur,Cotton(Lint),14.99,0.0,0.0,1.0,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Gorakhpur,Rice,442261.36,730284.0,132830.0,163700.39,23.24,False,0.269,1.376,1.116516,0.676164,0.608548,1.228167,0.842256,minimax_no_intersection,-24.56,24.56,False,1.046456,-6.27,54.76
+Uttar Pradesh,Gorakhpur,Sugarcane,157351.76,149000.0,0.0,20335.2,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Gorakhpur,Wheat,693428.07,741901.0,64010.0,144194.21,125.27,False,0.139,1.496,0.664097,0.620708,0.597687,0.682778,0.640233,dual_band_midpoint,-3.59,3.15,True,1.0601,59.63,70.79
+Uttar Pradesh,Hamirpur,Cotton(Lint),21.98,0.0,0.0,1.46,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Hamirpur,Rice,41286.01,1249.0,360.0,15281.77,4144.94,False,0.269,1.376,0.032415,1.071489,0.029174,1.178638,0.062927,minimax_no_intersection,94.13,-94.13,False,1.046456,3128.3,-2.34
+Uttar Pradesh,Hamirpur,Wheat,450825.84,461807.0,32860.0,93746.53,185.29,False,0.139,1.496,0.524377,0.511908,0.47194,0.563099,0.517519,dual_band_midpoint,-1.31,1.1,True,1.0601,102.16,107.09
+Uttar Pradesh,Hapur,Rice,38138.52,58626.0,0.0,14116.74,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Hapur,Sugarcane,2989327.83,3570000.0,0.0,386322.79,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Hapur,Wheat,156274.13,173761.0,0.0,32496.27,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Hardoi,Cotton(Lint),18.98,0.0,0.0,1.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Hardoi,Rice,500563.29,790942.0,151280.0,185280.5,22.48,False,0.269,1.376,1.123493,0.711025,0.639922,1.235842,0.870889,minimax_no_intersection,-22.48,22.48,False,1.046456,-6.86,47.18
+Uttar Pradesh,Hardoi,Sugarcane,5568367.02,6789000.0,248470.0,719622.34,189.62,False,0.362,0.357,0.123264,0.101102,0.110938,0.111212,0.111075,dual_band_midpoint,-9.89,9.86,True,0.170491,38.31,68.63
+Uttar Pradesh,Hardoi,Wheat,1136982.9,1196979.0,145110.0,236428.77,62.93,False,0.139,1.496,0.918182,0.87216,0.826363,0.959376,0.89287,dual_band_midpoint,-2.76,2.37,True,1.0601,15.46,21.55
+Uttar Pradesh,Hathras,Cotton(Lint),2434.57,887.0,0.0,84.34,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Hathras,Rice,160846.21,109054.0,20590.0,59536.26,189.15,False,0.269,1.376,0.475875,0.701879,0.428288,0.772067,0.567193,minimax_no_intersection,19.19,-19.19,False,1.046456,119.9,49.09
+Uttar Pradesh,Hathras,Wheat,268605.2,316585.0,32950.0,55854.84,69.51,False,0.139,1.496,0.882523,0.748773,0.794271,0.823651,0.808961,dual_band_midpoint,-8.34,8.04,True,1.0601,20.12,41.58
+Uttar Pradesh,Jalaun,Cotton(Lint),55.94,0.0,0.0,3.72,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Jalaun,Rice,116523.78,425.0,1610.0,43130.58,2578.92,False,0.269,1.376,0.051364,14.082659,0.046228,15.490925,0.102355,minimax_no_intersection,99.27,-99.27,False,1.046456,1937.33,-92.57
+Uttar Pradesh,Jalaun,Wheat,603580.52,583926.0,51920.0,125510.95,141.74,False,0.139,1.496,0.618849,0.639679,0.575711,0.680734,0.628222,dual_band_midpoint,1.51,-1.79,True,1.0601,71.3,65.72
+Uttar Pradesh,Jaunpur,Cotton(Lint),11.99,0.0,0.0,0.8,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Jaunpur,Rice,468992.28,823502.0,375040.0,173594.68,-53.71,False,0.269,1.376,2.972758,1.693014,1.523713,3.270034,2.15738,minimax_no_intersection,-27.43,27.43,False,1.046456,-64.8,-38.19
+Uttar Pradesh,Jaunpur,Sugarcane,160369.69,143000.0,0.0,20725.22,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Jaunpur,Wheat,792444.06,857265.0,486700.0,164783.99,-66.14,False,0.139,1.496,4.418531,4.08443,3.976678,4.492873,4.234776,dual_band_midpoint,-4.16,3.68,True,1.0601,-76.01,-74.05
+Uttar Pradesh,Jhansi,Cotton(Lint),67.93,0.0,0.0,4.52,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Jhansi,Rice,137938.87,17833.0,3820.0,51057.25,1236.58,False,0.269,1.376,0.10295,0.796318,0.092655,0.87595,0.182327,minimax_no_intersection,77.1,-77.1,False,1.046456,916.47,31.41
+Uttar Pradesh,Jhansi,Wheat,574237.33,478634.0,57560.0,119409.21,107.45,False,0.139,1.496,0.721132,0.865172,0.778655,0.793245,0.78595,dual_band_midpoint,8.99,-9.16,True,1.0601,47.01,22.53
+Uttar Pradesh,Kannauj,Rice,143394.11,61317.0,25770.0,53076.47,105.96,False,0.269,1.376,0.668084,1.56236,0.601275,1.718597,0.935946,minimax_no_intersection,40.09,-40.09,False,1.046456,56.64,-33.02
+Uttar Pradesh,Kannauj,Sugarcane,0.0,0.0,370.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Kannauj,Wheat,274914.65,260584.0,32390.0,57166.85,76.5,False,0.139,1.496,0.847614,0.894228,0.804805,0.932376,0.868591,dual_band_midpoint,2.47,-2.87,True,1.0601,25.07,18.55
+Uttar Pradesh,Kanpur Dehat,Cotton(Lint),9.99,0.0,0.0,0.66,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Kanpur Dehat,Rice,222294.06,187916.0,52770.0,82280.81,55.92,False,0.269,1.376,0.882484,1.043929,0.939536,0.970733,0.955134,dual_band_midpoint,8.23,-8.51,True,1.046456,18.58,0.24
+Uttar Pradesh,Kanpur Dehat,Wheat,610987.92,503835.0,55590.0,127051.27,128.55,False,0.139,1.496,0.65456,0.793768,0.714391,0.720016,0.717203,dual_band_midpoint,9.57,-9.65,True,1.0601,61.96,33.55
+Uttar Pradesh,Kanpur Nagar,Cotton(Lint),19.98,0.0,0.0,1.33,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Kanpur Nagar,Rice,158870.61,95098.0,0.0,58805.0,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Kanpur Nagar,Sugarcane,354060.71,307000.0,0.0,45756.68,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Kanpur Nagar,Wheat,450492.73,407129.0,0.0,93677.26,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Kasganj,Cotton(Lint),2.0,0.0,0.0,0.07,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Kasganj,Rice,119303.21,49660.0,0.0,44159.37,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Kasganj,Sugarcane,315466.74,438000.0,0.0,40769.03,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Kasganj,Wheat,359006.92,407121.0,0.0,74653.33,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Kaushambi,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Kaushambi,Rice,266065.21,197674.0,46800.0,98482.44,110.43,False,0.269,1.376,0.653891,0.880124,0.588502,0.968137,0.750326,minimax_no_intersection,14.75,-14.75,False,1.046456,60.04,18.9
+Uttar Pradesh,Kaushambi,Wheat,350745.04,290682.0,24220.0,72935.33,201.14,False,0.139,1.496,0.496784,0.599434,0.53949,0.546463,0.542977,dual_band_midpoint,9.3,-9.42,True,1.0601,113.39,76.85
+Uttar Pradesh,Kheri,Rice,380261.49,1042746.0,0.0,140751.51,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Kheri,Sugarcane,28405598.37,30285000.0,0.0,3670969.1,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Kheri,Wheat,728379.29,798068.0,0.0,151462.1,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Kushinagar,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Kushinagar,Rice,240074.26,314009.0,130160.0,88862.05,-31.73,False,0.269,1.376,2.015485,1.540931,1.386838,2.217034,1.746547,minimax_no_intersection,-13.34,13.34,False,1.046456,-48.08,-32.09
+Uttar Pradesh,Kushinagar,Sugarcane,7559735.87,6649000.0,540810.0,976974.91,80.65,False,0.362,0.357,0.197619,0.224688,0.202219,0.217381,0.2098,dual_band_midpoint,6.16,-6.63,True,0.170491,-13.73,-24.12
+Uttar Pradesh,Kushinagar,Wheat,430042.39,450295.0,41210.0,89424.73,117.0,False,0.139,1.496,0.689408,0.658401,0.620468,0.724241,0.672354,dual_band_midpoint,-2.47,2.12,True,1.0601,53.77,61.01
+Uttar Pradesh,Lalitpur,Cotton(Lint),25.97,0.0,0.0,1.73,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Lalitpur,Rice,1280.22,5303.0,340.0,473.87,39.37,False,0.269,1.376,0.987284,0.238344,0.21451,1.086012,0.383989,minimax_no_intersection,-61.11,61.11,False,1.046456,5.99,339.05
+Uttar Pradesh,Lalitpur,Wheat,583497.19,623617.0,47950.0,121334.74,153.04,False,0.139,1.496,0.591201,0.553166,0.532081,0.608483,0.570282,dual_band_midpoint,-3.54,3.09,True,1.0601,79.31,91.64
+Uttar Pradesh,Lucknow,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Lucknow,Rice,100332.63,136500.0,48700.0,37137.52,-23.74,False,0.269,1.376,1.804407,1.326307,1.193676,1.984848,1.528851,minimax_no_intersection,-15.27,15.27,False,1.046456,-42.01,-21.1
+Uttar Pradesh,Lucknow,Sugarcane,0.0,0.0,6940.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Lucknow,Wheat,239706.39,283216.0,27860.0,49845.51,78.91,False,0.139,1.496,0.836155,0.707699,0.752539,0.778469,0.765504,dual_band_midpoint,-8.45,8.17,True,1.0601,26.78,49.8
+Uttar Pradesh,Mahoba,Cotton(Lint),8.99,0.0,0.0,0.6,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Mahoba,Rice,4676.71,251.0,100.0,1731.06,1631.06,False,0.269,1.376,0.079489,1.481065,0.07154,1.629171,0.15088,minimax_no_intersection,89.81,-89.81,False,1.046456,1216.48,-29.34
+Uttar Pradesh,Mahoba,Wheat,243183.61,308864.0,11250.0,50568.57,349.5,False,0.139,1.496,0.332815,0.262042,0.235838,0.366097,0.293218,minimax_no_intersection,-11.9,11.9,False,1.0601,218.52,304.55
+Uttar Pradesh,Mahrajganj,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Mahrajganj,Rice,429218.46,430157.0,0.0,158872.64,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Mahrajganj,Sugarcane,1224519.69,1107000.0,0.0,158249.58,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Mahrajganj,Wheat,482885.98,550174.0,0.0,100413.24,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Mainpuri,Cotton(Lint),2.0,0.0,0.0,0.15,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Mainpuri,Rice,199744.95,371344.0,75480.0,73934.39,-2.05,True,0.269,1.376,1.404765,0.75562,0.680058,1.545242,0.982666,minimax_no_intersection,-30.05,30.05,False,1.046456,-25.51,38.49
+Uttar Pradesh,Mainpuri,Wheat,495757.59,601087.0,71010.0,103089.82,45.18,False,0.139,1.496,1.03047,0.849899,0.927423,0.934889,0.931156,dual_band_midpoint,-9.64,9.56,True,1.0601,2.88,24.73
+Uttar Pradesh,Mathura,Cotton(Lint),11087.91,1204.0,0.0,834.11,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Mathura,Rice,251251.69,126565.0,53770.0,92999.31,72.96,False,0.269,1.376,0.795571,1.579335,0.716014,1.737268,1.058124,minimax_no_intersection,33.0,-33.0,False,1.046456,31.54,-33.74
+Uttar Pradesh,Mathura,Sugarcane,20617.83,7000.0,0.0,2664.52,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Mathura,Wheat,627469.18,695998.0,86440.0,130478.45,50.95,False,0.139,1.496,0.991077,0.893495,0.89197,0.982844,0.937407,dual_band_midpoint,-5.42,4.91,True,1.0601,6.96,18.65
+Uttar Pradesh,Mau,Rice,241490.37,233315.0,79780.0,89386.21,12.04,False,0.269,1.376,1.228123,1.271157,1.144041,1.350936,1.247488,dual_band_midpoint,1.58,-1.86,True,1.046456,-14.79,-17.68
+Uttar Pradesh,Mau,Sugarcane,503297.78,342000.0,0.0,65043.19,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Mau,Wheat,323720.42,323420.0,37830.0,67315.72,77.94,False,0.139,1.496,0.84072,0.841501,0.757351,0.924792,0.841072,dual_band_midpoint,0.04,-0.05,True,1.0601,26.09,25.98
+Uttar Pradesh,Meerut,Cotton(Lint),123.88,14.0,0.0,8.24,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Meerut,Rice,33300.46,76148.0,20100.0,12325.97,-38.68,False,0.269,1.376,2.243849,0.981263,0.883136,2.468233,1.365413,minimax_no_intersection,-39.15,39.15,False,1.046456,-53.36,6.64
+Uttar Pradesh,Meerut,Sugarcane,13367844.78,14232000.0,1061830.0,1727580.05,62.7,False,0.362,0.357,0.219424,0.206101,0.197482,0.226711,0.212097,dual_band_midpoint,-3.34,2.91,True,0.170491,-22.3,-17.28
+Uttar Pradesh,Meerut,Wheat,293391.45,333337.0,42250.0,61008.99,44.4,False,0.139,1.496,1.036011,0.91186,0.93241,1.003047,0.967728,dual_band_midpoint,-6.59,6.13,True,1.0601,2.33,16.26
+Uttar Pradesh,Mirzapur,Cotton(Lint),72.93,0.0,0.0,4.85,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Mirzapur,Rice,351635.4,278103.0,86480.0,130155.73,50.5,False,0.269,1.376,0.914262,1.156,0.822836,1.2716,1.021018,minimax_no_intersection,11.68,-11.68,False,1.046456,14.46,-9.48
+Uttar Pradesh,Mirzapur,Wheat,415752.9,478609.0,68830.0,86453.32,25.6,False,0.139,1.496,1.191044,1.034623,1.071939,1.138085,1.105012,dual_band_midpoint,-7.22,6.8,True,1.0601,-10.99,2.46
+Uttar Pradesh,Moradabad,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Moradabad,Rice,260362.96,542372.0,110180.0,96371.79,-12.53,False,0.269,1.376,1.573154,0.755185,0.679666,1.73047,1.020489,minimax_no_intersection,-35.13,35.13,False,1.046456,-33.48,38.57
+Uttar Pradesh,Moradabad,Sugarcane,5342145.43,6511000.0,381420.0,690386.82,81.0,False,0.362,0.357,0.197233,0.161826,0.17751,0.178008,0.177759,dual_band_midpoint,-9.87,9.85,True,0.170491,-13.56,5.35
+Uttar Pradesh,Moradabad,Wheat,453739.23,507285.0,85280.0,94352.35,10.64,False,0.139,1.496,1.352154,1.209429,1.216938,1.330372,1.273655,dual_band_midpoint,-5.81,5.31,True,1.0601,-21.6,-12.35
+Uttar Pradesh,Muzaffarnagar,Cotton(Lint),4.0,40.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Muzaffarnagar,Rice,14855.1,34743.0,49280.0,5498.53,-88.84,False,0.269,1.376,12.332265,5.272919,4.745627,13.565491,7.38726,minimax_no_intersection,-40.1,40.1,False,1.046456,-91.51,-80.15
+Uttar Pradesh,Muzaffarnagar,Sugarcane,15113583.32,16248000.0,2023000.0,1953188.83,-3.45,True,0.362,0.357,0.36976,0.343944,0.332784,0.378338,0.357,dual_band_kept_existing,-3.45,3.8,True,0.170491,-53.89,-50.43
+Uttar Pradesh,Muzaffarnagar,Wheat,281148.45,343197.0,71280.0,58463.13,-17.98,False,0.139,1.496,1.823968,1.494202,1.641571,1.643623,1.642597,dual_band_midpoint,-9.94,9.93,True,1.0601,-41.88,-29.05
+Uttar Pradesh,Pilibhit,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Pilibhit,Rice,348472.22,969550.0,412920.0,128984.9,-68.76,False,0.269,1.376,4.404996,1.583228,1.424905,4.845495,2.329276,minimax_no_intersection,-47.12,47.12,False,1.046456,-76.24,-33.9
+Uttar Pradesh,Pilibhit,Sugarcane,7144106.85,9049000.0,999870.0,923261.5,-7.66,True,0.362,0.357,0.386622,0.305235,0.274712,0.425285,0.341142,minimax_no_intersection,-11.76,11.76,False,0.170491,-55.9,-44.14
+Uttar Pradesh,Pilibhit,Wheat,633331.65,599192.0,212450.0,131697.52,-38.01,False,0.139,1.496,2.413297,2.550797,2.295717,2.654627,2.475172,dual_band_midpoint,2.56,-2.96,True,1.0601,-56.07,-58.44
+Uttar Pradesh,Pratapgarh,Cotton(Lint),5.0,0.0,0.0,0.33,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Pratapgarh,Rice,357279.08,516202.0,105360.0,132244.71,25.52,False,0.269,1.376,1.096266,0.758759,0.682883,1.205892,0.896809,minimax_no_intersection,-18.19,18.19,False,1.046456,-4.54,37.92
+Uttar Pradesh,Pratapgarh,Wheat,486849.85,540296.0,49380.0,101237.51,105.02,False,0.139,1.496,0.729695,0.657513,0.656725,0.723265,0.689995,dual_band_midpoint,-5.44,4.94,True,1.0601,45.28,61.23
+Uttar Pradesh,Prayagraj,Cotton(Lint),5.99,0.0,0.0,0.4,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Prayagraj,Rice,614607.58,939944.0,0.0,227493.31,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Prayagraj,Wheat,633592.24,563350.0,0.0,131751.7,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Rae Bareli,Cotton(Lint),5.0,0.0,0.0,0.33,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Rae Bareli,Rice,521822.69,247388.0,152580.0,193149.54,26.59,False,0.269,1.376,1.086982,2.292803,0.978284,2.522083,1.474789,minimax_no_intersection,35.68,-35.68,False,1.046456,-3.73,-54.36
+Uttar Pradesh,Rae Bareli,Sugarcane,228569.37,235000.0,0.0,29538.93,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Rae Bareli,Wheat,551761.01,586095.0,68030.0,114735.39,68.65,False,0.139,1.496,0.887023,0.83506,0.79832,0.918566,0.858443,dual_band_midpoint,-3.22,2.8,True,1.0601,19.51,26.95
+Uttar Pradesh,Rampur,Rice,351900.62,824140.0,138520.0,130253.9,-5.97,True,0.269,1.376,1.463323,0.624826,0.562344,1.609655,0.875725,minimax_no_intersection,-40.16,40.15,False,1.046456,-28.49,67.48
+Uttar Pradesh,Rampur,Sugarcane,2604093.23,2775000.0,173930.0,336537.38,93.49,False,0.362,0.357,0.184506,0.173142,0.166055,0.190456,0.178256,dual_band_midpoint,-3.39,2.95,True,0.170491,-7.6,-1.53
+Uttar Pradesh,Rampur,Wheat,591937.41,619990.0,65670.0,123089.83,87.44,False,0.139,1.496,0.798135,0.762022,0.718322,0.838224,0.778273,dual_band_midpoint,-2.49,2.13,True,1.0601,32.82,39.12
+Uttar Pradesh,Saharanpur,Cotton(Lint),3.0,7.0,0.0,0.2,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Saharanpur,Rice,133612.23,285240.0,65880.0,49455.77,-24.93,False,0.269,1.376,1.832969,0.8586,0.77274,2.016266,1.16942,minimax_no_intersection,-36.2,36.2,False,1.046456,-42.91,21.88
+Uttar Pradesh,Saharanpur,Sugarcane,9153837.14,10266000.0,920510.0,1182986.99,28.51,False,0.362,0.357,0.27779,0.247696,0.250011,0.272465,0.261238,dual_band_midpoint,-5.96,5.47,True,0.170491,-38.63,-31.17
+Uttar Pradesh,Saharanpur,Wheat,492840.12,465912.0,48870.0,102483.15,109.71,False,0.139,1.496,0.713381,0.754612,0.679151,0.784719,0.731935,dual_band_midpoint,2.6,-3.01,True,1.0601,48.6,40.48
+Uttar Pradesh,Sambhal,Rice,274543.62,272116.0,0.0,101620.67,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Sambhal,Sugarcane,3330850.83,4303000.0,0.0,430459.18,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Sambhal,Wheat,518532.05,568004.0,0.0,107825.63,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Sant Kabir Nagar,Cotton(Lint),9.99,0.0,0.0,0.66,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Sant Kabir Nagar,Rice,236829.97,526262.0,65080.0,87661.19,34.7,False,0.269,1.376,1.021548,0.45972,0.413748,1.123702,0.634086,minimax_no_intersection,-37.93,37.93,False,1.046456,2.44,127.63
+Uttar Pradesh,Sant Kabir Nagar,Sugarcane,0.0,0.0,15010.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Sant Kabir Nagar,Wheat,378743.17,422981.0,28720.0,78757.37,174.22,False,0.139,1.496,0.545538,0.488482,0.490984,0.53733,0.514157,dual_band_midpoint,-5.75,5.26,True,1.0601,94.32,117.02
+Uttar Pradesh,Shahjahanpur,Cotton(Lint),13.99,0.0,0.0,0.93,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Shahjahanpur,Rice,517844.42,1410236.0,251690.0,191677.0,-23.84,False,0.269,1.376,1.806818,0.663471,0.597124,1.9875,0.970551,minimax_no_intersection,-46.28,46.28,False,1.046456,-42.08,57.72
+Uttar Pradesh,Shahjahanpur,Sugarcane,7764201.76,8044000.0,304730.0,1003398.85,229.27,False,0.362,0.357,0.10842,0.104649,0.097578,0.115114,0.106346,dual_band_midpoint,-1.91,1.62,True,0.170491,57.25,62.92
+Uttar Pradesh,Shahjahanpur,Wheat,1006377.58,1006854.0,136670.0,209270.18,53.12,False,0.139,1.496,0.977006,0.976544,0.879306,1.074199,0.976752,dual_band_midpoint,-0.03,0.02,True,1.0601,8.5,8.56
+Uttar Pradesh,Shamli,Rice,62872.58,109240.0,0.0,23271.91,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Shamli,Sugarcane,6988405.85,8195000.0,0.0,903139.64,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Shamli,Wheat,227320.24,268845.0,0.0,47269.88,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Shrawasti,Rice,295990.97,183135.0,0.0,109559.28,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Shrawasti,Wheat,348354.6,328970.0,0.0,72438.25,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Siddharthnagar,Cotton(Lint),2.0,0.0,0.0,0.13,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Siddharthnagar,Rice,380821.43,810250.0,0.0,140958.77,,False,0.269,1.376,,,,,1.046456,fallback_state_rcr,,,,1.046456,,
+Uttar Pradesh,Siddharthnagar,Sugarcane,32130.54,34000.0,0.0,4152.36,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Siddharthnagar,Wheat,640741.06,723911.0,0.0,133238.26,,False,0.139,1.496,,,,,1.0601,fallback_state_rcr,,,,1.0601,,
+Uttar Pradesh,Sitapur,Cotton(Lint),5.99,0.0,0.0,0.4,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Sitapur,Rice,607784.68,697614.0,167730.0,224967.85,34.12,False,0.269,1.376,1.025909,0.893806,0.923318,0.983187,0.953252,dual_band_midpoint,-7.08,6.65,True,1.046456,2.0,17.08
+Uttar Pradesh,Sitapur,Sugarcane,16816470.3,17456000.0,930620.0,2173259.72,133.53,False,0.362,0.357,0.152872,0.147272,0.137585,0.161999,0.149792,dual_band_midpoint,-2.01,1.71,True,0.170491,11.53,15.77
+Uttar Pradesh,Sitapur,Wheat,742027.32,793305.0,88180.0,154300.13,74.98,False,0.139,1.496,0.85494,0.799678,0.769446,0.879646,0.824546,dual_band_midpoint,-3.56,3.11,True,1.0601,24.0,32.57
+Uttar Pradesh,Sonbhadra,Cotton(Lint),44.96,0.0,0.0,2.99,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Sonbhadra,Rice,292732.03,86595.0,52600.0,108353.0,105.99,False,0.269,1.376,0.66798,2.258087,0.601182,2.483896,1.030979,minimax_no_intersection,54.34,-54.34,False,1.046456,56.66,-53.66
+Uttar Pradesh,Sonbhadra,Wheat,200804.59,231058.0,38560.0,41756.11,8.29,True,0.139,1.496,1.381493,1.200608,1.243343,1.320669,1.282006,dual_band_midpoint,-7.2,6.78,True,1.0601,-23.26,-11.7
+Uttar Pradesh,Sultanpur,Cotton(Lint),32.97,0.0,0.0,2.19,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Sultanpur,Rice,459519.15,262874.0,154080.0,170088.26,10.39,False,0.269,1.376,1.246495,2.178945,1.121845,2.39684,1.585807,minimax_no_intersection,27.22,-27.22,False,1.046456,-16.05,-51.97
+Uttar Pradesh,Sultanpur,Sugarcane,609904.06,603000.0,0.0,78820.34,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Sultanpur,Wheat,471921.09,449568.0,61290.0,98133.16,60.11,False,0.139,1.496,0.934341,0.980798,0.882718,1.027775,0.955247,dual_band_midpoint,2.24,-2.61,True,1.0601,13.46,8.09
+Uttar Pradesh,Unnao,Cotton(Lint),20.98,0.0,0.0,1.4,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Unnao,Rice,297020.26,227644.0,79070.0,109940.27,39.04,False,0.269,1.376,0.989631,1.291229,0.890668,1.420352,1.12049,minimax_no_intersection,13.22,-13.22,False,1.046456,5.74,-18.96
+Uttar Pradesh,Unnao,Sugarcane,0.0,0.0,7900.0,0.0,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Unnao,Wheat,689289.13,846794.0,86860.0,143333.54,65.02,False,0.139,1.496,0.906575,0.737951,0.664155,0.997232,0.813618,minimax_no_intersection,-10.25,10.25,False,1.0601,16.93,43.65
+Uttar Pradesh,Varanasi,Cotton(Lint),4.0,0.0,0.0,0.26,,False,0.247,0.8,,,,,0.8,fallback_state_rcr,,,,0.8,,
+Uttar Pradesh,Varanasi,Rice,235210.95,135558.0,28840.0,87061.92,201.88,False,0.269,1.376,0.455812,0.790893,0.410231,0.869982,0.578322,minimax_no_intersection,26.88,-26.88,False,1.046456,129.58,32.31
+Uttar Pradesh,Varanasi,Sugarcane,168973.6,165000.0,0.0,21837.13,,False,0.362,0.357,,,,,0.170491,fallback_state_rcr,,,,0.170491,,
+Uttar Pradesh,Varanasi,Wheat,223012.92,173726.0,30160.0,46374.2,53.76,False,0.139,1.496,0.972941,1.248969,0.875647,1.373866,1.09381,minimax_no_intersection,12.42,-12.42,False,1.0601,8.96,-15.12
