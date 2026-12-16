@@ -537,105 +537,126 @@ def build(
     }
 
 
-# --- State-wise RCR only: calibrate at state, then apply to all districts ---
-state_rcr_final = {}  # (state, crop) -> final RCR
-state_rcr_meta = {}  # (state, crop) -> row extras
-state_rows = []
-for crop in BHUVAN_CROPS:
+def district_inputs(st, crop):
+    """District bases + Bhuvan/DES for one state×crop. Missing Bhuvan → state pro-rate."""
     cm = crop_row[crop]
     area_based = cm["area_based"]
+    sv = sf[crop].get(st)
+    sv = sv if isinstance(sv, (int, float)) and sv > 0 else med_sf(crop)
+    rows = []
+    dists = {d for (s, d, c) in sheet_dist_area if s == st and c == crop} | {
+        d for (s, d, c) in sheet_dist_prod if s == st and c == crop
+    }
+    for dist in sorted(dists):
+        ps = (
+            sheet_dist_area.get((st, dist, crop), 0.0)
+            if area_based
+            else sheet_dist_prod.get((st, dist, crop), 0.0)
+        )
+        if ps <= 0:
+            continue
+        pd, _ = get_des(st, dist, crop, area_based)
+        T_raw, _ = get_bhu(st, dist, crop)
+        T = T_raw
+        bhu_src = "district_bhuvan" if T_raw > MIN_BHU else ""
+        if T <= MIN_BHU:
+            st_T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
+            st_ps = state_sheet_tot[st][crop]
+            if st_T > MIN_BHU and st_ps > 0:
+                T = st_T * (ps / st_ps)
+                bhu_src = "state_bhuvan_prorated"
+        rows.append(
+            {
+                "dist": dist,
+                "ps": ps,
+                "pd": pd,
+                "T": T,
+                "bhu_src": bhu_src,
+                "area_based": area_based,
+                "sv": sv,
+            }
+        )
+    return rows, sv, area_based
+
+
+# --- STATE RCR ONLY ---
+# 1) AND  2) else OR  3) else align RCR to Bhuvan  4) else align RCR to DES
+# Then apply that one state RCR to every district (no district RCR).
+state_rcr_final = {}
+state_rcr_meta = {}
+state_rows = []
+dist_eval = []
+
+for crop in BHUVAN_CROPS:
     for st in state_names:
         if st not in states_in_sheet:
             continue
-        rv = rcr[crop].get(st)
-        if not isinstance(rv, (int, float)):
+        rv0 = rcr[crop].get(st)
+        if not isinstance(rv0, (int, float)):
             continue
-        sv = sf[crop].get(st)
-        sv = sv if isinstance(sv, (int, float)) and sv > 0 else med_sf(crop)
-        ps = sheet_area.get((st, crop), 0.0) if area_based else sheet_prod.get((st, crop), 0.0)
-        pd = des_area.get((st, crop), 0.0) if area_based else des_prod.get((st, crop), 0.0)
-        T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
-        row = build(
+        drows, sv, area_based = district_inputs(st, crop)
+        ps_state = (
+            sheet_area.get((st, crop), 0.0) if area_based else sheet_prod.get((st, crop), 0.0)
+        )
+        pd_state = (
+            des_area.get((st, crop), 0.0) if area_based else des_prod.get((st, crop), 0.0)
+        )
+        T_state = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
+
+        # STATE: AND → OR → align Bhuvan → align DES (updates state RCR)
+        st_row = build(
             "State",
             st,
             "",
             crop,
-            rv,
+            rv0,
             sv,
-            ps,
-            pd,
-            T,
+            ps_state,
+            pd_state,
+            T_state,
             area_based,
             "state_total",
             "Assumptions state RCR",
             allow_rcr_adjust=True,
         )
-        if row:
-            state_rows.append(row)
-            state_rcr_final[(st, crop)] = row["RCR final"]
-            state_rcr_meta[(st, crop)] = {
-                "original": row["RCR original"],
-                "final": row["RCR final"],
-                "adjusted": row["RCR adjusted"],
-                "path": row["Path"],
-                "sf": row["SF"],
-            }
+        if not st_row:
+            continue
+        chosen = st_row["RCR final"]
+        adj = st_row["RCR adjusted"]
+        state_rcr_final[(st, crop)] = chosen
+        state_rcr_meta[(st, crop)] = {
+            "original": rv0,
+            "final": chosen,
+            "adjusted": adj,
+            "path": st_row["Path"],
+            "sf": sv,
+        }
+        state_rows.append(st_row)
 
-dist_keys = set()
-for st, dist, crop in list(sheet_dist_area) + list(sheet_dist_prod):
-    if crop in BHUVAN_CROPS:
-        dist_keys.add((st, dist, crop))
-
-dist_eval = []
-for st, dist, crop in sorted(dist_keys):
-    cm = crop_row[crop]
-    area_based = cm["area_based"]
-    ps = (
-        sheet_dist_area.get((st, dist, crop), 0.0)
-        if area_based
-        else sheet_dist_prod.get((st, dist, crop), 0.0)
-    )
-    if ps <= 0:
-        continue
-    if (st, crop) not in state_rcr_final:
-        continue
-    pd, _ = get_des(st, dist, crop, area_based)
-    T_raw, _ = get_bhu(st, dist, crop)
-    sv = sf[crop].get(st)
-    sv = sv if isinstance(sv, (int, float)) and sv > 0 else med_sf(crop)
-    rv = state_rcr_final[(st, crop)]  # state-wise RCR only — never district
-    rcr_src = "State RCR (updated)" if state_rcr_meta[(st, crop)]["adjusted"] == "YES" else "State RCR"
-    T = T_raw
-    bhu_src = "district_bhuvan" if T_raw > MIN_BHU else ""
-    # If district Bhuvan is nil, pro-rate state surplus for comparison only (RCR stays state)
-    if T <= MIN_BHU:
-        st_T = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
-        st_ps = state_sheet_tot[st][crop]
-        if st_T > MIN_BHU and st_ps > 0 and ps > 0:
-            T = st_T * (ps / st_ps)
-            bhu_src = "state_bhuvan_prorated"
-    row = build(
-        "District",
-        st,
-        dist,
-        crop,
-        rv,
-        sv,
-        ps,
-        pd,
-        T,
-        area_based,
-        bhu_src,
-        rcr_src,
-        allow_rcr_adjust=False,  # no district-wise RCR
-    )
-    if row:
-        # RCR original on district rows = pre-update Assumptions state RCR
-        meta = state_rcr_meta[(st, crop)]
-        row["RCR original"] = meta["original"]
-        row["RCR final"] = meta["final"]
-        row["RCR adjusted"] = meta["adjusted"]
-        dist_eval.append(row)
+        # Districts: SAME state RCR — AND/OR only (never align per district)
+        for d in drows:
+            d_row = build(
+                "District",
+                st,
+                d["dist"],
+                crop,
+                chosen,
+                sv,
+                d["ps"],
+                d["pd"],
+                d["T"],
+                area_based,
+                d["bhu_src"],
+                "State RCR (shared)",
+                allow_rcr_adjust=False,
+            )
+            if d_row:
+                d_row["RCR original"] = round(rv0, 6)
+                d_row["RCR final"] = (
+                    round(float(chosen), 6) if isinstance(chosen, (int, float)) else chosen
+                )
+                d_row["RCR adjusted"] = adj
+                dist_eval.append(d_row)
 
 
 def rate(rows):
@@ -692,7 +713,7 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
     ok, fail, na, n, pct = rate(rows)
     ws["A2"] = (
         f"SUCCESS {ok}/{n} = {pct:.2f}% | FAIL {fail} | N/A {na} | "
-        "State-wise RCR only (AND → OR → adjust state RCR; districts inherit)"
+        "State RCR only: AND → OR → align Bhuvan → align DES"
     )
     if not rows:
         ws["A4"] = "No rows"
@@ -745,14 +766,14 @@ write_data_sheet(
     wb3,
     "State",
     state_rows,
-    "STATE — calibrate state-wise RCR (AND → OR → RCR adjust)",
+    "STATE — AND → OR → align Bhuvan → align DES (updates state RCR)",
     HDR,
 )
 write_data_sheet(
     wb3,
     "District",
     dist_eval,
-    "DISTRICT — uses STATE RCR only (no district RCR; AND → OR)",
+    "DISTRICT — shared state RCR only (AND → OR; no district RCR)",
     HDR3,
 )
 
@@ -783,21 +804,21 @@ write_data_sheet(
     wb3,
     "RCR Values",
     rcr_rows,
-    "STATE-WISE RCR only — updated to match AND/OR/adjust conditions",
+    "STATE-WISE RCR only — AND/OR then align Bhuvan else DES",
     HDR2,
 )
 
 ws_state = wb3["State"]
 ws_state["A3"] = (
-    "State RCR only. 1) AND  2) else OR  3) else RCR→Bhuvan  4) else RCR→DES. "
-    "Districts inherit the state RCR (no district-wise RCR)."
+    "State RCR only. 1) AND (±10% Bhuvan AND ±15% DES)  2) else OR  "
+    "3) else align RCR to Bhuvan  4) else align RCR to DES."
 )
 wb3["District"]["A3"] = (
-    "District rows use the updated state RCR. Bhuvan nil → state surplus pro-rated for "
-    "comparison only. RCR is never adjusted per district."
+    "Every district uses the updated state RCR. Missing district Bhuvan → state surplus "
+    "pro-rated for comparison. No district-wise RCR."
 )
 wb3["RCR Values"]["A3"] = (
-    "One RCR per State×Crop. Paste RCR final into Assumptions. No district RCR."
+    "One RCR per State×Crop. Paste RCR final into Assumptions."
 )
 
 # Also write updated Assumptions into a copy of the Location Analysis workbook
