@@ -514,16 +514,29 @@ def build(
         "Sheet residue (t)": None if m["res_s"] is None else round(m["res_s"], 2),
         "DES residue (t)": None if m["res_d"] is None else round(m["res_d"], 2),
         "Bhuvan surplus (t)": round(T, 2) if T is not None else None,
-        "Diff Sheet−Bhuvan (t)": None
+        "Diff amount Sheet−Bhuvan (t)": None
         if m["res_s"] is None or not T
         else round(m["res_s"] - T, 2),
-        "Diff Sheet−DES (t)": None
+        "Abs Diff amount Sheet−Bhuvan (t)": None
+        if m["res_s"] is None or not T
+        else round(abs(m["res_s"] - T), 2),
+        "Diff % Sheet vs Bhuvan": None if m["e_sb_disp"] is None else round(m["e_sb_disp"], 2),
+        "Abs Diff % Sheet vs Bhuvan": None
+        if m["e_sb_disp"] is None
+        else round(abs(m["e_sb_disp"]), 2),
+        "Diff amount Sheet−DES (t)": None
         if m["res_s"] is None or m["res_d"] is None
         else round(m["res_s"] - m["res_d"], 2),
-        "Diff % Sheet vs Bhuvan": None if m["e_sb_disp"] is None else round(m["e_sb_disp"], 2),
+        "Abs Diff amount Sheet−DES (t)": None
+        if m["res_s"] is None or m["res_d"] is None
+        else round(abs(m["res_s"] - m["res_d"]), 2),
         "Diff % Sheet vs DES": None if m["e_sd"] is None else round(m["e_sd"], 2),
+        "Abs Diff % Sheet vs DES": None if m["e_sd"] is None else round(abs(m["e_sd"]), 2),
         "Diff % DES vs Bhuvan": None if m["e_db"] is None else round(m["e_db"], 2),
         "Sheet/DES base gap %": None if m["base_gap"] is None else round(m["base_gap"], 2),
+        "Abs Sheet/DES base gap %": None
+        if m["base_gap"] is None
+        else round(abs(m["base_gap"]), 2),
         "Path": path,
         "Sheet↔Bhuvan within ±10%": ("YES" if m["b_ok"] else "NO")
         if m["has_b"]
@@ -817,7 +830,12 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
                 cell.fill = DES_F
             elif h == "Bhuvan surplus (t)":
                 cell.fill = BHU_F
-            elif str(h).startswith("Diff") or h == "Issue":
+            elif (
+                str(h).startswith("Diff")
+                or str(h).startswith("Abs Diff")
+                or str(h).startswith("Abs Sheet")
+                or h in ("Issue", "Sheet/DES base gap %", "Abs Sheet/DES base gap %")
+            ):
                 cell.fill = DIFF_F
             elif h in ("RCR final", "RCR original", "RCR final (state)", "RCR original (Assumptions)") and row.get("RCR adjusted") == "YES":
                 cell.fill = ADJ_F
@@ -840,7 +858,7 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
 
 
 def classify_issue(r):
-    """Human-readable issue for FAIL / N/A district rows."""
+    """Human-readable issue for FAIL / N/A district rows (includes % and amount)."""
     if r["Success"] is True:
         return ""
     if r["Success"] is None:
@@ -852,16 +870,25 @@ def classify_issue(r):
     b_ok = r.get("Sheet↔Bhuvan within ±10%") == "YES"
     d_ok = r.get("Sheet↔DES within ±20%") == "YES"
     gap = r.get("Sheet/DES base gap %")
+    gap_abs = r.get("Abs Sheet/DES base gap %")
+    bhu_pct = r.get("Diff % Sheet vs Bhuvan")
+    des_pct = r.get("Diff % Sheet vs DES")
+    bhu_amt = r.get("Diff amount Sheet−Bhuvan (t)")
+    des_amt = r.get("Diff amount Sheet−DES (t)")
+    detail = (
+        f"Bhuvan diff {bhu_pct}% / {bhu_amt} t; "
+        f"DES diff {des_pct}% / {des_amt} t; "
+        f"base gap {gap}% (|{gap_abs}|)"
+    )
     if has_b and has_d and not b_ok and not d_ok:
         return (
-            "FAIL — Sheet/DES base gap >±20% AND state RCR misses Bhuvan ±10% "
-            f"(base gap {gap}%)"
+            "FAIL — Sheet/DES base gap >±20% AND state RCR misses Bhuvan ±10%. " + detail
         )
     if has_d and not has_b and not d_ok:
-        return f"FAIL — no usable Bhuvan; Sheet/DES base gap >±20% (base gap {gap}%)"
+        return "FAIL — no usable Bhuvan; Sheet/DES base gap >±20%. " + detail
     if has_b and not has_d and not b_ok:
-        return "FAIL — no DES; state RCR misses Bhuvan ±10%"
-    return "FAIL — AND/OR miss with shared state RCR"
+        return "FAIL — no DES; state RCR misses Bhuvan ±10%. " + detail
+    return "FAIL — AND/OR miss with shared state RCR. " + detail
 
 
 # Enrich district rows with Issue
@@ -922,8 +949,6 @@ sum_ws["A19"] = "District FAIL issue counts"
 sum_ws["A19"].font = Font(bold=True)
 fail_issues = Counter()
 for r in dist_fails:
-    issue = r["Issue"].split(" (base gap")[0] if " (base gap" in r["Issue"] else r["Issue"]
-    # shorten key
     if "base gap >±20% AND" in r["Issue"]:
         key = "Base gap >20% AND Bhuvan miss (state RCR)"
     elif "no usable Bhuvan" in r["Issue"]:
@@ -931,7 +956,7 @@ for r in dist_fails:
     elif "no DES" in r["Issue"]:
         key = "No DES; Bhuvan miss"
     else:
-        key = r["Issue"][:80]
+        key = r["Issue"].split(". ")[0][:80]
     fail_issues[key] += 1
 for i, (k, v) in enumerate(fail_issues.most_common(), 20):
     sum_ws.cell(i, 1, k)
@@ -1044,7 +1069,13 @@ for r in state_rows:
             "Bhuvan surplus (t)": r["Bhuvan surplus (t)"],
             "Sheet residue (t)": r["Sheet residue (t)"],
             "Diff % Sheet vs Bhuvan": r["Diff % Sheet vs Bhuvan"],
+            "Abs Diff % Sheet vs Bhuvan": r["Abs Diff % Sheet vs Bhuvan"],
+            "Diff amount Sheet−Bhuvan (t)": r["Diff amount Sheet−Bhuvan (t)"],
+            "Abs Diff amount Sheet−Bhuvan (t)": r["Abs Diff amount Sheet−Bhuvan (t)"],
             "Diff % Sheet vs DES": r["Diff % Sheet vs DES"],
+            "Abs Diff % Sheet vs DES": r["Abs Diff % Sheet vs DES"],
+            "Diff amount Sheet−DES (t)": r["Diff amount Sheet−DES (t)"],
+            "Abs Diff amount Sheet−DES (t)": r["Abs Diff amount Sheet−DES (t)"],
             "Success": r["Success"],
             "Result": r["Result"],
         }
@@ -1071,11 +1102,20 @@ for r in dist_fails + dist_nas:
             "RCR final": r["RCR final"],
             "Sheet base": r["Sheet base"],
             "DES base": r["DES base"],
+            "Sheet residue (t)": r["Sheet residue (t)"],
+            "DES residue (t)": r["DES residue (t)"],
             "Bhuvan surplus (t)": r["Bhuvan surplus (t)"],
             "Bhuvan source": r["Bhuvan source"],
             "Diff % Sheet vs Bhuvan": r["Diff % Sheet vs Bhuvan"],
+            "Abs Diff % Sheet vs Bhuvan": r["Abs Diff % Sheet vs Bhuvan"],
+            "Diff amount Sheet−Bhuvan (t)": r["Diff amount Sheet−Bhuvan (t)"],
+            "Abs Diff amount Sheet−Bhuvan (t)": r["Abs Diff amount Sheet−Bhuvan (t)"],
             "Diff % Sheet vs DES": r["Diff % Sheet vs DES"],
+            "Abs Diff % Sheet vs DES": r["Abs Diff % Sheet vs DES"],
+            "Diff amount Sheet−DES (t)": r["Diff amount Sheet−DES (t)"],
+            "Abs Diff amount Sheet−DES (t)": r["Abs Diff amount Sheet−DES (t)"],
             "Sheet/DES base gap %": r["Sheet/DES base gap %"],
+            "Abs Sheet/DES base gap %": r["Abs Sheet/DES base gap %"],
             "Sheet↔Bhuvan within ±10%": r["Sheet↔Bhuvan within ±10%"],
             "Sheet↔DES within ±20%": r["Sheet↔DES within ±20%"],
             "Result": r["Result"],
