@@ -579,9 +579,75 @@ def district_inputs(st, crop):
     return rows, sv, area_based
 
 
-# --- STATE RCR ONLY ---
-# 1) AND  2) else OR  3) else align RCR to Bhuvan  4) else align RCR to DES
-# Then apply that one state RCR to every district (no district RCR).
+def optimize_state_rcr(rv0, sv, drows, ps_state, pd_state, T_state):
+    """
+    Pick one state RCR that maximises district OR success.
+    Candidates include: Assumptions RCR, state waterfall align (Bhuvan/DES),
+    district Bhuvan-exact stars and ±10% band endpoints.
+    """
+    # State waterfall fallback (AND → OR → Bhuvan → DES)
+    _, rv_water, _, _, _, path_w, _, _ = waterfall(
+        rv0, sv, ps_state, pd_state, T_state, allow_rcr_adjust=True
+    )
+    cands = set()
+    for rv in (rv0, rv_water):
+        if isinstance(rv, (int, float)) and rv > 0:
+            cands.add(float(rv))
+    if T_state > MIN_BHU and ps_state > 0 and sv > 0:
+        cands.add(float(T_state / (ps_state * sv)))
+
+    stars = []
+    for d in drows:
+        if d["T"] and d["T"] > MIN_BHU and d["ps"] > 0 and sv > 0:
+            star = float(d["T"] / (d["ps"] * sv))
+            stars.append(star)
+            cands.add(star)
+            cands.add(star * (1.0 - TOL_B / 100.0))
+            cands.add(star * (1.0 + TOL_B / 100.0))
+    if stars:
+        cands.add(float(median(stars)))
+        ss = sorted(set(stars))
+        for i in range(len(ss) - 1):
+            cands.add(0.5 * (ss[i] + ss[i + 1]))
+
+    def counts(rv):
+        or_n = and_n = bhu_n = 0
+        for d in drows:
+            m = metrics(rv, sv, d["ps"], d["pd"], d["T"])
+            if m["b_ok"]:
+                bhu_n += 1
+            if m["b_ok"] or m["d_ok"]:
+                or_n += 1
+            if m["b_ok"] and m["d_ok"]:
+                and_n += 1
+        return or_n, and_n, bhu_n
+
+    if not cands:
+        return float(rv0), path_w, "no candidates — keep Assumptions", counts(rv0)
+
+    med_star = float(median(stars)) if stars else float(rv0)
+
+    def key(rv):
+        or_n, and_n, bhu_n = counts(rv)
+        return (
+            or_n,
+            and_n,
+            bhu_n,
+            -abs(rv - med_star),
+            -abs(rv - float(rv0)),
+        )
+
+    best = max(cands, key=key)
+    or_n, and_n, bhu_n = counts(best)
+    note = (
+        f"optimized for districts: OR {or_n}/{len(drows)}, "
+        f"AND {and_n}, Bhuvan±10% {bhu_n}"
+    )
+    return best, "State RCR optimized for district OR", note, (or_n, and_n, bhu_n)
+
+
+# --- STATE RCR ONLY, optimized for district match ---
+# Choose one state RCR maximising district AND→OR; apply to all districts.
 state_rcr_final = {}
 state_rcr_meta = {}
 state_rows = []
@@ -603,37 +669,46 @@ for crop in BHUVAN_CROPS:
         )
         T_state = float(bhu_state.get(st, {}).get(crop, 0.0) or 0.0)
 
-        # STATE: AND → OR → align Bhuvan → align DES (updates state RCR)
+        chosen, path_opt, note, dist_counts = optimize_state_rcr(
+            rv0, sv, drows, ps_state, pd_state, T_state
+        )
+        adj = "YES" if abs(float(chosen) - float(rv0)) > 1e-12 else "NO"
+
+        # State row evaluated with optimized RCR (AND/OR; no further align)
         st_row = build(
             "State",
             st,
             "",
             crop,
-            rv0,
+            chosen,
             sv,
             ps_state,
             pd_state,
             T_state,
             area_based,
             "state_total",
-            "Assumptions state RCR",
-            allow_rcr_adjust=True,
+            "State RCR optimized for districts",
+            allow_rcr_adjust=False,
         )
         if not st_row:
             continue
-        chosen = st_row["RCR final"]
-        adj = st_row["RCR adjusted"]
+        st_row["RCR original"] = round(rv0, 6)
+        st_row["RCR final"] = round(float(chosen), 6)
+        st_row["RCR adjusted"] = adj
+        st_row["Path"] = path_opt if adj == "YES" else st_row["Path"]
+        st_row["Result"] = (st_row["Result"] or "") + f" | {note}"
         state_rcr_final[(st, crop)] = chosen
         state_rcr_meta[(st, crop)] = {
             "original": rv0,
             "final": chosen,
             "adjusted": adj,
-            "path": st_row["Path"],
+            "path": path_opt,
             "sf": sv,
+            "note": note,
+            "dist_counts": dist_counts,
         }
         state_rows.append(st_row)
 
-        # Districts: SAME state RCR — AND/OR only (never align per district)
         for d in drows:
             d_row = build(
                 "District",
@@ -647,14 +722,12 @@ for crop in BHUVAN_CROPS:
                 d["T"],
                 area_based,
                 d["bhu_src"],
-                "State RCR (shared)",
+                "State RCR optimized (shared)",
                 allow_rcr_adjust=False,
             )
             if d_row:
                 d_row["RCR original"] = round(rv0, 6)
-                d_row["RCR final"] = (
-                    round(float(chosen), 6) if isinstance(chosen, (int, float)) else chosen
-                )
+                d_row["RCR final"] = round(float(chosen), 6)
                 d_row["RCR adjusted"] = adj
                 dist_eval.append(d_row)
 
@@ -713,7 +786,7 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
     ok, fail, na, n, pct = rate(rows)
     ws["A2"] = (
         f"SUCCESS {ok}/{n} = {pct:.2f}% | FAIL {fail} | N/A {na} | "
-        "State RCR only: AND → OR → align Bhuvan → align DES"
+        "State RCR only — optimized for district OR (AND → OR)"
     )
     if not rows:
         ws["A4"] = "No rows"
@@ -766,14 +839,14 @@ write_data_sheet(
     wb3,
     "State",
     state_rows,
-    "STATE — AND → OR → align Bhuvan → align DES (updates state RCR)",
+    "STATE — RCR optimized for district OR match (one RCR per state×crop)",
     HDR,
 )
 write_data_sheet(
     wb3,
     "District",
     dist_eval,
-    "DISTRICT — shared state RCR only (AND → OR; no district RCR)",
+    "DISTRICT — shared optimized state RCR (AND → OR)",
     HDR3,
 )
 
@@ -804,21 +877,21 @@ write_data_sheet(
     wb3,
     "RCR Values",
     rcr_rows,
-    "STATE-WISE RCR only — AND/OR then align Bhuvan else DES",
+    "STATE-WISE RCR — optimized to maximise district OR success",
     HDR2,
 )
 
 ws_state = wb3["State"]
 ws_state["A3"] = (
-    "State RCR only. 1) AND (±10% Bhuvan AND ±15% DES)  2) else OR  "
-    "3) else align RCR to Bhuvan  4) else align RCR to DES."
+    "State RCR only. Chosen to maximise district OR (then AND, then Bhuvan±10%). "
+    "Candidates: Assumptions, state Bhuvan/DES align, district Bhuvan stars/bands."
 )
 wb3["District"]["A3"] = (
-    "Every district uses the updated state RCR. Missing district Bhuvan → state surplus "
-    "pro-rated for comparison. No district-wise RCR."
+    "Same optimized state RCR on every district. Missing Bhuvan → state surplus pro-rated. "
+    "No district-wise RCR."
 )
 wb3["RCR Values"]["A3"] = (
-    "One RCR per State×Crop. Paste RCR final into Assumptions."
+    "One RCR per State×Crop (district-optimized). Paste RCR final into Assumptions."
 )
 
 # Also write updated Assumptions into a copy of the Location Analysis workbook
