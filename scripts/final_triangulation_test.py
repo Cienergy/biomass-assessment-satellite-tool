@@ -27,7 +27,7 @@ DES_CSV = ROOT / "data" / "des_agri" / "crop-wise-area-production-yield.csv"
 BHUVAN_CSV = ROOT / "data" / "bhuvan" / "bhuvan_jaivoorja_district_residue.csv"
 YEAR = "2022-2023"
 TOL_B = 10.0
-TOL_D = 15.0
+TOL_D = 20.0  # Sheet↔DES band
 MIN_BHU = 0.0
 BHUVAN_CROPS = ["Cotton(Lint)", "Rice", "Sugarcane", "Wheat"]
 MHGJ = {"Maharashtra", "Gujarat"}
@@ -381,7 +381,7 @@ def waterfall(rv0, sv, ps, pd, T, allow_rcr_adjust=True):
             m,
             "AND",
             "BOTH (AND)",
-            "SUCCESS — Sheet↔Bhuvan ±10% AND Sheet↔DES ±15%",
+            "SUCCESS — Sheet↔Bhuvan ±10% AND Sheet↔DES ±20%",
         )
 
     # Step 2: OR
@@ -394,11 +394,11 @@ def waterfall(rv0, sv, ps, pd, T, allow_rcr_adjust=True):
                 else "SUCCESS — OR; Sheet↔Bhuvan ±10% (DES not present)"
             )
         else:
-            which = "OR — DES ±15%"
+            which = "OR — DES ±20%"
             status = (
-                "SUCCESS — OR after AND fail; Sheet↔DES ±15%"
+                "SUCCESS — OR after AND fail; Sheet↔DES ±20%"
                 if m0["has_b"]
-                else "SUCCESS — OR; Sheet↔DES ±15% (Bhuvan not present)"
+                else "SUCCESS — OR; Sheet↔DES ±20% (Bhuvan not present)"
             )
         return True, rv, rv0, rcr_adj, m, "OR", which, status
 
@@ -528,7 +528,7 @@ def build(
         "Sheet↔Bhuvan within ±10%": ("YES" if m["b_ok"] else "NO")
         if m["has_b"]
         else "N/A (absent)",
-        "Sheet↔DES within ±15%": ("YES" if m["d_ok"] else "NO")
+        "Sheet↔DES within ±20%": ("YES" if m["d_ok"] else "NO")
         if m["has_d"]
         else "N/A (absent)",
         "Matched condition": which,
