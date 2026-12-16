@@ -783,11 +783,15 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
     ws["A1"] = title
     ws["A1"].font = TITLE
     ws.merge_cells("A1:H1")
-    ok, fail, na, n, pct = rate(rows)
-    ws["A2"] = (
-        f"SUCCESS {ok}/{n} = {pct:.2f}% | FAIL {fail} | N/A {na} | "
-        "State RCR only — optimized for district OR (AND → OR)"
-    )
+    has_success = bool(rows) and "Success" in rows[0]
+    if has_success:
+        ok, fail, na, n, pct = rate(rows)
+        ws["A2"] = (
+            f"SUCCESS {ok}/{n} = {pct:.2f}% | FAIL {fail} | N/A {na} | "
+            "State RCR only — optimized for district OR (AND → OR)"
+        )
+    else:
+        ws["A2"] = f"{len(rows)} rows | State RCR only — Bhuvan ±10% · DES ±20%"
     if not rows:
         ws["A4"] = "No rows"
         return ws
@@ -800,6 +804,7 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
         cell.border = thin
     ws.row_dimensions[4].height = 36
     for ri, row in enumerate(rows, 5):
+        succ = row.get("Success")
         for ci, h in enumerate(headers, 1):
             val = row[h]
             if h == "Success":
@@ -812,16 +817,21 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
                 cell.fill = DES_F
             elif h == "Bhuvan surplus (t)":
                 cell.fill = BHU_F
-            elif str(h).startswith("Diff"):
+            elif str(h).startswith("Diff") or h == "Issue":
                 cell.fill = DIFF_F
-            elif h in ("RCR final", "RCR original") and row.get("RCR adjusted") == "YES":
+            elif h in ("RCR final", "RCR original", "RCR final (state)", "RCR original (Assumptions)") and row.get("RCR adjusted") == "YES":
                 cell.fill = ADJ_F
-            if h in ("Result", "Success", "Matched condition", "Path", "RCR adjusted"):
-                cell.fill = (
-                    PASS_F
-                    if row["Success"] is True
-                    else (FAIL_F if row["Success"] is False else SKIP_F)
-                )
+            if h in ("Result", "Success", "Matched condition", "Path", "RCR adjusted", "Issue"):
+                if succ is True:
+                    cell.fill = PASS_F
+                elif succ is False:
+                    cell.fill = FAIL_F
+                elif succ is None and "Success" in row:
+                    cell.fill = SKIP_F
+                elif h == "Issue" and row.get("Issue", "").startswith("N/A"):
+                    cell.fill = SKIP_F
+                elif h == "Issue" and row.get("Issue", "").startswith("FAIL"):
+                    cell.fill = FAIL_F
     for i, h in enumerate(headers, 1):
         ws.column_dimensions[get_column_letter(i)].width = max(11, min(30, len(str(h)) + 1))
     ws.auto_filter.ref = f"A4:{get_column_letter(len(headers))}{4 + len(rows)}"
@@ -829,11 +839,136 @@ def write_data_sheet(wb, name, rows, title, fill=HDR):
     return ws
 
 
-# --- Primary deliverable: 3 sheets only ---
+def classify_issue(r):
+    """Human-readable issue for FAIL / N/A district rows."""
+    if r["Success"] is True:
+        return ""
+    if r["Success"] is None:
+        return "N/A — neither usable Bhuvan nor DES"
+    T = r.get("Bhuvan surplus (t)") or 0
+    D = r.get("DES base")
+    has_b = T is not None and float(T) > 0
+    has_d = D is not None and float(D) > 0
+    b_ok = r.get("Sheet↔Bhuvan within ±10%") == "YES"
+    d_ok = r.get("Sheet↔DES within ±20%") == "YES"
+    gap = r.get("Sheet/DES base gap %")
+    if has_b and has_d and not b_ok and not d_ok:
+        return (
+            "FAIL — Sheet/DES base gap >±20% AND state RCR misses Bhuvan ±10% "
+            f"(base gap {gap}%)"
+        )
+    if has_d and not has_b and not d_ok:
+        return f"FAIL — no usable Bhuvan; Sheet/DES base gap >±20% (base gap {gap}%)"
+    if has_b and not has_d and not b_ok:
+        return "FAIL — no DES; state RCR misses Bhuvan ±10%"
+    return "FAIL — AND/OR miss with shared state RCR"
+
+
+# Enrich district rows with Issue
+for r in dist_eval:
+    r["Issue"] = classify_issue(r)
+
+dist_fails = [r for r in dist_eval if r["Success"] is False]
+dist_nas = [r for r in dist_eval if r["Success"] is None]
+dist_ok = [r for r in dist_eval if r["Success"] is True]
+mhgj_dist_rows = [r for r in dist_eval if r["State"] in MHGJ]
+mhgj_state_rows = [r for r in state_rows if r["State"] in MHGJ]
+
+# --- Full deliverable workbook ---
 wb3 = Workbook()
-# remove default; write_data_sheet creates sheets
 default = wb3.active
 wb3.remove(default)
+
+# Summary
+sum_ws = wb3.create_sheet("Summary", 0)
+sum_ws["A1"] = "Triangulation full report — State RCR only"
+sum_ws["A1"].font = TITLE
+sum_ws.merge_cells("A1:F1")
+sum_ws["A2"] = "Bands: Bhuvan ±10% · DES ±20%  |  Logic: AND → else OR  |  RCR: one per state×crop (optimized for district OR)"
+sum_ws["A3"] = "Missing district Bhuvan → state surplus pro-rated for comparison only. No district-wise RCR."
+
+sum_ws["A5"] = "Success rates"
+sum_ws["A5"].font = Font(bold=True, size=12)
+for i, h in enumerate(
+    ["Scope", "Successful", "Failed", "N/A", "Scored", "Success %"], 1
+):
+    c = sum_ws.cell(6, i, h)
+    c.font = HDRF
+    c.fill = HDR
+    c.border = thin
+for ri, (name, ok, fail, na, n, pct) in enumerate(
+    [
+        ("State", s_ok, s_fail, s_na, s_n, s_pct),
+        ("District", d_ok, d_fail, d_na, d_n, d_pct),
+        ("MH+GJ State", ms_ok, ms_fail, ms_na, ms_n, ms_pct),
+        ("MH+GJ District", md_ok, md_fail, md_na, md_n, md_pct),
+        ("MH+GJ ALL", m_ok, m_fail, m_na, m_n, m_pct),
+        ("ALL (state+district)", a_ok, a_fail, a_na, a_n, a_pct),
+    ],
+    7,
+):
+    for ci, v in enumerate([name, ok, fail, na, n, round(pct, 2)], 1):
+        cell = sum_ws.cell(ri, ci, v)
+        cell.border = thin
+    sum_ws.cell(ri, 6).fill = PASS_F if pct >= 95 else FAIL_F
+
+sum_ws["A14"] = "District path mix (success)"
+sum_ws["A14"].font = Font(bold=True)
+for i, (k, v) in enumerate(Counter(r["Path"] for r in dist_ok).most_common(), 15):
+    sum_ws.cell(i, 1, k)
+    sum_ws.cell(i, 2, v)
+
+sum_ws["A19"] = "District FAIL issue counts"
+sum_ws["A19"].font = Font(bold=True)
+fail_issues = Counter()
+for r in dist_fails:
+    issue = r["Issue"].split(" (base gap")[0] if " (base gap" in r["Issue"] else r["Issue"]
+    # shorten key
+    if "base gap >±20% AND" in r["Issue"]:
+        key = "Base gap >20% AND Bhuvan miss (state RCR)"
+    elif "no usable Bhuvan" in r["Issue"]:
+        key = "No Bhuvan; DES gap >20%"
+    elif "no DES" in r["Issue"]:
+        key = "No DES; Bhuvan miss"
+    else:
+        key = r["Issue"][:80]
+    fail_issues[key] += 1
+for i, (k, v) in enumerate(fail_issues.most_common(), 20):
+    sum_ws.cell(i, 1, k)
+    sum_ws.cell(i, 2, v)
+
+sum_ws["A25"] = "District FAIL by state"
+sum_ws["A25"].font = Font(bold=True)
+for i, (k, v) in enumerate(Counter(r["State"] for r in dist_fails).most_common(), 26):
+    sum_ws.cell(i, 1, k)
+    sum_ws.cell(i, 2, v)
+
+sum_ws["A31"] = "District FAIL by crop"
+sum_ws["A31"].font = Font(bold=True)
+for i, (k, v) in enumerate(Counter(r["Crop"] for r in dist_fails).most_common(), 32):
+    sum_ws.cell(i, 1, k)
+    sum_ws.cell(i, 2, v)
+
+sum_ws["A37"] = "N/A"
+sum_ws["A37"].font = Font(bold=True)
+sum_ws["A38"] = "Neither usable Bhuvan nor DES"
+sum_ws["B38"] = len(dist_nas)
+
+sum_ws["A40"] = "Rules"
+sum_ws["A40"].font = Font(bold=True)
+for i, line in enumerate(
+    [
+        "1. One state-wise RCR per State×Crop (no district RCR)",
+        "2. SUCCESS if AND (Bhuvan±10% AND DES±20%), else OR (either band)",
+        "3. State RCR chosen to maximise district OR hits",
+        "4. Sheet↔DES % = Sheet/DES base gap (RCR cancels) — cannot fix gap>20% via RCR",
+        "5. Missing district Bhuvan → T_dist = T_state × (Sheet_dist/Sheet_state)",
+    ],
+    41,
+):
+    sum_ws.cell(i, 1, line)
+sum_ws.column_dimensions["A"].width = 70
+sum_ws.column_dimensions["B"].width = 14
 
 write_data_sheet(
     wb3,
@@ -846,13 +981,50 @@ write_data_sheet(
     wb3,
     "District",
     dist_eval,
-    "DISTRICT — shared optimized state RCR (AND → OR)",
+    "DISTRICT — all districts with Issue column",
     HDR3,
 )
+write_data_sheet(
+    wb3,
+    "District_Success",
+    dist_ok,
+    "DISTRICT — SUCCESS only (AND or OR)",
+    HDR2,
+)
+write_data_sheet(
+    wb3,
+    "District_Fails",
+    dist_fails,
+    "DISTRICT — FAILS with issue reason",
+    PatternFill("solid", "FFC62828"),
+)
+write_data_sheet(
+    wb3,
+    "District_NA",
+    dist_nas,
+    "DISTRICT — N/A (neither Bhuvan nor DES)",
+    PatternFill("solid", "FFEF6C00"),
+)
+write_data_sheet(
+    wb3,
+    "MH_GJ_District",
+    mhgj_dist_rows,
+    "MH+GJ districts only",
+    HDR3,
+)
+write_data_sheet(
+    wb3,
+    "MH_GJ_State",
+    mhgj_state_rows,
+    "MH+GJ state only",
+    HDR,
+)
 
-# RCR Values sheet: STATE-WISE ONLY
 rcr_rows = []
 for r in state_rows:
+    meta = state_rcr_meta.get((r["State"], r["Crop"]), {})
+    note = meta.get("note", "")
+    dc = meta.get("dist_counts")
     rcr_rows.append(
         {
             "State": r["State"],
@@ -863,38 +1035,92 @@ for r in state_rows:
             "RCR final (state)": r["RCR final"],
             "RCR adjusted": r["RCR adjusted"],
             "Path": r["Path"],
+            "District OR / AND / Bhuvan hits": (
+                f"{dc[0]}/{dc[1]}/{dc[2]}" if dc else ""
+            ),
+            "Optimize note": note,
             "Sheet base": r["Sheet base"],
             "DES base": r["DES base"],
             "Bhuvan surplus (t)": r["Bhuvan surplus (t)"],
             "Sheet residue (t)": r["Sheet residue (t)"],
             "Diff % Sheet vs Bhuvan": r["Diff % Sheet vs Bhuvan"],
             "Diff % Sheet vs DES": r["Diff % Sheet vs DES"],
-            "Result": r["Result"],
             "Success": r["Success"],
+            "Result": r["Result"],
         }
     )
 write_data_sheet(
     wb3,
     "RCR Values",
     rcr_rows,
-    "STATE-WISE RCR — optimized to maximise district OR success",
+    "STATE-WISE RCR — optimized for district OR (paste into Assumptions)",
     HDR2,
 )
 
-ws_state = wb3["State"]
-ws_state["A3"] = (
-    "State RCR only. Chosen to maximise district OR (then AND, then Bhuvan±10%). "
-    "Candidates: Assumptions, state Bhuvan/DES align, district Bhuvan stars/bands."
-)
-wb3["District"]["A3"] = (
-    "Same optimized state RCR on every district. Missing Bhuvan → state surplus pro-rated. "
-    "No district-wise RCR."
-)
-wb3["RCR Values"]["A3"] = (
-    "One RCR per State×Crop (district-optimized). Paste RCR final into Assumptions."
+# Issue breakdown detail rows
+issue_rows = []
+for r in dist_fails + dist_nas:
+    issue_rows.append(
+        {
+            "State": r["State"],
+            "District": r["District"],
+            "Crop": r["Crop"],
+            "Success": r["Success"],
+            "Issue": r["Issue"],
+            "Path": r["Path"],
+            "RCR final": r["RCR final"],
+            "Sheet base": r["Sheet base"],
+            "DES base": r["DES base"],
+            "Bhuvan surplus (t)": r["Bhuvan surplus (t)"],
+            "Bhuvan source": r["Bhuvan source"],
+            "Diff % Sheet vs Bhuvan": r["Diff % Sheet vs Bhuvan"],
+            "Diff % Sheet vs DES": r["Diff % Sheet vs DES"],
+            "Sheet/DES base gap %": r["Sheet/DES base gap %"],
+            "Sheet↔Bhuvan within ±10%": r["Sheet↔Bhuvan within ±10%"],
+            "Sheet↔DES within ±20%": r["Sheet↔DES within ±20%"],
+            "Result": r["Result"],
+        }
+    )
+write_data_sheet(
+    wb3,
+    "Issues_Detail",
+    issue_rows,
+    "All FAIL + N/A districts with issue classification",
+    PatternFill("solid", "FF6A1B9A"),
 )
 
-# Also write updated Assumptions into a copy of the Location Analysis workbook
+readme = wb3.create_sheet("README")
+readme["A1"] = "Workbook contents"
+readme["A1"].font = TITLE
+for i, line in enumerate(
+    [
+        "",
+        "Summary — rates, fail issue counts, rules",
+        "State — state-level triangulation",
+        "District — every district×crop (with Issue column)",
+        "District_Success / District_Fails / District_NA — splits",
+        "MH_GJ_State / MH_GJ_District — Maharashtra + Gujarat only",
+        "RCR Values — one state RCR per State×Crop (original + final)",
+        "Issues_Detail — FAIL+N/A with full diagnostics",
+        "",
+        f"District AND/OR hit: {d_ok}/{d_n} = {d_pct:.2f}%",
+        f"MH+GJ ALL: {m_ok}/{m_n} = {m_pct:.2f}%",
+        "Bands: Bhuvan ±10%, DES ±20%",
+    ],
+    2,
+):
+    readme.cell(i, 1, line)
+readme.column_dimensions["A"].width = 80
+
+wb3["State"]["A3"] = (
+    "State RCR only. Chosen to maximise district OR (then AND, then Bhuvan±10%)."
+)
+wb3["District"]["A3"] = (
+    "Shared state RCR. See Issue column for FAIL/N/A reason. Filter Path / Success."
+)
+wb3["RCR Values"]["A3"] = "Paste RCR final (state) into Assumptions. No district RCR."
+
+# Assumptions copy with updated RCRs
 wb_assump = load_workbook(DEST)
 ws_a_out = wb_assump["Assumptions"]
 updated_n = 0
@@ -913,12 +1139,12 @@ assump_out = ROOT / "data" / "Location_Analysis_State_RCR_updated.xlsx"
 wb_assump.save(assump_out)
 shutil.copy(assump_out, ART / "Location_Analysis_State_RCR_updated.xlsx")
 
-out3 = ROOT / "data" / "Triangulation_State_District_RCR.xlsx"
+out3 = ROOT / "data" / "Triangulation_Full_Report.xlsx"
 wb3.save(out3)
-shutil.copy(out3, ART / "Triangulation_State_District_RCR.xlsx")
-
-# Keep Final_Triangulation + Differences as copies of the same 3-sheet book for continuity
+shutil.copy(out3, ART / "Triangulation_Full_Report.xlsx")
+# Also keep prior filenames pointing at the full report
 for name in (
+    "Triangulation_State_District_RCR.xlsx",
     "Final_Triangulation_Test_MH_GJ.xlsx",
     "Data_Triangulation_Differences.xlsx",
 ):
