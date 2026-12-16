@@ -44,21 +44,21 @@ Gujarat,Chhota Udepur,Wheat,0.168845,0.168845,0.099,0.0,2947.0,0.0,,Chhotaudepur
 Gujarat,Chhotaudepur,Cotton(Lint),2.756226,2.756226,0.6,0.0,103793.0,0.0,,Chhotaudepur,fallback_state
 Gujarat,Chhotaudepur,Rice,1.376,1.376,0.099,0.0,41004.0,0.0,,Chhotaudepur,fallback_state
 Gujarat,Chhotaudepur,Wheat,0.168845,0.168845,0.099,0.0,2947.0,0.0,,Chhotaudepur,fallback_state
-Gujarat,Dahod,Cotton(Lint),2.756226,2.756226,0.6,0.0,349.0,510.0,Dahod,Dahod,fallback_state
+Gujarat,Dahod,Cotton(Lint),2.756226,2.43553,0.6,0.0,349.0,510.0,Dahod,Dahod,des_exact_no_sheet
 Gujarat,Dahod,Rice,1.376,1.376,0.099,0.0,54527.0,0.0,Dahod,Dahod,fallback_state
 Gujarat,Dahod,Wheat,0.168845,0.179388,0.099,0.0,157663.0,2800.0,Dahod,Dahod,des_exact_no_sheet
 Gujarat,Dang,Cotton(Lint),2.756226,2.756226,0.6,0.0,0.0,20.0,The Dangs,Dangs,fallback_state
 Gujarat,Dang,Rice,1.376,1.376,0.099,0.0,100082.0,0.0,The Dangs,Dangs,fallback_state
-Gujarat,Dang,Sugarcane,0.041996,0.041996,0.28,15451.33,24928.0,210.0,The Dangs,Dangs,no_bhuvan_keep_state
+Gujarat,Dang,Sugarcane,0.041996,0.04854,0.28,15451.33,24928.0,210.0,The Dangs,Dangs,sheet_exact_bhuvan
 Gujarat,Dang,Wheat,0.168845,0.168845,0.099,0.0,113.0,0.0,The Dangs,Dangs,fallback_state
 Gujarat,Dangs,Rice,1.376,1.376,0.099,0.0,100082.0,0.0,The Dangs,Dangs,fallback_state
-Gujarat,Dangs,Sugarcane,0.041996,0.041996,0.28,0.0,24928.0,210.0,The Dangs,Dangs,fallback_state
+Gujarat,Dangs,Sugarcane,0.041996,0.030087,0.28,0.0,24928.0,210.0,The Dangs,Dangs,des_exact_no_sheet
 Gujarat,Dangs,Wheat,0.168845,0.168845,0.099,0.0,113.0,0.0,The Dangs,Dangs,fallback_state
 Gujarat,Devbhumi Dwarka,Cotton(Lint),2.756226,2.756226,0.6,6428.67,10219.0,0.0,,Devbhumi Dwarka,no_bhuvan_keep_state
 Gujarat,Devbhumi Dwarka,Rice,1.376,1.376,0.099,0.0,0.0,0.0,,Devbhumi Dwarka,fallback_state
 Gujarat,Devbhumi Dwarka,Sugarcane,0.041996,0.041996,0.28,0.0,0.0,0.0,,Devbhumi Dwarka,fallback_state
 Gujarat,Devbhumi Dwarka,Wheat,0.168845,0.168845,0.099,0.0,32326.0,0.0,,Devbhumi Dwarka,fallback_state
-Gujarat,Dohad,Cotton(Lint),2.756226,2.756226,0.6,298.99,349.0,510.0,Dahod,Dahod,no_bhuvan_keep_state
+Gujarat,Dohad,Cotton(Lint),2.756226,2.842904,0.6,298.99,349.0,510.0,Dahod,Dahod,sheet_exact_bhuvan
 Gujarat,Dohad,Rice,1.376,1.376,0.099,0.0,54527.0,0.0,Dahod,Dahod,fallback_state
 Gujarat,Dohad,Sugarcane,0.041996,0.041996,0.28,0.0,0.0,0.0,Dahod,Dahod,fallback_state
 Gujarat,Dohad,Wheat,0.168845,0.179388,0.099,0.0,157663.0,2800.0,Dahod,Dahod,des_exact_no_sheet
@@ -139,7 +139,7 @@ Gujarat,Tapi,Rice,1.376,1.376,0.099,0.0,395188.0,0.0,,Tapi,fallback_state
 Gujarat,Tapi,Sugarcane,0.041996,0.041996,0.28,2058575.33,2135403.0,0.0,,Tapi,no_bhuvan_keep_state
 Gujarat,Tapi,Wheat,0.168845,0.168845,0.099,0.0,12104.0,0.0,,Tapi,fallback_state
 Gujarat,The Dangs,Cotton(Lint),2.756226,2.756226,0.6,0.0,0.0,20.0,The Dangs,Dangs,fallback_state
-Gujarat,The Dangs,Sugarcane,0.041996,0.041996,0.28,0.0,24928.0,210.0,The Dangs,Dangs,fallback_state
+Gujarat,The Dangs,Sugarcane,0.041996,0.030087,0.28,0.0,24928.0,210.0,The Dangs,Dangs,des_exact_no_sheet
 Gujarat,Vadodara,Cotton(Lint),2.756226,7.886371,0.6,78635.66,81686.0,372090.0,Vadodara,Vadodara,sheet_exact_bhuvan
 Gujarat,Vadodara,Rice,1.376,1.376,0.099,0.0,141682.0,0.0,Vadodara,Vadodara,fallback_state
 Gujarat,Vadodara,Sugarcane,0.041996,0.769103,0.28,51126.33,12622.0,11010.0,Vadodara,Vadodara,sheet_exact_bhuvan
@@ -150,387 +150,387 @@ Gujarat,Valsad,Sugarcane,0.041996,0.23629,0.28,390863.33,400812.0,25860.0,Valsad
 Gujarat,Valsad,Wheat,0.168845,0.168845,0.099,0.0,0.0,0.0,Valsad,Valsad,fallback_state
 Madhya Pradesh,Agar-Malwa,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,Agar-Malwa,fallback_state
 Madhya Pradesh,Agar-Malwa,Rice,0.668749,0.668749,0.04,7.0,14.0,0.0,,Agar-Malwa,no_bhuvan_keep_state
-Madhya Pradesh,Agar-Malwa,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,,Agar-Malwa,fallback_state
+Madhya Pradesh,Agar-Malwa,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,,Agar-Malwa,fallback_state
 Madhya Pradesh,Agar-Malwa,Wheat,0.491264,0.491264,0.2,517471.0,328316.0,0.0,,Agar-Malwa,no_bhuvan_keep_state
 Madhya Pradesh,Alirajpur,Cotton(Lint),0.433193,0.433193,0.85,0.0,22403.0,0.0,,Alirajpur,fallback_state
 Madhya Pradesh,Alirajpur,Rice,0.668749,0.668749,0.04,10895.0,9876.0,0.0,,Alirajpur,no_bhuvan_keep_state
-Madhya Pradesh,Alirajpur,Sugarcane,0.3,0.3,0.28,87.68,6.0,0.0,,Alirajpur,no_bhuvan_keep_state
+Madhya Pradesh,Alirajpur,Sugarcane,0.00025843,0.00025843,0.28,87.68,6.0,0.0,,Alirajpur,no_bhuvan_keep_state
 Madhya Pradesh,Alirajpur,Wheat,0.491264,0.491264,0.2,127954.0,93960.0,0.0,,Alirajpur,no_bhuvan_keep_state
 Madhya Pradesh,Anuppur,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Anuppur,Anuppur,fallback_state
 Madhya Pradesh,Anuppur,Rice,0.668749,1.0863,0.04,402283.0,320000.0,17480.0,Anuppur,Anuppur,sheet_exact_bhuvan
-Madhya Pradesh,Anuppur,Sugarcane,0.3,0.3,0.28,0.0,31.0,0.0,Anuppur,Anuppur,fallback_state
+Madhya Pradesh,Anuppur,Sugarcane,0.00025843,0.00025843,0.28,0.0,31.0,0.0,Anuppur,Anuppur,fallback_state
 Madhya Pradesh,Anuppur,Wheat,0.491264,0.464934,0.2,40866.0,39453.0,3800.0,Anuppur,Anuppur,sheet_exact_bhuvan
 Madhya Pradesh,Ashoknagar,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Ashoknagar,Ashoknagar,fallback_state
 Madhya Pradesh,Ashoknagar,Rice,0.668749,0.668749,0.04,117320.0,74908.0,0.0,Ashoknagar,Ashoknagar,no_bhuvan_keep_state
-Madhya Pradesh,Ashoknagar,Sugarcane,0.3,0.3,0.28,1082.83,478.0,0.0,Ashoknagar,Ashoknagar,no_bhuvan_keep_state
+Madhya Pradesh,Ashoknagar,Sugarcane,0.00025843,0.00025843,0.28,1082.83,478.0,0.0,Ashoknagar,Ashoknagar,no_bhuvan_keep_state
 Madhya Pradesh,Ashoknagar,Wheat,0.491264,0.793467,0.2,508969.0,424426.0,80770.0,Ashoknagar,Ashoknagar,sheet_exact_bhuvan
 Madhya Pradesh,Balaghat,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Balaghat,Balaghat,fallback_state
 Madhya Pradesh,Balaghat,Rice,0.668749,1.694205,0.04,1154819.0,897617.0,78260.0,Balaghat,Balaghat,sheet_exact_bhuvan
-Madhya Pradesh,Balaghat,Sugarcane,0.3,0.3,0.28,52122.0,15557.0,0.0,Balaghat,Balaghat,no_bhuvan_keep_state
+Madhya Pradesh,Balaghat,Sugarcane,0.00025843,0.00025843,0.28,52122.0,15557.0,0.0,Balaghat,Balaghat,no_bhuvan_keep_state
 Madhya Pradesh,Balaghat,Wheat,0.491264,0.37106,0.2,103622.0,108624.0,7690.0,Balaghat,Balaghat,sheet_exact_bhuvan
 Madhya Pradesh,Barwani,Cotton(Lint),0.433193,0.486023,0.85,0.0,90095.0,37220.0,Barwani,Barwani,des_exact_no_sheet
 Madhya Pradesh,Barwani,Rice,0.668749,0.668749,0.04,288.0,507.0,0.0,Barwani,Barwani,no_bhuvan_keep_state
-Madhya Pradesh,Barwani,Sugarcane,0.3,0.3,0.28,86292.0,35743.0,100.0,Barwani,Barwani,no_bhuvan_keep_state
+Madhya Pradesh,Barwani,Sugarcane,0.00025843,0.00413877,0.28,86292.0,35743.0,100.0,Barwani,Barwani,sheet_exact_bhuvan
 Madhya Pradesh,Barwani,Wheat,0.491264,0.444796,0.2,500566.0,426174.0,44530.0,Barwani,Barwani,sheet_exact_bhuvan
 Madhya Pradesh,Betul,Cotton(Lint),0.433193,1.441643,0.85,0.0,1575.0,1930.0,Betul,Betul,des_exact_no_sheet
 Madhya Pradesh,Betul,Rice,0.668749,0.668749,0.04,166426.0,96349.0,0.0,Betul,Betul,no_bhuvan_keep_state
-Madhya Pradesh,Betul,Sugarcane,0.3,0.3,0.28,1388406.87,167912.0,0.0,Betul,Betul,no_bhuvan_keep_state
+Madhya Pradesh,Betul,Sugarcane,0.00025843,0.00025843,0.28,1388406.87,167912.0,0.0,Betul,Betul,no_bhuvan_keep_state
 Madhya Pradesh,Betul,Wheat,0.491264,0.357688,0.2,967602.0,807394.0,69220.0,Betul,Betul,sheet_exact_bhuvan
 Madhya Pradesh,Bhind,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Bhind,Bhind,fallback_state
 Madhya Pradesh,Bhind,Rice,0.668749,0.668749,0.04,224306.0,109708.0,0.0,Bhind,Bhind,no_bhuvan_keep_state
-Madhya Pradesh,Bhind,Sugarcane,0.3,0.3,0.28,370.56,49.0,0.0,Bhind,Bhind,no_bhuvan_keep_state
+Madhya Pradesh,Bhind,Sugarcane,0.00025843,0.00025843,0.28,370.56,49.0,0.0,Bhind,Bhind,no_bhuvan_keep_state
 Madhya Pradesh,Bhind,Wheat,0.491264,0.708077,0.2,660592.0,439347.0,93550.0,Bhind,Bhind,sheet_exact_bhuvan
 Madhya Pradesh,Bhopal,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Bhopal,Bhopal,fallback_state
 Madhya Pradesh,Bhopal,Rice,0.668749,0.668749,0.04,128258.0,84872.0,0.0,Bhopal,Bhopal,no_bhuvan_keep_state
-Madhya Pradesh,Bhopal,Sugarcane,0.3,0.3,0.28,0.0,72.0,0.0,Bhopal,Bhopal,fallback_state
+Madhya Pradesh,Bhopal,Sugarcane,0.00025843,0.00025843,0.28,0.0,72.0,0.0,Bhopal,Bhopal,fallback_state
 Madhya Pradesh,Bhopal,Wheat,0.491264,0.936595,0.2,566627.0,501398.0,106140.0,Bhopal,Bhopal,sheet_exact_bhuvan
 Madhya Pradesh,Burhanpur,Cotton(Lint),0.433193,0.781128,0.85,0.0,26342.0,17490.0,Burhanpur,Burhanpur,des_exact_no_sheet
 Madhya Pradesh,Burhanpur,Rice,0.668749,0.668749,0.04,709.0,1054.0,0.0,Burhanpur,Burhanpur,no_bhuvan_keep_state
-Madhya Pradesh,Burhanpur,Sugarcane,0.3,0.3,0.28,147125.27,35168.0,360.0,Burhanpur,Burhanpur,no_bhuvan_keep_state
+Madhya Pradesh,Burhanpur,Sugarcane,0.00025843,0.00873891,0.28,147125.27,35168.0,360.0,Burhanpur,Burhanpur,sheet_exact_bhuvan
 Madhya Pradesh,Burhanpur,Wheat,0.491264,0.81661,0.2,53269.0,72348.0,8700.0,Burhanpur,Burhanpur,sheet_exact_bhuvan
 Madhya Pradesh,Chhatarpur,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Chhatarpur,Chhatarpur,fallback_state
-Madhya Pradesh,Chhatarpur,Rice,0.668749,0.668749,0.04,4362.0,3576.0,890.0,Chhatarpur,Chhatarpur,no_bhuvan_keep_state
-Madhya Pradesh,Chhatarpur,Sugarcane,0.3,0.3,0.28,436.26,61.0,0.0,Chhatarpur,Chhatarpur,no_bhuvan_keep_state
+Madhya Pradesh,Chhatarpur,Rice,0.668749,5.100871,0.04,4362.0,3576.0,890.0,Chhatarpur,Chhatarpur,sheet_exact_bhuvan
+Madhya Pradesh,Chhatarpur,Sugarcane,0.00025843,0.00025843,0.28,436.26,61.0,0.0,Chhatarpur,Chhatarpur,no_bhuvan_keep_state
 Madhya Pradesh,Chhatarpur,Wheat,0.491264,0.409249,0.2,1101775.0,852926.0,90180.0,Chhatarpur,Chhatarpur,sheet_exact_bhuvan
 Madhya Pradesh,Chhindwara,Cotton(Lint),0.433193,0.256745,0.85,0.0,59386.0,12960.0,Chhindwara,Chhindwara,des_exact_no_sheet
 Madhya Pradesh,Chhindwara,Rice,0.668749,0.914072,0.04,104204.0,104852.0,3810.0,Chhindwara,Chhindwara,sheet_exact_bhuvan
-Madhya Pradesh,Chhindwara,Sugarcane,0.3,0.3,0.28,369166.48,36153.0,0.0,Chhindwara,Chhindwara,no_bhuvan_keep_state
+Madhya Pradesh,Chhindwara,Sugarcane,0.00025843,0.00025843,0.28,369166.48,36153.0,0.0,Chhindwara,Chhindwara,no_bhuvan_keep_state
 Madhya Pradesh,Chhindwara,Wheat,0.491264,0.461887,0.2,1045602.0,1385078.0,96590.0,Chhindwara,Chhindwara,sheet_exact_bhuvan
 Madhya Pradesh,Damoh,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Damoh,Damoh,fallback_state
 Madhya Pradesh,Damoh,Rice,0.668749,0.761358,0.04,360540.0,345067.0,10980.0,Damoh,Damoh,sheet_exact_bhuvan
-Madhya Pradesh,Damoh,Sugarcane,0.3,0.3,0.28,1168.4,198.0,0.0,Damoh,Damoh,no_bhuvan_keep_state
+Madhya Pradesh,Damoh,Sugarcane,0.00025843,0.00025843,0.28,1168.4,198.0,0.0,Damoh,Damoh,no_bhuvan_keep_state
 Madhya Pradesh,Damoh,Wheat,0.491264,0.396379,0.2,571297.0,517255.0,45290.0,Damoh,Damoh,sheet_exact_bhuvan
 Madhya Pradesh,Datia,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Datia,Datia,fallback_state
 Madhya Pradesh,Datia,Rice,0.668749,0.668749,0.04,366258.0,213549.0,0.0,Datia,Datia,no_bhuvan_keep_state
-Madhya Pradesh,Datia,Sugarcane,0.3,0.3,0.28,220393.25,41444.0,0.0,Datia,Datia,no_bhuvan_keep_state
+Madhya Pradesh,Datia,Sugarcane,0.00025843,0.00025843,0.28,220393.25,41444.0,0.0,Datia,Datia,no_bhuvan_keep_state
 Madhya Pradesh,Datia,Wheat,0.491264,0.946688,0.2,665848.0,534232.0,126070.0,Datia,Datia,sheet_exact_bhuvan
 Madhya Pradesh,Dewas,Cotton(Lint),0.433193,2.285834,0.85,0.0,561.0,1090.0,Dewas,Dewas,des_exact_no_sheet
 Madhya Pradesh,Dewas,Rice,0.668749,0.668749,0.04,2042.0,171.0,0.0,Dewas,Dewas,no_bhuvan_keep_state
-Madhya Pradesh,Dewas,Sugarcane,0.3,0.3,0.28,763.4,237.0,0.0,Dewas,Dewas,no_bhuvan_keep_state
+Madhya Pradesh,Dewas,Sugarcane,0.00025843,0.00025843,0.28,763.4,237.0,0.0,Dewas,Dewas,no_bhuvan_keep_state
 Madhya Pradesh,Dewas,Wheat,0.491264,0.442107,0.2,1256822.0,1164551.0,111130.0,Dewas,Dewas,sheet_exact_bhuvan
 Madhya Pradesh,Dhar,Cotton(Lint),0.433193,0.427886,0.85,0.0,117816.0,42850.0,Dhar,Dhar,des_exact_no_sheet
 Madhya Pradesh,Dhar,Rice,0.668749,0.668749,0.04,34.0,29.0,0.0,Dhar,Dhar,no_bhuvan_keep_state
-Madhya Pradesh,Dhar,Sugarcane,0.3,0.3,0.28,22437.66,20362.0,0.0,Dhar,Dhar,no_bhuvan_keep_state
+Madhya Pradesh,Dhar,Sugarcane,0.00025843,0.00025843,0.28,22437.66,20362.0,0.0,Dhar,Dhar,no_bhuvan_keep_state
 Madhya Pradesh,Dhar,Wheat,0.491264,0.437707,0.2,1605411.0,1773206.0,140540.0,Dhar,Dhar,sheet_exact_bhuvan
 Madhya Pradesh,Dindori,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Dindori,Dindori,fallback_state
 Madhya Pradesh,Dindori,Rice,0.668749,1.213349,0.04,389418.0,352672.0,18900.0,Dindori,Dindori,sheet_exact_bhuvan
-Madhya Pradesh,Dindori,Sugarcane,0.3,0.3,0.28,573.6,45.0,0.0,Dindori,Dindori,no_bhuvan_keep_state
+Madhya Pradesh,Dindori,Sugarcane,0.00025843,0.00025843,0.28,573.6,45.0,0.0,Dindori,Dindori,no_bhuvan_keep_state
 Madhya Pradesh,Dindori,Wheat,0.491264,0.664914,0.2,101968.0,155664.0,13560.0,Dindori,Dindori,sheet_exact_bhuvan
 Madhya Pradesh,East Nimar,Cotton(Lint),0.433193,0.519789,0.85,0.0,45901.0,20280.0,East Nimar,Khandwa (East Nimar),des_exact_no_sheet
 Madhya Pradesh,East Nimar,Wheat,0.491264,0.488789,0.2,0.0,531108.0,51920.0,East Nimar,Khandwa (East Nimar),des_exact_no_sheet
 Madhya Pradesh,Guna,Cotton(Lint),0.433193,0.433193,0.85,0.0,23.0,0.0,Guna,Guna,fallback_state
 Madhya Pradesh,Guna,Rice,0.668749,0.668749,0.04,15470.0,32008.0,0.0,Guna,Guna,no_bhuvan_keep_state
-Madhya Pradesh,Guna,Sugarcane,0.3,0.3,0.28,250.92,178.0,0.0,Guna,Guna,no_bhuvan_keep_state
+Madhya Pradesh,Guna,Sugarcane,0.00025843,0.00025843,0.28,250.92,178.0,0.0,Guna,Guna,no_bhuvan_keep_state
 Madhya Pradesh,Guna,Wheat,0.491264,0.477527,0.2,986645.0,810724.0,94230.0,Guna,Guna,sheet_exact_bhuvan
 Madhya Pradesh,Gwalior,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Gwalior,Gwalior,fallback_state
 Madhya Pradesh,Gwalior,Rice,0.668749,0.668749,0.04,534456.0,479848.0,0.0,Gwalior,Gwalior,no_bhuvan_keep_state
-Madhya Pradesh,Gwalior,Sugarcane,0.3,0.3,0.28,23626.72,2773.0,0.0,Gwalior,Gwalior,no_bhuvan_keep_state
+Madhya Pradesh,Gwalior,Sugarcane,0.00025843,0.00025843,0.28,23626.72,2773.0,0.0,Gwalior,Gwalior,no_bhuvan_keep_state
 Madhya Pradesh,Gwalior,Wheat,0.491264,0.431647,0.2,712619.0,502472.0,61520.0,Gwalior,Gwalior,sheet_exact_bhuvan
 Madhya Pradesh,Harda,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,120.0,Harda,Harda,fallback_state
 Madhya Pradesh,Harda,Rice,0.668749,0.668749,0.04,8240.0,23155.0,0.0,Harda,Harda,no_bhuvan_keep_state
-Madhya Pradesh,Harda,Sugarcane,0.3,0.3,0.28,0.0,30.0,0.0,Harda,Harda,fallback_state
+Madhya Pradesh,Harda,Sugarcane,0.00025843,0.00025843,0.28,0.0,30.0,0.0,Harda,Harda,fallback_state
 Madhya Pradesh,Harda,Wheat,0.491264,1.258998,0.2,645871.0,512931.0,162630.0,Harda,Harda,sheet_exact_bhuvan
 Madhya Pradesh,Hoshangabad,Wheat,0.491264,0.91285,0.2,0.0,1388453.0,253490.0,Hoshangabad,Narmadapuram,des_exact_no_sheet
-Madhya Pradesh,Indore,Cotton(Lint),0.433193,0.433193,0.85,0.0,67.0,550.0,Indore,Indore,fallback_state
+Madhya Pradesh,Indore,Cotton(Lint),0.433193,9.657594,0.85,0.0,67.0,550.0,Indore,Indore,des_exact_no_sheet
 Madhya Pradesh,Indore,Rice,0.668749,0.668749,0.04,3.0,38.0,0.0,Indore,Indore,no_bhuvan_keep_state
-Madhya Pradesh,Indore,Sugarcane,0.3,0.3,0.28,62.91,13.0,0.0,Indore,Indore,no_bhuvan_keep_state
+Madhya Pradesh,Indore,Sugarcane,0.00025843,0.00025843,0.28,62.91,13.0,0.0,Indore,Indore,no_bhuvan_keep_state
 Madhya Pradesh,Indore,Wheat,0.491264,0.484914,0.2,1002858.0,1009701.0,97260.0,Indore,Indore,sheet_exact_bhuvan
 Madhya Pradesh,Jabalpur,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Jabalpur,Jabalpur,fallback_state
 Madhya Pradesh,Jabalpur,Rice,0.668749,0.686372,0.04,614827.0,673606.0,16880.0,Jabalpur,Jabalpur,sheet_exact_bhuvan
-Madhya Pradesh,Jabalpur,Sugarcane,0.3,0.3,0.28,58713.6,10679.0,0.0,Jabalpur,Jabalpur,no_bhuvan_keep_state
+Madhya Pradesh,Jabalpur,Sugarcane,0.00025843,0.00025843,0.28,58713.6,10679.0,0.0,Jabalpur,Jabalpur,no_bhuvan_keep_state
 Madhya Pradesh,Jabalpur,Wheat,0.491264,0.361297,0.2,839752.0,767426.0,60680.0,Jabalpur,Jabalpur,sheet_exact_bhuvan
 Madhya Pradesh,Jhabua,Cotton(Lint),0.433193,0.327982,0.85,0.0,23997.0,6690.0,Jhabua,Jhabua,des_exact_no_sheet
 Madhya Pradesh,Jhabua,Rice,0.668749,0.668749,0.04,7868.0,7927.0,0.0,Jhabua,Jhabua,no_bhuvan_keep_state
-Madhya Pradesh,Jhabua,Sugarcane,0.3,0.3,0.28,113.91,12.0,0.0,Jhabua,Jhabua,no_bhuvan_keep_state
+Madhya Pradesh,Jhabua,Sugarcane,0.00025843,0.00025843,0.28,113.91,12.0,0.0,Jhabua,Jhabua,no_bhuvan_keep_state
 Madhya Pradesh,Jhabua,Wheat,0.491264,0.704384,0.2,289118.0,283207.0,40730.0,Jhabua,Jhabua,sheet_exact_bhuvan
 Madhya Pradesh,Katni,Cotton(Lint),0.433193,0.433193,0.85,0.0,39.0,0.0,Katni,Katni,fallback_state
 Madhya Pradesh,Katni,Rice,0.668749,0.836283,0.04,904598.0,484447.0,30260.0,Katni,Katni,sheet_exact_bhuvan
-Madhya Pradesh,Katni,Sugarcane,0.3,0.3,0.28,1387.94,485.0,0.0,Katni,Katni,no_bhuvan_keep_state
+Madhya Pradesh,Katni,Sugarcane,0.00025843,0.00025843,0.28,1387.94,485.0,0.0,Katni,Katni,no_bhuvan_keep_state
 Madhya Pradesh,Katni,Wheat,0.491264,0.452515,0.2,770803.0,746119.0,69760.0,Katni,Katni,sheet_exact_bhuvan
 Madhya Pradesh,Khandwa (East Nimar),Cotton(Lint),0.433193,0.519789,0.85,0.0,45901.0,20280.0,East Nimar,Khandwa (East Nimar),des_exact_no_sheet
 Madhya Pradesh,Khandwa (East Nimar),Rice,0.668749,0.668749,0.04,2075.0,3928.0,0.0,East Nimar,Khandwa (East Nimar),no_bhuvan_keep_state
-Madhya Pradesh,Khandwa (East Nimar),Sugarcane,0.3,0.3,0.28,7127.76,1116.0,0.0,East Nimar,Khandwa (East Nimar),no_bhuvan_keep_state
+Madhya Pradesh,Khandwa (East Nimar),Sugarcane,0.00025843,0.00025843,0.28,7127.76,1116.0,0.0,East Nimar,Khandwa (East Nimar),no_bhuvan_keep_state
 Madhya Pradesh,Khandwa (East Nimar),Wheat,0.491264,0.407427,0.2,637169.0,531108.0,51920.0,East Nimar,Khandwa (East Nimar),sheet_exact_bhuvan
 Madhya Pradesh,Khargone (West Nimar),Cotton(Lint),0.433193,0.477866,0.85,0.0,191341.0,77720.0,West Nimar,Khargone (West Nimar),des_exact_no_sheet
 Madhya Pradesh,Khargone (West Nimar),Rice,0.668749,0.668749,0.04,40.0,73.0,0.0,West Nimar,Khargone (West Nimar),no_bhuvan_keep_state
-Madhya Pradesh,Khargone (West Nimar),Sugarcane,0.3,0.3,0.28,50628.23,27971.0,0.0,West Nimar,Khargone (West Nimar),no_bhuvan_keep_state
+Madhya Pradesh,Khargone (West Nimar),Sugarcane,0.00025843,0.00025843,0.28,50628.23,27971.0,0.0,West Nimar,Khargone (West Nimar),no_bhuvan_keep_state
 Madhya Pradesh,Khargone (West Nimar),Wheat,0.491264,0.404974,0.2,1003521.0,947569.0,81280.0,West Nimar,Khargone (West Nimar),sheet_exact_bhuvan
 Madhya Pradesh,Maihar,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,,fallback_state
 Madhya Pradesh,Maihar,Rice,0.668749,0.668749,0.04,403464.0,0.0,0.0,,,no_bhuvan_keep_state
-Madhya Pradesh,Maihar,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,,,fallback_state
+Madhya Pradesh,Maihar,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,,,fallback_state
 Madhya Pradesh,Maihar,Wheat,0.491264,0.491264,0.2,349228.0,0.0,0.0,,,no_bhuvan_keep_state
 Madhya Pradesh,Mandla,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Mandla,Mandla,fallback_state
 Madhya Pradesh,Mandla,Rice,0.668749,0.774738,0.04,667000.0,603845.0,20670.0,Mandla,Mandla,sheet_exact_bhuvan
-Madhya Pradesh,Mandla,Sugarcane,0.3,0.3,0.28,26839.71,2986.0,0.0,Mandla,Mandla,no_bhuvan_keep_state
+Madhya Pradesh,Mandla,Sugarcane,0.00025843,0.00025843,0.28,26839.71,2986.0,0.0,Mandla,Mandla,no_bhuvan_keep_state
 Madhya Pradesh,Mandla,Wheat,0.491264,0.391788,0.2,213253.0,182391.0,16710.0,Mandla,Mandla,sheet_exact_bhuvan
 Madhya Pradesh,Mandsaur,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Mandsaur,Mandsaur,fallback_state
 Madhya Pradesh,Mandsaur,Rice,0.668749,0.668749,0.04,49.0,15.0,0.0,Mandsaur,Mandsaur,no_bhuvan_keep_state
-Madhya Pradesh,Mandsaur,Sugarcane,0.3,0.3,0.28,586.68,48.0,0.0,Mandsaur,Mandsaur,no_bhuvan_keep_state
+Madhya Pradesh,Mandsaur,Sugarcane,0.00025843,0.00025843,0.28,586.68,48.0,0.0,Mandsaur,Mandsaur,no_bhuvan_keep_state
 Madhya Pradesh,Mandsaur,Wheat,0.491264,0.398842,0.2,1088777.0,774116.0,86850.0,Mandsaur,Mandsaur,sheet_exact_bhuvan
 Madhya Pradesh,Mauganj,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,,fallback_state
 Madhya Pradesh,Mauganj,Rice,0.668749,0.668749,0.04,412808.0,0.0,0.0,,,no_bhuvan_keep_state
-Madhya Pradesh,Mauganj,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,,,fallback_state
+Madhya Pradesh,Mauganj,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,,,fallback_state
 Madhya Pradesh,Mauganj,Wheat,0.491264,0.491264,0.2,244872.0,0.0,0.0,,,no_bhuvan_keep_state
 Madhya Pradesh,Morena,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Morena,Morena,fallback_state
-Madhya Pradesh,Morena,Rice,0.668749,0.668749,0.04,56447.0,17505.0,220.0,Morena,Morena,no_bhuvan_keep_state
-Madhya Pradesh,Morena,Sugarcane,0.3,0.3,0.28,624.68,84.0,0.0,Morena,Morena,no_bhuvan_keep_state
+Madhya Pradesh,Morena,Rice,0.668749,0.097437,0.04,56447.0,17505.0,220.0,Morena,Morena,sheet_exact_bhuvan
+Madhya Pradesh,Morena,Sugarcane,0.00025843,0.00025843,0.28,624.68,84.0,0.0,Morena,Morena,no_bhuvan_keep_state
 Madhya Pradesh,Morena,Wheat,0.491264,0.77116,0.2,604025.0,431436.0,93160.0,Morena,Morena,sheet_exact_bhuvan
 Madhya Pradesh,Narmadapuram,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Hoshangabad,Narmadapuram,fallback_state
 Madhya Pradesh,Narmadapuram,Rice,0.668749,0.668749,0.04,833594.0,1019470.0,0.0,Hoshangabad,Narmadapuram,no_bhuvan_keep_state
-Madhya Pradesh,Narmadapuram,Sugarcane,0.3,0.3,0.28,94730.61,17723.0,0.0,Hoshangabad,Narmadapuram,no_bhuvan_keep_state
+Madhya Pradesh,Narmadapuram,Sugarcane,0.00025843,0.00025843,0.28,94730.61,17723.0,0.0,Hoshangabad,Narmadapuram,no_bhuvan_keep_state
 Madhya Pradesh,Narmadapuram,Wheat,0.491264,0.950032,0.2,1334113.0,1388453.0,253490.0,Hoshangabad,Narmadapuram,sheet_exact_bhuvan
 Madhya Pradesh,Narsimhapur,Cotton(Lint),0.433193,0.433193,0.85,0.0,24.0,0.0,Narsinghpur,Narsimhapur,fallback_state
 Madhya Pradesh,Narsimhapur,Rice,0.668749,0.108794,0.04,335497.0,340011.0,1460.0,Narsinghpur,Narsimhapur,sheet_exact_bhuvan
-Madhya Pradesh,Narsimhapur,Sugarcane,0.3,0.3,0.28,3700410.0,353442.0,0.0,Narsinghpur,Narsimhapur,no_bhuvan_keep_state
+Madhya Pradesh,Narsimhapur,Sugarcane,0.00025843,0.00025843,0.28,3700410.0,353442.0,0.0,Narsinghpur,Narsimhapur,no_bhuvan_keep_state
 Madhya Pradesh,Narsimhapur,Wheat,0.491264,0.368317,0.2,806100.0,639060.0,59380.0,Narsinghpur,Narsimhapur,sheet_exact_bhuvan
 Madhya Pradesh,Narsinghpur,Rice,0.668749,0.107349,0.04,0.0,340011.0,1460.0,Narsinghpur,Narsimhapur,des_exact_no_sheet
 Madhya Pradesh,Narsinghpur,Wheat,0.491264,0.464589,0.2,0.0,639060.0,59380.0,Narsinghpur,Narsimhapur,des_exact_no_sheet
 Madhya Pradesh,Neemuch,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Neemuch,Neemuch,fallback_state
 Madhya Pradesh,Neemuch,Rice,0.668749,0.668749,0.04,122.0,213.0,0.0,Neemuch,Neemuch,no_bhuvan_keep_state
-Madhya Pradesh,Neemuch,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,Neemuch,Neemuch,fallback_state
+Madhya Pradesh,Neemuch,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,Neemuch,Neemuch,fallback_state
 Madhya Pradesh,Neemuch,Wheat,0.491264,0.524334,0.2,383725.0,367688.0,40240.0,Neemuch,Neemuch,sheet_exact_bhuvan
 Madhya Pradesh,Niwari,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,Niwari,fallback_state
 Madhya Pradesh,Niwari,Rice,0.668749,0.668749,0.04,792.0,435.0,0.0,,Niwari,no_bhuvan_keep_state
-Madhya Pradesh,Niwari,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,,Niwari,fallback_state
+Madhya Pradesh,Niwari,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,,Niwari,fallback_state
 Madhya Pradesh,Niwari,Wheat,0.491264,0.491264,0.2,227784.0,209127.0,0.0,,Niwari,no_bhuvan_keep_state
 Madhya Pradesh,Pandhurna,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,,fallback_state
 Madhya Pradesh,Pandhurna,Rice,0.668749,0.668749,0.04,1364.0,0.0,0.0,,,no_bhuvan_keep_state
-Madhya Pradesh,Pandhurna,Sugarcane,0.3,0.3,0.28,162.42,0.0,0.0,,,no_bhuvan_keep_state
+Madhya Pradesh,Pandhurna,Sugarcane,0.00025843,0.00025843,0.28,162.42,0.0,0.0,,,no_bhuvan_keep_state
 Madhya Pradesh,Pandhurna,Wheat,0.491264,0.491264,0.2,70704.0,0.0,0.0,,,no_bhuvan_keep_state
 Madhya Pradesh,Panna,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Panna,Panna,fallback_state
 Madhya Pradesh,Panna,Rice,0.668749,0.653267,0.04,514721.0,384457.0,13450.0,Panna,Panna,sheet_exact_bhuvan
-Madhya Pradesh,Panna,Sugarcane,0.3,0.3,0.28,2080.81,430.0,0.0,Panna,Panna,no_bhuvan_keep_state
+Madhya Pradesh,Panna,Sugarcane,0.00025843,0.00025843,0.28,2080.81,430.0,0.0,Panna,Panna,no_bhuvan_keep_state
 Madhya Pradesh,Panna,Wheat,0.491264,0.311606,0.2,556472.0,387688.0,34680.0,Panna,Panna,sheet_exact_bhuvan
 Madhya Pradesh,Raisen,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Raisen,Raisen,fallback_state
 Madhya Pradesh,Raisen,Rice,0.668749,0.668749,0.04,991647.0,1016498.0,0.0,Raisen,Raisen,no_bhuvan_keep_state
-Madhya Pradesh,Raisen,Sugarcane,0.3,0.3,0.28,66672.58,7506.0,0.0,Raisen,Raisen,no_bhuvan_keep_state
+Madhya Pradesh,Raisen,Sugarcane,0.00025843,0.00025843,0.28,66672.58,7506.0,0.0,Raisen,Raisen,no_bhuvan_keep_state
 Madhya Pradesh,Raisen,Wheat,0.491264,0.67475,0.2,1226603.0,967586.0,165530.0,Raisen,Raisen,sheet_exact_bhuvan
 Madhya Pradesh,Rajgarh,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Rajgarh,Rajgarh,fallback_state
 Madhya Pradesh,Rajgarh,Rice,0.668749,0.668749,0.04,67.0,598.0,0.0,Rajgarh,Rajgarh,no_bhuvan_keep_state
-Madhya Pradesh,Rajgarh,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,Rajgarh,Rajgarh,fallback_state
+Madhya Pradesh,Rajgarh,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,Rajgarh,Rajgarh,fallback_state
 Madhya Pradesh,Rajgarh,Wheat,0.491264,0.268304,0.2,1756588.0,1217446.0,94260.0,Rajgarh,Rajgarh,sheet_exact_bhuvan
-Madhya Pradesh,Ratlam,Cotton(Lint),0.433193,0.433193,0.85,0.0,15334.0,190.0,Ratlam,Ratlam,fallback_state
+Madhya Pradesh,Ratlam,Cotton(Lint),0.433193,0.014577,0.85,0.0,15334.0,190.0,Ratlam,Ratlam,des_exact_no_sheet
 Madhya Pradesh,Ratlam,Rice,0.668749,0.668749,0.04,159.0,77.0,0.0,Ratlam,Ratlam,no_bhuvan_keep_state
-Madhya Pradesh,Ratlam,Sugarcane,0.3,0.3,0.28,128.61,13.0,0.0,Ratlam,Ratlam,no_bhuvan_keep_state
+Madhya Pradesh,Ratlam,Sugarcane,0.00025843,0.00025843,0.28,128.61,13.0,0.0,Ratlam,Ratlam,no_bhuvan_keep_state
 Madhya Pradesh,Ratlam,Wheat,0.491264,0.310782,0.2,1108815.0,1153133.0,68920.0,Ratlam,Ratlam,sheet_exact_bhuvan
 Madhya Pradesh,Rewa,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Rewa,Rewa,fallback_state
 Madhya Pradesh,Rewa,Rice,0.668749,0.82638,0.04,1015272.0,1117807.0,33560.0,Rewa,Rewa,sheet_exact_bhuvan
-Madhya Pradesh,Rewa,Sugarcane,0.3,0.3,0.28,75.84,45.0,0.0,Rewa,Rewa,no_bhuvan_keep_state
+Madhya Pradesh,Rewa,Sugarcane,0.00025843,0.00025843,0.28,75.84,45.0,0.0,Rewa,Rewa,no_bhuvan_keep_state
 Madhya Pradesh,Rewa,Wheat,0.491264,0.562442,0.2,848087.0,991436.0,95400.0,Rewa,Rewa,sheet_exact_bhuvan
 Madhya Pradesh,Sagar,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Sagar,Sagar,fallback_state
-Madhya Pradesh,Sagar,Rice,0.668749,0.668749,0.04,59759.0,142669.0,470.0,Sagar,Sagar,no_bhuvan_keep_state
-Madhya Pradesh,Sagar,Sugarcane,0.3,0.3,0.28,112.06,151.0,0.0,Sagar,Sagar,no_bhuvan_keep_state
+Madhya Pradesh,Sagar,Rice,0.668749,0.196623,0.04,59759.0,142669.0,470.0,Sagar,Sagar,sheet_exact_bhuvan
+Madhya Pradesh,Sagar,Sugarcane,0.00025843,0.00025843,0.28,112.06,151.0,0.0,Sagar,Sagar,no_bhuvan_keep_state
 Madhya Pradesh,Sagar,Wheat,0.491264,0.451118,0.2,1082090.0,979482.0,97630.0,Sagar,Sagar,sheet_exact_bhuvan
 Madhya Pradesh,Satna,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Satna,Satna,fallback_state
 Madhya Pradesh,Satna,Rice,0.668749,0.822054,0.04,859433.0,1102983.0,28260.0,Satna,Satna,sheet_exact_bhuvan
-Madhya Pradesh,Satna,Sugarcane,0.3,0.3,0.28,0.0,126.0,0.0,Satna,Satna,fallback_state
+Madhya Pradesh,Satna,Sugarcane,0.00025843,0.00025843,0.28,0.0,126.0,0.0,Satna,Satna,fallback_state
 Madhya Pradesh,Satna,Wheat,0.491264,0.570113,0.2,908154.0,882788.0,103550.0,Satna,Satna,sheet_exact_bhuvan
 Madhya Pradesh,Sehore,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Sehore,Sehore,fallback_state
 Madhya Pradesh,Sehore,Rice,0.668749,0.668749,0.04,206646.0,243659.0,0.0,Sehore,Sehore,no_bhuvan_keep_state
-Madhya Pradesh,Sehore,Sugarcane,0.3,0.3,0.28,1281.23,149.0,0.0,Sehore,Sehore,no_bhuvan_keep_state
+Madhya Pradesh,Sehore,Sugarcane,0.00025843,0.00025843,0.28,1281.23,149.0,0.0,Sehore,Sehore,no_bhuvan_keep_state
 Madhya Pradesh,Sehore,Wheat,0.491264,0.478548,0.2,1579046.0,1177873.0,151130.0,Sehore,Sehore,sheet_exact_bhuvan
 Madhya Pradesh,Seoni,Cotton(Lint),0.433193,0.433193,0.85,0.0,112.0,0.0,Seoni,Seoni,fallback_state
 Madhya Pradesh,Seoni,Rice,0.668749,1.973941,0.04,601715.0,805376.0,47510.0,Seoni,Seoni,sheet_exact_bhuvan
-Madhya Pradesh,Seoni,Sugarcane,0.3,0.3,0.28,18092.74,2822.0,0.0,Seoni,Seoni,no_bhuvan_keep_state
+Madhya Pradesh,Seoni,Sugarcane,0.00025843,0.00025843,0.28,18092.74,2822.0,0.0,Seoni,Seoni,no_bhuvan_keep_state
 Madhya Pradesh,Seoni,Wheat,0.491264,0.332225,0.2,1057116.0,1114789.0,70240.0,Seoni,Seoni,sheet_exact_bhuvan
 Madhya Pradesh,Shahdol,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Shahdol,Shahdol,fallback_state
 Madhya Pradesh,Shahdol,Rice,0.668749,2.130863,0.04,518804.0,467923.0,44220.0,Shahdol,Shahdol,sheet_exact_bhuvan
-Madhya Pradesh,Shahdol,Sugarcane,0.3,0.3,0.28,0.0,13.0,0.0,Shahdol,Shahdol,fallback_state
+Madhya Pradesh,Shahdol,Sugarcane,0.00025843,0.00025843,0.28,0.0,13.0,0.0,Shahdol,Shahdol,fallback_state
 Madhya Pradesh,Shahdol,Wheat,0.491264,0.663903,0.2,170808.0,155612.0,22680.0,Shahdol,Shahdol,sheet_exact_bhuvan
 Madhya Pradesh,Shajapur,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Shajapur,Shajapur,fallback_state
 Madhya Pradesh,Shajapur,Rice,0.668749,0.668749,0.04,79.0,111.0,0.0,Shajapur,Shajapur,no_bhuvan_keep_state
-Madhya Pradesh,Shajapur,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,Shajapur,Shajapur,fallback_state
+Madhya Pradesh,Shajapur,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,Shajapur,Shajapur,fallback_state
 Madhya Pradesh,Shajapur,Wheat,0.491264,0.502928,0.2,938107.0,764578.0,94360.0,Shajapur,Shajapur,sheet_exact_bhuvan
 Madhya Pradesh,Sheopur,Cotton(Lint),0.433193,0.433193,0.85,0.0,18.0,0.0,Sheopur,Sheopur,fallback_state
 Madhya Pradesh,Sheopur,Rice,0.668749,0.668749,0.04,450448.0,286847.0,0.0,Sheopur,Sheopur,no_bhuvan_keep_state
-Madhya Pradesh,Sheopur,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,Sheopur,Sheopur,fallback_state
+Madhya Pradesh,Sheopur,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,Sheopur,Sheopur,fallback_state
 Madhya Pradesh,Sheopur,Wheat,0.491264,0.667227,0.2,621303.0,421361.0,82910.0,Sheopur,Sheopur,sheet_exact_bhuvan
 Madhya Pradesh,Shivpuri,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Shivpuri,Shivpuri,fallback_state
 Madhya Pradesh,Shivpuri,Rice,0.668749,0.668749,0.04,266199.0,216257.0,0.0,Shivpuri,Shivpuri,no_bhuvan_keep_state
-Madhya Pradesh,Shivpuri,Sugarcane,0.3,0.3,0.28,12451.53,1949.0,0.0,Shivpuri,Shivpuri,no_bhuvan_keep_state
+Madhya Pradesh,Shivpuri,Sugarcane,0.00025843,0.00025843,0.28,12451.53,1949.0,0.0,Shivpuri,Shivpuri,no_bhuvan_keep_state
 Madhya Pradesh,Shivpuri,Wheat,0.491264,0.546305,0.2,1185602.0,833213.0,129540.0,Shivpuri,Shivpuri,sheet_exact_bhuvan
 Madhya Pradesh,Sidhi,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Sidhi,Sidhi,fallback_state
 Madhya Pradesh,Sidhi,Rice,0.668749,1.500383,0.04,445053.0,391862.0,26710.0,Sidhi,Sidhi,sheet_exact_bhuvan
-Madhya Pradesh,Sidhi,Sugarcane,0.3,0.3,0.28,0.0,0.0,0.0,Sidhi,Sidhi,fallback_state
+Madhya Pradesh,Sidhi,Sugarcane,0.00025843,0.00025843,0.28,0.0,0.0,0.0,Sidhi,Sidhi,fallback_state
 Madhya Pradesh,Sidhi,Wheat,0.491264,0.787787,0.2,310236.0,316855.0,48880.0,Sidhi,Sidhi,sheet_exact_bhuvan
 Madhya Pradesh,Singrauli,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,,Singrauli,fallback_state
 Madhya Pradesh,Singrauli,Rice,0.668749,0.668749,0.04,456526.0,278633.0,0.0,,Singrauli,no_bhuvan_keep_state
-Madhya Pradesh,Singrauli,Sugarcane,0.3,0.3,0.28,0.0,112.0,0.0,,Singrauli,fallback_state
+Madhya Pradesh,Singrauli,Sugarcane,0.00025843,0.00025843,0.28,0.0,112.0,0.0,,Singrauli,fallback_state
 Madhya Pradesh,Singrauli,Wheat,0.491264,0.491264,0.2,232638.0,349579.0,0.0,,Singrauli,no_bhuvan_keep_state
 Madhya Pradesh,Tikamgarh,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Tikamgarh,Tikamgarh,fallback_state
 Madhya Pradesh,Tikamgarh,Rice,0.668749,25.681492,0.04,3485.0,1561.0,3580.0,Tikamgarh,Tikamgarh,sheet_exact_bhuvan
-Madhya Pradesh,Tikamgarh,Sugarcane,0.3,0.3,0.28,115.84,19.0,0.0,Tikamgarh,Tikamgarh,no_bhuvan_keep_state
+Madhya Pradesh,Tikamgarh,Sugarcane,0.00025843,0.00025843,0.28,115.84,19.0,0.0,Tikamgarh,Tikamgarh,no_bhuvan_keep_state
 Madhya Pradesh,Tikamgarh,Wheat,0.491264,0.771753,0.2,721086.0,628632.0,111300.0,Tikamgarh,Tikamgarh,sheet_exact_bhuvan
 Madhya Pradesh,Ujjain,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,10.0,Ujjain,Ujjain,fallback_state
 Madhya Pradesh,Ujjain,Rice,0.668749,0.668749,0.04,12.0,75.0,0.0,Ujjain,Ujjain,no_bhuvan_keep_state
-Madhya Pradesh,Ujjain,Sugarcane,0.3,0.3,0.28,162.55,35.0,0.0,Ujjain,Ujjain,no_bhuvan_keep_state
+Madhya Pradesh,Ujjain,Sugarcane,0.00025843,0.00025843,0.28,162.55,35.0,0.0,Ujjain,Ujjain,no_bhuvan_keep_state
 Madhya Pradesh,Ujjain,Wheat,0.491264,0.365672,0.2,1936983.0,1624927.0,141660.0,Ujjain,Ujjain,sheet_exact_bhuvan
 Madhya Pradesh,Umaria,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Umaria,Umaria,fallback_state
 Madhya Pradesh,Umaria,Rice,0.668749,0.558378,0.04,347435.0,188650.0,7760.0,Umaria,Umaria,sheet_exact_bhuvan
-Madhya Pradesh,Umaria,Sugarcane,0.3,0.3,0.28,0.0,2.0,0.0,Umaria,Umaria,fallback_state
+Madhya Pradesh,Umaria,Sugarcane,0.00025843,0.00025843,0.28,0.0,2.0,0.0,Umaria,Umaria,fallback_state
 Madhya Pradesh,Umaria,Wheat,0.491264,0.266521,0.2,234128.0,168542.0,12480.0,Umaria,Umaria,sheet_exact_bhuvan
 Madhya Pradesh,Vidisha,Cotton(Lint),0.433193,0.433193,0.85,0.0,0.0,0.0,Vidisha,Vidisha,fallback_state
 Madhya Pradesh,Vidisha,Rice,0.668749,0.668749,0.04,184208.0,178693.0,0.0,Vidisha,Vidisha,no_bhuvan_keep_state
-Madhya Pradesh,Vidisha,Sugarcane,0.3,0.3,0.28,190.05,81.0,0.0,Vidisha,Vidisha,no_bhuvan_keep_state
+Madhya Pradesh,Vidisha,Sugarcane,0.00025843,0.00025843,0.28,190.05,81.0,0.0,Vidisha,Vidisha,no_bhuvan_keep_state
 Madhya Pradesh,Vidisha,Wheat,0.491264,0.518173,0.2,1314811.0,1113638.0,136260.0,Vidisha,Vidisha,sheet_exact_bhuvan
 Madhya Pradesh,West Nimar,Cotton(Lint),0.433193,0.477866,0.85,0.0,191341.0,77720.0,West Nimar,Khargone (West Nimar),des_exact_no_sheet
 Madhya Pradesh,West Nimar,Wheat,0.491264,0.428887,0.2,0.0,947569.0,81280.0,West Nimar,Khargone (West Nimar),des_exact_no_sheet
 Maharashtra,Ahilyanagar,Cotton(Lint),1.777309,0.737524,0.687,149799.0,131229.17,75900.0,Ahmednagar,Ahilyanagar,sheet_exact_bhuvan
 Maharashtra,Ahilyanagar,Rice,0.021438,0.021438,0.85,10056.0,34228.07,0.0,Ahmednagar,Ahilyanagar,no_bhuvan_keep_state
 Maharashtra,Ahilyanagar,Sugarcane,0.146587,0.187734,0.4,11987943.0,17600000.0,900220.0,Ahmednagar,Ahilyanagar,sheet_exact_bhuvan
-Maharashtra,Ahilyanagar,Wheat,1.5,1.5,0.2,429886.0,191159.19,0.0,Ahmednagar,Ahilyanagar,no_bhuvan_keep_state
+Maharashtra,Ahilyanagar,Wheat,1.4303821e-05,1.4303821e-05,0.2,429886.0,191159.19,0.0,Ahmednagar,Ahilyanagar,no_bhuvan_keep_state
 Maharashtra,Ahmednagar,Cotton(Lint),1.777309,0.841889,0.687,0.0,131229.17,75900.0,Ahmednagar,Ahilyanagar,des_exact_no_sheet
 Maharashtra,Ahmednagar,Rice,0.021438,0.021438,0.85,0.0,34228.07,0.0,Ahmednagar,Ahilyanagar,fallback_state
 Maharashtra,Ahmednagar,Sugarcane,0.146587,0.127872,0.4,0.0,17600000.0,900220.0,Ahmednagar,Ahilyanagar,des_exact_no_sheet
-Maharashtra,Ahmednagar,Wheat,1.5,1.5,0.2,0.0,191159.19,0.0,Ahmednagar,Ahilyanagar,fallback_state
+Maharashtra,Ahmednagar,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,191159.19,0.0,Ahmednagar,Ahilyanagar,fallback_state
 Maharashtra,Akola,Cotton(Lint),1.777309,2.277991,0.687,136858.0,149868.87,214180.0,Akola,Akola,sheet_exact_bhuvan
 Maharashtra,Akola,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Akola,Akola,fallback_state
 Maharashtra,Akola,Sugarcane,0.146587,0.146587,0.4,0.0,8307.0,0.0,Akola,Akola,fallback_state
-Maharashtra,Akola,Wheat,1.5,1.5,0.2,76819.0,56821.74,0.0,Akola,Akola,no_bhuvan_keep_state
+Maharashtra,Akola,Wheat,1.4303821e-05,1.4303821e-05,0.2,76819.0,56821.74,0.0,Akola,Akola,no_bhuvan_keep_state
 Maharashtra,Amravati,Cotton(Lint),1.777309,1.991557,0.687,243729.0,272890.17,333470.0,Amravati,Amravati,sheet_exact_bhuvan
 Maharashtra,Amravati,Rice,0.021438,0.021438,0.85,4249.0,2626.44,0.0,Amravati,Amravati,no_bhuvan_keep_state
 Maharashtra,Amravati,Sugarcane,0.146587,0.146587,0.4,24135.0,14071.5,0.0,Amravati,Amravati,no_bhuvan_keep_state
-Maharashtra,Amravati,Wheat,1.5,1.5,0.2,124638.0,71245.32,10.0,Amravati,Amravati,no_bhuvan_keep_state
+Maharashtra,Amravati,Wheat,1.4303821e-05,0.00040116,0.2,124638.0,71245.32,10.0,Amravati,Amravati,sheet_exact_bhuvan
 Maharashtra,Aurangabad,Cotton(Lint),1.777309,2.210099,0.687,0.0,400404.99,607950.0,Aurangabad,Chhatrapati Sambhajinagar,des_exact_no_sheet
 Maharashtra,Aurangabad,Sugarcane,0.146587,0.09347,0.4,0.0,3209600.0,120000.0,Aurangabad,Chhatrapati Sambhajinagar,des_exact_no_sheet
-Maharashtra,Aurangabad,Wheat,1.5,1.5,0.2,0.0,70616.54,0.0,Aurangabad,Chhatrapati Sambhajinagar,fallback_state
+Maharashtra,Aurangabad,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,70616.54,0.0,Aurangabad,Chhatrapati Sambhajinagar,fallback_state
 Maharashtra,Beed,Cotton(Lint),1.777309,2.235882,0.687,254360.0,273118.0,390710.0,Bid,Beed,sheet_exact_bhuvan
 Maharashtra,Beed,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Bid,Beed,fallback_state
 Maharashtra,Beed,Sugarcane,0.146587,0.161492,0.4,4899474.0,6736640.0,316490.0,Bid,Beed,sheet_exact_bhuvan
-Maharashtra,Beed,Wheat,1.5,1.5,0.2,187380.0,124072.02,0.0,Bid,Beed,no_bhuvan_keep_state
+Maharashtra,Beed,Wheat,1.4303821e-05,1.4303821e-05,0.2,187380.0,124072.02,0.0,Bid,Beed,no_bhuvan_keep_state
 Maharashtra,Bhandara,Cotton(Lint),1.777309,1.777309,0.687,944.0,439.06,0.0,Bhandara,Bhandara,no_bhuvan_keep_state
 Maharashtra,Bhandara,Rice,0.021438,0.014732,0.85,610124.0,1080778.48,7640.0,Bhandara,Bhandara,sheet_exact_bhuvan
 Maharashtra,Bhandara,Sugarcane,0.146587,0.146587,0.4,145121.0,121458.0,0.0,Bhandara,Bhandara,no_bhuvan_keep_state
-Maharashtra,Bhandara,Wheat,1.5,1.5,0.2,23267.0,14478.45,0.0,Bhandara,Bhandara,no_bhuvan_keep_state
+Maharashtra,Bhandara,Wheat,1.4303821e-05,1.4303821e-05,0.2,23267.0,14478.45,0.0,Bhandara,Bhandara,no_bhuvan_keep_state
 Maharashtra,Bid,Cotton(Lint),1.777309,2.08232,0.687,0.0,273118.0,390710.0,Bid,Beed,des_exact_no_sheet
 Maharashtra,Bid,Sugarcane,0.146587,0.117451,0.4,0.0,6736640.0,316490.0,Bid,Beed,des_exact_no_sheet
-Maharashtra,Bid,Wheat,1.5,1.5,0.2,0.0,124072.02,0.0,Bid,Beed,fallback_state
+Maharashtra,Bid,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,124072.02,0.0,Bid,Beed,fallback_state
 Maharashtra,Buldana,Cotton(Lint),1.777309,2.289854,0.687,0.0,212220.31,333850.0,Buldana,Buldhana,des_exact_no_sheet
 Maharashtra,Buldana,Sugarcane,0.146587,0.061277,0.4,0.0,63237.72,1550.0,Buldana,Buldhana,des_exact_no_sheet
-Maharashtra,Buldana,Wheat,1.5,1.5,0.2,0.0,133188.37,0.0,Buldana,Buldhana,fallback_state
+Maharashtra,Buldana,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,133188.37,0.0,Buldana,Buldhana,fallback_state
 Maharashtra,Buldhana,Cotton(Lint),1.777309,3.743575,0.687,129810.0,212220.31,333850.0,Buldana,Buldhana,sheet_exact_bhuvan
 Maharashtra,Buldhana,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Buldana,Buldhana,fallback_state
 Maharashtra,Buldhana,Sugarcane,0.146587,0.079951,0.4,48467.0,63237.72,1550.0,Buldana,Buldhana,sheet_exact_bhuvan
-Maharashtra,Buldhana,Wheat,1.5,1.5,0.2,231343.0,133188.37,0.0,Buldana,Buldhana,no_bhuvan_keep_state
+Maharashtra,Buldhana,Wheat,1.4303821e-05,1.4303821e-05,0.2,231343.0,133188.37,0.0,Buldana,Buldhana,no_bhuvan_keep_state
 Maharashtra,Chandrapur,Cotton(Lint),1.777309,0.711086,0.687,191437.0,152447.55,93520.0,Chandrapur,Chandrapur,sheet_exact_bhuvan
 Maharashtra,Chandrapur,Rice,0.021438,0.021438,0.85,307013.0,541539.01,0.0,Chandrapur,Chandrapur,no_bhuvan_keep_state
 Maharashtra,Chandrapur,Sugarcane,0.146587,0.146587,0.4,2613.0,1080.0,0.0,Chandrapur,Chandrapur,no_bhuvan_keep_state
-Maharashtra,Chandrapur,Wheat,1.5,1.5,0.2,32954.0,29963.81,0.0,Chandrapur,Chandrapur,no_bhuvan_keep_state
+Maharashtra,Chandrapur,Wheat,1.4303821e-05,1.4303821e-05,0.2,32954.0,29963.81,0.0,Chandrapur,Chandrapur,no_bhuvan_keep_state
 Maharashtra,Chhatrapati Sambhajinagar,Cotton(Lint),1.777309,3.127143,0.687,282985.0,400404.99,607950.0,Aurangabad,Chhatrapati Sambhajinagar,sheet_exact_bhuvan
 Maharashtra,Chhatrapati Sambhajinagar,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Aurangabad,Chhatrapati Sambhajinagar,fallback_state
 Maharashtra,Chhatrapati Sambhajinagar,Sugarcane,0.146587,0.140217,0.4,2139543.0,3209600.0,120000.0,Aurangabad,Chhatrapati Sambhajinagar,sheet_exact_bhuvan
-Maharashtra,Chhatrapati Sambhajinagar,Wheat,1.5,1.5,0.2,317760.0,70616.54,0.0,Aurangabad,Chhatrapati Sambhajinagar,no_bhuvan_keep_state
+Maharashtra,Chhatrapati Sambhajinagar,Wheat,1.4303821e-05,1.4303821e-05,0.2,317760.0,70616.54,0.0,Aurangabad,Chhatrapati Sambhajinagar,no_bhuvan_keep_state
 Maharashtra,Dharashiv,Cotton(Lint),1.777309,123.116456,0.687,179.0,2027.43,15140.0,Osmanabad,Dharashiv,sheet_exact_bhuvan
 Maharashtra,Dharashiv,Rice,0.021438,0.021438,0.85,12.0,143.37,0.0,Osmanabad,Dharashiv,no_bhuvan_keep_state
 Maharashtra,Dharashiv,Sugarcane,0.146587,0.215746,0.4,2953246.0,4047244.75,254860.0,Osmanabad,Dharashiv,sheet_exact_bhuvan
-Maharashtra,Dharashiv,Wheat,1.5,1.5,0.2,48362.0,51987.88,0.0,Osmanabad,Dharashiv,no_bhuvan_keep_state
+Maharashtra,Dharashiv,Wheat,1.4303821e-05,1.4303821e-05,0.2,48362.0,51987.88,0.0,Osmanabad,Dharashiv,no_bhuvan_keep_state
 Maharashtra,Dhule,Cotton(Lint),1.777309,2.28686,0.687,181532.0,258513.52,285200.0,Dhule,Dhule,sheet_exact_bhuvan
 Maharashtra,Dhule,Rice,0.021438,0.021438,0.85,7076.0,12358.44,0.0,Dhule,Dhule,no_bhuvan_keep_state
 Maharashtra,Dhule,Sugarcane,0.146587,0.175866,0.4,259431.0,394290.0,18250.0,Dhule,Dhule,sheet_exact_bhuvan
-Maharashtra,Dhule,Wheat,1.5,1.5,0.2,140064.0,96294.66,0.0,Dhule,Dhule,no_bhuvan_keep_state
+Maharashtra,Dhule,Wheat,1.4303821e-05,1.4303821e-05,0.2,140064.0,96294.66,0.0,Dhule,Dhule,no_bhuvan_keep_state
 Maharashtra,Gadchiroli,Cotton(Lint),1.777309,0.601073,0.687,16201.0,7106.81,6690.0,Garhchiroli,Gadchiroli,sheet_exact_bhuvan
 Maharashtra,Gadchiroli,Rice,0.021438,0.048915,0.85,319640.0,691848.63,13290.0,Garhchiroli,Gadchiroli,sheet_exact_bhuvan
 Maharashtra,Gadchiroli,Sugarcane,0.146587,0.146587,0.4,0.0,0.0,0.0,Garhchiroli,Gadchiroli,fallback_state
-Maharashtra,Gadchiroli,Wheat,1.5,1.5,0.2,154.0,579.62,0.0,Garhchiroli,Gadchiroli,no_bhuvan_keep_state
+Maharashtra,Gadchiroli,Wheat,1.4303821e-05,1.4303821e-05,0.2,154.0,579.62,0.0,Garhchiroli,Gadchiroli,no_bhuvan_keep_state
 Maharashtra,Gondia,Cotton(Lint),1.777309,1.777309,0.687,2.0,0.0,0.0,Gondiya,Gondia,no_bhuvan_keep_state
-Maharashtra,Gondia,Rice,0.021438,0.021438,0.85,559500.0,1455379.8,250.0,Gondiya,Gondia,no_bhuvan_keep_state
+Maharashtra,Gondia,Rice,0.021438,0.00052568,0.85,559500.0,1455379.8,250.0,Gondiya,Gondia,sheet_exact_bhuvan
 Maharashtra,Gondia,Sugarcane,0.146587,0.146587,0.4,80853.0,105632.64,0.0,Gondiya,Gondia,no_bhuvan_keep_state
-Maharashtra,Gondia,Wheat,1.5,1.5,0.2,1189.0,2911.74,0.0,Gondiya,Gondia,no_bhuvan_keep_state
-Maharashtra,Gondiya,Rice,0.021438,0.021438,0.85,0.0,1455379.8,250.0,Gondiya,Gondia,fallback_state
+Maharashtra,Gondia,Wheat,1.4303821e-05,1.4303821e-05,0.2,1189.0,2911.74,0.0,Gondiya,Gondia,no_bhuvan_keep_state
+Maharashtra,Gondiya,Rice,0.021438,0.00020209,0.85,0.0,1455379.8,250.0,Gondiya,Gondia,des_exact_no_sheet
 Maharashtra,Gondiya,Sugarcane,0.146587,0.146587,0.4,0.0,105632.64,0.0,Gondiya,Gondia,fallback_state
-Maharashtra,Gondiya,Wheat,1.5,1.5,0.2,0.0,2911.74,0.0,Gondiya,Gondia,fallback_state
+Maharashtra,Gondiya,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,2911.74,0.0,Gondiya,Gondia,fallback_state
 Maharashtra,Hingoli,Cotton(Lint),1.777309,4.909182,0.687,37259.0,32475.94,125660.0,Hingoli,Hingoli,sheet_exact_bhuvan
 Maharashtra,Hingoli,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Hingoli,Hingoli,fallback_state
 Maharashtra,Hingoli,Sugarcane,0.146587,0.069565,0.4,1350526.0,1203448.8,37580.0,Hingoli,Hingoli,sheet_exact_bhuvan
-Maharashtra,Hingoli,Wheat,1.5,1.5,0.2,82348.0,51312.43,0.0,Hingoli,Hingoli,no_bhuvan_keep_state
+Maharashtra,Hingoli,Wheat,1.4303821e-05,1.4303821e-05,0.2,82348.0,51312.43,0.0,Hingoli,Hingoli,no_bhuvan_keep_state
 Maharashtra,Jalgaon,Cotton(Lint),1.777309,0.464184,0.687,435787.0,531076.79,138970.0,Jalgaon,Jalgaon,sheet_exact_bhuvan
 Maharashtra,Jalgaon,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Jalgaon,Jalgaon,fallback_state
 Maharashtra,Jalgaon,Sugarcane,0.146587,1.375742,0.4,169563.0,1120000.0,93310.0,Jalgaon,Jalgaon,sheet_exact_bhuvan
-Maharashtra,Jalgaon,Wheat,1.5,1.5,0.2,166994.0,166773.46,0.0,Jalgaon,Jalgaon,no_bhuvan_keep_state
+Maharashtra,Jalgaon,Wheat,1.4303821e-05,1.4303821e-05,0.2,166994.0,166773.46,0.0,Jalgaon,Jalgaon,no_bhuvan_keep_state
 Maharashtra,Jalna,Cotton(Lint),1.777309,1.94076,0.687,278924.0,303128.95,371890.0,Jalna,Jalna,sheet_exact_bhuvan
 Maharashtra,Jalna,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Jalna,Jalna,fallback_state
 Maharashtra,Jalna,Sugarcane,0.146587,0.048697,0.4,4984870.0,3778160.0,97100.0,Jalna,Jalna,sheet_exact_bhuvan
-Maharashtra,Jalna,Wheat,1.5,1.5,0.2,169099.0,54469.06,0.0,Jalna,Jalna,no_bhuvan_keep_state
+Maharashtra,Jalna,Wheat,1.4303821e-05,1.4303821e-05,0.2,169099.0,54469.06,0.0,Jalna,Jalna,no_bhuvan_keep_state
 Maharashtra,Kolhapur,Cotton(Lint),1.777309,480.349345,0.687,5.0,0.0,1650.0,Kolhapur,Kolhapur,sheet_exact_bhuvan
 Maharashtra,Kolhapur,Rice,0.021438,0.097857,0.85,316428.0,583439.75,26320.0,Kolhapur,Kolhapur,sheet_exact_bhuvan
 Maharashtra,Kolhapur,Sugarcane,0.146587,0.165373,0.4,18288500.0,15817956.0,1209770.0,Kolhapur,Kolhapur,sheet_exact_bhuvan
-Maharashtra,Kolhapur,Wheat,1.5,1.5,0.2,3256.0,5249.36,0.0,Kolhapur,Kolhapur,no_bhuvan_keep_state
+Maharashtra,Kolhapur,Wheat,1.4303821e-05,1.4303821e-05,0.2,3256.0,5249.36,0.0,Kolhapur,Kolhapur,no_bhuvan_keep_state
 Maharashtra,Latur,Cotton(Lint),1.777309,1.817447,0.687,14144.0,7283.88,17660.0,Latur,Latur,sheet_exact_bhuvan
 Maharashtra,Latur,Rice,0.021438,0.021438,0.85,43.0,136.7,0.0,Latur,Latur,no_bhuvan_keep_state
 Maharashtra,Latur,Sugarcane,0.146587,0.131944,0.4,4876691.0,5585798.78,257380.0,Latur,Latur,sheet_exact_bhuvan
-Maharashtra,Latur,Wheat,1.5,1.5,0.2,30838.0,21695.98,0.0,Latur,Latur,no_bhuvan_keep_state
+Maharashtra,Latur,Wheat,1.4303821e-05,1.4303821e-05,0.2,30838.0,21695.98,0.0,Latur,Latur,no_bhuvan_keep_state
 Maharashtra,Nagpur,Cotton(Lint),1.777309,0.31954,0.687,221570.0,214085.24,48640.0,Nagpur,Nagpur,sheet_exact_bhuvan
-Maharashtra,Nagpur,Rice,0.021438,0.021438,0.85,193466.0,401108.53,350.0,Nagpur,Nagpur,no_bhuvan_keep_state
+Maharashtra,Nagpur,Rice,0.021438,0.00212836,0.85,193466.0,401108.53,350.0,Nagpur,Nagpur,sheet_exact_bhuvan
 Maharashtra,Nagpur,Sugarcane,0.146587,0.146587,0.4,95451.0,171210.02,0.0,Nagpur,Nagpur,no_bhuvan_keep_state
-Maharashtra,Nagpur,Wheat,1.5,1.5,0.2,192015.0,224306.49,0.0,Nagpur,Nagpur,no_bhuvan_keep_state
+Maharashtra,Nagpur,Wheat,1.4303821e-05,1.4303821e-05,0.2,192015.0,224306.49,0.0,Nagpur,Nagpur,no_bhuvan_keep_state
 Maharashtra,Nanded,Cotton(Lint),1.777309,2.561691,0.687,197644.0,197291.42,347830.0,Nanded,Nanded,sheet_exact_bhuvan
 Maharashtra,Nanded,Rice,0.021438,1.260325,0.85,2343.0,6588.73,2510.0,Nanded,Nanded,sheet_exact_bhuvan
 Maharashtra,Nanded,Sugarcane,0.146587,0.144663,0.4,2879960.0,1797150.0,166650.0,Nanded,Nanded,sheet_exact_bhuvan
-Maharashtra,Nanded,Wheat,1.5,1.5,0.2,116102.0,37862.16,0.0,Nanded,Nanded,no_bhuvan_keep_state
+Maharashtra,Nanded,Wheat,1.4303821e-05,1.4303821e-05,0.2,116102.0,37862.16,0.0,Nanded,Nanded,no_bhuvan_keep_state
 Maharashtra,Nandurbar,Cotton(Lint),1.777309,0.509771,0.687,107192.0,129061.0,37540.0,Nandurbar,Nandurbar,sheet_exact_bhuvan
 Maharashtra,Nandurbar,Rice,0.021438,0.021438,0.85,29555.0,45479.79,0.0,Nandurbar,Nandurbar,no_bhuvan_keep_state
 Maharashtra,Nandurbar,Sugarcane,0.146587,0.077153,0.4,2114966.0,2056071.84,65270.0,Nandurbar,Nandurbar,sheet_exact_bhuvan
-Maharashtra,Nandurbar,Wheat,1.5,1.5,0.2,85418.0,70212.03,0.0,Nandurbar,Nandurbar,no_bhuvan_keep_state
+Maharashtra,Nandurbar,Wheat,1.4303821e-05,1.4303821e-05,0.2,85418.0,70212.03,0.0,Nandurbar,Nandurbar,no_bhuvan_keep_state
 Maharashtra,Nashik,Cotton(Lint),1.777309,0.847144,0.687,30224.0,40082.15,17590.0,Nashik,Nashik,sheet_exact_bhuvan
 Maharashtra,Nashik,Rice,0.021438,0.021438,0.85,211788.0,460351.69,0.0,Nashik,Nashik,no_bhuvan_keep_state
 Maharashtra,Nashik,Sugarcane,0.146587,0.305677,0.4,1437138.0,2836084.35,175720.0,Nashik,Nashik,sheet_exact_bhuvan
-Maharashtra,Nashik,Wheat,1.5,1.5,0.2,242785.0,193456.54,0.0,Nashik,Nashik,no_bhuvan_keep_state
+Maharashtra,Nashik,Wheat,1.4303821e-05,1.4303821e-05,0.2,242785.0,193456.54,0.0,Nashik,Nashik,no_bhuvan_keep_state
 Maharashtra,Osmanabad,Cotton(Lint),1.777309,10.869843,0.687,0.0,2027.43,15140.0,Osmanabad,Dharashiv,des_exact_no_sheet
 Maharashtra,Osmanabad,Rice,0.021438,0.021438,0.85,0.0,143.37,0.0,Osmanabad,Dharashiv,fallback_state
 Maharashtra,Osmanabad,Sugarcane,0.146587,0.157428,0.4,0.0,4047244.75,254860.0,Osmanabad,Dharashiv,des_exact_no_sheet
-Maharashtra,Osmanabad,Wheat,1.5,1.5,0.2,0.0,51987.88,0.0,Osmanabad,Dharashiv,fallback_state
+Maharashtra,Osmanabad,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,51987.88,0.0,Osmanabad,Dharashiv,fallback_state
 Maharashtra,Palghar,Cotton(Lint),1.777309,1.777309,0.687,0.0,0.0,0.0,,Palghar,fallback_state
 Maharashtra,Palghar,Rice,0.021438,0.021438,0.85,131264.0,380626.91,0.0,,Palghar,no_bhuvan_keep_state
 Maharashtra,Palghar,Sugarcane,0.146587,0.146587,0.4,0.0,0.0,0.0,,Palghar,fallback_state
-Maharashtra,Palghar,Wheat,1.5,1.5,0.2,10.0,24.16,0.0,,Palghar,no_bhuvan_keep_state
+Maharashtra,Palghar,Wheat,1.4303821e-05,1.4303821e-05,0.2,10.0,24.16,0.0,,Palghar,no_bhuvan_keep_state
 Maharashtra,Parbhani,Cotton(Lint),1.777309,2.508631,0.687,194786.0,182292.98,335700.0,Parbhani,Parbhani,sheet_exact_bhuvan
 Maharashtra,Parbhani,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Parbhani,Parbhani,fallback_state
 Maharashtra,Parbhani,Sugarcane,0.146587,0.117615,0.4,3294447.0,4235220.0,154990.0,Parbhani,Parbhani,sheet_exact_bhuvan
-Maharashtra,Parbhani,Wheat,1.5,1.5,0.2,55813.0,61041.28,0.0,Parbhani,Parbhani,no_bhuvan_keep_state
+Maharashtra,Parbhani,Wheat,1.4303821e-05,1.4303821e-05,0.2,55813.0,61041.28,0.0,Parbhani,Parbhani,no_bhuvan_keep_state
 Maharashtra,Pune,Cotton(Lint),1.777309,1.777309,0.687,1959.0,423.1,0.0,Pune,Pune,no_bhuvan_keep_state
 Maharashtra,Pune,Rice,0.021438,0.021438,0.85,156618.0,151843.76,0.0,Pune,Pune,no_bhuvan_keep_state
 Maharashtra,Pune,Sugarcane,0.146587,0.211829,0.4,14743512.0,16859990.0,1249240.0,Pune,Pune,sheet_exact_bhuvan
-Maharashtra,Pune,Wheat,1.5,1.5,0.2,135193.0,116262.32,0.0,Pune,Pune,no_bhuvan_keep_state
+Maharashtra,Pune,Wheat,1.4303821e-05,1.4303821e-05,0.2,135193.0,116262.32,0.0,Pune,Pune,no_bhuvan_keep_state
 Maharashtra,Raigad,Cotton(Lint),1.777309,1.777309,0.687,0.0,0.0,0.0,Raigarh,Raigad,fallback_state
 Maharashtra,Raigad,Rice,0.021438,0.021438,0.85,151930.0,515575.09,0.0,Raigarh,Raigad,no_bhuvan_keep_state
 Maharashtra,Raigad,Sugarcane,0.146587,0.146587,0.4,0.0,0.0,0.0,Raigarh,Raigad,fallback_state
-Maharashtra,Raigad,Wheat,1.5,1.5,0.2,0.0,0.0,0.0,Raigarh,Raigad,fallback_state
+Maharashtra,Raigad,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,0.0,0.0,Raigarh,Raigad,fallback_state
 Maharashtra,Ratnagiri,Cotton(Lint),1.777309,1.777309,0.687,0.0,0.0,0.0,Ratnagiri,Ratnagiri,fallback_state
 Maharashtra,Ratnagiri,Rice,0.021438,0.021438,0.85,105458.0,412955.01,0.0,Ratnagiri,Ratnagiri,no_bhuvan_keep_state
 Maharashtra,Ratnagiri,Sugarcane,0.146587,20.19622,0.4,0.0,1523.8,12310.0,Ratnagiri,Ratnagiri,des_exact_no_sheet
-Maharashtra,Ratnagiri,Wheat,1.5,1.5,0.2,0.0,0.0,0.0,Ratnagiri,Ratnagiri,fallback_state
+Maharashtra,Ratnagiri,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,0.0,0.0,Ratnagiri,Ratnagiri,fallback_state
 Maharashtra,Sangli,Cotton(Lint),1.777309,137.50813,0.687,47.0,125.0,4440.0,Sangli,Sangli,sheet_exact_bhuvan
 Maharashtra,Sangli,Rice,0.021438,0.021438,0.85,30670.0,38937.54,0.0,Sangli,Sangli,no_bhuvan_keep_state
 Maharashtra,Sangli,Sugarcane,0.146587,0.109471,0.4,15489208.0,14226289.0,678250.0,Sangli,Sangli,sheet_exact_bhuvan
-Maharashtra,Sangli,Wheat,1.5,1.5,0.2,64633.0,45490.78,0.0,Sangli,Sangli,no_bhuvan_keep_state
+Maharashtra,Sangli,Wheat,1.4303821e-05,1.4303821e-05,0.2,64633.0,45490.78,0.0,Sangli,Sangli,no_bhuvan_keep_state
 Maharashtra,Satara,Cotton(Lint),1.777309,1.777309,0.687,585.0,503.36,0.0,Satara,Satara,no_bhuvan_keep_state
 Maharashtra,Satara,Rice,0.021438,0.021438,0.85,83059.0,93200.74,0.0,Satara,Satara,no_bhuvan_keep_state
 Maharashtra,Satara,Sugarcane,0.146587,0.126815,0.4,11783489.0,12747112.5,597730.0,Satara,Satara,sheet_exact_bhuvan
-Maharashtra,Satara,Wheat,1.5,1.5,0.2,101491.0,104153.63,0.0,Satara,Satara,no_bhuvan_keep_state
+Maharashtra,Satara,Wheat,1.4303821e-05,1.4303821e-05,0.2,101491.0,104153.63,0.0,Satara,Satara,no_bhuvan_keep_state
 Maharashtra,Sindhudurg,Cotton(Lint),1.777309,1.777309,0.687,0.0,0.0,0.0,Sindhudurg,Sindhudurg,fallback_state
 Maharashtra,Sindhudurg,Rice,0.021438,0.108994,0.85,134276.0,344748.44,12440.0,Sindhudurg,Sindhudurg,sheet_exact_bhuvan
 Maharashtra,Sindhudurg,Sugarcane,0.146587,0.266577,0.4,0.0,99127.2,10570.0,Sindhudurg,Sindhudurg,des_exact_no_sheet
-Maharashtra,Sindhudurg,Wheat,1.5,1.5,0.2,0.0,0.0,0.0,Sindhudurg,Sindhudurg,fallback_state
-Maharashtra,Solapur,Cotton(Lint),1.777309,1.777309,0.687,827.0,413.96,390.0,Solapur,Solapur,no_bhuvan_keep_state
+Maharashtra,Sindhudurg,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.0,0.0,0.0,Sindhudurg,Sindhudurg,fallback_state
+Maharashtra,Solapur,Cotton(Lint),1.777309,0.68644,0.687,827.0,413.96,390.0,Solapur,Solapur,sheet_exact_bhuvan
 Maharashtra,Solapur,Rice,0.021438,0.021438,0.85,0.0,34.61,0.0,Solapur,Solapur,fallback_state
 Maharashtra,Solapur,Sugarcane,0.146587,0.121505,0.4,26330550.0,20058059.5,1279720.0,Solapur,Solapur,sheet_exact_bhuvan
-Maharashtra,Solapur,Wheat,1.5,1.5,0.2,154954.0,132188.53,0.0,Solapur,Solapur,no_bhuvan_keep_state
+Maharashtra,Solapur,Wheat,1.4303821e-05,1.4303821e-05,0.2,154954.0,132188.53,0.0,Solapur,Solapur,no_bhuvan_keep_state
 Maharashtra,Thane,Cotton(Lint),1.777309,1.777309,0.687,0.0,0.0,0.0,Thane,Thane,fallback_state
 Maharashtra,Thane,Rice,0.021438,0.021438,0.85,81696.0,293963.65,0.0,Thane,Thane,no_bhuvan_keep_state
 Maharashtra,Thane,Sugarcane,0.146587,0.146587,0.4,0.0,882.2,0.0,Thane,Thane,fallback_state
-Maharashtra,Thane,Wheat,1.5,1.5,0.2,0.5,0.0,0.0,Thane,Thane,no_bhuvan_keep_state
+Maharashtra,Thane,Wheat,1.4303821e-05,1.4303821e-05,0.2,0.5,0.0,0.0,Thane,Thane,no_bhuvan_keep_state
 Maharashtra,Wardha,Cotton(Lint),1.777309,1.699882,0.687,216823.0,254370.99,253210.0,Wardha,Wardha,sheet_exact_bhuvan
 Maharashtra,Wardha,Rice,0.021438,0.021438,0.85,107.0,0.0,0.0,Wardha,Wardha,no_bhuvan_keep_state
 Maharashtra,Wardha,Sugarcane,0.146587,0.146587,0.4,40951.0,89200.0,0.0,Wardha,Wardha,no_bhuvan_keep_state
-Maharashtra,Wardha,Wheat,1.5,1.5,0.2,81068.0,27082.55,0.0,Wardha,Wardha,no_bhuvan_keep_state
+Maharashtra,Wardha,Wheat,1.4303821e-05,1.4303821e-05,0.2,81068.0,27082.55,0.0,Wardha,Wardha,no_bhuvan_keep_state
 Maharashtra,Washim,Cotton(Lint),1.777309,3.022882,0.687,32195.0,19518.47,66860.0,Washim,Washim,sheet_exact_bhuvan
 Maharashtra,Washim,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Washim,Washim,fallback_state
 Maharashtra,Washim,Sugarcane,0.146587,0.146587,0.4,0.0,5850.0,0.0,Washim,Washim,fallback_state
-Maharashtra,Washim,Wheat,1.5,1.5,0.2,91997.0,90782.83,0.0,Washim,Washim,no_bhuvan_keep_state
+Maharashtra,Washim,Wheat,1.4303821e-05,1.4303821e-05,0.2,91997.0,90782.83,0.0,Washim,Washim,no_bhuvan_keep_state
 Maharashtra,Yavatmal,Cotton(Lint),1.777309,1.704897,0.687,496916.0,467608.19,582020.0,Yavatmal,Yavatmal,sheet_exact_bhuvan
 Maharashtra,Yavatmal,Rice,0.021438,0.021438,0.85,0.0,0.0,0.0,Yavatmal,Yavatmal,fallback_state
 Maharashtra,Yavatmal,Sugarcane,0.146587,0.045311,0.4,1228178.0,763560.0,22260.0,Yavatmal,Yavatmal,sheet_exact_bhuvan
-Maharashtra,Yavatmal,Wheat,1.5,1.5,0.2,107739.0,55339.67,0.0,Yavatmal,Yavatmal,no_bhuvan_keep_state
+Maharashtra,Yavatmal,Wheat,1.4303821e-05,1.4303821e-05,0.2,107739.0,55339.67,0.0,Yavatmal,Yavatmal,no_bhuvan_keep_state
 Uttar Pradesh,Agra,Cotton(Lint),0.8,0.8,0.247,3741.26,390.0,0.0,Agra,Agra,no_bhuvan_keep_state
 Uttar Pradesh,Agra,Rice,1.186086,0.536046,0.269,47435.33,18391.0,6840.0,Agra,Agra,sheet_exact_bhuvan
 Uttar Pradesh,Agra,Sugarcane,0.178115,0.178115,0.362,0.0,0.0,0.0,Agra,Agra,fallback_state
@@ -672,7 +672,7 @@ Uttar Pradesh,Gorakhpur,Rice,1.186086,1.116516,0.269,442261.36,730284.0,132830.0
 Uttar Pradesh,Gorakhpur,Sugarcane,0.178115,0.178115,0.362,157351.76,149000.0,0.0,Gorakhpur,Gorakhpur,no_bhuvan_keep_state
 Uttar Pradesh,Gorakhpur,Wheat,1.098466,0.664097,0.139,693428.07,741901.0,64010.0,Gorakhpur,Gorakhpur,sheet_exact_bhuvan
 Uttar Pradesh,Hamirpur,Cotton(Lint),0.8,0.8,0.247,21.98,0.0,0.0,Hamirpur,Hamirpur,no_bhuvan_keep_state
-Uttar Pradesh,Hamirpur,Rice,1.186086,1.186086,0.269,41286.01,1249.0,360.0,Hamirpur,Hamirpur,no_bhuvan_keep_state
+Uttar Pradesh,Hamirpur,Rice,1.186086,0.032415,0.269,41286.01,1249.0,360.0,Hamirpur,Hamirpur,sheet_exact_bhuvan
 Uttar Pradesh,Hamirpur,Sugarcane,0.178115,0.178115,0.362,0.0,0.0,0.0,Hamirpur,Hamirpur,fallback_state
 Uttar Pradesh,Hamirpur,Wheat,1.098466,0.524377,0.139,450825.84,461807.0,32860.0,Hamirpur,Hamirpur,sheet_exact_bhuvan
 Uttar Pradesh,Hapur,Cotton(Lint),0.8,0.8,0.247,0.0,0.0,0.0,,Hapur,fallback_state
@@ -736,7 +736,7 @@ Uttar Pradesh,Lakhimpur Kheri,Rice,1.186086,0.597971,0.269,0.0,1042746.0,167730.
 Uttar Pradesh,Lakhimpur Kheri,Sugarcane,0.178115,0.088817,0.362,0.0,30285000.0,973720.0,Lakhimpur Kheri,Kheri,des_exact_no_sheet
 Uttar Pradesh,Lakhimpur Kheri,Wheat,1.098466,5.787718,0.139,0.0,798068.0,642040.0,Lakhimpur Kheri,Kheri,des_exact_no_sheet
 Uttar Pradesh,Lalitpur,Cotton(Lint),0.8,0.8,0.247,25.97,0.0,0.0,Lalitpur,Lalitpur,no_bhuvan_keep_state
-Uttar Pradesh,Lalitpur,Rice,1.186086,1.186086,0.269,1280.22,5303.0,340.0,Lalitpur,Lalitpur,no_bhuvan_keep_state
+Uttar Pradesh,Lalitpur,Rice,1.186086,0.987284,0.269,1280.22,5303.0,340.0,Lalitpur,Lalitpur,sheet_exact_bhuvan
 Uttar Pradesh,Lalitpur,Sugarcane,0.178115,0.178115,0.362,0.0,0.0,0.0,Lalitpur,Lalitpur,fallback_state
 Uttar Pradesh,Lalitpur,Wheat,1.098466,0.591201,0.139,583497.19,623617.0,47950.0,Lalitpur,Lalitpur,sheet_exact_bhuvan
 Uttar Pradesh,Lucknow,Cotton(Lint),0.8,0.8,0.247,2.0,0.0,0.0,Lucknow,Lucknow,no_bhuvan_keep_state
@@ -747,7 +747,7 @@ Uttar Pradesh,Maharajganj,Rice,1.186086,1.649177,0.269,0.0,430157.0,190830.0,Mah
 Uttar Pradesh,Maharajganj,Sugarcane,0.178115,0.061812,0.362,0.0,1107000.0,24770.0,Maharajganj,Mahrajganj,des_exact_no_sheet
 Uttar Pradesh,Maharajganj,Wheat,1.098466,0.870621,0.139,0.0,550174.0,66580.0,Maharajganj,Mahrajganj,des_exact_no_sheet
 Uttar Pradesh,Mahoba,Cotton(Lint),0.8,0.8,0.247,8.99,0.0,0.0,Mahoba,Mahoba,no_bhuvan_keep_state
-Uttar Pradesh,Mahoba,Rice,1.186086,1.186086,0.269,4676.71,251.0,100.0,Mahoba,Mahoba,no_bhuvan_keep_state
+Uttar Pradesh,Mahoba,Rice,1.186086,0.079489,0.269,4676.71,251.0,100.0,Mahoba,Mahoba,sheet_exact_bhuvan
 Uttar Pradesh,Mahoba,Sugarcane,0.178115,0.178115,0.362,0.0,0.0,0.0,Mahoba,Mahoba,fallback_state
 Uttar Pradesh,Mahoba,Wheat,1.098466,0.332815,0.139,243183.61,308864.0,11250.0,Mahoba,Mahoba,sheet_exact_bhuvan
 Uttar Pradesh,Mahrajganj,Cotton(Lint),0.8,0.8,0.247,2.0,0.0,0.0,Maharajganj,Mahrajganj,no_bhuvan_keep_state
